@@ -1,6 +1,6 @@
 # Video 01 · Đường hầm dưới biển Manche
 
-Phân cảnh và prompt dựng hình cho **Kênh YouTube Kỹ thuật 1**. Tài liệu gồm **21 cảnh**, bám theo [kịch bản tiếng Anh đã chốt](https://chutieuhamchoi.github.io/Nghiencuu/kenh-youtube-ky-thuat-1/#video-01). Mốc **0:00–5:35** là mốc dự kiến. Canh điểm cắt theo cụm lời dẫn sau khi có bản thu.
+Phân cảnh và prompt dựng hình cho **Kênh YouTube Kỹ thuật 1**. Tài liệu gồm **21 cảnh**, bám theo [kịch bản tiếng Anh đã chốt](https://chutieuhamchoi.github.io/Nghiencuu/kenh-youtube-ky-thuat-1/#video-01). Mốc cảnh được đo từ bản đọc thử **05:35.066** (Microsoft Zira, tiếng Anh Mỹ). Mỗi mốc ứng với đầu đoạn âm thanh của cảnh trong bản ghép. Canh lại theo bản thu chính thức khi đổi giọng hoặc nhịp đọc. [Tải bảng mốc 21 cảnh (CSV)](Manche-Video01-21-scene-timing.csv).
 
 ## Thiết lập chung
 
@@ -16,29 +16,29 @@ Phân cảnh và prompt dựng hình cho **Kênh YouTube Kỹ thuật 1**. Tài 
 
 ## 01 · Hai tuyến dưới eo biển
 
-### Cảnh 01 · 0:00–0:12
+### Cảnh 01 · 00:00.000–00:11.982
 
-**Mốc lời dẫn** · *“Here are two ways to draw a tunnel…”*
+**Mốc lời dẫn** · *“Here are two…”*
 
 Mở bằng bản đồ eo biển nhìn từ trên. Hiện ENGLAND bên trái và FRANCE bên phải. Khi nghe «straight line», kéo nét đứt giữa hai bờ. Chuyển sang mặt cắt dọc, giữ vị trí hai bờ để người xem nhận ra đây là cùng một nơi.
 
-### Cảnh 02 · 0:12–0:27
+### Cảnh 02 · 00:11.982–00:29.894
 
-**Mốc lời dẫn** · *“The second bends and changes depth underground.”*
+**Mốc lời dẫn** · *“The second bends…”*
 
 Vẽ tuyến xanh ngọc trên cùng khung với đường trắng giả định. Để đường trắng rời dải đá vàng ở một đoạn minh họa. Khi nghe «water coming in», phóng nhẹ vào điểm đó và cho nước đi qua khe nứt. Gắn nhãn HYPOTHETICAL ROUTE cho đường trắng.
 
-### Cảnh 03 · 0:27–0:43
+### Cảnh 03 · 00:29.894–00:45.272
 
-**Mốc lời dẫn** · *“The Channel Tunnel is about fifty kilometers long…”*
+**Mốc lời dẫn** · *“The Channel Tunnel is about…”*
 
 Thu lại toàn cảnh. Dùng hai thanh đo riêng: ABOUT 50 KM TOTAL giữa hai đầu tuyến, ABOUT 37 KM UNDERSEA trên đoạn dưới biển. Khi hỏi «better than another?», làm mờ các lớp khác, giữ dải vàng sáng.
 
 ## 02 · Vì sao chọn chalk marl
 
-### Cảnh 04 · 0:43–0:55
+### Cảnh 04 · 00:45.272–00:55.280
 
-**Mốc lời dẫn** · *“Put yourself at the working face…”*
+**Mốc lời dẫn** · *“Put yourself…”*
 
 Cắt sang minh họa trong hầm. Máy quay tiến chậm tới đầu máy đào. Khi nghe «working face», thêm mũi tên chỉ bề mặt đá phía trước đầu cắt.
 
@@ -48,29 +48,29 @@ Cắt sang minh họa trong hầm. Máy quay tiến chậm tới đầu máy đ�
 Inside an unfinished undersea railway tunnel, camera looking toward a circular tunnel boring machine cutterhead close to the rock face, pale gray chalk, damp surfaces, subdued work lights, slow forward dolly, conceptual construction illustration, no workers, no flooding.
 ```
 
-### Cảnh 05 · 0:55–1:10
+### Cảnh 05 · 00:55.280–01:08.458
 
-**Mốc lời dẫn** · *“But if cracks connect…”*
+**Mốc lời dẫn** · *“But if cracks…”*
 
 Cận cảnh sơ đồ đá. Làm sáng từng đoạn khe nứt liên thông, sau đó chạy mũi tên nước theo khe tới mặt đào. Giữ chuyển động chậm để nhìn được đường đi.
 
-### Cảnh 06 · 1:10–1:29
+### Cảnh 06 · 01:08.458–01:37.348
 
-**Mốc lời dẫn** · *“The engineers wanted to stay… in… chalk marl.”*
+**Mốc lời dẫn** · *“The engineers wanted…”*
 
 Tô dải vàng CHALK MARL. Đặt cạnh nhau hai mẫu minh họa: đá có khe nứt liên thông và đoạn chalk marl thuận lợi. Dùng mật độ mũi tên khác nhau để chỉ mức thấm tương đối. Khi nghe «workable for boring machines», đưa biểu tượng đầu cắt qua dải vàng.
 
-### Cảnh 07 · 1:29–1:41
+### Cảnh 07 · 01:37.348–01:48.751
 
-**Mốc lời dẫn** · *“Low permeability didn’t guarantee a dry tunnel.”*
+**Mốc lời dẫn** · *“And low permeability…”*
 
 Trên dải vàng, thêm một khe nứt cục bộ và một dòng nước nhỏ. Hiện LOW PERMEABILITY. Giữ hình để thấy nước vẫn có thể vào qua khe nứt.
 
 ## 03 · Khảo sát từ mặt nước
 
-### Cảnh 08 · 1:41–1:56
+### Cảnh 08 · 01:48.751–01:54.895
 
-**Mốc lời dẫn** · *“How do you find a particular rock layer under a shipping lane?”*
+**Mốc lời dẫn** · *“So how do you…”*
 
 Mở bằng tàu khảo sát, sau đó chuyển sang góc nhìn thẳng xuống vị trí tàu trên bản đồ.
 
@@ -80,19 +80,19 @@ Mở bằng tàu khảo sát, sau đó chuyển sang góc nhìn thẳng xuống 
 A small marine geotechnical survey vessel in the English Channel under an overcast sky, seen from a high three-quarter aerial angle, gentle sea motion, a compact drilling rig visible on deck, slow stable aerial drift, illustrative scene, no legible markings.
 ```
 
-### Cảnh 09 · 1:56–2:12
+### Cảnh 09 · 01:54.895–02:27.484
 
-**Mốc lời dẫn** · *“One way is to drill down and bring up a core…”*
+**Mốc lời dẫn** · *“One way is…”*
 
 Từ vị trí tàu, vẽ đường khoan xuyên đáy biển. Đưa lõi đá hình trụ ra cạnh sơ đồ và làm nổi các sọc tương ứng với từng lớp. Khi nhắc phép thử nước, thêm ký hiệu nước ở lỗ khoan. Chữ BOREHOLE và ROCK CORE.
 
-### Cảnh 10 · 2:12–2:30
+### Cảnh 10 · 02:27.484–02:41.592
 
-**Mốc lời dẫn** · *“A borehole tells you about one spot.”*
+**Mốc lời dẫn** · *“A borehole tells…”*
 
 Hiện ba lỗ khoan minh họa. Dùng nét liền cho ranh giới sát điểm khảo sát và nét đứt giữa các điểm. Sau «in between», nối các đoạn để hiện mặt cắt diễn giải từ dữ liệu.
 
-### Cảnh 11 · 2:30–2:42
+### Cảnh 11 · 02:41.592–02:49.826
 
 **Mốc lời dẫn** · *“The alignment was adjusted…”*
 
@@ -100,35 +100,35 @@ Tô một vùng bằng nét gạch, ghi WEATHERED ROCK và cho tuyến đề xu�
 
 ## 04 · Địa chất gặp hình học đường sắt
 
-### Cảnh 12 · 2:42–2:58
+### Cảnh 12 · 02:49.826–02:57.704
 
-**Mốc lời dẫn** · *“Now bring back our straight line.”*
+**Mốc lời dẫn** · *“Now bring back…”*
 
 Hiện lại đường trắng nét đứt. Đặt điểm sáng nơi đường giả định rời dải vàng. Giữ khung để người xem tự nhận ra vấn đề.
 
-### Cảnh 13 · 2:58–3:14
+### Cảnh 13 · 02:57.704–03:13.926
 
-**Mốc lời dẫn** · *“Could you simply bend the line to trace every dip…?”*
+**Mốc lời dẫn** · *“Could you simply…”*
 
 Vẽ phương án giả định thứ hai bám sát mọi nếp dốc trong lớp đá. Khi nghe «tilts sharply», dừng ở đoạn đổi dốc gắt và hiện TOO STEEP FOR THE RAIL ALIGNMENT.
 
-### Cảnh 14 · 3:14–3:37
+### Cảnh 14 · 03:13.926–03:41.921
 
-**Mốc lời dẫn** · *“The route had to work for the trains…”*
+**Mốc lời dẫn** · *“The route had to work…”*
 
 Làm mờ hai tuyến giả định. Vẽ tuyến xanh có độ dốc chuyển tiếp từ từ, để lộ những đoạn đi ngoài lớp mục tiêu. Kết bằng hai nhãn FAVORABLE ROCK và GRADUAL GRADES.
 
 ## 05 · Máy đào gặp vùng nhiều nước
 
-### Cảnh 15 · 3:37–3:52
+### Cảnh 15 · 03:41.921–03:53.824
 
 **Mốc lời dẫn** · *“Near the French coast…”*
 
 Phóng vào phía Pháp. Thêm lưới khe nứt trên đoạn minh họa và cho nước đi theo một số khe. Giữ nhãn FRENCH SIDE.
 
-### Cảnh 16 · 3:52–4:15
+### Cảnh 16 · 03:53.824–04:15.370
 
-**Mốc lời dẫn** · *“Some machines… could operate with a sealed chamber…”*
+**Mốc lời dẫn** · *“Some machines on…”*
 
 Dùng mặt cắt máy tự dựng. Hiện CUTTERHEAD, PRESSURIZED CHAMBER và EXCAVATED MATERIAL OUT. Dùng hai nhóm mũi tên cho áp lực trước mặt đào và áp lực trong buồng. Khi nói vật liệu được lấy ra, chạy luồng hạt nhỏ về sau máy. Có thể dùng prompt sau cho hình ngoại thất trước khi chuyển sang sơ đồ.
 
@@ -138,27 +138,27 @@ Dùng mặt cắt máy tự dựng. Hiện CUTTERHEAD, PRESSURIZED CHAMBER và E
 Close side view of a massive circular tunnel boring machine in a dark chalk tunnel, slow mechanical rotation of the cutterhead, restrained industrial lighting, believable scale, conceptual machine exterior only.
 ```
 
-### Cảnh 17 · 4:15–4:34
+### Cảnh 17 · 04:15.370–04:39.142
 
-**Mốc lời dẫn** · *“The basic job was the same on both shores…”*
+**Mốc lời dẫn** · *“The basic job…”*
 
 Chia khung giữa toàn tuyến và mặt cắt máy. Khi nghe «where to go», tô tuyến. Khi nghe «what equipment to bring», tô đầu cắt và buồng kín. Trở về mặt cắt toàn tuyến.
 
 ## 06 · Hai đội gặp nhau
 
-### Cảnh 18 · 4:34–4:54
+### Cảnh 18 · 04:39.142–04:57.403
 
-**Mốc lời dẫn** · *“You probably picture one tube. There are three.”*
+**Mốc lời dẫn** · *“One final detail…”*
 
 Chuyển sang mặt cắt ngang. Hiện một ống lớn trước rồi mở khung ra hai ống đường sắt lớn và ống dịch vụ nhỏ ở giữa. Khi nghe «evacuation», làm sáng một lối nối từ ống đường sắt sang ống dịch vụ. Chữ RAIL TUNNEL và SERVICE TUNNEL.
 
-### Cảnh 19 · 4:54–5:08
+### Cảnh 19 · 04:57.403–05:07.761
 
-**Mốc lời dẫn** · *“The British and French crews first met…”*
+**Mốc lời dẫn** · *“It was also where…”*
 
 Trở về mặt cắt dọc, chỉ làm sáng hầm dịch vụ. Cho hai điểm sáng đi từ hai phía tới vị trí gặp theo sơ đồ tham chiếu. Giữ hình với chữ 1 DECEMBER 1990 · SERVICE TUNNEL BREAKTHROUGH.
 
-### Cảnh 20 · 5:08–5:20
+### Cảnh 20 · 05:07.761–05:22.983
 
 **Mốc lời dẫn** · *“From the train today…”*
 
@@ -170,9 +170,9 @@ Góc nhìn sát cửa sổ tàu, thành hầm lướt qua. Hạ âm nền để 
 Interior of a modern passenger train in a dark railway tunnel, close view past the edge of a window as a softly lit concrete tunnel wall slides by, subtle reflections, smooth lateral motion, no passengers, no branding, illustrative scene.
 ```
 
-### Cảnh 21 · 5:20–5:35
+### Cảnh 21 · 05:22.983–05:35.066
 
-**Mốc lời dẫn** · *“The crossing was possible because…”*
+**Mốc lời dẫn** · *“The crossing was possible…”*
 
 Nối từ thành hầm về mặt cắt ban đầu. Hiện lần lượt SEABED, CHALK MARL và TUNNEL ROUTE. Cho tàu đi dọc tuyến rồi giữ toàn cảnh ở câu cuối để người xem nhìn thấy cùng lúc biển, dải đá và tuyến hầm.
 
