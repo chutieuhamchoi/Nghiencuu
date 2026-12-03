@@ -4,7 +4,7 @@
 label{display:grid;gap:4px;font-weight:650}input,select,textarea,button{font:inherit;padding:7px 9px;border:1px solid #9bb6b0;border-radius:6px;background:white;color:inherit;max-width:100%}button{cursor:pointer;font-weight:700}button[type=submit]{background:#075f50;color:white}.fields{display:grid;grid-template-columns:2fr 1fr;gap:10px}.wide{grid-column:1/-1}.tools,.row-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:end}.counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin:12px 0}.counts div{padding:10px;background:white;border:1px solid #cddeda;border-radius:8px}.counts strong{display:block;font-size:1.5rem}.table{overflow:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;vertical-align:top;border-bottom:1px solid #cddeda;padding:10px;overflow-wrap:anywhere}td:first-child{min-width:210px}td small{display:block;white-space:pre-wrap}#feedback{min-height:1.5em}@media(max-width:550px){.fields{grid-template-columns:1fr}}
 </style></head>
 <body><header><div class="wrap"><h1>The Masked Archivist</h1><p>Hồ sơ kênh YouTube về sự kiện và hiện tượng bí ẩn trên Trái Đất</p><nav aria-label="Điều hướng dự án"><a href="../">Nghiên cứu</a><a href="../youtube-ai-giai-doan-4/bao-cao-tong-hop.html">Báo cáo tổng hợp YouTube AI</a><a href="../kenh-youtube-ky-thuat-1/thu-nghiem.html">Thử nghiệm</a><a href="./" aria-current="page">The Masked Archivist</a></nav></div></header>
-<main class="wrap"><section class="card"><h2>Tập 01 · Núi lửa ngầm Mayotte</h2><p><a href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk">Tải bộ hồ sơ duyệt (ZIP)</a> · Google Drive, cần quyền truy cập.</p></section><h2>Tiến độ sản xuất</h2><div class="counts" id="counts"></div>
+<main class="wrap"><section class="card"><h2>Tập 01 · Núi lửa ngầm Mayotte</h2><p><strong>Đã bàn giao</strong> · <time datetime="2026-12-04">04/12/2026</time> · Kịch bản và hồ sơ duyệt gửi đối tác đọc.</p><p><a href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk">Tải bộ hồ sơ duyệt (ZIP)</a> · Có toàn văn kịch bản và ghi chú bàn giao.</p></section><h2>Tiến độ sản xuất</h2><div class="counts" id="counts"></div>
 <details id="editor"><summary>Thêm hoặc sửa chủ đề</summary><form id="topic" class="fields">
 <label>Tiêu đề <input name="title" required maxlength="300"></label><label>Giai đoạn <select name="stage"></select></label>
 <label>Link nguồn hoặc hồ sơ <input name="source" type="url" placeholder="https://…"></label><label>Ngày dự kiến <input name="due" type="date"></label>
@@ -18,7 +18,7 @@ label{display:grid;gap:4px;font-weight:650}input,select,textarea,button{font:inh
 <script>
 'use strict';
 const key = 'nghiencuu.the-masked-archivist.v1';
-const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch bản','Dựng video','Sẵn sàng đăng','Đã đăng'];
+const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch bản','Dựng video','Đã bàn giao','Sẵn sàng đăng','Đã đăng'];
 const byId = id => document.getElementById(id);
 const form = byId('topic');
 const feedback = byId('feedback');
@@ -28,7 +28,7 @@ const initialTopics = [
   {
     "id": "archive-1",
     "title": "Núi lửa ngầm Mayotte",
-    "stage": "Chờ nghiên cứu",
+    "stage": "Đã bàn giao",
     "source": "https://www.brgm.fr/en/news/press-release/mayotte-volcano-largest-underwater-eruption-ever-documented",
     "due": "",
     "notes": "Từ những rung chấn năm 2018, các nhà khoa học đi tới phát hiện gì dưới đáy biển?\n\nGợi ý minh họa: Bản ghi địa chấn và hai bản đồ đáy biển trước–sau."
@@ -442,7 +442,13 @@ try {
   const saved = validate(JSON.parse(localStorage.getItem(key) || '[]'));
   const savedById = new Map(saved.map(item => [item.id, item]));
   const initialIds = new Set(initialTopics.map(item => item.id));
-  topics = [...initialTopics.map(item => savedById.get(item.id) || item),
+  topics = [...initialTopics.map(item => {
+    const savedItem = savedById.get(item.id);
+    if (item.id === 'archive-1' && savedItem?.stage === 'Chờ nghiên cứu') {
+      return {...savedItem, stage: item.stage};
+    }
+    return savedItem || item;
+  }),
     ...saved.filter(item => !initialIds.has(item.id))];
 }
 catch { feedback.textContent = 'Không đọc được dữ liệu đã lưu.'; }
