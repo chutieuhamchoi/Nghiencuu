@@ -11,7 +11,7 @@ label{display:grid;gap:4px;font-weight:650}input,select,textarea,button{font:inh
 <label class="wide">Bước tiếp theo hoặc ghi chú <textarea name="notes" rows="2"></textarea></label>
 <div class="wide row-actions"><button type="submit">Lưu chủ đề</button><button type="button" id="cancel">Hủy sửa</button></div></form></details>
 <details><summary>Thêm danh sách chủ đề</summary><form id="bulk"><label>Mỗi dòng một tiêu đề <textarea name="titles" required rows="5"></textarea></label><button type="submit">Thêm vào danh sách</button></form></details>
-<section class="card"><h2>Danh sách chủ đề</h2><div class="tools"><label>Tìm tiêu đề <input id="query" type="search"></label><label>Lọc giai đoạn <select id="filter"><option value="">Tất cả</option></select></label><button type="button" id="export">Tải bản sao</button><label>Khôi phục từ bản sao <input id="import" type="file" accept=".json,application/json"></label></div>
+<section class="card"><h2>Tập 02 · Tín hiệu lạ ở Parkes</h2><p><strong>Đã có kịch bản</strong> · <time datetime="2026-12-04">04/12/2026</time></p><p><a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md">Đọc toàn văn kịch bản Parkes</a> · Lời dẫn tiếng Anh, ghi chú dựng và nguồn biểu đồ.</p></section><section class="card"><h2>Danh sách chủ đề</h2><div class="tools"><label>Tìm tiêu đề <input id="query" type="search"></label><label>Lọc giai đoạn <select id="filter"><option value="">Tất cả</option></select></label><button type="button" id="export">Tải bản sao</button><label>Khôi phục từ bản sao <input id="import" type="file" accept=".json,application/json"></label></div>
 <p>Dữ liệu được lưu trên trình duyệt này. Dùng bản sao JSON để chuyển sang thiết bị khác hoặc khôi phục dữ liệu.</p><p id="feedback" role="status"></p>
 <div class="table"><table><thead><tr><th>Chủ đề</th><th>Giai đoạn</th><th>Ngày dự kiến</th><th>Thao tác</th></tr></thead><tbody id="rows"></tbody></table></div></section>
 </main><footer><div class="wrap"><a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/the-masked-archivist">Hồ sơ trên GitHub</a></div></footer>
@@ -36,10 +36,10 @@ const initialTopics = [
   {
     "id": "archive-2",
     "title": "Tín hiệu lạ ở Parkes",
-    "stage": "Chờ nghiên cứu",
+    "stage": "Viết kịch bản",
     "source": "https://academic.oup.com/mnras/article-pdf/451/4/3933/3896250/stv1242.pdf",
     "due": "",
-    "notes": "Phép thử nào tái tạo được một tín hiệu từng làm các nhà thiên văn bối rối?\n\nGợi ý minh họa: Hai biểu đồ tín hiệu, đặt cạnh nhau trước khi tiết lộ nguồn nhiễu."
+    "notes": "Đã có kịch bản tập 02. Mở hồ sơ Parkes ở mục phía trên để đọc toàn văn.\n\nPhép thử nào tái tạo được một tín hiệu từng làm các nhà thiên văn bối rối?\n\nGợi ý minh họa: Hai biểu đồ tín hiệu, đặt cạnh nhau trước khi tiết lộ nguồn nhiễu."
   },
   {
     "id": "archive-3",
@@ -444,7 +444,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
-    if (item.id === 'archive-1' && savedItem?.stage === 'Chờ nghiên cứu') {
+    if (['archive-1', 'archive-2'].includes(item.id) && savedItem?.stage === 'Chờ nghiên cứu') {
       return {...savedItem, stage: item.stage};
     }
     return savedItem || item;
