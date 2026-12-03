@@ -1,24 +1,245 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Masked Archivist | Hồ sơ kênh</title>
-<style>*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:#172d32;font:16px/1.62 system-ui,sans-serif}.wrap{width:min(1040px,calc(100% - 36px));margin:auto}header{background:#102f33;color:white;padding:32px 0 0}header p{color:#d0e6e0;margin:0 0 20px}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.06;letter-spacing:-.045em;margin:0 0 12px}h2,h3{line-height:1.25}h2{margin-top:32px}h3{margin:0 0 8px}a{color:#075f50;text-underline-offset:.17em}nav{display:flex;flex-wrap:wrap;gap:7px}nav a{padding:9px 14px;border-radius:8px 8px 0 0;background:#24484b;color:#fff;text-decoration:none;font-weight:700}nav a[aria-current=page]{background:#f4f7f6;color:#123637}main{padding:24px 0 52px}.card,details{background:white;border:1px solid #cddeda;border-radius:12px;padding:16px 20px;margin:12px 0}.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}summary{cursor:pointer;font-weight:700}.script{max-width:75ch}.script h3{margin-top:24px}.scene{color:#405e59}.check{display:flex;align-items:baseline;gap:9px;margin:9px 0}.check input{accent-color:#075f50}a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #328f7f;outline-offset:3px}footer{border-top:1px solid #cddeda;padding:18px 0}@media(max-width:520px){.card,details{padding:13px}.wrap{width:calc(100% - 26px)}}
-label{display:grid;gap:4px;font-weight:650}input,select,textarea,button{font:inherit;padding:7px 9px;border:1px solid #9bb6b0;border-radius:6px;background:white;color:inherit;max-width:100%}button{cursor:pointer;font-weight:700}button[type=submit]{background:#075f50;color:white}.fields{display:grid;grid-template-columns:2fr 1fr;gap:10px}.wide{grid-column:1/-1}.tools,.row-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:end}.counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin:12px 0}.counts div{padding:10px;background:white;border:1px solid #cddeda;border-radius:8px}.counts strong{display:block;font-size:1.5rem}.table{overflow:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;vertical-align:top;border-bottom:1px solid #cddeda;padding:10px;overflow-wrap:anywhere}td:first-child{min-width:210px}td small{display:block;white-space:pre-wrap}#feedback{min-height:1.5em}@media(max-width:550px){.fields{grid-template-columns:1fr}}
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><title>The Masked Archivist | Hồ sơ kênh</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#141618;--surface:#1d2023;--surface2:#24282c;--line:#363c41;--text:#eeede8;--muted:#b9bdb9;--accent:#d8b46c;--accent-ink:#1a1505;--focus:#f1d08a}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+h1,h2,h3{line-height:1.2;margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+header{background:#0e1011;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap;padding:10px 0;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.mark{width:36px;height:36px;border-radius:50%;border:1px solid var(--accent);display:grid;place-items:center;color:var(--accent);font:700 .8rem/1 Georgia,serif;letter-spacing:.04em;flex:none}
+.brand h1{font:700 1.2rem/1.15 Georgia,"Times New Roman",serif;letter-spacing:.01em}
+.brand p{margin:0;color:var(--muted);font-size:.82rem}
+nav{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:.9rem}
+nav a{color:var(--muted);text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--text);text-decoration:underline}
+nav a.home{color:var(--text);font-weight:650}
+nav a[aria-current=page]{color:var(--accent)}
+
+main{padding:22px 0 48px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px}
+.section-head h2{font-size:1.15rem}
+.section-head p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* Status chip — text + symbol, never colour alone */
+.chip{display:inline-flex;align-items:center;gap:6px;padding:2px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);font-size:.85rem;font-weight:600;white-space:nowrap;color:var(--text)}
+.chip::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid var(--muted);flex:none}
+.chip[data-g="work"]::before{border-color:#c5d2dc;background:linear-gradient(90deg,#c5d2dc 50%,transparent 50%)}
+.chip[data-g="done"]{border-color:#7a6638;background:#2b2618}
+.chip[data-g="done"]::before{border-color:var(--accent);background:var(--accent)}
+
+/* Featured */
+.featured{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.case-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.ep{font:600 .8rem/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.case h3{font:700 1.35rem/1.2 Georgia,"Times New Roman",serif}
+.case .en{margin:0;color:var(--muted);font-style:italic;font-size:.92rem}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0;font-size:.92rem}
+.meta dt{color:var(--muted)}
+.meta dd{margin:0}
+.contains{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none;font-size:.85rem}
+.contains li{border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;border:0}
+.btn:hover{background:#e6c784}
+.case .btn{align-self:flex-start;margin-top:auto}
+.case small{color:var(--muted);font-size:.84rem}
+
+/* Catalogue */
+.catalogue{margin-top:34px}
+.progress{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.progress-line{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.9rem;margin-bottom:8px}
+.progress-line strong{font-size:1rem}
+.track{display:flex;gap:2px;height:12px;border-radius:6px;overflow:hidden;background:var(--surface2)}
+.track span{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.legend button{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:.86rem;color:var(--text);background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer;min-height:34px}
+.legend button[aria-pressed=true]{border-color:var(--accent);background:#2b2618;box-shadow:inset 0 0 0 1px var(--accent)}
+.legend i{width:10px;height:10px;border-radius:2px;flex:none}
+.legend b{font-variant-numeric:tabular-nums}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.search{flex:1 1 260px;display:flex}
+.search input{width:100%}
+input,select,textarea{font:inherit;color:var(--text);background:#111315;border:1px solid #4a5157;border-radius:7px;padding:9px 11px;max-width:100%}
+input::placeholder,textarea::placeholder{color:#8f9590}
+.count{color:var(--muted);font-size:.9rem;margin:0}
+button{font:inherit;cursor:pointer}
+.ghost{background:transparent;color:var(--text);border:1px solid #4a5157;border-radius:7px;padding:7px 12px;font-weight:600;min-height:36px}
+.ghost:hover{border-color:var(--accent)}
+
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:.8rem;font-weight:650;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;background:#191b1e}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#212528}
+td.num{width:52px;color:var(--muted);font-variant-numeric:tabular-nums}
+td.stage{width:170px}
+td.doc{width:150px}
+td.act{width:70px;text-align:right}
+.t-title{font-weight:650}
+.local{display:inline-block;margin-left:8px;font-size:.75rem;font-weight:600;color:#f1d08a;border:1px dashed #8d7740;border-radius:4px;padding:0 6px;vertical-align:2px}
+.local::before{content:"✎ "}
+td details{margin-top:4px}
+td summary{cursor:pointer;color:var(--muted);font-size:.86rem;width:fit-content}
+td details p{margin:6px 0 2px;white-space:pre-wrap;font-size:.9rem;color:#d9dad5;max-width:70ch}
+.doc a{font-weight:600}
+.doc .none{color:#8f9590}
+.edit{background:none;border:1px solid transparent;color:var(--muted);border-radius:6px;padding:4px 8px;font-size:.86rem}
+.edit:hover{color:var(--text);border-color:#4a5157}
+.empty{color:var(--muted);text-align:center;padding:22px}
+
+/* Admin */
+#admin{margin-top:30px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+#admin>summary{cursor:pointer;padding:14px 18px;font-weight:700;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;list-style:none}
+#admin>summary::-webkit-details-marker{display:none}
+#admin>summary::before{content:"▸";margin-right:8px;color:var(--muted)}
+#admin[open]>summary::before{content:"▾"}
+#admin>summary span:first-child{margin-right:auto}
+#admin>summary .note{font-weight:500;color:var(--muted);font-size:.9rem}
+.admin-body{padding:0 18px 18px;display:grid;gap:16px}
+.store{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.store div{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--surface2)}
+.store h3{font-size:.95rem;margin-bottom:6px}
+.store p,.store ul{margin:0;font-size:.9rem;color:#d9dad5}
+.store ul{padding-left:18px;margin-top:6px}
+.panel{border-top:1px solid var(--line);padding-top:14px}
+.panel h3{font-size:1rem;margin-bottom:10px}
+label{display:grid;gap:4px;font-weight:600;font-size:.92rem}
+.fields{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.wide{grid-column:1/-1}
+.row-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.primary{background:var(--accent);color:var(--accent-ink);border:0;border-radius:7px;padding:9px 16px;font-weight:700;min-height:40px}
+.file{display:inline-flex;align-items:center}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.file span{display:inline-flex;align-items:center;min-height:36px}
+.file input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+#feedback{min-height:1.4em;margin:0;color:#f1d08a;font-weight:600}
+footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-size:.9rem}
+
+@media (max-width:720px){
+  .wrap{width:calc(100% - 24px)}
+  .bar{padding:8px 0;gap:6px 14px}
+  nav{width:100%;font-size:.86rem}
+  nav a.extra{display:none}
+  .case{padding:15px 16px}
+  .case .btn{align-self:stretch}
+  .fields{grid-template-columns:1fr}
+  table,thead,tbody,tr,td{display:block}
+  table{background:none;border:0}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  tbody tr{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+  tbody tr:hover{background:var(--surface)}
+  td{border:0;padding:0;width:auto!important}
+  td.num{grid-row:1;grid-column:1;padding-top:1px}
+  td.ttl{grid-row:1;grid-column:2}
+  td.act{grid-row:1;grid-column:3}
+  td.stage{grid-row:2;grid-column:2}
+  td.doc{grid-row:3;grid-column:2}
+  td.doc .none{display:none}
+  td.empty{grid-column:1/-1}
+}
 </style></head>
-<body><header><div class="wrap"><h1>The Masked Archivist</h1><p>Hồ sơ kênh YouTube về sự kiện và hiện tượng bí ẩn trên Trái Đất</p><nav aria-label="Điều hướng dự án"><a href="../">Nghiên cứu</a><a href="../youtube-ai-giai-doan-4/bao-cao-tong-hop.html">Báo cáo tổng hợp YouTube AI</a><a href="../kenh-youtube-ky-thuat-1/thu-nghiem.html">Thử nghiệm</a><a href="./" aria-current="page">The Masked Archivist</a></nav></div></header>
-<main class="wrap"><section class="card"><h2>Tập 01 · Núi lửa ngầm Mayotte</h2><p><strong>Đã bàn giao</strong> · <time datetime="2026-12-04">04/12/2026</time> · Kịch bản và hồ sơ duyệt gửi đối tác đọc.</p><p><a href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk">Tải bộ hồ sơ duyệt (ZIP)</a> · Có toàn văn kịch bản và ghi chú bàn giao.</p></section><h2>Tiến độ sản xuất</h2><div class="counts" id="counts"></div>
-<details id="editor"><summary>Thêm hoặc sửa chủ đề</summary><form id="topic" class="fields">
-<label>Tiêu đề <input name="title" required maxlength="300"></label><label>Giai đoạn <select name="stage"></select></label>
-<label>Link nguồn hoặc hồ sơ <input name="source" type="url" placeholder="https://…"></label><label>Ngày dự kiến <input name="due" type="date"></label>
-<label class="wide">Bước tiếp theo hoặc ghi chú <textarea name="notes" rows="2"></textarea></label>
-<div class="wide row-actions"><button type="submit">Lưu chủ đề</button><button type="button" id="cancel">Hủy sửa</button></div></form></details>
-<details><summary>Thêm danh sách chủ đề</summary><form id="bulk"><label>Mỗi dòng một tiêu đề <textarea name="titles" required rows="5"></textarea></label><button type="submit">Thêm vào danh sách</button></form></details>
-<section class="card"><h2>Tập 02 · Tín hiệu lạ ở Parkes</h2><p><strong>Đã có kịch bản</strong> · <time datetime="2026-12-04">04/12/2026</time></p><p><a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md">Đọc toàn văn kịch bản Parkes</a> · Lời dẫn tiếng Anh, ghi chú dựng và nguồn biểu đồ.</p></section><section class="card"><h2>Danh sách chủ đề</h2><div class="tools"><label>Tìm tiêu đề <input id="query" type="search"></label><label>Lọc giai đoạn <select id="filter"><option value="">Tất cả</option></select></label><button type="button" id="export">Tải bản sao</button><label>Khôi phục từ bản sao <input id="import" type="file" accept=".json,application/json"></label></div>
-<p>Dữ liệu được lưu trên trình duyệt này. Dùng bản sao JSON để chuyển sang thiết bị khác hoặc khôi phục dữ liệu.</p><p id="feedback" role="status"></p>
-<div class="table"><table><thead><tr><th>Chủ đề</th><th>Giai đoạn</th><th>Ngày dự kiến</th><th>Thao tác</th></tr></thead><tbody id="rows"></tbody></table></div></section>
-</main><footer><div class="wrap"><a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/the-masked-archivist">Hồ sơ trên GitHub</a></div></footer>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><span class="mark" aria-hidden="true">MA</span><div><h1>The Masked Archivist</h1><p>Hồ sơ kênh · bí ẩn có thật về Trái Đất và khoa học</p></div></div>
+  <nav aria-label="Điều hướng dự án"><a class="home" href="../">← Nghiên cứu</a><a class="extra" href="../youtube-ai-giai-doan-4/bao-cao-tong-hop.html">Báo cáo tổng hợp YouTube AI</a><a class="extra" href="../kenh-youtube-ky-thuat-1/thu-nghiem.html">Thử nghiệm</a><a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/the-masked-archivist">Thư mục GitHub</a></nav>
+</div></header>
+
+<main class="wrap">
+<section aria-labelledby="now">
+  <div class="section-head"><h2 id="now">Đang thực hiện</h2><p>Cập nhật gần nhất <time datetime="2026-12-04">04/12/2026</time></p></div>
+  <div class="featured">
+    <article class="case">
+      <div class="case-top"><span class="ep">Tập 01</span><span class="chip" data-g="done">Đã bàn giao kịch bản</span></div>
+      <h3>Núi lửa ngầm Mayotte</h3>
+      <dl class="meta">
+        <dt>Mốc bàn giao</dt><dd><time datetime="2026-12-04">04/12/2026</time> · áp dụng cho <strong>kịch bản</strong> và <strong>tài liệu duyệt</strong></dd>
+        <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · gửi đối tác đọc duyệt</dd>
+      </dl>
+      <ul class="contains" aria-label="Gói gồm"><li>Toàn văn kịch bản</li><li>Tài liệu duyệt</li><li>Ghi chú bàn giao</li></ul>
+      <a class="btn" id="open-01" href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk" target="_blank" rel="noopener">Mở gói ZIP trên Drive <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="case">
+      <div class="case-top"><span class="ep">Tập 02</span><span class="chip" data-g="work">Đã có kịch bản</span></div>
+      <h3>Tín hiệu lạ ở Parkes</h3>
+      <p class="en">The Mystery Signal Parkes Could Reproduce</p>
+      <dl class="meta">
+        <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · kịch bản hoàn chỉnh trên GitHub</dd>
+      </dl>
+      <ul class="contains" aria-label="File gồm"><li>Lời dẫn tiếng Anh</li><li>Ghi chú dựng</li><li>Nguồn</li></ul>
+      <a class="btn" id="open-02" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md" target="_blank" rel="noopener">Đọc toàn văn trên GitHub <span aria-hidden="true">↗</span></a>
+    </article>
+  </div>
+</section>
+
+<section class="catalogue" aria-labelledby="cat">
+  <div class="section-head"><h2 id="cat">Danh mục <span id="total">50</span> đề tài</h2><p>Thứ tự đã chốt · bấm trạng thái để lọc</p></div>
+  <div class="progress">
+    <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
+    <div class="track" id="track" role="img"></div>
+    <ul class="legend" id="legend" aria-label="Lọc theo trạng thái"></ul>
+  </div>
+  <div class="tools">
+    <label class="search"><span class="sr">Tìm đề tài</span><input id="query" type="search" placeholder="Tìm theo tên đề tài, số tập hoặc câu hỏi…" autocomplete="off"></label>
+    <label><span class="sr">Lọc trạng thái</span><select id="filter"><option value="">Mọi trạng thái</option></select></label>
+    <p class="count" id="shown" role="status" aria-live="polite"></p>
+  </div>
+  <table>
+    <thead><tr><th scope="col">Số</th><th scope="col">Đề tài</th><th scope="col">Trạng thái</th><th scope="col">Hồ sơ</th><th scope="col"><span class="sr">Thao tác</span></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</section>
+
+<details id="admin">
+  <summary><span>Quản trị hồ sơ</span><span class="note" id="local-note"></span></summary>
+  <div class="admin-body">
+    <div class="store">
+      <div><h3>Đã lưu trên GitHub — ai mở link cũng thấy</h3><p>Danh mục <span id="base-count">50</span> đề tài gốc và trạng thái mặc định, hai hồ sơ ở mục “Đang thực hiện” cùng các đường dẫn tài liệu.</p></div>
+      <div><h3>Chỉ lưu trong trình duyệt này</h3><p id="local-summary"></p><ul id="local-list"></ul></div>
+    </div>
+    <p id="feedback" role="status"></p>
+    <div class="panel">
+      <h3 id="form-title">Thêm hoặc sửa một chủ đề</h3>
+      <form id="topic" class="fields">
+        <label>Tiêu đề <input name="title" required maxlength="300"></label>
+        <label>Giai đoạn <select name="stage"></select></label>
+        <label>Link nguồn hoặc hồ sơ <input name="source" type="url" placeholder="https://…"></label>
+        <label>Ngày dự kiến <input name="due" type="date"></label>
+        <label class="wide">Bước tiếp theo hoặc ghi chú <textarea name="notes" rows="3"></textarea></label>
+        <div class="wide row-actions"><button class="primary" type="submit">Lưu chủ đề</button><button class="ghost" type="button" id="cancel">Hủy sửa</button></div>
+      </form>
+    </div>
+    <div class="panel">
+      <h3>Thêm hàng loạt</h3>
+      <form id="bulk"><label>Mỗi dòng một tiêu đề <textarea name="titles" required rows="4"></textarea></label><div class="row-actions" style="margin-top:10px"><button class="primary" type="submit">Thêm vào danh mục</button></div></form>
+    </div>
+    <div class="panel">
+      <h3>Bản sao JSON</h3>
+      <p style="margin:0 0 10px;color:var(--muted);font-size:.9rem">Dùng để chuyển chỉnh sửa sang máy khác. Khôi phục chỉ thêm chủ đề còn thiếu, giữ nguyên chủ đề đang có.</p>
+      <div class="row-actions"><button class="ghost" type="button" id="export">Tải bản sao JSON</button><label class="file"><input id="import" type="file" accept=".json,application/json"><span class="ghost">Nhập bản sao JSON…</span></label></div>
+    </div>
+  </div>
+</details>
+</main>
+<footer><div class="wrap"><a href="../">Về trang Nghiên cứu</a> · <a href="../youtube-ai-giai-doan-4/bao-cao-tong-hop.html">Báo cáo tổng hợp YouTube AI</a> · <a href="../kenh-youtube-ky-thuat-1/thu-nghiem.html">Thử nghiệm</a> · <a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/the-masked-archivist">Hồ sơ trên GitHub</a></div></footer>
 <script>
 'use strict';
 const key = 'nghiencuu.the-masked-archivist.v1';
 const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch bản','Dựng video','Đã bàn giao','Sẵn sàng đăng','Đã đăng'];
+const stageColors = ['#4b5257','#66737d','#8a9eac','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
+const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= 4 ? 'done' : 'work';
+const dossiers = {
+  'archive-1': {href: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk', label: 'Gói ZIP · Drive'},
+  'archive-2': {href: 'https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md', label: 'Kịch bản · GitHub'}
+};
 const byId = id => document.getElementById(id);
 const form = byId('topic');
 const feedback = byId('feedback');
@@ -428,6 +649,7 @@ const initialTopics = [
 ];
 let topics = initialTopics;
 let editing = null;
+const uid = () => (crypto.randomUUID ? crypto.randomUUID() : 'id-' + Date.now().toString(36) + Math.random().toString(36).slice(2));
 function validTopic(item) {
   return item && ['id','title','source','due','notes'].every(field => typeof item[field] === 'string')
     && item.id && item.title.trim() && stages.includes(item.stage);
@@ -438,6 +660,7 @@ function validate(items) {
   }
   return items;
 }
+// Đọc dữ liệu trình duyệt cũ (cùng khóa, cùng định dạng với bản trước)
 try {
   const saved = validate(JSON.parse(localStorage.getItem(key) || '[]'));
   const savedById = new Map(saved.map(item => [item.id, item]));
@@ -451,7 +674,13 @@ try {
   }),
     ...saved.filter(item => !initialIds.has(item.id))];
 }
-catch { feedback.textContent = 'Không đọc được dữ liệu đã lưu.'; }
+catch { feedback.textContent = 'Không đọc được dữ liệu đã lưu trên trình duyệt.'; }
+const baseById = new Map(initialTopics.map(item => [item.id, item]));
+function localState(item) {
+  const base = baseById.get(item.id);
+  if (!base) return 'added';
+  return ['title','stage','source','due','notes'].some(f => base[f] !== item[f]) ? 'edited' : '';
+}
 for (const stage of stages) {
   stageField.add(new Option(stage, stage));
   filter.add(new Option(stage, stage));
@@ -464,64 +693,145 @@ function save(next, message) {
   feedback.textContent = message;
   return true;
 }
-function element(tag, value) {
+function el(tag, text, cls) {
   const node = document.createElement(tag);
-  node.textContent = value;
+  if (text !== undefined && text !== null) node.textContent = text;
+  if (cls) node.className = cls;
   return node;
 }
-function render() {
-  byId('counts').replaceChildren(...stages.map(stage => {
-    const count = element('div', '');
-    count.append(element('strong', topics.filter(item => item.stage === stage).length), stage);
-    return count;
+function numberOf(item) {
+  const n = item.id.match(/^archive-(\d+)$/)?.[1];
+  return n ? n.padStart(2, '0') : '';
+}
+function renderProgress() {
+  const counts = stages.map(s => topics.filter(t => t.stage === s).length);
+  const total = topics.length;
+  byId('total').textContent = total;
+  byId('base-count').textContent = initialTopics.length;
+  byId('done-count').textContent = topics.filter(t => stages.indexOf(t.stage) >= 2).length + '/' + total;
+  byId('pending-count').textContent = counts[0] + ' đề tài chờ nghiên cứu';
+  const track = byId('track');
+  track.replaceChildren(...stages.flatMap((s, i) => {
+    if (!counts[i]) return [];
+    const seg = el('span');
+    seg.style.flex = String(counts[i]);
+    seg.style.background = stageColors[i];
+    seg.title = s + ': ' + counts[i];
+    return [seg];
   }));
+  track.setAttribute('aria-label', 'Tiến độ: ' + stages.map((s, i) => s + ' ' + counts[i]).join(', '));
+  const legend = byId('legend');
+  const allBtn = el('button');
+  allBtn.type = 'button';
+  allBtn.append(el('span', 'Tất cả'), el('b', total));
+  allBtn.setAttribute('aria-pressed', String(!filter.value));
+  allBtn.onclick = () => { filter.value = ''; render(); };
+  legend.replaceChildren(el('li'));
+  legend.firstChild.append(allBtn);
+  stages.forEach((s, i) => {
+    const li = el('li');
+    const b = el('button');
+    b.type = 'button';
+    const sw = el('i'); sw.style.background = stageColors[i]; sw.setAttribute('aria-hidden', 'true');
+    b.append(sw, el('span', s), el('b', counts[i]));
+    b.setAttribute('aria-pressed', String(filter.value === s));
+    b.onclick = () => { filter.value = filter.value === s ? '' : s; render(); };
+    li.append(b);
+    legend.append(li);
+  });
+}
+function renderLocal() {
+  const changed = topics.map(t => [t, localState(t)]).filter(([, s]) => s);
+  const note = byId('local-note');
+  note.textContent = changed.length ? changed.length + ' chỉnh sửa chỉ có trên trình duyệt này' : 'Trình duyệt này chưa có chỉnh sửa riêng';
+  byId('local-summary').textContent = changed.length
+    ? changed.length + ' đề tài khác bản trên GitHub. Người khác mở link sẽ không thấy các thay đổi này cho tới khi chúng được đưa lên GitHub.'
+    : 'Chưa có. Thêm, sửa hoặc nhập bản sao sẽ chỉ lưu ở đây cho tới khi được đưa lên GitHub.';
+  byId('local-list').replaceChildren(...changed.slice(0, 8).map(([t, s]) =>
+    el('li', (numberOf(t) ? numberOf(t) + ' · ' : '') + t.title + (s === 'added' ? ' — thêm mới' : ' — đã sửa'))));
+  if (changed.length > 8) byId('local-list').append(el('li', '… và ' + (changed.length - 8) + ' đề tài khác'));
+}
+function render() {
+  renderProgress();
+  renderLocal();
   const term = byId('query').value.trim().toLocaleLowerCase('vi');
   const shown = topics.filter(item => (!filter.value || item.stage === filter.value)
-    && item.title.toLocaleLowerCase('vi').includes(term));
+    && (!term || (numberOf(item) + ' ' + Number(numberOf(item)) + ' ' + item.title + ' ' + item.notes).toLocaleLowerCase('vi').includes(term)));
+  byId('shown').textContent = shown.length === topics.length ? 'Hiển thị cả ' + topics.length + ' đề tài' : 'Hiển thị ' + shown.length + '/' + topics.length + ' đề tài';
   const rows = byId('rows');
   rows.replaceChildren();
   if (!shown.length) {
-    const cell = element('td', topics.length ? 'Không có chủ đề khớp bộ lọc.' : 'Chưa có chủ đề. Thêm từng chủ đề hoặc dán danh sách tiêu đề.');
-    cell.colSpan = 4;
+    const cell = el('td', topics.length ? 'Không có đề tài khớp tìm kiếm hoặc bộ lọc.' : 'Chưa có đề tài. Mở “Quản trị hồ sơ” để thêm.', 'empty');
+    cell.colSpan = 5;
     rows.insertRow().append(cell);
+    return;
   }
   for (const item of shown) {
     const row = rows.insertRow();
+    row.insertCell().append(numberOf(item) || '—');
+    row.cells[0].className = 'num';
     const title = row.insertCell();
-    const number = item.id.match(/^archive-(\d+)$/)?.[1];
-    title.append(element('strong', number ? number + '. ' + item.title : item.title));
-    if (item.notes) title.append(element('small', item.notes));
-    if (/^https?:\/\//i.test(item.source)) {
-      const link = element('a', 'Mở nguồn');
-      link.href = item.source;
-      title.append(document.createElement('br'), link);
+    title.className = 'ttl';
+    const t = el('span', item.title, 't-title');
+    title.append(t);
+    const ls = localState(item);
+    if (ls) title.append(el('span', ls === 'added' ? 'Thêm trên trình duyệt' : 'Sửa trên trình duyệt', 'local'));
+    if (item.notes || item.due) {
+      const d = el('details');
+      d.append(el('summary', 'Câu hỏi & ghi chú'));
+      if (item.notes) d.append(el('p', item.notes));
+      if (item.due) d.append(el('p', 'Ngày dự kiến: ' + item.due));
+      title.append(d);
     }
-    row.insertCell().textContent = item.stage;
-    row.insertCell().textContent = item.due || '—';
-    const edit = element('button', 'Sửa');
-    edit.setAttribute('aria-label', 'Sửa chủ đề ' + item.title);
+    const st = row.insertCell();
+    st.className = 'stage';
+    const chip = el('span', item.stage, 'chip');
+    chip.dataset.g = stageGroup(item.stage);
+    st.append(chip);
+    const doc = row.insertCell();
+    doc.className = 'doc';
+    const dossier = dossiers[item.id];
+    if (dossier) {
+      const a = el('a', 'Mở hồ sơ ↗');
+      a.href = dossier.href; a.target = '_blank'; a.rel = 'noopener';
+      a.setAttribute('aria-label', 'Mở hồ sơ ' + item.title + ' (' + dossier.label + ')');
+      doc.append(a, el('br'), el('small', dossier.label));
+      doc.lastChild.style.color = 'var(--muted)';
+    } else if (/^https?:\/\//i.test(item.source)) {
+      const a = el('a', 'Mở nguồn ↗');
+      a.href = item.source; a.target = '_blank'; a.rel = 'noopener';
+      a.setAttribute('aria-label', 'Mở nguồn ' + item.title);
+      doc.append(a);
+    } else doc.append(el('span', 'Chưa có link', 'none'));
+    const act = row.insertCell();
+    act.className = 'act';
+    const edit = el('button', 'Sửa', 'edit');
+    edit.type = 'button';
+    edit.setAttribute('aria-label', 'Sửa đề tài ' + item.title);
     edit.onclick = () => {
       editing = item.id;
       for (const field of ['title','stage','source','due','notes']) form.elements[field].value = item[field];
-      byId('editor').open = true;
-      form.elements.title.focus();
+      byId('form-title').textContent = 'Sửa đề tài ' + (numberOf(item) ? numberOf(item) + ' · ' : '') + item.title;
+      byId('admin').open = true;
+      form.scrollIntoView({block: 'center'});
+      form.elements.title.focus({preventScroll: true});
     };
-    row.insertCell().append(edit);
+    act.append(edit);
   }
 }
 function reset() {
   editing = null;
   form.reset();
-  byId('editor').open = false;
+  byId('form-title').textContent = 'Thêm hoặc sửa một chủ đề';
 }
 form.onsubmit = event => {
   event.preventDefault();
   const fields = Object.fromEntries(new FormData(form));
   fields.title = fields.title.trim();
   if (!fields.title) { feedback.textContent = 'Hãy nhập tiêu đề.'; return; }
-  const item = {id: editing || crypto.randomUUID(), ...fields};
+  const item = {id: editing || uid(), ...fields};
   const next = editing ? topics.map(topic => topic.id === editing ? item : topic) : [...topics, item];
-  if (save(next, 'Đã lưu chủ đề.')) reset();
+  if (save(next, 'Đã lưu “' + item.title + '” trên trình duyệt này.')) reset();
 };
 byId('cancel').onclick = reset;
 byId('bulk').onsubmit = event => {
@@ -534,10 +844,10 @@ byId('bulk').onsubmit = event => {
     const normalized = title.toLocaleLowerCase('vi');
     if (!title || existing.has(normalized)) continue;
     existing.add(normalized);
-    added.push({id: crypto.randomUUID(), title, stage: stages[0], source: '', due: '', notes: ''});
+    added.push({id: uid(), title, stage: stages[0], source: '', due: '', notes: ''});
   }
   if (!added.length) { feedback.textContent = 'Không có tiêu đề mới.'; return; }
-  if (save([...topics, ...added], 'Đã thêm ' + added.length + ' chủ đề.')) titles.value = '';
+  if (save([...topics, ...added], 'Đã thêm ' + added.length + ' chủ đề trên trình duyệt này.')) titles.value = '';
 };
 byId('query').oninput = render;
 filter.onchange = render;
