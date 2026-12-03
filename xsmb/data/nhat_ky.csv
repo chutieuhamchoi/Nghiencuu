@@ -1,5 +1,7 @@
 for_date,pair,method,source_numbers,rate_15d,expected,result,came
-2026-12-03,88,Cách 8 · Pascal ĐB+G1,87304 + 24329 (ĐB),66.7,40.2,Chờ kết quả,
+2026-12-04,17 – 71,"Trùng 3 cách (3+4+5), 1 cách đang chạy",71117 (G2.2); 1712 (G5.4),37.5,41.7,Chờ kết quả,
+2026-12-04,67 – 76,Cách 2 · X0AB… (đang chạy),10768 (ĐB),57.9,40.6,Chờ kết quả,
+2026-12-03,88,Cách 8 · Pascal ĐB+G1,87304 + 24329 (ĐB),66.7,40.2,Trượt,
 2026-12-02,15 – 51,Cách 5 · AB/BA lặp ≥2 (đang chạy),1549 (G5.1),35.1,40.8,Trượt,
 2026-12-02,05 – 50,Cách 5 · AB/BA lặp ≥2 (đang chạy),50776 (G2.1),35.1,40.8,Trượt,
 2026-12-01,83,Trùng 3 cách (3+4+5); bỏ 38 (khan 15 kỳ),38883 (G3.1); 8332 (G5.6),42.1,41.7,Trượt,
