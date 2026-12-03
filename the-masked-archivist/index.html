@@ -24,7 +24,409 @@ const form = byId('topic');
 const feedback = byId('feedback');
 const stageField = form.elements.stage;
 const filter = byId('filter');
-let topics = [];
+const initialTopics = [
+  {
+    "id": "archive-1",
+    "title": "Núi lửa ngầm Mayotte",
+    "stage": "Chờ nghiên cứu",
+    "source": "https://www.brgm.fr/en/news/press-release/mayotte-volcano-largest-underwater-eruption-ever-documented",
+    "due": "",
+    "notes": "Từ những rung chấn năm 2018, các nhà khoa học đi tới phát hiện gì dưới đáy biển?\n\nGợi ý minh họa: Bản ghi địa chấn và hai bản đồ đáy biển trước–sau."
+  },
+  {
+    "id": "archive-2",
+    "title": "Tín hiệu lạ ở Parkes",
+    "stage": "Chờ nghiên cứu",
+    "source": "https://academic.oup.com/mnras/article-pdf/451/4/3933/3896250/stv1242.pdf",
+    "due": "",
+    "notes": "Phép thử nào tái tạo được một tín hiệu từng làm các nhà thiên văn bối rối?\n\nGợi ý minh họa: Hai biểu đồ tín hiệu, đặt cạnh nhau trước khi tiết lộ nguồn nhiễu."
+  },
+  {
+    "id": "archive-3",
+    "title": "Tàu Joyita",
+    "stage": "Chờ nghiên cứu",
+    "source": "https://natlib.govt.nz/records/36514446",
+    "due": "",
+    "notes": "Con tàu được tìm thấy, nhưng tình trạng của nó cho biết gì về 25 người mất tích?\n\nGợi ý minh họa: Bản đồ hành trình, ảnh lúc phát hiện và hồ sơ điều trần."
+  },
+  {
+    "id": "archive-4",
+    "title": "Voyager 1 gửi dữ liệu lỗi",
+    "stage": "Chờ nghiên cứu",
+    "source": "https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/",
+    "due": "",
+    "notes": "Vì sao tàu vẫn nhận lệnh trong khi Trái Đất không đọc được dữ liệu nó gửi về?\n\nGợi ý minh họa: Đường đi của dữ liệu và sơ đồ phần bộ nhớ bị hỏng."
+  },
+  {
+    "id": "archive-5",
+    "title": "Đá tự trượt ở Death Valley",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Làm sao một tảng đá để lại vệt dài trên nền hồ khô mà người ta hiếm khi thấy nó chuyển động?\n\nGợi ý minh họa: Vệt trượt, máy ghi vị trí và mô hình lớp băng mỏng."
+  },
+  {
+    "id": "archive-6",
+    "title": "Chuyến tàu Flannan Isles",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Những gì đội tiếp tế thực sự thấy khi tới hải đăng cho phép dựng lại đến đâu?\n\nGợi ý minh họa: Nhật ký, sơ đồ đảo và đường đi từ bến lên hải đăng."
+  },
+  {
+    "id": "archive-7",
+    "title": "Pioneer 10 và 11",
+    "stage": "Chờ nghiên cứu",
+    "source": "https://science.nasa.gov/missions/pioneer/study-finds-heat-is-source-of-pioneer-anomaly/",
+    "due": "",
+    "notes": "Dữ liệu cũ giúp NASA kiểm tra giả thuyết về một lực nhỏ tác động lên tàu như thế nào?\n\nGợi ý minh họa: Băng dữ liệu lưu trữ, đường sai lệch và mô hình nhiệt thoát không đều."
+  },
+  {
+    "id": "archive-8",
+    "title": "Vụ nổ Chelyabinsk",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vì sao cửa kính vỡ sau khi vệt sáng đã đi qua?\n\nGợi ý minh họa: Dòng thời gian ánh sáng và sóng áp suất, đối chiếu với các bản ghi."
+  },
+  {
+    "id": "archive-9",
+    "title": "Chuyến bay Star Dust",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Những mảnh vỡ xuất hiện trên sông băng giúp thu hẹp cuộc tìm kiếm như thế nào?\n\nGợi ý minh họa: Bản đồ tuyến bay, sông băng và vị trí tìm thấy mảnh vỡ."
+  },
+  {
+    "id": "archive-10",
+    "title": "Hành tinh lang thang",
+    "stage": "Chờ nghiên cứu",
+    "source": "https://science.nasa.gov/mission/roman-space-telescope/microlensing/",
+    "due": "",
+    "notes": "Làm sao lần ra một hành tinh khó nhìn trực tiếp chỉ từ lúc một ngôi sao sáng lên?\n\nGợi ý minh họa: Đường cong ánh sáng và mô hình vi thấu kính hấp dẫn."
+  },
+  {
+    "id": "archive-11",
+    "title": "Tàu Baychimo",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vì sao các ghi nhận về một con tàu bị bỏ lại trong băng có thể kéo dài qua nhiều năm?"
+  },
+  {
+    "id": "archive-12",
+    "title": "Tàu Frigorifique",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Sau khi thủy thủ rời tàu, làm sao chính con tàu ấy vẫn có thể quay lại gần họ?"
+  },
+  {
+    "id": "archive-13",
+    "title": "Tàu København",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Bản đồ liên lạc và các cuộc tìm kiếm cho thấy người ta thực sự biết được bao nhiêu về hành trình cuối?"
+  },
+  {
+    "id": "archive-14",
+    "title": "Tàu Waratah",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Nếu chỉ dùng các lần nhìn thấy đã ghi nhận, ta khoanh được khu vực mất tích đến đâu?"
+  },
+  {
+    "id": "archive-15",
+    "title": "Đoàn thám hiểm Franklin",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vì sao lời kể của người Inuit lại quan trọng khi đối chiếu với các tuyến tìm xác tàu?"
+  },
+  {
+    "id": "archive-16",
+    "title": "Chuyến bay Lady Be Good",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vị trí xác máy bay và các dấu vết trên sa mạc kể lại những phần nào của hành trình cuối?"
+  },
+  {
+    "id": "archive-17",
+    "title": "Amelia Earhart",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Những liên lạc vô tuyến trước khi mất tích cho biết gì về việc tìm đảo Howland?"
+  },
+  {
+    "id": "archive-18",
+    "title": "Vụ tiền chuộc D. B. Cooper",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Số tiền tìm thấy ở bờ sông thu hẹp được giả thuyết nào, và câu hỏi nào vẫn còn?"
+  },
+  {
+    "id": "archive-19",
+    "title": "Bennington Triangle",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Chi tiết nào trong câu chuyện James Tedford xuất hiện trong báo đương thời, và chi tiết nào được thêm về sau?"
+  },
+  {
+    "id": "archive-20",
+    "title": "Các đèn Marfa",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Nếu một đốm sáng là đèn xe ở xa, vị trí và chuyển động của nó sẽ trùng với tuyến đường như thế nào?"
+  },
+  {
+    "id": "archive-21",
+    "title": "Ánh sáng Hessdalen",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Một bản ghi có giờ, hướng nhìn và ảnh cho biết được bao nhiêu về nguồn phát sáng?"
+  },
+  {
+    "id": "archive-22",
+    "title": "Cơn mưa đỏ ở Kerala",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Khi một mẫu nước mưa có màu đỏ, thí nghiệm nào giúp xác định thứ tạo ra màu đó?"
+  },
+  {
+    "id": "archive-23",
+    "title": "Cỗ máy Antikythera",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Làm sao đọc ra chức năng dự báo thực từ chữ khắc và những mảnh bánh răng còn lại?"
+  },
+  {
+    "id": "archive-24",
+    "title": "Các đường Nazca",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Ảnh trên cao có thể giúp phát hiện hình mới, nhưng bằng chứng nào mới giúp giải thích công dụng của chúng?"
+  },
+  {
+    "id": "archive-25",
+    "title": "Sét hòn",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Một bản ghi quang phổ hiếm hoi cho biết gì về vật chất phát sáng, và nó đại diện được cho bao nhiêu trường hợp?"
+  },
+  {
+    "id": "archive-26",
+    "title": "Tiếng nổ Seneca Guns",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Khi nhiều người nghe một tiếng nổ mà không thấy nguồn, mạng cảm biến phải ghi được gì để lần ngược vị trí?"
+  },
+  {
+    "id": "archive-27",
+    "title": "Hồ Nyos",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vì sao nước nhìn yên trên mặt hồ vẫn có thể giải phóng một lượng khí lớn từ bên dưới?"
+  },
+  {
+    "id": "archive-28",
+    "title": "Núi lửa Hunga Tonga",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Làm sao các trạm khí áp ở xa ghi lại cùng một xung áp suất qua nhiều lần?"
+  },
+  {
+    "id": "archive-29",
+    "title": "Sóng Draupner",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Điều gì trong bản ghi của giàn khoan làm một con sóng dị thường khác với lời kể của thủy thủ?"
+  },
+  {
+    "id": "archive-30",
+    "title": "Đảo Surtsey",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Từ các lần ghi nhận sinh vật đầu tiên, làm sao lần ra những con đường sự sống tới một đảo mới?"
+  },
+  {
+    "id": "archive-31",
+    "title": "Vòng tròn tiên ở Namibia",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Nếu nước và mối đều được đề xuất để giải thích hoa văn, mỗi giả thuyết dự đoán điều gì khác nhau trên mặt đất?"
+  },
+  {
+    "id": "archive-32",
+    "title": "Những cánh đồng tuyết đỏ",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Quan sát dưới kính hiển vi giúp giải thích màu tuyết như thế nào?"
+  },
+  {
+    "id": "archive-33",
+    "title": "Rừng ngập nước dưới hồ Kaindy",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Bản đồ địa hình và các thân cây nhô lên giúp dựng lại quá trình hình thành hồ ra sao?"
+  },
+  {
+    "id": "archive-34",
+    "title": "Suối Blood Falls ở Nam Cực",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vì sao nước xuất hiện ở mặt băng lại để lại vệt đỏ, và mẫu nước cho thấy điều gì?"
+  },
+  {
+    "id": "archive-35",
+    "title": "Âm thanh biển sâu Upsweep",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Sự lặp lại theo mùa và vị trí thu âm giúp giới hạn nguồn phát đến đâu?"
+  },
+  {
+    "id": "archive-36",
+    "title": "Tunguska",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Bản đồ cây đổ giúp phân biệt các kịch bản giải phóng năng lượng như thế nào?"
+  },
+  {
+    "id": "archive-37",
+    "title": "Mưa kéo dài thời Tam Điệp",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Các lớp đá lưu lại dấu vết gì để nhà địa chất suy ra khí hậu từng đổi trong thời gian rất dài?"
+  },
+  {
+    "id": "archive-38",
+    "title": "Cá sống trong Devil’s Hole",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Làm sao quan sát một quần thể nhỏ trong một vực nước để phân biệt ảnh hưởng của nhiệt độ, mực nước và sinh cảnh?"
+  },
+  {
+    "id": "archive-39",
+    "title": "BLC1 và Proxima Centauri",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vì sao những tín hiệu có hình dạng tương tự ở các tần số khác lại là manh mối quan trọng?"
+  },
+  {
+    "id": "archive-40",
+    "title": "Tín hiệu Wow!",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Nếu nguồn tiếp tục phát đủ mạnh, chùm thu còn lại đáng lẽ ghi được gì?"
+  },
+  {
+    "id": "archive-41",
+    "title": "ʻOumuamua",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Quỹ đạo và độ sáng cho phép loại trừ được những cách giải thích nào?"
+  },
+  {
+    "id": "archive-42",
+    "title": "Ngôi sao Tabby",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Khi một ngôi sao mờ đi khác nhau ở các màu ánh sáng, dữ liệu đó giúp phân biệt các giả thuyết ra sao?"
+  },
+  {
+    "id": "archive-43",
+    "title": "Các chớp vô tuyến nhanh",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Một chớp vô tuyến trùng với hoạt động của sao từ giúp thu hẹp câu hỏi về nguồn phát như thế nào?"
+  },
+  {
+    "id": "archive-44",
+    "title": "Tia vũ trụ Amaterasu",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Đường đi bị bẻ cong khiến việc truy ngược về nguồn khó đến mức nào?"
+  },
+  {
+    "id": "archive-45",
+    "title": "Hubble và chiếc gương sai hình",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Vì sao có thể cải thiện ảnh bằng cách bổ sung hệ quang học hiệu chỉnh ngoài không gian?"
+  },
+  {
+    "id": "archive-46",
+    "title": "Mô-đun Philae nảy trên sao chổi",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Khi tàu đổ bộ rời vị trí dự kiến, các tín hiệu đo được giúp dựng lại đường nảy như thế nào?"
+  },
+  {
+    "id": "archive-47",
+    "title": "Beagle 2",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Ảnh chụp từ quỹ đạo làm sáng tỏ được gì về việc tàu đổ bộ im lặng sau khi tới Sao Hỏa?"
+  },
+  {
+    "id": "archive-48",
+    "title": "Mars Climate Orbiter",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Một sai lệch đơn vị đã đi qua các bước trao đổi dữ liệu như thế nào trước khi ảnh hưởng quỹ đạo?"
+  },
+  {
+    "id": "archive-49",
+    "title": "Những điểm sáng trên Ceres",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Từ vài điểm sáng trên ảnh đầu tiên, tàu Dawn đã dùng dữ liệu nào để tìm hiểu thành phần của chúng?"
+  },
+  {
+    "id": "archive-50",
+    "title": "Ánh chớp thoáng qua trên Mặt Trăng",
+    "stage": "Chờ nghiên cứu",
+    "source": "",
+    "due": "",
+    "notes": "Nếu cùng một chớp sáng được ghi ở hai nơi, bằng chứng nào giúp phân biệt va chạm thật với lỗi quan sát?"
+  }
+];
+let topics = initialTopics;
 let editing = null;
 function validTopic(item) {
   return item && ['id','title','source','due','notes'].every(field => typeof item[field] === 'string')
@@ -36,7 +438,13 @@ function validate(items) {
   }
   return items;
 }
-try { topics = validate(JSON.parse(localStorage.getItem(key) || '[]')); }
+try {
+  const saved = validate(JSON.parse(localStorage.getItem(key) || '[]'));
+  const savedById = new Map(saved.map(item => [item.id, item]));
+  const initialIds = new Set(initialTopics.map(item => item.id));
+  topics = [...initialTopics.map(item => savedById.get(item.id) || item),
+    ...saved.filter(item => !initialIds.has(item.id))];
+}
 catch { feedback.textContent = 'Không đọc được dữ liệu đã lưu.'; }
 for (const stage of stages) {
   stageField.add(new Option(stage, stage));
@@ -74,7 +482,8 @@ function render() {
   for (const item of shown) {
     const row = rows.insertRow();
     const title = row.insertCell();
-    title.append(element('strong', item.title));
+    const number = item.id.match(/^archive-(\d+)$/)?.[1];
+    title.append(element('strong', number ? number + '. ' + item.title : item.title));
     if (item.notes) title.append(element('small', item.notes));
     if (/^https?:\/\//i.test(item.source)) {
       const link = element('a', 'Mở nguồn');
