@@ -50,7 +50,7 @@ main{padding:22px 0 48px}
 .contains li{border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--text)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;border:0}
 .btn:hover{background:#e6c784}
-.case .btn{align-self:flex-start;margin-top:auto}
+.case .btn{align-self:flex-start}
 .case small{color:var(--muted);font-size:.84rem}
 
 /* Catalogue */
@@ -87,9 +87,40 @@ td.act{width:70px;text-align:right}
 .t-title{font-weight:650}
 .local{display:inline-block;margin-left:8px;font-size:.75rem;font-weight:600;color:#f1d08a;border:1px dashed #8d7740;border-radius:4px;padding:0 6px;vertical-align:2px}
 .local::before{content:"✎ "}
-td details{margin-top:4px}
-td summary{cursor:pointer;color:var(--muted);font-size:.86rem;width:fit-content}
-td details p{margin:6px 0 2px;white-space:pre-wrap;font-size:.9rem;color:#d9dad5;max-width:70ch}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:6px;background:transparent;border:1px solid #4a5157;color:var(--text);border-radius:6px;padding:4px 10px;font-size:.86rem;font-weight:600;min-height:32px}
+.more:hover{border-color:var(--accent)}
+.more[aria-expanded=true]{border-color:var(--accent);background:#2b2618}
+.more .tick{width:14px;height:14px;border:1.5px solid var(--muted);border-radius:3px;display:inline-grid;place-items:center;font-size:11px;line-height:1}
+.more[aria-expanded=true] .tick{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
+.more[aria-expanded=true] .tick::after{content:"✓"}
+tr.open>td{border-bottom-color:transparent}
+tr.detail>td{padding:0 12px 16px;background:#191b1e}
+tr.detail:hover{background:none}
+.dp{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:16px 18px;display:grid;gap:14px}
+.dp h4{margin:0 0 8px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.fact{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--surface2)}
+.fact b{display:block;font-size:.8rem;color:var(--muted);font-weight:600;margin-bottom:3px}
+.fact p{margin:0;font-size:.95rem;white-space:pre-wrap}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.toc a{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:3px 9px;font-size:.85rem;text-decoration:none;color:var(--text)}
+.toc a:hover{border-color:var(--accent)}
+.script{max-width:76ch;font-size:1rem}
+.script h5{font:700 1.05rem/1.3 Georgia,"Times New Roman",serif;margin:22px 0 8px;color:var(--accent);scroll-margin-top:16px}
+.script h5 span{font:600 .85rem/1 system-ui,sans-serif;color:var(--muted);margin-right:8px;font-variant-numeric:tabular-nums}
+.script h6{font-size:1rem;margin:20px 0 8px}
+.script p{margin:0 0 10px}
+.script .head p{margin:0 0 6px}
+.script .note{border-left:3px solid #66737d;background:var(--surface2);padding:8px 12px;border-radius:0 6px 6px 0;margin:0 0 12px;font-size:.92rem;color:#d9dad5}
+.script .note::before{content:"Ghi chú dựng";display:block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.script .who{font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--muted);margin:4px 0 6px}
+.script .vo{font-family:Georgia,"Times New Roman",serif;font-size:1.06rem;line-height:1.6;padding-left:14px;border-left:1px solid var(--line)}
+.script ul{padding-left:20px;margin:0 0 10px}
+.script li{margin-bottom:6px}
+.pending{border:1px dashed #8d7740;border-radius:8px;padding:12px 14px;color:#e8dcc0}
+.loading{color:var(--muted)}
+.case .sub{font-size:.88rem}
+.case .actions{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:auto}
 .doc a{font-weight:600}
 .doc .none{color:#8f9590}
 .edit{background:none;border:1px solid transparent;color:var(--muted);border-radius:6px;padding:4px 8px;font-size:.86rem}
@@ -130,7 +161,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
   nav{width:100%;font-size:.86rem}
   nav a.extra{display:none}
   .case{padding:15px 16px}
-  .case .btn{align-self:stretch}
+  .case .btn{flex:1 1 100%}
   .fields{grid-template-columns:1fr}
   table,thead,tbody,tr,td{display:block}
   table{background:none;border:0}
@@ -145,6 +176,9 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
   td.doc{grid-row:3;grid-column:2}
   td.doc .none{display:none}
   td.empty{grid-column:1/-1}
+  tr.detail{display:block!important;padding:0!important;border:0!important;background:none!important;margin:-4px 0 10px}
+  tr.detail>td{padding:0}
+  .dp{padding:14px}
 }
 </style></head>
 <body>
@@ -165,23 +199,23 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
         <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · gửi đối tác đọc duyệt</dd>
       </dl>
       <ul class="contains" aria-label="Gói gồm"><li>Toàn văn kịch bản</li><li>Tài liệu duyệt</li><li>Ghi chú bàn giao</li></ul>
-      <a class="btn" id="open-01" href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk" target="_blank" rel="noopener">Mở gói ZIP trên Drive <span aria-hidden="true">↗</span></a>
+      <div class="actions"><a class="btn" id="open-01" href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk" target="_blank" rel="noopener">Mở gói ZIP trên Drive <span aria-hidden="true">↗</span></a><a class="sub" href="#tap-01" data-open="archive-1">Xem chi tiết tập trên trang</a></div>
     </article>
     <article class="case">
       <div class="case-top"><span class="ep">Tập 02</span><span class="chip" data-g="work">Đã có kịch bản</span></div>
       <h3>Tín hiệu lạ ở Parkes</h3>
       <p class="en">The Mystery Signal Parkes Could Reproduce</p>
       <dl class="meta">
-        <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · kịch bản hoàn chỉnh trên GitHub</dd>
+        <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · kịch bản hoàn chỉnh, đọc được ngay trên trang</dd>
       </dl>
       <ul class="contains" aria-label="File gồm"><li>Lời dẫn tiếng Anh</li><li>Ghi chú dựng</li><li>Nguồn</li></ul>
-      <a class="btn" id="open-02" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md" target="_blank" rel="noopener">Đọc toàn văn trên GitHub <span aria-hidden="true">↗</span></a>
+      <div class="actions"><a class="btn" id="open-02" href="#tap-02" data-open="archive-2">Đọc kịch bản ngay trên trang</a><a class="sub" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md" target="_blank" rel="noopener">Bản trên GitHub ↗</a></div>
     </article>
   </div>
 </section>
 
 <section class="catalogue" aria-labelledby="cat">
-  <div class="section-head"><h2 id="cat">Danh mục <span id="total">50</span> đề tài</h2><p>Thứ tự đã chốt · bấm trạng thái để lọc</p></div>
+  <div class="section-head"><h2 id="cat">Danh mục <span id="total">50</span> đề tài</h2><p>Thứ tự đã chốt · bấm “Xem chi tiết” ở mỗi tập để đọc thông tin và kịch bản</p></div>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -240,6 +274,13 @@ const dossiers = {
   'archive-1': {href: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk', label: 'Gói ZIP · Drive'},
   'archive-2': {href: 'https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md', label: 'Kịch bản · GitHub'}
 };
+const scripts = {
+  'archive-1': {pending: 'Toàn văn kịch bản tập 01 hiện chỉ nằm trong gói ZIP trên Drive, chưa được đưa lên trang.', zip: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk'},
+  'archive-2': {path: '02-parkes/kich-ban.md'}
+};
+const rawBase = 'https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/the-masked-archivist/';
+const scriptCache = new Map();
+const openIds = new Set();
 const byId = id => document.getElementById(id);
 const form = byId('topic');
 const feedback = byId('feedback');
@@ -776,13 +817,16 @@ function render() {
     title.append(t);
     const ls = localState(item);
     if (ls) title.append(el('span', ls === 'added' ? 'Thêm trên trình duyệt' : 'Sửa trên trình duyệt', 'local'));
-    if (item.notes || item.due) {
-      const d = el('details');
-      d.append(el('summary', 'Câu hỏi & ghi chú'));
-      if (item.notes) d.append(el('p', item.notes));
-      if (item.due) d.append(el('p', 'Ngày dự kiến: ' + item.due));
-      title.append(d);
-    }
+    const isOpen = openIds.has(item.id);
+    const more = el('button', null, 'more');
+    more.type = 'button';
+    more.append(el('span', null, 'tick'), el('span', scripts[item.id]?.path ? 'Xem chi tiết & kịch bản' : 'Xem chi tiết'));
+    more.setAttribute('aria-expanded', String(isOpen));
+    more.setAttribute('aria-controls', 'detail-' + item.id);
+    more.onclick = () => { toggle(item.id); };
+    title.append(el('br'), more);
+    if (numberOf(item)) row.id = 'tap-' + numberOf(item);
+    if (isOpen) row.classList.add('open');
     const st = row.insertCell();
     st.className = 'stage';
     const chip = el('span', item.stage, 'chip');
@@ -791,7 +835,13 @@ function render() {
     const doc = row.insertCell();
     doc.className = 'doc';
     const dossier = dossiers[item.id];
-    if (dossier) {
+    if (scripts[item.id]?.path) {
+      const rd = el('button', 'Đọc kịch bản', 'more');
+      rd.type = 'button'; rd.style.marginTop = '0';
+      rd.setAttribute('aria-label', 'Đọc kịch bản ' + item.title + ' ngay trên trang');
+      rd.onclick = () => toggle(item.id, true);
+      doc.append(rd);
+    } else if (dossier) {
       const a = el('a', 'Mở hồ sơ ↗');
       a.href = dossier.href; a.target = '_blank'; a.rel = 'noopener';
       a.setAttribute('aria-label', 'Mở hồ sơ ' + item.title + ' (' + dossier.label + ')');
@@ -817,8 +867,179 @@ function render() {
       form.elements.title.focus({preventScroll: true});
     };
     act.append(edit);
+    if (isOpen) {
+      const dr = rows.insertRow();
+      dr.className = 'detail';
+      const dc = dr.insertCell();
+      dc.colSpan = 5;
+      dc.id = 'detail-' + item.id;
+      dc.append(detailPanel(item));
+    }
   }
 }
+function toggle(id, show) {
+  const willOpen = show ?? !openIds.has(id);
+  willOpen ? openIds.add(id) : openIds.delete(id);
+  render();
+  const btn = document.querySelector('[aria-controls="detail-' + id + '"]');
+  if (btn) btn.focus({preventScroll: true});
+}
+function splitNotes(notes) {
+  const parts = (notes || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+  const out = {question: '', visual: '', other: []};
+  for (const part of parts) {
+    if (/^Gợi ý minh họa:/i.test(part)) out.visual = part.replace(/^Gợi ý minh họa:\s*/i, '');
+    else if (!out.question && /\?$/.test(part)) out.question = part;
+    else out.other.push(part);
+  }
+  return out;
+}
+function fact(label, text) {
+  const box = el('div', null, 'fact');
+  box.append(el('b', label), el('p', text));
+  return box;
+}
+function detailPanel(item) {
+  const box = el('div', null, 'dp');
+  const general = el('section');
+  general.append(el('h4', 'Thông tin chung'));
+  const facts = el('div', null, 'facts');
+  const n = splitNotes(item.notes);
+  facts.append(fact('Câu hỏi của tập', n.question || 'Chưa có câu hỏi.'));
+  facts.append(fact('Gợi ý minh họa', n.visual || 'Chưa có gợi ý.'));
+  const st = fact('Trạng thái', item.stage + (item.due ? ' · dự kiến ' + item.due : ''));
+  facts.append(st);
+  if (/^https?:\/\//i.test(item.source)) {
+    const src = el('div', null, 'fact');
+    const a = el('a', item.source.replace(/^https?:\/\/(www\.)?/, '').split('/')[0] + ' ↗');
+    a.href = item.source; a.target = '_blank'; a.rel = 'noopener';
+    const p = el('p'); p.append(a);
+    src.append(el('b', 'Nguồn chính'), p);
+    facts.append(src);
+  }
+  if (scripts[item.id]?.path) n.other = n.other.filter(x => !/^Đã có kịch bản/i.test(x));
+  if (n.other.length) facts.append(fact('Ghi chú', n.other.join('\n\n')));
+  general.append(facts);
+  box.append(general);
+  const sc = scripts[item.id];
+  const sec = el('section');
+  sec.append(el('h4', sc?.path ? 'Kịch bản' : 'Kịch bản đề xuất'));
+  if (sc?.path) {
+    const holder = el('div', 'Đang tải kịch bản…', 'loading');
+    sec.append(holder);
+    loadScript(sc.path).then(md => holder.replaceWith(renderScript(md, item.id)))
+      .catch(() => {
+        holder.className = 'pending';
+        holder.textContent = 'Chưa tải được kịch bản. Kiểm tra mạng rồi mở lại, hoặc ';
+        const a = el('a', 'đọc bản trên GitHub ↗');
+        a.href = 'https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/' + sc.path; a.target = '_blank'; a.rel = 'noopener';
+        holder.append(a);
+      });
+  } else if (sc?.pending) {
+    const p = el('p', sc.pending + ' ', 'pending');
+    const a = el('a', 'Mở gói ZIP trên Drive ↗');
+    a.href = sc.zip; a.target = '_blank'; a.rel = 'noopener';
+    p.append(a);
+    sec.append(p);
+  } else {
+    sec.append(el('p', 'Chưa viết kịch bản. Hướng đề xuất: mở bằng câu hỏi của tập, dựng hình theo gợi ý minh họa và kiểm chứng từ nguồn chính trước khi viết lời dẫn.', 'pending'));
+  }
+  box.append(sec);
+  return box;
+}
+async function loadScript(path) {
+  if (scriptCache.has(path)) return scriptCache.get(path);
+  let text = null;
+  for (const url of [rawBase + path, './' + path]) {
+    try {
+      const res = await fetch(url, {cache: 'no-cache'});
+      const type = res.headers.get('content-type') || '';
+      if (res.ok && !/html/i.test(type)) { text = await res.text(); break; }
+    } catch {}
+  }
+  if (text === null) throw new Error('load');
+  scriptCache.set(path, text);
+  return text;
+}
+function esc(s) { return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function inline(s) {
+  return esc(s)
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (m, t, u) => '<a href="' + u + '" target="_blank" rel="noopener">' + t + ' ↗</a>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
+}
+function renderScript(md, id) {
+  const wrap = el('div');
+  const toc = el('ul', null, 'toc');
+  toc.setAttribute('aria-label', 'Các cảnh');
+  const doc = el('div', null, 'script');
+  const head = el('div', null, 'head');
+  let target = head, para = [], list = null, voice = false, scene = 0;
+  const flush = () => {
+    if (para.length) {
+      const p = el('p');
+      p.innerHTML = para.map(l => inline(l.replace(/\s+$/, ''))).join('<br>');
+      if (voice) { p.className = 'vo'; p.lang = 'en'; }
+      target.append(p);
+      para = [];
+    }
+    list = null;
+  };
+  for (const raw of md.split(/\r?\n/)) {
+    const line = raw.trimEnd();
+    const t = line.trim();
+    if (!t) { flush(); continue; }
+    if (/^#\s/.test(t)) { flush(); continue; }
+    let m;
+    if ((m = t.match(/^\*\*(\d{1,2}:\d{2}\s*[–-]\s*\d{1,2}:\d{2})\s*\|\s*(.+?)\*\*$/))) {
+      flush(); voice = false; scene++;
+      target = doc;
+      const h = el('h5'); h.id = id + '-c' + scene;
+      h.append(el('span', m[1]), m[2]);
+      doc.append(h);
+      const li = el('li'); const a = el('a', m[1] + ' · ' + m[2]); a.href = '#' + h.id;
+      a.onclick = e => { e.preventDefault(); h.scrollIntoView({behavior: 'smooth', block: 'start'}); };
+      li.append(a); toc.append(li);
+      continue;
+    }
+    if ((m = t.match(/^\*\*([A-Z][A-Z .'-]{1,30})\*\*$/))) { flush(); voice = true; target.append(el('div', m[1], 'who')); continue; }
+    if (/^\*\*[^*]+\*\*$/.test(t) && target === doc) { flush(); voice = false; const h = el('h6'); h.innerHTML = inline(t.slice(2, -2)); doc.append(h); continue; }
+    if (/^\*Dựng\b/.test(t) && t.endsWith('*')) { flush(); voice = false; const d = el('div', null, 'note'); d.innerHTML = inline(t.slice(1, -1).replace(/^Dựng\s*[—-]\s*/, '')); target.append(d); continue; }
+    if (/^[-*]\s+/.test(t)) {
+      if (para.length) flush();
+      if (!list) { list = el('ul'); target.append(list); }
+      const li = el('li'); li.innerHTML = inline(t.replace(/^[-*]\s+/, '')); list.append(li);
+      continue;
+    }
+    if (list) list = null;
+    para.push(line);
+  }
+  flush();
+  wrap.append(head);
+  if (toc.children.length) { const h = el('h4', 'Các cảnh'); h.style.marginTop = '14px'; wrap.append(h, toc); }
+  wrap.append(doc);
+  return wrap;
+}
+function openFromHash() {
+  const m = location.hash.match(/^#tap-(\d+)$/);
+  if (!m) return;
+  const id = 'archive-' + Number(m[1]);
+  if (!topics.some(t => t.id === id)) return;
+  filter.value = ''; byId('query').value = '';
+  openIds.add(id);
+  render();
+  byId('tap-' + m[1])?.scrollIntoView({block: 'start'});
+}
+document.querySelectorAll('[data-open]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  const id = a.dataset.open;
+  history.replaceState(null, '', a.getAttribute('href'));
+  filter.value = ''; byId('query').value = '';
+  openIds.add(id);
+  render();
+  document.getElementById(a.getAttribute('href').slice(1))?.scrollIntoView({behavior: 'smooth', block: 'start'});
+}));
+window.addEventListener('hashchange', openFromHash);
 function reset() {
   editing = null;
   form.reset();
@@ -871,4 +1092,5 @@ byId('import').onchange = async event => {
   finally { input.value = ''; }
 };
 render();
+openFromHash();
 </script></body></html>
