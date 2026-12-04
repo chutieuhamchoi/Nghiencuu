@@ -197,6 +197,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <h3>Núi lửa ngầm Mayotte</h3>
       <p class="en">A Volcano Grew Off Mayotte — and No One Saw It for Months</p>
       <dl class="meta">
+        <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
         <dt>Mốc bàn giao</dt><dd><time datetime="2026-12-04">04/12/2026</time> · áp dụng cho <strong>kịch bản</strong> và <strong>tài liệu duyệt</strong></dd>
         <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · gửi đối tác đọc duyệt</dd>
       </dl>
@@ -208,6 +209,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <h3>Tín hiệu lạ ở Parkes</h3>
       <p class="en">The Mystery Signal Parkes Could Reproduce</p>
       <dl class="meta">
+        <dt>Loại chủ đề</dt><dd>Tín hiệu, tàu thăm dò và bí ẩn vũ trụ</dd>
         <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · đã chốt bản lời · hồ sơ sẵn sàng giao sản xuất</dd>
       </dl>
       <ul class="contains" aria-label="File gồm"><li>Lời dẫn tiếng Anh</li><li>Ghi chú dựng</li><li>Nguồn</li></ul>
@@ -901,11 +903,22 @@ function fact(label, text) {
   box.append(el('b', label), el('p', text));
   return box;
 }
+const topicTypes = ["Hiện tượng tự nhiên và dấu vết khoa học","Tín hiệu, tàu thăm dò và bí ẩn vũ trụ","Hồ sơ bí ẩn trên Trái Đất"];
+const openingTopicTypes = [0,1,2,1,0,2,1,0,2,1];
+function topicType(item) {
+  const episode = Number(item.id.match(/^archive-(\d+)$/)?.[1]);
+  if (episode >= 1 && episode <= 10) return topicTypes[openingTopicTypes[episode - 1]];
+  if (episode >= 11 && episode <= 24) return topicTypes[2];
+  if (episode >= 25 && episode <= 38) return topicTypes[0];
+  if (episode >= 39 && episode <= 50) return topicTypes[1];
+  return 'Chưa phân loại';
+}
 function detailPanel(item) {
   const box = el('div', null, 'dp');
   const general = el('section');
   general.append(el('h4', 'Thông tin chung'));
   const facts = el('div', null, 'facts');
+  facts.append(fact('Loại chủ đề', topicType(item)));
   const n = splitNotes(item.notes);
   facts.append(fact('Câu hỏi của tập', n.question || 'Chưa có câu hỏi.'));
   facts.append(fact('Gợi ý minh họa', n.visual || 'Chưa có gợi ý.'));
