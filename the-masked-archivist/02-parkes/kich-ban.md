@@ -12,13 +12,9 @@ Câu hỏi của tập là **làm sao chứng minh một tín hiệu lạ đến
 
 **ARCHIVIST**
 
-These two radio signals were recorded by the same telescope in Australia.
+Look at these two signals from Parkes. Both leave a curved streak in the telescope’s data. For years, signals with that shape left astronomers with an awkward question. Did they come from deep space, or from somewhere much closer, right here at the observatory?
 
-In the first, the high frequencies arrive ahead of the low ones. On a chart, that makes a streak that bends downward. Look at the second signal. There’s that downward sweep again.
-
-The first one was an event the researchers were trying to explain. The second appeared during an experiment they designed to make it happen again.
-
-To see what they changed, we have to go back to the telescope.
+The first signal was recorded in January. The second was one the researchers made happen on purpose. The difference comes down to a single moment in their experiment.
 
 I’m the Masked Archivist. This is Case Two.
 
@@ -28,19 +24,15 @@ I’m the Masked Archivist. This is Case Two.
 
 **ARCHIVIST**
 
-At Parkes Observatory, a radio telescope listens to a patch of sky. When a short pulse arrives, astronomers can examine how its energy is distributed across different frequencies.
+A radio pulse passing through thin clouds of charged particles in space takes longer to arrive at lower frequencies. That delay can turn a single burst into a curved streak across a recording.
 
-The timing matters. Out in space, a radio pulse can travel through thin clouds of charged particles. The lower frequencies are delayed more than the higher ones. By the time the pulse reaches Earth, a burst that began in a single instant can be spread out across the recording.
+The strange Parkes events, called perytons, had a sweep that resembled this pattern. Now look at how the telescope picked them up.
 
-The Parkes signals had a sweep that resembled that pattern. The astronomers called these events *perytons*.
+Its receiver could observe thirteen neighboring patches of sky at once. Think of thirteen overlapping spotlights, except each one is listening. For a distant source, which beams light up depends on where the source is in the sky.
 
-Now look at how they were picked up.
+Perytons showed up across all thirteen beams. That was one reason researchers suspected interference from Earth.
 
-The receiver could observe thirteen neighboring patches of sky at once. Think of thirteen overlapping spotlights, except each one is listening. For a distant source, the pattern of strong and weak detections should depend on where that source falls among those beams.
-
-Perytons showed up across all thirteen. The pattern was one reason researchers already suspected interference from Earth.
-
-That gave them a much smaller place to look. It still left them with a difficult question. What on Earth was producing that particular sweep?
+But Parkes had also recorded a candidate for a genuine burst from space, known as FRB 010724. It had a similar sweep. If the team could reproduce a peryton, they could ask a sharper question: could the same source also explain that earlier burst?
 
 **02:00–03:20 | Thiết bị thứ hai nghe thấy gì?**
 
@@ -74,53 +66,49 @@ A microwave oven uses radio energy near two point four five gigahertz to heat fo
 
 The early tests gave the team a reason to hesitate. One peryton appeared while they were testing an oven in a tower. They later discovered that another oven, in the staff kitchen, had been in use around the same time. With two appliances running, the timestamp couldn’t tell them which one to blame.
 
-In another round, they pointed the telescope in directions where perytons had been seen before. They ran the ovens. This time, no perytons appeared.
+On March twelfth, they pointed the telescope in directions where perytons had been seen before and ran another test. No perytons appeared.
 
-Think about what that experiment had tested. The team knew when the appliances were running and where the telescope was pointing. There was still a moment in the cycle they could isolate.
-
-What happens in the instant the oven shuts down, if someone opens the door before the timer reaches zero?
+There was one thing they hadn’t tried yet. What happens if someone opens the door before the timer reaches zero?
 
 **04:55–06:35 | Ngày 17 tháng 3**
 
-*Dựng — Mốc 17 MAR 2015. Cảnh phục dựng chỉ cần cận cảnh cửa lò, rồi cắt ngay sang biểu đồ gốc của phép thử. Đặt một peryton tháng 1 bên cạnh, ghi rõ hai bản ghi độc lập. Dừng 3 giây để người xem đọc cả hai. Sau đó dùng sơ đồ nhìn ngang để minh họa đường truyền tới cụm thu và trường hợp bị mặt đĩa che.*
+*Dựng — Hiện 17 MAR 2015, gắn RECONSTRUCTION cho cảnh cửa lò. Đặt panel 19/1 của Hình 1 (cộng 13 chùm) cạnh Hình 5, cùng tỉ lệ khung; giữ vạch chia và đơn vị gốc, thêm nhãn higher frequency ↑ / time →. Phủ đường mảnh theo vệt, ghi ANNOTATION. Căn mốc sự kiện; panel tháng 1 đặt vạch RFI MONITOR: 2.4 GHz burst, same moment (mốc từ thiết bị riêng, Hình 2–3); panel tháng 3 đặt vạch DOOR OPENED. Dừng 3 giây. Khi nói DM, hiện sáu giá trị theo hai hàng, đơn vị pc cm⁻³. Có thể dùng Hình 3 để đặt các bản ghi theo dõi nhiễu cạnh nhau. Dùng Hình 6 cho tương quan góc đĩa.*
 
 **ARCHIVIST**
 
-On March seventeenth, the researchers repeated the test, with one change.
+On March seventeenth, the team opened the staff kitchen microwave before its cycle ended. Parkes recorded three bright perytons, each right as the door opened.
 
-They interrupted the staff kitchen microwave by opening its door before the cycle ended.
+That moment was set by the experiment. The researchers controlled when they opened the door and could check whether a pulse appeared at that time.
 
-The telescope detected a bright peryton at the moment the door opened. The team recorded three bright events this way, each aligned with the opening of the door.
-
-Here’s one of the signals from January.
-
-And here’s one the researchers produced in March.
+Here’s one of the January signals. And here’s one from the March test.
 
 *Dừng để xem hai biểu đồ.*
 
-The two traces share the feature that made the originals so puzzling. Energy sweeps from higher frequencies toward lower ones across the telescope’s observing band.
+The researchers fitted each sweep with a number called DM. Here, think of it as a way to compare the delays across frequencies. All three March values fell within the range spanned by the three January values.
 
-The team’s explanation centers on the magnetron, the component that generates microwaves inside the oven. During shutdown, it can briefly emit at frequencies outside its usual operating band. With the door opening, some of that radiation can escape and reach the receiver.
+Their similar shape is what makes the comparison interesting. The timing is what makes it evidence. Roughly half the attempts produced a peryton. When one appeared, it appeared on cue.
 
-There’s a second condition. The receiver sits above the dish. From the kitchen, the dish itself can block the path to it. Change the telescope’s angle and the receiver may have a clear line of sight to the oven.
+The recorded pointing directions added another clue. Almost every peryton with a DM above three hundred occurred when the receiver was visible from the staff kitchen, about a hundred meters away. At other angles the dish could block that path.
 
-That helps explain why an appliance could be used regularly while the telescope picked up these events only occasionally. The source had to emit the right burst, and the telescope had to be in a position to catch it.
+The team proposed that worn parts inside the magnetron might spark as it shuts down and produce radio energy at other frequencies. The oven’s shielding would normally contain it. Opening the door might let some escape. The team didn’t test that mechanism directly, and exactly how it would produce the smooth sweep was still unclear.
 
 **06:35–08:00 | Kiểm tra hồ sơ còn lại**
 
-*Dựng — Archivist mở thẻ FRB 010724. Đặt cạnh sơ đồ hướng thu của lò trong thử nghiệm, dùng sơ đồ minh họa theo nghiên cứu. Kết bằng hai biểu đồ từ đầu tập. Lần này ghi đầy đủ nguồn và ngày.*
+*Dựng — Archivist mở thẻ FRB 010724. Dùng sơ đồ ghi SCHEMATIC để minh họa hướng gần chính nam, mặt đĩa chắn đường từ Woolshed và đường nhìn từ trung tâm khách tham quan. Hiện ba chùm sáng theo mô tả Mục 5.2. Dùng Hình 7 khi đối chiếu DM và giờ ghi nhận. Kết bằng hai bản ghi đầu tập, ghi rõ nguồn và ngày.*
 
 **ARCHIVIST**
 
-Now there was one more file to check.
+Now we can reopen that earlier file: FRB 010724.
 
-Parkes had also recorded a famous burst known as FRB 010724. It had a frequency sweep too. If an oven could make a signal with that general shape, could one of the ovens at Parkes have made this one as well?
+The burst was bright in three beams. That pattern pointed to a source near the telescope’s line of aim. And when the burst arrived, the dish was facing almost due south. In that position, the dish completely blocked the path from the staff kitchen oven to the receiver.
 
-The team checked where the telescope was pointing when the burst was recorded. With the dish in that position, the ovens they had identified couldn’t account for the detection. The burst’s appearance across the receiver beams also differed from the perytons. Finding the kitchen source let the researchers test that explanation against a specific event and rule out those ovens for that burst.
+The visitors’ center oven had a clear path. But the DM values it produced didn’t match the burst. And it was five fifty in the morning, local time. The center was closed and unstaffed.
 
-Go back to the two records we opened with. Their similar shape is what makes the comparison interesting. The timing is what makes it evidence.
+Those checks ruled out the Parkes ovens the team examined as an explanation for this particular burst.
 
-In January, a second instrument picked up something suspicious at the same time. In March, the researchers changed a condition themselves and watched the sweep appear on cue.
+Go back to the traces we opened with. In January, a second instrument registered interference around the same time. In March, the team changed a condition and reproduced the sweep.
+
+Then they took what they’d learned and tested it against the older burst.
 
 Parkes could listen across enormous distances. To solve this case, the team had to work out when it could hear the kitchen.
 
@@ -128,6 +116,8 @@ Case closed. For now.
 
 **Nguồn để dựng và kiểm chứng**
 
-- **Cặp hình cho cảnh tiết lộ:** dùng **Figure 1** của Petroff và cộng sự cho peryton tháng 1 và **Figure 5** cho tín hiệu tái tạo ngày 17/3. Giữ nhãn trục và ghi ngày của từng bản ghi. [Petroff et al., 2015, bản có hình](https://arxiv.org/pdf/1504.02165)
-- **Manh mối và góc đĩa:** dùng **Figures 2–3** cho dữ liệu máy theo dõi nhiễu, **Figure 6** cho phạm vi hướng đĩa mà cụm thu có đường truyền trực tiếp từ lò ở khu bếp nhân viên. Cơ chế phát xạ khi magnetron ngắt được kể theo cách giải thích của nhóm nghiên cứu. [Bài công bố trên MNRAS](https://doi.org/10.1093/mnras/stv1242)
-- **Câu kết về FRB 010724:** giữ phạm vi kết luận ở **các lò tại Parkes được nhóm nghiên cứu xem xét**. Phần 5 của bài báo giải thích sự khác biệt về hướng đĩa và mẫu thu giữa các chùm. [Phân tích FRB 010724](https://arxiv.org/html/1504.02165)
+- **Dạng vệt quét, 13 chùm và ba sự kiện tháng 1:** Mục 1–3.1, Bảng 1 và Hình 1. Dùng panel 19/1 cạnh Hình 5. DM tháng 1 theo thứ tự là 386,6 / 413,8 / 407,4 pc cm⁻³. [Petroff et al. (2015), bản có hình](https://arxiv.org/pdf/1504.02165)
+- **Nhiễu đồng thời:** Mục 3.2, Hình 2–3. Dải quan sát ở máy theo dõi nhiễu là 2,3–2,5 GHz. Hình 3 đặt các bản ghi theo dõi nhiễu tháng 1 và một lần thử tháng 3 cạnh nhau. [Bài công bố trên MNRAS](https://doi.org/10.1093/mnras/stv1242)
+- **Phép thử và hướng thu:** Mục 3.4, Hình 5–6. Ngày 17/3, ba sự kiện của lò bếp nhân viên có DM 410,3 / 410,3 / 399,6 pc cm⁻³. Tỉ lệ khoảng 50% là báo cáo của nhóm trong các phép thử, phụ thuộc điều kiện. [Mục 3.4 và hình đối chiếu](https://arxiv.org/html/1504.02165)
+- **Cơ chế còn bỏ ngỏ:** Mục 4 trình bày giả thuyết phóng điện trong magnetron và ghi rõ nhóm chưa giải thích được vệt quét. [Mục Thảo luận](https://arxiv.org/html/1504.02165)
+- **FRB 010724:** Mục 5.1–5.2 và Hình 7. Hình 7 đối chiếu phân bố DM và giờ ghi nhận. Hướng kính, đường truyền bị che và mẫu thu ở ba chùm được mô tả trong Mục 5.2. [Phân tích FRB 010724](https://arxiv.org/html/1504.02165)
