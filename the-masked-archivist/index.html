@@ -194,12 +194,13 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
     <article class="case">
       <div class="case-top"><span class="ep">Tập 01</span><span class="chip" data-g="done">Đã bàn giao kịch bản</span></div>
       <h3>Núi lửa ngầm Mayotte</h3>
+      <p class="en">A Volcano Grew Off Mayotte — and No One Saw It for Months</p>
       <dl class="meta">
         <dt>Mốc bàn giao</dt><dd><time datetime="2026-12-04">04/12/2026</time> · áp dụng cho <strong>kịch bản</strong> và <strong>tài liệu duyệt</strong></dd>
         <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · gửi đối tác đọc duyệt</dd>
       </dl>
       <ul class="contains" aria-label="Gói gồm"><li>Toàn văn kịch bản</li><li>Tài liệu duyệt</li><li>Ghi chú bàn giao</li></ul>
-      <div class="actions"><a class="btn" id="open-01" href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk" target="_blank" rel="noopener">Mở gói ZIP trên Drive <span aria-hidden="true">↗</span></a><a class="sub" href="#tap-01" data-open="archive-1">Xem chi tiết tập trên trang</a></div>
+      <div class="actions"><a class="btn" id="open-01" href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk" target="_blank" rel="noopener">Mở gói ZIP trên Drive <span aria-hidden="true">↗</span></a><a class="sub" href="#tap-01" data-open="archive-1">Đọc kịch bản trên trang</a></div>
     </article>
     <article class="case">
       <div class="case-top"><span class="ep">Tập 02</span><span class="chip" data-g="work">Đã có kịch bản</span></div>
@@ -275,7 +276,7 @@ const dossiers = {
   'archive-2': {href: 'https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/02-parkes/kich-ban.md', label: 'Kịch bản · GitHub'}
 };
 const scripts = {
-  'archive-1': {pending: 'Toàn văn kịch bản tập 01 hiện chỉ nằm trong gói ZIP trên Drive, chưa được đưa lên trang.', zip: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk'},
+  'archive-1': {path:'01-mayotte/kich-ban.md'},
   'archive-2': {path: '02-parkes/kich-ban.md'}
 };
 const rawBase = 'https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/the-masked-archivist/';
