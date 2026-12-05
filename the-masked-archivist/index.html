@@ -223,14 +223,14 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <div class="actions"><a class="btn" id="open-02" href="#tap-02" data-open="archive-2">Đọc kịch bản</a><a class="btn" href="https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk" target="_blank" rel="noopener">Tải hồ sơ sản xuất (ZIP) ↗</a><a class="sub" href="https://drive.google.com/drive/folders/1dYtN8cx33znJA_gpPKXEp2I_TLr9VvHY" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
     </article>
     <article class="case" data-episode="archive-3">
-      <div class="case-top"><span class="ep">Tập 03</span><span class="chip" data-g="work">Chờ duyệt kịch bản</span></div>
+      <div class="case-top"><span class="ep">Tập 03</span><span class="chip" data-g="work">Đã chốt kịch bản</span></div>
       <h3>Tàu Joyita</h3>
       <p class="en">The Ship Was Found. All 25 Were Missing.</p>
       <dl class="meta">
         <dt>Loại chủ đề</dt><dd>Hồ sơ bí ẩn trên Trái Đất</dd>
-        <dt>Cập nhật</dt><dd><time datetime="2026-12-05">05/12/2026</time> · Bản nháp khoảng 10 phút</dd>
+        <dt>Cập nhật</dt><dd><time datetime="2026-12-05">05/12/2026</time> · Đã chốt bản lời, tiêu đề và thumbnail · hồ sơ sẵn sàng giao sản xuất</dd>
       </dl>
-      <div class="actions"><a class="btn" id="open-03" href="#tap-03" data-open="archive-3">Đọc kịch bản</a><a class="sub" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/03-joyita/kich-ban.md">Bản trên GitHub ↗</a></div>
+      <div class="actions"><a class="btn" id="open-03" href="#tap-03" data-open="archive-3">Đọc kịch bản</a><a class="sub" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/03-joyita/kich-ban.md">Bản trên GitHub ↗</a><a class="btn" href="https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk" target="_blank" rel="noopener">Tải hồ sơ sản xuất (ZIP) ↗</a><a class="sub" href="https://drive.google.com/drive/folders/1qPNZXO31WtLsgOHlfdmSR9hmGn7vmC4B" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
     </article>
   </div>
 </section>
@@ -293,6 +293,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= 4 ? 'done' : 'work';
 const dossiers = {
+  'archive-3': {href:'https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk', label:'Hồ sơ sản xuất · Drive'},
   'archive-1': {href: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk', label: 'Gói ZIP · Drive'},
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
@@ -334,7 +335,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://natlib.govt.nz/records/36514446",
     "due": "",
-    "notes": "Con tàu được tìm thấy, nhưng tình trạng của nó cho biết gì về 25 người mất tích?\n\nGợi ý minh họa: Bản đồ hành trình, ảnh lúc phát hiện và hồ sơ điều trần.\n\nĐã chốt làm Tập 03 ngày 05/12/2026. Tiêu đề làm việc: The Ship Was Found. All 25 Were Missing. Thumbnail làm việc: 25 MISSING."
+    "notes": "Con tàu được tìm thấy, nhưng tình trạng của nó cho biết gì về 25 người mất tích?\n\nGợi ý minh họa: Bản đồ hành trình, ảnh lúc phát hiện và hồ sơ điều trần.\n\nĐã chốt làm Tập 03 ngày 05/12/2026. Tiêu đề làm việc: The Ship Was Found. All 25 Were Missing. Thumbnail đã chốt: STILL AFLOAT. 25 GONE. Hồ sơ sẵn sàng giao sản xuất."
   },
   {
     "id": "archive-4",
