@@ -6,7 +6,7 @@
 
 **00:00–00:55 | Chỗ trống trong phép đo**
 
-*Dựng — Hai cột Homestake: dự đoán 7,6 SNU và đo được 2,56 SNU, ghi nguồn bài giảng Nobel của Davis cùng năm của từng kết quả. Có thể dùng tỷ lệ chuẩn hóa ở cảnh mở, ghi ước lượng ngay dưới cột. Dùng [ảnh chuẩn Archivist](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk) khi người dẫn tự giới thiệu.*
+*Dựng — Dùng hai cột HOMESTAKE: MODEL PREDICTION 7,6 SNU và MEASURED RATE 2,56 SNU. Hiện cột dự đoán trước rồi đến số đo. Ghi SNU là đơn vị tốc độ phản ứng trong thí nghiệm; dẫn bài giảng Davis cùng năm của số đo và dự đoán. Dùng [ảnh chuẩn Archivist](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk) khi người dẫn tự giới thiệu.*
 
 **ARCHIVIST**
 
@@ -94,7 +94,7 @@ That’s the test the Sudbury Neutrino Observatory was built to make possible.
 
 **08:32–09:50 | Hai kiểu tương tác trong cùng một bể**
 
-*Dựng — Hiện ảnh SNO có nguồn hoặc mặt cắt ghi SCHEMATIC. Minh họa hai phản ứng trên deuteron: CC nhạy với electron neutrino ở năng lượng đang xét, NC nhạy với cả ba loại hoạt động. Hiện các cảm biến ánh sáng. Đặt hai ô kết quả cạnh nhau.*
+*Dựng — Dùng ảnh bể SNO có nguồn hoặc mặt cắt SCHEMATIC. Hiện lần lượt hai đường để lại dấu vết: phản ứng CC nhạy với electron neutrino ở năng lượng đang xét, phản ứng NC nhạy với cả ba loại hoạt động. Giữ hai ô kết quả chưa có số để người xem suy đoán trước cảnh tiết lộ.*
 
 **ARCHIVIST**
 
@@ -124,7 +124,7 @@ So the next chart is about two questions. Are we seeing more than electron neutr
 
 **11:38–13:01 | Cột còn lại xuất hiện**
 
-*Dựng — Bỏ biểu đồ Homestake trước khi mở biểu đồ SNO. Hiện xấp xỉ 1,76 và 5,09 triệu/cm²/giây với sai số theo bài báo, nhãn HIGH-ENERGY BORON-8 SOLAR NEUTRINOS. Tô phần electron bên trong cột tổng. Giữ hình 5 giây.*
+*Dựng — Chuyển toàn màn hình từ HOMESTAKE · RATE (SNU) sang SUDBURY · FLUX (triệu/cm²/giây). Mở cột ELECTRON ≈1,76 trước, sau đó cột ALL ACTIVE ≈5,09 trên cùng thang SNO; hiện sai số theo bài báo và ghi BORON-8 SOLAR NEUTRINOS. Giữ 5 giây. Hai giá trị là hai ước tính có sai số, không ghi hiệu của các số làm tròn là giá trị phi electron công bố.*
 
 **ARCHIVIST**
 
