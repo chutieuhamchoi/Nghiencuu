@@ -212,12 +212,12 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <div class="actions"><a class="btn" id="open-01" href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk" target="_blank" rel="noopener">Mở gói ZIP trên Drive <span aria-hidden="true">↗</span></a><a class="sub" href="#tap-01" data-open="archive-1">Đọc kịch bản trên trang</a><a class="sub" href="https://drive.google.com/drive/folders/1ODEK_6HZ8WLyRsLYh7YFijPPMEKaXx9m" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
     </article>
     <article class="case" data-episode="archive-2">
-      <div class="case-top"><span class="ep">Tập 02</span><span class="chip" data-g="work">Đã chốt kịch bản</span></div>
+      <div class="case-top"><span class="ep">Tập 02</span><span class="chip" data-g="done">Đã bàn giao</span></div>
       <h3>Tín hiệu lạ ở Parkes</h3>
       <p class="en">The Mystery Signal Parkes Could Reproduce</p>
       <dl class="meta">
         <dt>Loại chủ đề</dt><dd>Tín hiệu, tàu thăm dò và bí ẩn vũ trụ</dd>
-        <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · đã chốt bản lời · hồ sơ sẵn sàng giao sản xuất</dd>
+        <dt>Cập nhật</dt><dd><time datetime="2026-12-05">05/12/2026</time> · đã bàn giao hồ sơ sản xuất</dd>
       </dl>
       <ul class="contains" aria-label="File gồm"><li>Lời dẫn tiếng Anh</li><li>Ghi chú dựng</li><li>Nguồn</li></ul>
       <div class="actions"><a class="btn" id="open-02" href="#tap-02" data-open="archive-2">Đọc kịch bản</a><a class="btn" href="https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk" target="_blank" rel="noopener">Tải hồ sơ sản xuất (ZIP) ↗</a><a class="sub" href="https://drive.google.com/drive/folders/1dYtN8cx33znJA_gpPKXEp2I_TLr9VvHY" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
@@ -323,10 +323,10 @@ const initialTopics = [
   {
     "id": "archive-2",
     "title": "Tín hiệu lạ ở Parkes",
-    "stage": "Viết kịch bản",
+    "stage": "Đã bàn giao",
     "source": "https://academic.oup.com/mnras/article-pdf/451/4/3933/3896250/stv1242.pdf",
     "due": "",
-    "notes": "Kịch bản tập 02 đã được chủ kênh duyệt. Hồ sơ sẵn sàng giao sản xuất. Mở hồ sơ Parkes ở mục phía trên để đọc toàn văn.\n\nPhép thử nào tái tạo được một tín hiệu từng làm các nhà thiên văn bối rối?\n\nGợi ý minh họa: Hai biểu đồ tín hiệu, đặt cạnh nhau trước khi tiết lộ nguồn nhiễu."
+    "notes": "Kịch bản tập 02 đã được chủ kênh duyệt. Hồ sơ sản xuất đã bàn giao ngày 05/12/2026. Mở hồ sơ Parkes ở mục phía trên để đọc toàn văn.\n\nPhép thử nào tái tạo được một tín hiệu từng làm các nhà thiên văn bối rối?\n\nGợi ý minh họa: Hai biểu đồ tín hiệu, đặt cạnh nhau trước khi tiết lộ nguồn nhiễu."
   },
   {
     "id": "archive-3",
@@ -752,6 +752,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
+    if (item.id === 'archive-2' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
     if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: savedItem.youtube || item.youtube});
     if (['archive-1', 'archive-2'].includes(item.id) && savedItem?.stage === 'Chờ nghiên cứu' || item.id === 'archive-3' && ['Chờ nghiên cứu', 'Kiểm chứng nguồn'].includes(savedItem?.stage)) {
       return {...savedItem, stage: item.stage};
