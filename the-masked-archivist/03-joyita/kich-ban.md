@@ -8,7 +8,7 @@ Câu hỏi của tập là **vì sao một con tàu vẫn nổi lại được t
 
 **00:00–00:55 | Con tàu trở về một mình**
 
-*Dựng — Màn đen. Hiện 10 NOV 1955 và một vùng biển phía bắc Fiji. Cắt sang ảnh tư liệu đã kiểm tra chú thích hoặc hình phục dựng có nhãn RECONSTRUCTION. Giữ hình đủ lâu để thấy độ nghiêng trước khi Archivist xuất hiện.*
+*Dựng — Màn đen. Hiện 10 NOV 1955 và một vùng biển phía bắc Fiji. Cắt sang ảnh tư liệu đã kiểm tra chú thích hoặc hình phục dựng có nhãn RECONSTRUCTION. Giữ hình đủ lâu để thấy độ nghiêng trước khi Archivist xuất hiện. Khi nhân vật tự giới thiệu ở cuối cảnh, dùng [ảnh chuẩn The Masked Archivist](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk) làm tham chiếu cho một nhịp chân dung ngắn.*
 
 **ARCHIVIST**
 
