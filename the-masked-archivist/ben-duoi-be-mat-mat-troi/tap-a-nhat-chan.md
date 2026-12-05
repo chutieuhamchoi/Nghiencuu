@@ -24,7 +24,7 @@ I'm the Masked Archivist. Let's open the file.
 
 **01:00–02:20 | Kính thiên văn nhìn thấy gì?**
 
-*Dựng — Cho ảnh ánh sáng khả kiến, tiếp đến ảnh vận tốc Doppler có thang và chú thích nguồn. Đánh dấu quang cầu trên một mặt cắt SCHEMATIC. Phân biệt hai ảnh và xử lý vận tốc quay trước khi minh họa dao động.*
+*Dựng — Đặt ảnh [độ sáng SDO/HMI](https://svs.gsfc.nasa.gov/3987/) cạnh [bản đồ vận tốc SDO/HMI](https://svs.gsfc.nasa.gov/3990/) cùng thời điểm nếu chọn được khung đồng bộ. Khoanh cùng một vị trí và lần lượt hiện BRIGHTNESS rồi LINE-OF-SIGHT VELOCITY. Giữ thang vận tốc và ghi rõ màu biểu thị chuyển động theo đường nhìn. Cảnh Doppler này dùng SDO/HMI; âm mở màn vẫn dùng SOHO/MDI.*
 
 **ARCHIVIST**
 
@@ -54,7 +54,7 @@ There is a clue in what that turbulent motion does to the surrounding plasma. It
 
 **04:09–05:22 | Tách nhịp từ dữ liệu**
 
-*Dựng — Hiện chuỗi ảnh vận tốc lúc có nguồn và thang màu. Minh họa một dao động rồi hai dao động chồng lên nhau, ghi SCHEMATIC trên đồ họa tự dựng. Khi hiện phổ đo thật, giữ đơn vị và ghi tên bộ dữ liệu.*
+*Dựng — Dùng ba khung theo thứ tự: chuỗi vận tốc → dao động theo thời gian → phổ theo tần số. Nếu có chuỗi số liệu cùng nguồn, đánh dấu một đỉnh để dẫn mắt. Nếu minh họa quy trình bằng dữ liệu mô phỏng, gắn SCHEMATIC xuyên suốt và tránh gán đỉnh đó cho một phép đo cụ thể.*
 
 **ARCHIVIST**
 
@@ -84,7 +84,7 @@ One particularly useful target is the boundary beneath the churning outer region
 
 **06:45–08:31 | Một phổ đo thật có thể loại trừ gì?**
 
-*Dựng — Hiện phổ mode có trục và chú thích. Dùng hai sơ đồ dự đoán tự vẽ, ghi MODEL A và MODEL B. Giữ màu và kích cỡ điểm đo giống nhau khi chuyển giữa hai mô hình.*
+*Dựng — Giữ cùng bộ điểm đo khi so hai đường dự đoán MODEL A và MODEL B. Tô khoảng lệch giữa dự đoán và quan sát, rồi hỏi mô hình nào khớp hơn. Chỉ vẽ điểm đo khi có dữ liệu kiểm chứng được; với ví dụ tự dựng, ghi SCHEMATIC cho cả hai mô hình.*
 
 **ARCHIVIST**
 
@@ -100,7 +100,7 @@ Think of the alternative. If you only had the brightness of the photosphere, eit
 
 **08:31–09:57 | Vạch ranh giới bên dưới quang cầu**
 
-*Dựng — Đặt dấu ở khoảng 0.71 bán kính tính từ tâm trên mặt cắt INFERRED STRUCTURE. Hiện đồng thời mũi tên từ tâm và mũi tên độ sâu từ bề mặt. Dẫn nghiên cứu năm 1991. Giữ hình trước khi hiện các nhãn vùng.*
+*Dựng — Mở mặt cắt INFERRED STRUCTURE sau cảnh so mô hình. Dùng một đường bán kính và một vạch ranh giới: tô 71,3% từ tâm ra trước, rồi tô 28,7% từ quang cầu xuống cùng vạch. Ghi nguồn nghiên cứu năm 1991. Giữ hình trước khi hiện tên hai vùng.*
 
 **ARCHIVIST**
 
