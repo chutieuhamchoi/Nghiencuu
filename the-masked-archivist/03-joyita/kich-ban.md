@@ -2,130 +2,137 @@
 
 **Tiêu đề:** *The Ship Was Found. All 25 Were Missing.*  
 **Thumbnail:** Ảnh Joyita nghiêng trên mặt nước, chữ **25 MISSING**. Kiểm tra chú thích, thời điểm chụp và quyền sử dụng trước khi dựng.  
-**Thời lượng mục tiêu:** Khoảng 10 phút, với khoảng dừng xem bản đồ và vật chứng.
+**Thời lượng mục tiêu:** 11–12 phút, gồm lời đọc và khoảng dừng quan sát vật chứng.
 
-Câu hỏi của tập là **vì sao một con tàu vẫn nổi lại được tìm thấy mà không còn ai trên đó?** Mở bằng hình ảnh con tàu khi được tìm thấy, sau đó lần ngược từ cuộc kiểm tra thân tàu đến tình thế có thể đã xảy ra trên biển.
+Câu hỏi của tập là **tình trạng con tàu cho phép ta dựng lại được đến đâu về 25 người mất tích?**
 
-**00:00–00:55 | Con tàu trở về một mình**
+**00:00–00:45 | Con tàu được tìm thấy**
 
-*Dựng — Màn đen. Hiện 10 NOV 1955 và một vùng biển phía bắc Fiji. Cắt sang ảnh tư liệu đã kiểm tra chú thích hoặc hình phục dựng có nhãn RECONSTRUCTION. Giữ hình đủ lâu để thấy độ nghiêng trước khi Archivist xuất hiện. Khi nhân vật tự giới thiệu ở cuối cảnh, dùng [ảnh chuẩn The Masked Archivist](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk) làm tham chiếu cho một nhịp chân dung ngắn.*
-
-**ARCHIVIST**
-
-A ship disappears in the South Pacific. More than five weeks later, someone spots it drifting north of Fiji. It’s leaning heavily to one side, with much of it down in the water. But it’s still afloat.
-
-Twenty-five passengers and crew had left port aboard that ship. When it was found, there was nobody on board.
-
-The ship was called the Joyita.
-
-Look at how low it sits in the water. If you were aboard and saw that much of the ship disappear beneath the surface, what would tell you it was time to leave? And what if the ship you left went on floating long after you were gone?
-
-I’m the Masked Archivist. Let’s open the file.
-
-**00:55–02:15 | Hai điểm trên bản đồ**
-
-*Dựng — Vẽ tuyến dự kiến Apia → Tokelau bằng nét đứt. Sau đó hiện vùng phát hiện gần Fiji bằng màu khác. Ghi PLANNED ROUTE và DISCOVERY AREA. Không nối hai vùng thành đường trôi giả định.*
+*Dựng — Hiện 10 NOV 1955 và vùng biển phía bắc Fiji. Cho thấy ảnh Joyita khi còn trên biển nếu xác minh được chú thích và quyền sử dụng. Với hình phục dựng, gắn RECONSTRUCTION. Đưa câu hỏi lên trong 20–25 giây đầu. Khi Archivist tự giới thiệu, dùng [ảnh chuẩn nhân vật](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk).*
 
 **ARCHIVIST**
 
-On October third, 1955, the Joyita left Apia, in what was then Western Samoa, bound for the Tokelau Islands. When it failed to arrive, a search began. The ship stayed missing until November tenth.
+November tenth, 1955. North of Fiji, a passing ship finds the Joyita low in the water and leaning heavily to one side. Five weeks earlier, twenty-five people had sailed aboard her. Now the deck is empty. The two life rafts are missing. The ship is still afloat.
 
-On the map, you can see where it was expected to go. Now look west, toward Fiji. That’s where it turned up.
+How much can this ship tell us about the people who were on it?
 
-There’s a temptation to draw a line between those two points and call it the ship’s last voyage. But the discovery gives us one position on one day. It doesn’t tell us where trouble began, when the ship began to drift, or whether anyone was still aboard at any point along the way.
+I'm the Masked Archivist. Let's open the file.
 
-That last distinction matters. If the crew were still on board when the ship went off course, they might have been dealing with the emergency for some time. If they were already gone, the empty ship could have traveled much of that distance by itself. Both pictures fit the same dot on the map.
+The first exhibit is a map. Keep an eye on the direction the ship was supposed to go.
 
-The useful evidence was coming in with the ship itself. Investigators could finally examine what the sea had left them.
+**00:45–02:00 | Hai điểm trên bản đồ**
 
-**02:15–03:45 | Đọc một bức ảnh**
-
-*Dựng — Dùng hình và chú thích đương thời. Tô đường mặt nước và đường ngang tham chiếu để người xem tự thấy thân tàu nghiêng. Gắn ANNOTATION cho nét tô. Nếu ảnh chụp sau khi được kéo về bờ, hiện đúng thời điểm trong chú thích.*
+*Dựng — Hiện Apia ngày 3/10 và Tokelau với nét đứt PLANNED ROUTE. Hiện vùng phát hiện phía bắc Fiji riêng. Ghi nguồn New Zealand Gazette và Pacific Islands Monthly. Hai nguồn cho khoảng cách khác nhau, vì vậy dùng vùng khái quát và không vẽ đường trôi.*
 
 **ARCHIVIST**
 
-Start with what somebody examining the Joyita could see. It was badly flooded. It was listing, meaning it leaned to one side instead of sitting level. And there were no passengers or crew aboard.
+On October third, the Joyita left Apia, in what was then Western Samoa, for the Tokelau Islands. The voyage was expected to take about forty hours. When the ship failed to arrive, a search began by sea and air.
 
-Now imagine looking at a photograph of the saloon after this ordeal. Damage is visible. Gear has shifted. Part of the structure is gone. The picture can tell you what was there when the photograph was taken. To say what happened first, you need something else.
+The planned route leads north from Samoa. The place where the Joyita was eventually found lies well to the west of that route, north of Fiji. The search for survivors resumed after the discovery. The inquiry coverage reported that it found no trace of them.
 
-A cabinet can break loose during an emergency with people on board. It can also break loose later, aboard an empty vessel rolling in the sea. Those two histories can leave you looking at the same cabinet.
+The map gives us a place the people were last known to be aboard and a place the ship was found empty. We can mark both with confidence. Between them, there is no recorded track to draw on this map. Even if we knew where the Joyita went, the point where the people and the ship parted company would still need evidence of its own.
 
-That’s the problem with taking every object on the Joyita as a clue to the exact instant the people went missing. The ship was exposed to the sea for weeks between departure and discovery. We don’t know how much of that time it spent in the condition shown here.
+For that, the inquiry started with what was aboard at the beginning and what was aboard at the end.
 
-One question was easier to investigate. Where could so much water have come from?
+**02:00–03:55 | Kiểm kê trên tàu**
 
-**03:45–05:30 | Đường nước vào buồng máy**
-
-*Dựng — Dùng sơ đồ khái niệm cắt lớp buồng máy. Lần lượt hiện đường nước làm mát, vị trí ống bị nghi hỏng và đường bơm thoát nước. Gắn SCHEMATIC. Trích yếu kết luận điều tra trên màn hình, phân biệt kết luận kỹ thuật với trình tự suy luận.*
+*Dựng — Dùng bảng FOUND / MISSING, nguồn Pacific Islands Monthly tháng 2/1956. Hiện hai bè và 40 áo phao ở cột thiếu, rồi bột mì, đường, gạo và dầu hỏa. Cột tìm thấy hiện máy phát chỉnh ở tần số cấp cứu, thiết bị vô tuyến hỏng và ắc quy yếu. Giữ bảng 6–8 giây rồi mở thẻ riêng ghi DAVISON’S SUGGESTION.*
 
 **ARCHIVIST**
 
-The commission that investigated the casualty focused on the engine’s cooling system. Its findings, reported in 1956, pointed to a broken pipe as the likely route for seawater into the engine room. The inquiry also identified problems with the pumping arrangements.
+The first things to check are the items meant to help people survive a disaster at sea. The inquiry heard that the Joyita had sailed with two rafts and forty life jackets. None of that equipment was aboard when she was picked up.
 
-A boat can take on water and still recover if the water goes out fast enough. So put two arrows on the screen. One shows water coming in. One shows what the pumps can remove. If the first arrow stays bigger than the second, water builds up, even while someone is working to get rid of it.
+Stay with the list for a moment. Some of the cargo was missing too: flour, sugar, rice and kerosene. The lawyer assisting the commission, R. K. Davison, suggested the crew might have thrown cargo overboard to lighten the ship. That was a possible explanation for the missing cargo. The list tells us which supplies were gone when the ship was found. Davison’s suggestion asks us to imagine what might have happened before that.
 
-Then picture what an increasing list does to your ability to work. A deck changes from a floor into a slope. Moving gear or reaching equipment gets harder. The crew has to judge the rate of flooding while trying to deal with its effects.
+Now look at what was still there. Radio specialists found the transmitter set to a distress frequency. The equipment was defective, and its batteries were weak. The inquiry heard that Apia had no confirmed radio contact with the Joyita after departure.
 
-The broken pipe gives us a physical route for the water. Trouble with the pumps helps explain how it could accumulate. We can draw a plausible chain from a mechanical failure to a serious emergency.
+Think about what the inspectors could read from the set. They could see the frequency it was tuned to. A confirmed message would have given the inquiry a time, perhaps a position, perhaps a description of the problem. A setting gives you a single piece of that picture.
 
-Now take that explanation back to the opening image. By itself, flooding explains why the Joyita sat low. It doesn’t explain why the ship was still at the surface after all that.
+Keep both columns on the screen. Missing rafts on one side. A transmitter set to distress on the other. Here is where the structure of the ship makes the inventory more puzzling.
 
-For that, we need to look inside a different part of the boat.
+**03:55–05:05 | Thứ giúp tàu còn nổi**
 
-**05:30–07:05 | Làm sao tàu còn nổi?**
-
-*Dựng — Chuyển sang mặt cắt khoang cách nhiệt. Minh họa nguyên lý sức nổi bằng hai mô hình đơn giản, một có vật liệu nổi. Gắn SCHEMATIC — NOT TO SCALE. Không mô phỏng số lượng nút bần hoặc thời gian nổi cụ thể.*
+*Dựng — Hiện tin đăng khi còn tìm tàu, rồi mặt cắt khái niệm khoang có nút bần, gắn SCHEMATIC — NOT TO SCALE. Chỉ đánh dấu vị trí tương đối của vật liệu cách nhiệt. Quay lại ảnh tàu và giữ hình sau câu ngắn.*
 
 **ARCHIVIST**
 
-The Joyita carried cork insulation in its holds. The cork was there as insulation, but it had another useful property. It floats.
+Weeks before the Joyita was found, The Press reported one reason people thought she might remain afloat: there was extensive cork insulation in her holds.
 
-Think of two flooded containers. Give one of them enough material that can still displace water when the container fills, and it can remain at the surface even after the inside floods. On a real boat the details are more complicated, but that gives you a way to picture what the cork could contribute.
+The cork couldn't keep the water out. But it could keep the ship up.
 
-Look at the photograph again. Being afloat can mean there's still enough buoyancy to keep part of the structure above water. From where you’re standing on deck, it can also mean the boat is leaning steeply and you have no clear way to tell whether the situation will get worse.
+On the photograph, the difference matters. There’s a ship still at the surface, with part of it down in the water. The cork helps make sense of that sight. It gives us a reason a vessel might stay up even after it had taken on far too much water to continue its voyage normally.
 
-That’s why the photograph can be so misleading if you read it backward. We know the Joyita stayed afloat long enough to be found. The people on board would have had to make decisions without seeing that outcome.
+If the people aboard did choose to leave, they made that choice without knowing what we know now: the ship would stay up. The fact that we can see it floating today in a photograph gives us hindsight. Only the damage and the equipment can tell us what kind of emergency they might have been looking at.
 
-This is the part of the file that changes the question. Asking why someone might leave a flooded boat is one thing. Asking why they left this boat, at that particular moment, requires evidence we don’t have.
+**05:05–06:35 | Đường nước vào**
 
-**07:05–08:50 | Thử lời giải đơn giản nhất**
-
-*Dựng — Chia màn hình thành DOCUMENTED và POSSIBLE. Đặt tàu ngập, dấu hiệu hỏng hóc và khoang cách nhiệt vào phía có căn cứ. Phía giả thuyết chỉ dùng sơ đồ rời theo tình huống, không dựng cảnh người xuống bè như một sự kiện đã xác nhận.*
+*Dựng — Sơ đồ buồng máy có nhãn SCHEMATIC. Hiện đường nước biển làm mát và vị trí ống gãy bên dưới sàn theo lời kỹ sư R. L. Sutherland. Gắn TESTIMONY cho phần quan sát và POSSIBLE WATER PATH cho hướng nước suy ra. Dẫn Pacific Islands Monthly ngay trên màn hình.*
 
 **ARCHIVIST**
 
-The simplest scenario to test is that the boat took on water and the people aboard decided it was safer to leave. You can see why investigators would consider it. There was a plausible source of flooding, a boat that might have looked close to going under, and nobody aboard when it was found.
+One witness at the inquiry had worked as an engineer aboard the Joyita before its final voyage. R. L. Sutherland examined the boat after it was recovered. He pointed to a corroded, broken pipe in the seawater cooling system for an auxiliary engine.
 
-But that scenario needs three things to be true in a particular order. The flooding has to come first. Someone has to decide there’s a safer option. And the people have to get away from the boat.
+Look at where that pipe sits in the diagram, below the engine-room floor. Water from outside was supposed to pass through the pipe to cool machinery. Sutherland’s explanation was that with the inlet open and the pipe broken, seawater could spill into the engine room instead.
 
-The physical inspection helps most with the first step. It can tell you where water probably entered. It has much less to say about what the crew believed, whether a departure was orderly, or whether everyone left together.
+That gives the investigators a route they can point to. They can ask whether the equipment aboard could remove water at the rate it was coming in. If the pumps fell behind, the water level would rise. Sutherland also described a possible sequence of attempts to deal with that problem. We can take his examination of the pipe seriously without treating his reconstruction as an eyewitness account of the voyage.
 
-And even if you could establish that they all got off, you’d still need another piece of evidence to follow them from there. Where did they go? How far could they have drifted? A position for the Joyita doesn’t give you a position for anyone who might have left it.
+Set that diagram aside and look at the next measurement. It came from a part of the ship that was still holding most of what it had started with.
 
-What you can do is lay the evidence out in order and stop at the last point it supports. For the ship, the inquiry could go a surprisingly long way. For the people, it reached that stopping point much sooner.
+**06:35–08:25 | Đồng hồ nhiên liệu**
 
-**08:50–10:00 | Khép lại hồ sơ**
-
-*Dựng — Lần lượt hiện bản đồ, sơ đồ ống làm mát và ảnh con tàu. Chấm phát hiện giữ nguyên, vùng dành cho hành trình những người mất tích để trống. Archivist khép hồ sơ và giữ im một nhịp.*
+*Dựng — Hiện 2,332 / 2,640 GALLONS, DOCUMENTED, kèm Pacific Islands Monthly. Dùng thanh so sánh lượng nhiên liệu, không dùng làm thanh tiến độ hành trình. Hiện 6–7 HOURS AFTER APIA ở thẻ ước tính riêng của J. W. Jones. Đưa bản đồ đầu tập trở lại với cùng hai mốc và không vẽ đường nối.*
 
 **ARCHIVIST**
 
-Go back to the map. You can mark the departure. You can mark where the Joyita was found. Put the report beside it and you can add a plausible explanation for the flooding. Put the construction of the boat beside that and you can see why a vessel in that condition might still be floating.
+The inquiry coverage gives us two numbers. The Joyita took aboard two thousand six hundred and forty gallons of fuel. When she was found, two thousand three hundred and thirty-two gallons remained.
 
-Now try to place the twenty-five people on that same map after they left Apia.
+Look at the portion left in the tank. Then look at the distance between Samoa and the area where the ship was discovered. How much of the voyage could have been under power? And how much might have been drift?
 
-There’s no equivalent mark to make. No point where the evidence lets you say, with the same confidence, that this is where they were and this is what happened next.
+Harbourmaster J. W. Jones worked back from the fuel he believed had been used. He estimated the Joyita had broken down six or seven hours out of Apia. On that reading, trouble began early enough for the ship to have spent much of the interval drifting.
 
-That’s the real mystery of the Joyita. The ship survived long enough to be examined. Its damage told the investigators something about the emergency. The people who lived through it were the only ones who could have explained what they saw, what choices they had, and what happened when those choices ran out.
+That estimate depends on how fast the engines were using fuel. Change that assumption and the same difference in the tank can mean a different length of time under power. And hours under power don’t translate straight into miles along the planned route. You’d also need to know how fast the ship was moving and where she was headed during those hours.
 
-We have the ship’s side of the story.
+The fuel can support an estimate of how long the engines ran, if you know enough about their consumption. It can’t tell us how long anyone stayed aboard after they stopped.
+
+**08:25–10:15 | Một tình huống có thể xảy ra**
+
+*Dựng — Ba thẻ FLOODING / DECISION / DEPARTURE. Hiện ống và bảng kiểm kê ở các mốc liên quan. Hai thẻ sau dùng nhãn HYPOTHESIS. Có thể minh họa sơ đồ vật dụng, không dùng cảnh nhân chứng hoặc người xuống bè.*
+
+**ARCHIVIST**
+
+Now we can test one possible sequence. The ship starts flooding. Someone decides the people would be safer off the ship. And the passengers and crew get away from it.
+
+Three steps, in that order. How far does the evidence take us?
+
+The pipe helps with the first step. It offers a way for seawater to enter the engine room. The condition of the ship when it was recovered shows how serious the flooding eventually was.
+
+For the second step, go back to the radio and the cargo. A transmitter set to distress fits an emergency. Cargo deliberately thrown overboard would fit an attempt to keep the ship afloat. We can put those ideas beside the evidence without giving the people aboard thoughts or decisions we have no record of.
+
+Then there are the two rafts and the forty life jackets. Their absence makes a departure by raft possible. To establish what happened, you’d need to know when the equipment went missing, whether it was used, and who was on it. Even if everyone got away in the rafts, the Joyita’s eventual position couldn’t tell you where the rafts ended up.
+
+Look at the three steps again. The first has a physical clue you can inspect. The second and third depend on a record of what people saw and did. The missing equipment matters because it points towards a possible way off the ship. It’s also the last thing we can point to before that possibility becomes a story with no witness.
+
+**10:15–11:30 | Vật chứng cuối cùng**
+
+*Dựng — Giữ bảng kiểm kê, thu khung vào hai dòng bè và áo phao. Nếu chưa xác minh được ảnh ghi rõ vị trí để bè, dùng chính bảng kiểm kê làm hình kết. Giữ im một nhịp trước câu cuối.*
+
+**ARCHIVIST**
+
+Leave the map for a moment and look at those two lines on the inventory again. Two rafts. Forty life jackets. Names of things that people might have reached for in an emergency.
+
+Look at what the investigators could physically examine: the ship, the pipe, the fuel and the transmitter. For those things, they could record a condition, take a measurement or check a setting. For the missing equipment, the record can tell us it was there at departure and gone at discovery. There’s no entry for the moment it went missing.
+
+And beyond that gap are twenty-five people. The ship tells us what they may have been up against. What they saw, and what they decided, was never recovered as part of the record.
+
+We have the ship's side of the story.
 
 The Joyita file stays open.
 
 **Nguồn để dựng và kiểm chứng**
 
-- **Ngày rời cảng, đích đến, ngày và vùng phát hiện:** Văn bản lập ủy ban điều tra ghi ngày 3/10 và 10/11/1955, cùng vị trí tương đối với Vanua Levu. Tài liệu lưu trữ của Jack Thornton xác nhận tổng số 25 người. [New Zealand Gazette, tháng 1/1956](https://library.victoria.ac.nz/databases/nzgazettearchive/pubs/gazettes/1956/1956%20ISSUE%20001.pdf#page=7) · [Hồ sơ Jack Thornton](https://natlib.govt.nz/records/22387487)
-- **Đường nước vào và bơm:** Đối chiếu tường thuật điều trần đương thời và bài báo công bố kết luận. Bản in của toàn văn báo cáo điều tra đã định vị trong danh mục thư viện, cần tra trực tiếp nếu đưa thêm số liệu, thông số kỹ thuật hoặc trích dẫn nguyên văn. [Pacific Islands Monthly, tháng 2/1956](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html) · [The Press, 14/4/1956](https://paperspast.natlib.govt.nz/newspapers/CHP19560414) · [Danh mục báo cáo điều tra](https://libcat.canterbury.ac.nz/Record/274649)
-- **Khoang cách nhiệt và sức nổi:** Báo đương thời mô tả lớp cách nhiệt bằng nút bần. Hình cắt lớp trong video chỉ minh họa nguyên lý. [The Press, 25/10/1955](https://paperspast.natlib.govt.nz/newspapers/CHP19551025)
-- **Ảnh tư liệu:** Đối chiếu mục ảnh của bộ sưu tập Jack Thornton với ảnh báo chí đương thời. Phân biệt ảnh trước chuyến đi, ảnh khi tàu còn trên biển và ảnh kiểm tra sau đó. [Bộ sưu tập Jack Thornton](https://natlib.govt.nz/records/22387487)
-- **Giới hạn:** Trình tự rời tàu là giả thuyết. Bản nháp dùng nó để thử sức giải thích của vật chứng, không quy động cơ hay khẳng định số phận của bất kỳ ai.
+- **A · Mở đầu và bản đồ:** Ngày rời Apia, đích Tokelau, ngày phát hiện và vùng phía bắc Fiji đối chiếu văn bản lập ủy ban và tường thuật đương thời. Số người, hành trình dự kiến khoảng 40 giờ và tìm kiếm lại theo tường thuật. Pacific Islands Monthly ghi khoảng 90 dặm, trong khi Gazette ghi khoảng 167 dặm tính từ Vanua Levu. Dùng “north of Fiji” trong lời và không đặt điểm phát hiện chính xác. [New Zealand Gazette](https://library.victoria.ac.nz/databases/nzgazettearchive/pubs/gazettes/1956/1956%20ISSUE%20001.pdf#page=7) · [Pacific Islands Monthly, tháng 2/1956](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html)
+- **A · Kiểm kê, máy phát, ống và nhiên liệu:** Pacific Islands Monthly tường thuật hai bè, 40 áo phao, các mặt hàng thiếu, tình trạng thiết bị vô tuyến, lời chứng về ống hỏng và lượng nhiên liệu còn lại. Tần số trên máy không xác nhận một bản tin đã được gửi hay nhận. [Tường thuật điều trần](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html)
+- **A · Nút bần:** Tin đương thời về vật liệu cách nhiệt đã đối chiếu qua bản chép lại có dẫn số báo. Cần đối chiếu ảnh trang Papers Past trước khi đưa bản chụp báo lên hình. [Nguồn bản chép và dẫn mục báo](https://fieldreportarchive.com/case?id=mv_joyita_abandonment_1955) · [The Press, 25/10/1955](https://paperspast.natlib.govt.nz/newspapers/CHP19551025)
+- **B · Kết luận kỹ thuật:** Đã định vị đúng bài The Press ngày 14/4, nhưng Papers Past chặn tải nội dung trong phiên này. Chưa đưa vào lời đọc các kết luận riêng về bơm tắc, vách kín nước, hệ quả chỉ còn một máy, hoặc trách nhiệm của Miller. Bản Marsack 1956 mới xác định được mục lục thư viện, chưa đọc toàn văn. Tìm bản gốc để xác nhận kết luận và đối chiếu phần đo nhiên liệu, bè và số phận những người trên tàu. [Bài The Press](https://paperspast.natlib.govt.nz/newspapers/CHP19560414.2.18) · [Bản in báo cáo tại Canterbury](https://libcat.canterbury.ac.nz/Record/274649)
+- **C · Giả thuyết và ước tính:** Ý kiến của Davison về khả năng vứt hàng, giả thuyết nước vào của Sutherland và ước tính hỏng máy sau 6–7 giờ của Jones đều trích ý từ tường thuật điều trần. Mốc 243 dặm của David Wright chưa xác minh được ở trang sách gốc hoặc bài NZ Herald, nên chưa đưa vào lời đọc. Chưa suy ra quãng đường thực tế từ số gallon. [Tường thuật điều trần](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html) · [Ấn bản Wright](https://aucklanduniversitypress.co.nz/joyita-solving-the-mystery/)
+- **Ảnh và chi tiết chưa dùng:** Tìm ảnh có ngày và chú thích xác định được thời điểm chụp và vị trí để bè. Báo tháng 11 như The Argus ngày 14/11 là đầu mối để kiểm tra túi bác sĩ và giờ đồng hồ. Bản này chưa dùng giờ 10:25, công tắc đèn, băng dính máu, nệm phủ máy hoặc cụm “inexplicable on the evidence”. [Bộ sưu tập Thornton](https://natlib.govt.nz/records/22387487) · [The Argus, 14/11/1955](https://trove.nla.gov.au/newspaper/article/71779786)
