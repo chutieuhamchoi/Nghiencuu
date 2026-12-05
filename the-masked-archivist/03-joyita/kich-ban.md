@@ -36,11 +36,11 @@ For that, the inquiry started with what was aboard at the beginning and what was
 
 **02:00–03:55 | Kiểm kê trên tàu**
 
-*Dựng — Dùng bảng FOUND / MISSING, nguồn Pacific Islands Monthly tháng 2/1956. Hiện hai bè và 40 áo phao ở cột thiếu, rồi bột mì, đường, gạo và dầu hỏa. Cột tìm thấy hiện máy phát chỉnh ở tần số cấp cứu, thiết bị vô tuyến hỏng và ắc quy yếu. Giữ bảng 6–8 giây rồi mở thẻ riêng ghi DAVISON’S SUGGESTION.*
+*Dựng — Dùng bảng FOUND / MISSING, nguồn Pacific Islands Monthly tháng 2/1956. Hiện hai bè và 40 áo phao ở cột thiếu, rồi bột mì, đường, gạo và dầu hỏa. Hiện thẻ riêng về xuồng cứu sinh và xuồng công tác, ghi nguồn The Press 14/4/1956. Cột tìm thấy hiện máy phát chỉnh ở tần số cấp cứu, thiết bị vô tuyến hỏng và ắc quy yếu. Giữ bảng 6–8 giây rồi mở thẻ riêng ghi DAVISON’S SUGGESTION.*
 
 **ARCHIVIST**
 
-The first things to check are the items meant to help people survive a disaster at sea. The inquiry heard that the Joyita had sailed with two rafts and forty life jackets. None of that equipment was aboard when she was picked up.
+The first things to check are the items meant to help people survive a disaster at sea. The inquiry heard that the Joyita had sailed with two rafts and forty life jackets. None of that equipment was aboard when she was picked up. There was no lifeboat. The ship's small work-boat had been left behind in Apia.
 
 Stay with the list for a moment. Some of the cargo was missing too: flour, sugar, rice and kerosene. The lawyer assisting the commission, R. K. Davison, suggested the crew might have thrown cargo overboard to lighten the ship. That was a possible explanation for the missing cargo. The list tells us which supplies were gone when the ship was found. Davison’s suggestion asks us to imagine what might have happened before that.
 
@@ -66,7 +66,7 @@ If the people aboard did choose to leave, they made that choice without knowing 
 
 **05:05–06:35 | Đường nước vào**
 
-*Dựng — Sơ đồ buồng máy có nhãn SCHEMATIC. Hiện đường nước biển làm mát và vị trí ống gãy bên dưới sàn theo lời kỹ sư R. L. Sutherland. Gắn TESTIMONY cho phần quan sát và POSSIBLE WATER PATH cho hướng nước suy ra. Dẫn Pacific Islands Monthly ngay trên màn hình.*
+*Dựng — Sơ đồ buồng máy có nhãn SCHEMATIC. Hiện đường nước biển làm mát và vị trí ống gãy bên dưới sàn theo lời kỹ sư R. L. Sutherland. Gắn TESTIMONY cho phần quan sát và POSSIBLE WATER PATH cho hướng nước suy ra. Dẫn Pacific Islands Monthly cho lời chứng. Hiện INQUIRY FINDINGS và nguồn The Press 14/4/1956 khi chuyển sang kết luận của ủy ban.*
 
 **ARCHIVIST**
 
@@ -74,25 +74,23 @@ One witness at the inquiry had worked as an engineer aboard the Joyita before it
 
 Look at where that pipe sits in the diagram, below the engine-room floor. Water from outside was supposed to pass through the pipe to cool machinery. Sutherland’s explanation was that with the inlet open and the pipe broken, seawater could spill into the engine room instead.
 
-That gives the investigators a route they can point to. They can ask whether the equipment aboard could remove water at the rate it was coming in. If the pumps fell behind, the water level would rise. Sutherland also described a possible sequence of attempts to deal with that problem. We can take his examination of the pipe seriously without treating his reconstruction as an eyewitness account of the voyage.
+The commission called the failure of the bilge pumps the most important contributing cause. In its account, once the ship stopped answering her helm, she fell broadside to the seas and water came in through openings on deck. The commission held Captain Miller chiefly responsible, citing inadequate lifesaving equipment and a defective radio transmitter.
 
 Set that diagram aside and look at the next measurement. It came from a part of the ship that was still holding most of what it had started with.
 
 **06:35–08:25 | Đồng hồ nhiên liệu**
 
-*Dựng — Hiện 2,332 / 2,640 GALLONS, DOCUMENTED, kèm Pacific Islands Monthly. Dùng thanh so sánh lượng nhiên liệu, không dùng làm thanh tiến độ hành trình. Hiện 6–7 HOURS AFTER APIA ở thẻ ước tính riêng của J. W. Jones. Đưa bản đồ đầu tập trở lại với cùng hai mốc và không vẽ đường nối.*
+*Dựng — Hiện 2,332 / 2,640 GALLONS, nhãn DOCUMENTED và nguồn Pacific Islands Monthly. Hiện thẻ BOIVIN ESTIMATE: ~40½ HOURS · ~243 MILES ON ROUTE, nhãn ESTIMATE và nguồn Wright 2002, tr. 53–54. Dùng bản đồ đầu tập với tuyến dự kiến và vùng phát hiện tách riêng. Không vẽ đường trôi nối Apia với Fiji.*
 
 **ARCHIVIST**
 
-The inquiry coverage gives us two numbers. The Joyita took aboard two thousand six hundred and forty gallons of fuel. When she was found, two thousand three hundred and thirty-two gallons remained.
+The inquiry coverage gives us two numbers. Of two thousand six hundred and forty gallons, two thousand three hundred and thirty-two were still there.
 
-Look at the portion left in the tank. Then look at the distance between Samoa and the area where the ship was discovered. How much of the voyage could have been under power? And how much might have been drift?
+At the inquiry, the New Zealand government's chief ship surveyor, Victor Boivin, used estimated fuel consumption to work backward. He calculated that the engine ran for about forty and a half hours, stopping around nine thirty on the night of October fourth, roughly two hundred and forty-three miles along the route to Tokelau.
 
-Harbourmaster J. W. Jones worked back from the fuel he believed had been used. He estimated the Joyita had broken down six or seven hours out of Apia. On that reading, trouble began early enough for the ship to have spent much of the interval drifting.
+David Wright, who later examined Boivin's figures, treated them as approximate. The amount already in the tank before the last refuelling was unknown. Wright considered the strongest conclusion to be that the engine stoppage came after the first night.
 
-That estimate depends on how fast the engines were using fuel. Change that assumption and the same difference in the tank can mean a different length of time under power. And hours under power don’t translate straight into miles along the planned route. You’d also need to know how fast the ship was moving and where she was headed during those hours.
-
-The fuel can support an estimate of how long the engines ran, if you know enough about their consumption. It can’t tell us how long anyone stayed aboard after they stopped.
+The fuel can support an estimate of how long the engine ran. It can't tell us how long anyone stayed aboard after it stopped.
 
 **08:25–10:15 | Một tình huống có thể xảy ra**
 
@@ -124,6 +122,8 @@ Look at what the investigators could physically examine: the ship, the pipe, the
 
 And beyond that gap are twenty-five people. The ship tells us what they may have been up against. What they saw, and what they decided, was never recovered as part of the record.
 
+The commission concluded that the people had left the ship of their own accord. It also found that conclusion the hardest part to explain. The ship, after all, was still afloat.
+
 We have the ship's side of the story.
 
 The Joyita file stays open.
@@ -133,6 +133,6 @@ The Joyita file stays open.
 - **A · Mở đầu và bản đồ:** Ngày rời Apia, đích Tokelau, ngày phát hiện và vùng phía bắc Fiji đối chiếu văn bản lập ủy ban và tường thuật đương thời. Số người, hành trình dự kiến khoảng 40 giờ và tìm kiếm lại theo tường thuật. Pacific Islands Monthly ghi khoảng 90 dặm, trong khi Gazette ghi khoảng 167 dặm tính từ Vanua Levu. Dùng “north of Fiji” trong lời và không đặt điểm phát hiện chính xác. [New Zealand Gazette](https://library.victoria.ac.nz/databases/nzgazettearchive/pubs/gazettes/1956/1956%20ISSUE%20001.pdf#page=7) · [Pacific Islands Monthly, tháng 2/1956](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html)
 - **A · Kiểm kê, máy phát, ống và nhiên liệu:** Pacific Islands Monthly tường thuật hai bè, 40 áo phao, các mặt hàng thiếu, tình trạng thiết bị vô tuyến, lời chứng về ống hỏng và lượng nhiên liệu còn lại. Tần số trên máy không xác nhận một bản tin đã được gửi hay nhận. [Tường thuật điều trần](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html)
 - **A · Nút bần:** Tin đương thời về vật liệu cách nhiệt đã đối chiếu qua bản chép lại có dẫn số báo. Cần đối chiếu ảnh trang Papers Past trước khi đưa bản chụp báo lên hình. [Nguồn bản chép và dẫn mục báo](https://fieldreportarchive.com/case?id=mv_joyita_abandonment_1955) · [The Press, 25/10/1955](https://paperspast.natlib.govt.nz/newspapers/CHP19551025)
-- **B · Kết luận kỹ thuật:** Đã định vị đúng bài The Press ngày 14/4, nhưng Papers Past chặn tải nội dung trong phiên này. Chưa đưa vào lời đọc các kết luận riêng về bơm tắc, vách kín nước, hệ quả chỉ còn một máy, hoặc trách nhiệm của Miller. Bản Marsack 1956 mới xác định được mục lục thư viện, chưa đọc toàn văn. Tìm bản gốc để xác nhận kết luận và đối chiếu phần đo nhiên liệu, bè và số phận những người trên tàu. [Bài The Press](https://paperspast.natlib.govt.nz/newspapers/CHP19560414.2.18) · [Bản in báo cáo tại Canterbury](https://libcat.canterbury.ac.nz/Record/274649)
-- **C · Giả thuyết và ước tính:** Ý kiến của Davison về khả năng vứt hàng, giả thuyết nước vào của Sutherland và ước tính hỏng máy sau 6–7 giờ của Jones đều trích ý từ tường thuật điều trần. Mốc 243 dặm của David Wright chưa xác minh được ở trang sách gốc hoặc bài NZ Herald, nên chưa đưa vào lời đọc. Chưa suy ra quãng đường thực tế từ số gallon. [Tường thuật điều trần](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html) · [Ấn bản Wright](https://aucklanduniversitypress.co.nz/joyita-solving-the-mystery/)
+- **B · Kết luận kỹ thuật:** Đối chiếu theo nội dung bài *The Press*, 14/4/1956, tr. 2, đã xác minh trong ghi chú duyệt. Đây là bản tóm tắt của NZPA khi báo cáo ủy ban được trình Hạ viện. Bài tường thuật sự cố đường ống, hỏng bơm, mất lái và nước vào qua các lỗ mở trên boong, cùng tình trạng thiếu thiết bị cứu sinh, trách nhiệm của Miller và kết luận về việc rời tàu. Toàn văn Marsack 1956 vẫn chưa đọc. Vách kín nước chưa có nguồn đương thời để đối chiếu và không dùng trong lời đọc. [The Press, 14/4/1956](https://paperspast.natlib.govt.nz/newspapers/CHP19560414.2.18) · [Bản in báo cáo tại Canterbury](https://libcat.canterbury.ac.nz/Record/274649)
+- **C · Giả thuyết và ước tính:** Ý kiến của Davison về khả năng vứt hàng và giải thích của Sutherland về đường nước được *Pacific Islands Monthly* tường thuật. Victor Boivin nêu khoảng 40½ giờ và 243 dặm dựa trên mức tiêu hao nhiên liệu. Wright dẫn lời khai ở tr. 53–54 và lưu ý đây là ước lượng vì chưa biết lượng nhiên liệu trước lần tiếp cuối. [Tường thuật điều trần](https://pacificislandsmonthly.com/articles/1956-02-01-nla.obj-319058762/016-inquiry-into-the-joyita-mystery.html) · [Wright 2002, tr. 53–54](https://books.google.com/books?id=Td3_d9o81QMC&pg=PA53)
 - **Ảnh và chi tiết chưa dùng:** Tìm ảnh có ngày và chú thích xác định được thời điểm chụp và vị trí để bè. Báo tháng 11 như The Argus ngày 14/11 là đầu mối để kiểm tra túi bác sĩ và giờ đồng hồ. Bản này chưa dùng giờ 10:25, công tắc đèn, băng dính máu, nệm phủ máy hoặc cụm “inexplicable on the evidence”. [Bộ sưu tập Thornton](https://natlib.govt.nz/records/22387487) · [The Argus, 14/11/1955](https://trove.nla.gov.au/newspaper/article/71779786)
