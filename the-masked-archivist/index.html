@@ -200,7 +200,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
   <p id="featured-empty" hidden>Không có tập đang thực hiện khớp bộ lọc.</p>
   <div class="featured">
     <article class="case" data-episode="archive-1">
-      <div class="case-top"><span class="ep">Tập 01</span><span class="chip" data-g="done">Đã bàn giao kịch bản</span></div>
+      <div class="case-top"><span class="ep">Tập 01</span><span class="chip" data-g="done">Đã xuất bản</span></div>
       <h3>Núi lửa ngầm Mayotte</h3>
       <p class="en">A Volcano Grew Off Mayotte — and No One Saw It for Months</p>
       <dl class="meta">
@@ -266,6 +266,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <form id="topic" class="fields">
         <label>Tiêu đề <input name="title" required maxlength="300"></label>
         <label>Giai đoạn <select name="stage"></select></label>
+        <label>Link video YouTube <input name="youtube" type="url" placeholder="https://youtu.be/…" aria-describedby="youtube-help"><small id="youtube-help">Lưu link video sẽ chuyển trạng thái sang Đã xuất bản.</small></label>
         <label>Link nguồn hoặc hồ sơ <input name="source" type="url" placeholder="https://…"></label>
         <label>Ngày dự kiến <input name="due" type="date"></label>
         <label class="wide">Bước tiếp theo hoặc ghi chú <textarea name="notes" rows="3"></textarea></label>
@@ -288,7 +289,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 <script>
 'use strict';
 const key = 'nghiencuu.the-masked-archivist.v1';
-const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch bản','Dựng video','Đã bàn giao','Sẵn sàng đăng','Đã đăng'];
+const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch bản','Dựng video','Đã bàn giao','Sẵn sàng đăng','Đã xuất bản'];
 const stageColors = ['#4b5257','#66737d','#8a9eac','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= 4 ? 'done' : 'work';
 const dossiers = {
@@ -313,7 +314,8 @@ const initialTopics = [
   {
     "id": "archive-1",
     "title": "Núi lửa ngầm Mayotte",
-    "stage": "Đã bàn giao",
+    "stage": "Đã xuất bản",
+    "youtube": "https://youtu.be/lkwbvGpMovQ?si=zW2oI5H9ysB05wwF",
     "source": "https://www.brgm.fr/en/news/press-release/mayotte-volcano-largest-underwater-eruption-ever-documented",
     "due": "",
     "notes": "Từ những rung chấn năm 2018, các nhà khoa học đi tới phát hiện gì dưới đáy biển?\n\nGợi ý minh họa: Bản ghi địa chấn và hai bản đồ đáy biển trước–sau."
@@ -714,15 +716,34 @@ const initialTopics = [
 let topics = initialTopics;
 let editing = null;
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : 'id-' + Date.now().toString(36) + Math.random().toString(36).slice(2));
+function youtubeUrl(value) {
+  if (typeof value !== 'string') return '';
+  const url = value.trim();
+  return /^https:\/\/(?:youtu\.be\/[\w-]{11}(?=[/?#]|$)|(?:www\.|m\.)?youtube\.com\/(?:(?:shorts|live|embed)\/[\w-]{11}(?=[/?#]|$)|watch\?(?:[^#&]*&)*v=[\w-]{11}(?=[&#]|$)))/i.test(url) ? url : '';
+}
+function normalizeTopic(item) {
+  const youtube = youtubeUrl(item.youtube);
+  const stage = youtube || item.stage === 'Đã đăng' ? 'Đã xuất bản' : item.stage;
+  return {...item, youtube, stage};
+}
+function videoLink(item) {
+  const url = youtubeUrl(item.youtube);
+  if (!url) return null;
+  const link = el('a', 'Mở video YouTube ↗', 'btn');
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  return link;
+}
 function validTopic(item) {
   return item && ['id','title','source','due','notes'].every(field => typeof item[field] === 'string')
     && item.id && item.title.trim() && stages.includes(item.stage);
 }
 function validate(items) {
-  if (!Array.isArray(items) || !items.every(validTopic) || new Set(items.map(item => item.id)).size !== items.length) {
+  if (!Array.isArray(items) || !items.every(item => item && validTopic(normalizeTopic(item))) || new Set(items.map(item => item.id)).size !== items.length) {
     throw new Error('Bản sao không đúng định dạng.');
   }
-  return items;
+  return items.map(normalizeTopic);
 }
 // Đọc dữ liệu trình duyệt cũ (cùng khóa, cùng định dạng với bản trước)
 try {
@@ -731,6 +752,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
+    if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: savedItem.youtube || item.youtube});
     if (['archive-1', 'archive-2'].includes(item.id) && savedItem?.stage === 'Chờ nghiên cứu' || item.id === 'archive-3' && ['Chờ nghiên cứu', 'Kiểm chứng nguồn'].includes(savedItem?.stage)) {
       return {...savedItem, stage: item.stage};
     }
@@ -743,7 +765,7 @@ const baseById = new Map(initialTopics.map(item => [item.id, item]));
 function localState(item) {
   const base = baseById.get(item.id);
   if (!base) return 'added';
-  return ['title','stage','source','due','notes'].some(f => base[f] !== item[f]) ? 'edited' : '';
+  return ['title','stage','source','due','notes','youtube'].some(f => (base[f] || '') !== (item[f] || '')) ? 'edited' : '';
 }
 for (const stage of stages) {
   stageField.add(new Option(stage, stage));
@@ -885,7 +907,7 @@ function render() {
     edit.setAttribute('aria-label', 'Sửa đề tài ' + item.title);
     edit.onclick = () => {
       editing = item.id;
-      for (const field of ['title','stage','source','due','notes']) form.elements[field].value = item[field];
+      for (const field of ['title','stage','source','due','notes','youtube']) form.elements[field].value = item[field] || '';
       byId('form-title').textContent = 'Sửa đề tài ' + (numberOf(item) ? numberOf(item) + ' · ' : '') + item.title;
       byId('admin').open = true;
       form.scrollIntoView({block: 'center'});
@@ -945,6 +967,12 @@ function detailPanel(item) {
   facts.append(fact('Gợi ý minh họa', n.visual || 'Chưa có gợi ý.'));
   const st = fact('Trạng thái', item.stage + (item.due ? ' · dự kiến ' + item.due : ''));
   facts.append(st);
+  const watch = videoLink(item);
+  if (watch) {
+    const video = fact('Video đã xuất bản', '');
+    video.querySelector('p').append(watch);
+    facts.append(video);
+  }
   if (/^https?:\/\//i.test(item.source)) {
     const src = el('div', null, 'fact');
     const a = el('a', item.source.replace(/^https?:\/\/(www\.)?/, '').split('/')[0] + ' ↗');
@@ -1102,7 +1130,12 @@ form.onsubmit = event => {
   const fields = Object.fromEntries(new FormData(form));
   fields.title = fields.title.trim();
   if (!fields.title) { feedback.textContent = 'Hãy nhập tiêu đề.'; return; }
-  const item = {id: editing || uid(), ...fields};
+  if (fields.youtube.trim() && !youtubeUrl(fields.youtube)) {
+    feedback.textContent = 'Hãy nhập link HTTPS dẫn đến một video YouTube.';
+    form.elements.youtube.focus();
+    return;
+  }
+  const item = normalizeTopic({id: editing || uid(), ...fields});
   const next = editing ? topics.map(topic => topic.id === editing ? item : topic) : [...topics, item];
   if (save(next, 'Đã lưu “' + item.title + '” trên trình duyệt này.')) reset();
 };
@@ -1175,6 +1208,8 @@ function buildFeaturedCard(item, type, status) {
     }
     card.append(top, el('h3'), meta, actions);
   }
+  const watch = videoLink(item);
+  if (watch) card.querySelector('.actions').append(watch);
   card.querySelector('h3').textContent = item.title;
   const chip = card.querySelector('.chip');
   chip.textContent = status;
