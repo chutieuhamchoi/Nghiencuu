@@ -232,6 +232,16 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       </dl>
       <div class="actions"><a class="btn" id="open-03" href="#tap-03" data-open="archive-3">Đọc kịch bản</a><a class="sub" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/03-joyita/kich-ban.md">Bản trên GitHub ↗</a><a class="btn" href="https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk" target="_blank" rel="noopener">Tải hồ sơ sản xuất (ZIP) ↗</a><a class="sub" href="https://drive.google.com/drive/folders/1qPNZXO31WtLsgOHlfdmSR9hmGn7vmC4B" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
     </article>
+    <article class="case" data-episode="solar-04">
+      <div class="case-top"><span class="ep">Tập 04 · 2 phần</span><span class="chip" data-g="work">Chờ duyệt kịch bản</span></div>
+      <h3>Bên dưới bề mặt Mặt Trời có gì?</h3>
+      <dl class="meta">
+        <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
+        <dt>Phần 1</dt><dd>How Scientists See Inside the Sun · khoảng 15 phút</dd>
+        <dt>Phần 2</dt><dd>The Case of the Sun’s Missing Particles · khoảng 15 phút</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="#tap-04-phan-1" data-open="solar-04">Đọc Phần 1</a><a class="btn" href="#tap-04-phan-2" data-open="solar-04">Đọc Phần 2</a></div>
+    </article>
   </div>
 </section>
 
@@ -298,6 +308,10 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+  'solar-04': {parts: [
+    {label:'Phần 1 · How Scientists See Inside the Sun', path:'ben-duoi-be-mat-mat-troi/tap-a-nhat-chan.md'},
+    {label:'Phần 2 · The Case of the Sun’s Missing Particles', path:'ben-duoi-be-mat-mat-troi/tap-b-neutrino.md'}
+  ]},
   'archive-3': {path:'03-joyita/kich-ban.md'},
   'archive-1': {path:'01-mayotte/kich-ban.md'},
   'archive-2': {path: '02-parkes/kich-ban.md'}
@@ -336,6 +350,14 @@ const initialTopics = [
     "source": "https://natlib.govt.nz/records/36514446",
     "due": "",
     "notes": "Con tàu được tìm thấy, nhưng tình trạng của nó cho biết gì về 25 người mất tích?\n\nGợi ý minh họa: Bản đồ hành trình, ảnh lúc phát hiện và hồ sơ điều trần.\n\nĐã chốt làm Tập 03 ngày 05/12/2026. Tiêu đề làm việc: The Ship Was Found. All 25 Were Missing. Thumbnail đã chốt: STILL AFLOAT. 25 GONE. Hồ sơ sẵn sàng giao sản xuất."
+  },
+  {
+    "id": "solar-04",
+    "title": "Bên dưới bề mặt Mặt Trời có gì?",
+    "stage": "Viết kịch bản",
+    "source": "https://science.nasa.gov/svs/sounds-of-the-sun/",
+    "due": "",
+    "notes": "Làm sao xác định cấu trúc bên trong và kiểm chứng các phản ứng ở lõi Mặt Trời?\n\nGợi ý minh họa: Phần 1 dùng dữ liệu SOHO, bản đồ dao động và mặt cắt suy ra. Phần 2 dùng phép đo Homestake, Super-Kamiokande, Sudbury và Borexino.\n\nHai bản lời khoảng 15 phút mỗi phần, chờ duyệt."
   },
   {
     "id": "archive-4",
@@ -788,6 +810,7 @@ function el(tag, text, cls) {
   return node;
 }
 function numberOf(item) {
+  if (item.id === 'solar-04') return '04';
   const n = item.id.match(/^archive-(\d+)$/)?.[1];
   return n ? n.padStart(2, '0') : '';
 }
@@ -858,7 +881,7 @@ function render() {
   }
   for (const item of shown) {
     const row = rows.insertRow();
-    row.insertCell().append(numberOf(item) || '—');
+    row.insertCell().append(item.id === 'solar-04' ? 'Tập 04' : numberOf(item) || '—');
     row.cells[0].className = 'num';
     const title = row.insertCell();
     title.className = 'ttl';
@@ -869,12 +892,12 @@ function render() {
     const isOpen = openIds.has(item.id);
     const more = el('button', null, 'more');
     more.type = 'button';
-    more.append(el('span', null, 'tick'), el('span', scripts[item.id]?.path ? 'Xem chi tiết & kịch bản' : 'Xem chi tiết'));
+    more.append(el('span', null, 'tick'), el('span', (scripts[item.id]?.path || scripts[item.id]?.parts) ? 'Xem chi tiết & kịch bản' : 'Xem chi tiết'));
     more.setAttribute('aria-expanded', String(isOpen));
     more.setAttribute('aria-controls', 'detail-' + item.id);
     more.onclick = () => { toggle(item.id); };
     title.append(el('br'), more);
-    if (numberOf(item)) row.id = 'tap-' + numberOf(item);
+    if (numberOf(item)) row.id = item.id === 'archive-4' ? 'de-tai-04' : 'tap-' + numberOf(item);
     if (isOpen) row.classList.add('open');
     const st = row.insertCell();
     st.className = 'stage';
@@ -951,6 +974,7 @@ function fact(label, text) {
 const topicTypes = ["Hiện tượng tự nhiên và dấu vết khoa học","Tín hiệu, tàu thăm dò và bí ẩn vũ trụ","Hồ sơ bí ẩn trên Trái Đất"];
 const openingTopicTypes = [0,1,2,1,0,2,1,0,2,1];
 function topicType(item) {
+  if (item.id === 'solar-04') return topicTypes[0];
   const episode = Number(item.id.match(/^archive-(\d+)$/)?.[1]);
   if (episode >= 1 && episode <= 10) return topicTypes[openingTopicTypes[episode - 1]];
   if (episode >= 11 && episode <= 24) return topicTypes[2];
@@ -998,8 +1022,27 @@ function detailPanel(item) {
   box.append(general);
   const sc = scripts[item.id];
   const sec = el('section');
-  sec.append(el('h4', sc?.path ? 'Kịch bản' : 'Kịch bản đề xuất'));
-  if (sc?.path) {
+  sec.append(el('h4', (sc?.path || sc?.parts) ? 'Kịch bản' : 'Kịch bản đề xuất'));
+  if (sc?.parts) {
+    sc.parts.forEach((part, index) => {
+      const panel = el('details', null, 'fact');
+      panel.id = 'tap-04-phan-' + (index + 1);
+      panel.open = location.hash === '#' + panel.id;
+      panel.append(el('summary', part.label));
+      const holder = el('div', 'Đang tải kịch bản…', 'loading');
+      panel.append(holder);
+      function showPart() {
+        loadScript(part.path).then(md => holder.replaceWith(renderScript(md, panel.id))).catch(() => {
+          const link = el('a', 'Đọc bản trên GitHub ↗');
+          link.href = 'https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/' + part.path;
+          holder.replaceChildren(link);
+        });
+      }
+      if (panel.open) showPart();
+      else panel.addEventListener('toggle', () => { if (panel.open) showPart(); }, {once:true});
+      sec.append(panel);
+    });
+  } else if (sc?.path) {
     const holder = el('div', 'Đang tải kịch bản…', 'loading');
     sec.append(holder);
     loadScript(sc.path).then(md => holder.replaceWith(renderScript(md, item.id)))
@@ -1101,14 +1144,15 @@ function clearCatalogueFilters() {
   byId('query').value = '';
 }
 function openFromHash() {
+  const solar = /^#tap-04(?:-phan-[12])?$/.test(location.hash);
   const m = location.hash.match(/^#tap-(\d+)$/);
-  if (!m) return;
-  const id = 'archive-' + Number(m[1]);
+  if (!solar && !m && location.hash !== '#de-tai-04') return;
+  const id = solar ? 'solar-04' : m ? 'archive-' + Number(m[1]) : 'archive-4';
   if (!topics.some(t => t.id === id)) return;
   clearCatalogueFilters();
   openIds.add(id);
   render();
-  byId('tap-' + m[1])?.scrollIntoView({block: 'start'});
+  byId(location.hash.slice(1))?.scrollIntoView({block: 'start'});
 }
 document.querySelector('.featured').addEventListener('click', e => {
   const a = e.target.closest('a[data-open]');
