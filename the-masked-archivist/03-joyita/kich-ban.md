@@ -1,7 +1,7 @@
 # The Masked Archivist · Tập 03 — Tàu Joyita
 
 **Tiêu đề:** *The Ship Was Found. All 25 Were Missing.*  
-**Thumbnail:** Ảnh Joyita nghiêng trên mặt nước, chữ **25 MISSING**. Kiểm tra chú thích, thời điểm chụp và quyền sử dụng trước khi dựng.  
+**Thumbnail:** Ảnh Joyita nghiêng trên mặt nước, chữ **STILL AFLOAT. 25 GONE.**. Kiểm tra chú thích, thời điểm chụp và quyền sử dụng trước khi dựng.  
 **Thời lượng mục tiêu:** 11–12 phút, gồm lời đọc và khoảng dừng quan sát vật chứng.
 
 Câu hỏi của tập là **tình trạng con tàu cho phép ta dựng lại được đến đâu về 25 người mất tích?**
