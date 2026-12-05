@@ -206,7 +206,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <dl class="meta">
         <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
         <dt>Mốc bàn giao</dt><dd><time datetime="2026-12-04">04/12/2026</time> · áp dụng cho <strong>kịch bản</strong> và <strong>tài liệu duyệt</strong></dd>
-        <dt>Cập nhật</dt><dd><time datetime="2026-12-04">04/12/2026</time> · gửi đối tác đọc duyệt</dd>
+        <dt>Cập nhật</dt><dd><time datetime="2026-12-05">05/12/2026</time> · đã xuất bản trên YouTube</dd>
       </dl>
       <ul class="contains" aria-label="Gói gồm"><li>Toàn văn kịch bản</li><li>Tài liệu duyệt</li><li>Ghi chú bàn giao</li></ul>
       <div class="actions"><a class="btn" id="open-01" href="https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk" target="_blank" rel="noopener">Mở gói ZIP trên Drive <span aria-hidden="true">↗</span></a><a class="sub" href="#tap-01" data-open="archive-1">Đọc kịch bản trên trang</a><a class="sub" href="https://drive.google.com/drive/folders/1ODEK_6HZ8WLyRsLYh7YFijPPMEKaXx9m" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
@@ -330,7 +330,7 @@ const initialTopics = [
     "id": "archive-1",
     "title": "Núi lửa ngầm Mayotte",
     "stage": "Đã xuất bản",
-    "youtube": "https://youtu.be/lkwbvGpMovQ?si=zW2oI5H9ysB05wwF",
+    "youtube": "https://www.youtube.com/watch?v=b3HCow90iHU",
     "source": "https://www.brgm.fr/en/news/press-release/mayotte-volcano-largest-underwater-eruption-ever-documented",
     "due": "",
     "notes": "Từ những rung chấn năm 2018, các nhà khoa học đi tới phát hiện gì dưới đáy biển?\n\nGợi ý minh họa: Bản ghi địa chấn và hai bản đồ đáy biển trước–sau."
@@ -776,7 +776,7 @@ try {
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
     if (item.id === 'archive-2' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
-    if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: savedItem.youtube || item.youtube});
+    if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube});
     if (['archive-1', 'archive-2'].includes(item.id) && savedItem?.stage === 'Chờ nghiên cứu' || item.id === 'archive-3' && ['Chờ nghiên cứu', 'Kiểm chứng nguồn'].includes(savedItem?.stage)) {
       return {...savedItem, stage: item.stage};
     }
@@ -1255,7 +1255,11 @@ function buildFeaturedCard(item, type, status) {
     card.append(top, el('h3'), meta, actions);
   }
   const watch = videoLink(item);
-  if (watch) card.querySelector('.actions').append(watch);
+  if (watch) {
+    const actions = card.querySelector('.actions');
+    actions.querySelectorAll('.btn').forEach(b => { b.classList.remove('btn'); b.classList.add('sub'); b.removeAttribute('id'); });
+    actions.prepend(watch);
+  }
   card.querySelector('h3').textContent = item.title;
   const chip = card.querySelector('.chip');
   chip.textContent = status;
