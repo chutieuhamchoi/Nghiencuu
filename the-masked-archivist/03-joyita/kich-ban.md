@@ -20,7 +20,7 @@ The ship was called the Joyita.
 
 Look at how low it sits in the water. If you were aboard and saw that much of the ship disappear beneath the surface, what would tell you it was time to leave? And what if the ship you left went on floating long after you were gone?
 
-I’m the Masked Archivist. Open Case Three.
+I’m the Masked Archivist. Let’s open the file.
 
 **00:55–02:15 | Hai điểm trên bản đồ**
 
@@ -120,7 +120,7 @@ That’s the real mystery of the Joyita. The ship survived long enough to be exa
 
 We have the ship’s side of the story.
 
-Case Three stays open.
+The Joyita file stays open.
 
 **Nguồn để dựng và kiểm chứng**
 
