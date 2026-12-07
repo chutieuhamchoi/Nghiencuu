@@ -2,7 +2,7 @@
 
 **Tiêu đề làm việc:** *What Did They Actually See at the Bottom of the Mariana Trench?*  
 **Thumbnail đề xuất:** Cửa sổ tàu Trieste và mặt cắt xuống Challenger Deep, chữ **A FISH DOWN HERE?**  
-**Thời lượng:** Khoảng 20:28 (2634 từ lời ARCHIVIST ở 132 từ/phút, cộng 31 giây giữ hình). Kịch bản V2 — đã sửa theo phản biện, chờ duyệt.  
+**Thời lượng:** Khoảng 20:40 (2660 từ lời ARCHIVIST ở 132 từ/phút, cộng 31 giây giữ hình). Kịch bản V3 — chốt, giao dựng.  
 **Câu hỏi trung tâm:** Lời kể về cá dẹt năm 1960 đứng vững đến đâu khi đối chiếu với footage và mẫu vật thu được sau đó?
 
 **00:00–01:24 | A fish in the deepest place on Earth?**
@@ -89,9 +89,9 @@ A sea cucumber is one possible explanation for the shape Trieste reported.
 
 And this is where the empty-looking floor becomes interesting in its own right. The expedition did not need to find the reported fish for the dive to reveal something important. It produced evidence for a community of organisms living under the pressure that made the original sighting so surprising.
 
-**10:47–13:07 | How a fish became a specimen**
+**10:47–13:09 | How a fish became a specimen**
 
-*Dựng — Chỉ các mốc 6,898–7,966 m trên sơ đồ rãnh Mariana, rồi mở ảnh mẫu Pseudoliparis swirei từ bài báo. Minh họa CAMERA và SPECIMEN bằng hai thẻ. Không ghép hình cá vào cảnh 10,908 m. Ảnh mẫu vật ghi SPECIMEN · 6,898–7,966 m. Clip JAMSTEC ghi FILMED · MARIANA · 8,178 m · 2017. Không dùng chung một nhãn cho hai loại tư liệu. Giữ hình 2 giây khi cần đọc vật chứng.*
+*Dựng — Chỉ các mốc 6,898–7,966 m trên sơ đồ rãnh Mariana, rồi mở ảnh mẫu Pseudoliparis swirei từ bài báo. Minh họa CAMERA và SPECIMEN bằng hai thẻ. Không ghép hình cá vào cảnh 10,908 m. Ảnh mẫu vật ghi SPECIMEN · 6,898–7,966 m. Clip JAMSTEC ghi FILMED · MARIANA · 8,178 m · 2017 · ID NOT CONFIRMED. Không dùng chung một nhãn cho hai loại tư liệu. Giữ hình 2 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
@@ -103,13 +103,13 @@ Here the evidence becomes unusually tangible. A video can show a fish arriving u
 
 A baited camera or trap still has a limited view. It records animals that come close enough or enter the trap. Anything that avoids it can go unrecorded. But the moment one fish is found, there is positive evidence for a fish at that place and depth. That is the value of the Mariana specimens. They give us fish we can put on the map rather than a silhouette we have to interpret from memory.
 
-Cameras in the same trench have filmed snailfish a little deeper, down to about eight thousand one hundred seventy-eight meters in twenty seventeen. But a video is not a specimen, and even that record sits more than two and a half kilometers above Challenger Deep.
+Cameras in the same trench have filmed a fish a little deeper, believed to be a snailfish, at about eight thousand one hundred seventy-eight meters in twenty seventeen. But a video is not a specimen, and even that record sits more than two and a half kilometers above Challenger Deep.
 
 And on that same map, the deepest of those specimens still sits nearly three kilometers above the reference line for Challenger Deep. The two discoveries belong in the same trench. They belong at very different heights on the depth scale.
 
-**13:07–15:15 | An even deeper fish in a different trench**
+**13:09–15:26 | An even deeper fish in a different trench**
 
-*Dựng — Chuyển bản đồ từ Mariana sang Izu–Ogasawara. Dùng footage của nhóm UWA nếu có quyền; ghi 8,336 m · FILMED và SPECIES UNDETERMINED. Không ghi bắt được cá ở mốc này. Ảnh cá bắt được ghi 8,022 m · JAPAN TRENCH · CAPTURED · PSEUDOLIPARIS BELYAEVI. Không đặt ảnh này đứng riêng sau clip 8,336 m mà thiếu nhãn. Giữ hình 2 giây khi cần đọc vật chứng.*
+*Dựng — Chuyển bản đồ từ Mariana sang Izu–Ogasawara. Dùng footage của nhóm UWA nếu có quyền; ghi 8,336 m · IZU–OGASAWARA TRENCH · FILMED · SPECIES UNDETERMINED. Không ghi bắt được cá ở mốc này. Ảnh cá bắt được ghi 8,022 m · JAPAN TRENCH · CAPTURED · PSEUDOLIPARIS BELYAEVI. Không đặt ảnh này đứng riêng sau clip 8,336 m mà thiếu nhãn. Giữ hình 2 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
@@ -117,13 +117,13 @@ There is another fish video we need to place correctly. In twenty twenty-two, a 
 
 That filmed observation matters. The fish itself is visible and the depth is documented. It also has a limit the researchers were careful to describe. The animal at that depth was not recovered as a specimen. The published report could identify it as a snailfish, while leaving its precise species unresolved. A few days later, the same team trapped two snailfish in the neighboring Japan Trench at eight thousand twenty-two meters, the first fish ever brought up from below eight thousand. But they came from a different trench, at a shallower depth, and they are not the animal in this video.
 
-Put three cards beside each other. Mariana specimens at depths up to seven thousand nine hundred sixty-six meters. A fish filmed at eight thousand three hundred thirty-six meters in a different trench. And the disputed eyewitness report from close to eleven thousand meters. There is enough evidence here to say that fish can live remarkably deep.
+Put three cards beside each other. Mariana specimens at depths up to seven thousand nine hundred sixty-six meters. A fish filmed at eight thousand three hundred thirty-six meters in a different trench. And the disputed eyewitness report from close to eleven thousand meters. There is enough evidence here to say that fish can live remarkably deep. But every one of those records stops more than two and a half kilometers short of the floor where Trieste landed.
 
 What could account for such a gap? It is tempting to reach for the bluntest explanation: pressure. But look at the other organisms on the floor. They are under the same pressure. The answer, if there is one, needs to say something about how a fish works.
 
-**15:15–17:14 | A clue from inside the fish**
+**15:26–17:26 | A clue from inside the fish**
 
-*Dựng — Minh họa protein và TMAO bằng sơ đồ, gắn HYPOTHESIS · YANCEY ET AL. 2014. Tô mờ dải 8,000–8,500 m, nhãn HYPOTHESIS · ESTIMATED RANGE · YANCEY ET AL. 2014. Đặt chấm 8,336 m · FILMED nằm trong dải. Giữ hình 3 giây khi cần đọc vật chứng.*
+*Dựng — Minh họa protein và TMAO bằng sơ đồ. Tô mờ dải 8,000–8,500 m, nhãn HYPOTHESIS · ESTIMATED RANGE · YANCEY ET AL. 2014. Đặt chấm 8,336 m · FILMED nằm trong dải. Giữ hình 3 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
@@ -133,7 +133,7 @@ Paul Yancey and colleagues compared fish from a range of depths and found that t
 
 The proposal helps us think about why a fish might reach a different limit from a sea cucumber or an amphipod. That chemical explanation leaves the identity of the shape reported in nineteen sixty unresolved.
 
-**17:14–18:47 | The parts of the trench a dive cannot show**
+**17:26–18:58 | The parts of the trench a dive cannot show**
 
 *Dựng — Minh họa dấu chân camera, vùng ngoài khung và các loại quan sát. Hiện thẻ SOURCE · SITE · DEPTH · EVIDENCE trên mỗi ví dụ. Nếu dùng âm Challenger Deep, lấy bản có chú giải NOAA và ghi loại tín hiệu khi phát. Nếu phát âm thanh, gắn SOURCE: DISTANT, không đặt nguồn phát lên đáy. Giữ hình 4 giây khi cần đọc vật chứng.*
 
@@ -147,7 +147,7 @@ Each observation belongs with its own site, depth and instrument.
 
 The missing pieces are still interesting. How much does the community vary across the different parts of Challenger Deep? How often do animals move through a camera's field of view? Those are questions future visits can test. They are more specific than the claim that the ocean is mysterious, and they tell us what a useful next expedition would have to record.
 
-**18:47–20:28 | Return to the window**
+**18:58–20:40 | Return to the window**
 
 *Dựng — Đặt ba thẻ cạnh nhau: REPORTED · TRIESTE 1960, DOCUMENTED · CHALLENGER DEEP 2012 và VERIFIED FISH RECORDS · SITE AND DEPTH. Kết bằng ảnh thật Trieste hoặc sơ đồ cửa sổ, tránh ghép footage khác chuyến vào hình. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -163,7 +163,7 @@ If you want to see what the next camera brings back, subscribe. The archive is f
 
 ## Nguồn và đối chiếu dựng
 
-- [US Naval History and Heritage Command · Project Nekton và lịch sử Trieste](https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html) — ngày lặn, điều kiện quan sát, thời gian dưới đáy và tranh luận về lời kể cá dẹt. [Ảnh Trieste trước chuyến lặn](https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-96000/NH-96797.html). [Hồ sơ cấu tạo và tài liệu giáo dục của Hải quân Mỹ](https://www.history.navy.mil/content/history/museums/nmusn/education/additional-activities/trieste.html). Rà chú thích ảnh trước khi dựng.
+- [US Naval History and Heritage Command · Project Nekton và lịch sử Trieste](https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html) — ngày lặn, điều kiện quan sát, thời gian dưới đáy và tranh luận về lời kể cá dẹt. [Ảnh Trieste trước chuyến lặn](https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-96000/NH-96797.html). [Hồ sơ cấu tạo và tài liệu giáo dục của Hải quân Mỹ](https://www.history.navy.mil/content/history/museums/nmusn/education/additional-activities/trieste.html). Rà chú thích ảnh trước khi dựng. Chi tiết cá dẹt giống cá bơn, rời khỏi đáy rồi biến vào bóng tối (dùng ở đoạn mở): [Guinness World Records · 1960: Deepest Manned Ocean Descent](https://www.guinnessworldrecords.com/news/2015/8/60/1960-deepest-manned-ocean-descent-393008).
 - [Greenaway và cộng sự · Revised depth of the Challenger Deep](https://repository.library.noaa.gov/view/noaa/33477/noaa_33477_DS1.pdf) — 10.935 ±6 m ở khoảng tin cậy 95%; xem phần phương pháp để phân biệt độ sâu quy đổi từ áp suất và độ cao trên đáy. [NOAA · Vị trí Challenger Deep](https://oceanservice.noaa.gov/facts/oceandepth.html).
 - [Gallo và cộng sự 2015 · Phân tích quan sát từ tàu lặn và lander](https://www.sciencedirect.com/science/article/pii/S0967063715000060) — ghi rõ 10.908 m cho quan sát Challenger Deep, cùng holothurians, amphipods và xenophyophores. Tóm tắt ghi không quan sát thấy cá ở các điểm hadal. [Tóm tắt dự án Scripps](https://scripps.ucsd.edu/news/vibrant-mix-marine-life-found-extreme-ocean-depths-scripps-analysis-reveals).
 - [Gerringer và cộng sự · Mô tả Pseudoliparis swirei](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.4358.1.7) — 37 mẫu ở 6.898–7.966 m tại Mariana. Đây là khoảng độ sâu của bộ mẫu được mô tả, không phải toàn bộ phạm vi sinh sống.
