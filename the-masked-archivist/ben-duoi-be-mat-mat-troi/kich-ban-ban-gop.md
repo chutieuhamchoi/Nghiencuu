@@ -2,9 +2,9 @@
 
 **Tiêu đề đề xuất:** *How We See Inside the Sun — and Why Its Particles Went Missing*  
 **Thumbnail đề xuất:** Mặt cắt Mặt Trời cạnh hai cột Homestake, chữ **WHERE DID THEY GO?**
-**Thời lượng:** Khoảng 24:08 (3154 từ lời ARCHIVIST ở 132 từ/phút và 14 giây giữ hình hoặc âm thanh). Bản gộp đầy đủ V2 chờ duyệt.
+**Thời lượng:** Khoảng 23:59 (3135 từ lời ARCHIVIST ở 132 từ/phút và 14 giây giữ hình hoặc âm thanh). Bản gộp V3 chờ duyệt.
 
-**00:00–00:56 | Một âm thanh không thu bằng micro**
+**00:00–01:08 | Một âm thanh không thu bằng micro**
 
 *Dựng — Phát khoảng 4 giây từ mẫu 40 ngày của Stanford. Ghi DATA SONIFICATION · SOHO/MDI · DATA SPED UP 42,000×. Hiện nhãn khi âm bắt đầu. Khi người dẫn tự giới thiệu, dùng [ảnh chuẩn Archivist](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk).*
 
@@ -18,11 +18,11 @@ The sound came from forty days of observations of the Sun. There was no micropho
 
 Here’s the question. If the light we see comes from the surface, how could motion at that surface tell us what’s happening underneath?
 
-Here's what that sound made possible. Without ever seeing below the surface, scientists worked out how deep the Sun's churning outer layer goes, to within a third of a percent of its radius. By the end of this file you'll see the line they drew, and why you can trust it.
+Here's what that sound made possible. Without ever seeing below the surface, scientists worked out how deep the Sun's churning outer layer goes, to within a third of a percent of its radius. Then the same test led into a stranger problem: particles from the Sun's core that kept going missing. We'll follow both, and see why the first made the second so hard to explain away.
 
-I'm the Masked Archivist. Let's open the file.
+I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
 
-**00:56–02:13 | Kính thiên văn nhìn thấy gì?**
+**01:08–02:24 | Kính thiên văn nhìn thấy gì?**
 
 *Dựng — Đặt ảnh [độ sáng SDO/HMI](https://svs.gsfc.nasa.gov/3987/) cạnh [bản đồ vận tốc SDO/HMI](https://svs.gsfc.nasa.gov/3990/) cùng thời điểm nếu chọn được khung đồng bộ. Khoanh cùng một vị trí và lần lượt hiện BRIGHTNESS rồi LINE-OF-SIGHT VELOCITY. Giữ thang vận tốc và ghi rõ màu biểu thị chuyển động theo đường nhìn. Cảnh Doppler này dùng SDO/HMI; âm mở màn vẫn dùng SOHO/MDI.*
 
@@ -36,7 +36,7 @@ Make that measurement across the solar disk and you have a velocity map. Take an
 
 The clue is in the sequence. In a single frame, a patch is moving. With enough frames, you can tell how often the motion repeats and how it relates to motion elsewhere on the disk.
 
-**02:13–02:55 | Những đốm sáng đang đổi chỗ**
+**02:24–03:07 | Những đốm sáng đang đổi chỗ**
 
 *Dựng — Dùng chuỗi hạt sáng quang cầu và cảnh cận vùng hạt. Đánh dấu một hạt theo thời gian. Sau đó chồng sơ đồ nóng đi lên và nguội đi xuống, gắn SCHEMATIC.*
 
@@ -48,7 +48,7 @@ This is convection near the surface. Even a sharp image only shows the very top 
 
 But that turbulent motion never stops jostling the surrounding plasma. It continually excites waves whose patterns let us probe much deeper than the granules we can see.
 
-**02:55–04:05 | Tách nhịp từ dữ liệu**
+**03:07–04:17 | Tách nhịp từ dữ liệu**
 
 *Dựng — Dùng ba khung theo thứ tự: chuỗi vận tốc → dao động theo thời gian → phổ theo tần số. Nếu có chuỗi số liệu cùng nguồn, đánh dấu một đỉnh để dẫn mắt. Nếu minh họa quy trình bằng dữ liệu mô phỏng, gắn SCHEMATIC xuyên suốt và tránh gán đỉnh đó cho một phép đo cụ thể.*
 
@@ -62,7 +62,7 @@ We call a particular pattern a mode. Two modes can cover the disk in different p
 
 Now replay the sound from the beginning. That audio was made from a processed, disk-averaged series, sped up forty-two thousand times. It helps make the rhythm tangible. The analysis that goes into a map of the interior uses measured modes and their frequencies. An audible hum by itself couldn’t tell you where to put any of the boundaries.
 
-**04:05–05:37 | Từ tần số đo được đến đáy vùng đối lưu**
+**04:17–05:49 | Từ tần số đo được đến đáy vùng đối lưu**
 
 *Dựng — Vẽ đường sóng bị bẻ cong và quay lên ở các độ sâu khác nhau, gắn SCHEMATIC. Sau đó vẽ đường tốc độ âm thanh theo bán kính dạng minh họa, cố ý phóng to chỗ đổi độ dốc ở r/R☉ = 0,713, gắn nhãn SCHEMATIC · BASED ON INFERRED PROFILE. Không dùng đường dữ liệu thật vì chỗ gãy trên đó gần như không thấy được. Không vẽ điểm đo giả.*
 
@@ -76,7 +76,7 @@ There is no single photograph of the answer. Instead, there is a test. Build a m
 
 That's why the depth at the end of this investigation isn't read off a picture of a wave. There's a middle step. The frequencies are measured. The sound-speed profile is inferred from them. And at the base of the convection zone, that profile carries a signature: the way sound speed changes with depth shifts, because the temperature gradient changes where convection stops carrying the energy.
 
-**05:37–06:45 | Vạch ranh giới bên dưới quang cầu**
+**05:49–06:57 | Vạch ranh giới bên dưới quang cầu**
 
 *Dựng — Mở mặt cắt INFERRED STRUCTURE sau đồ thị tốc độ âm thanh. Dùng một đường bán kính và một vạch ranh giới: tô 71,3% từ tâm ra trước, rồi tô 28,7% từ quang cầu xuống cùng vạch. Ghi nguồn nghiên cứu năm 1991. Giữ hình trước khi hiện tên hai vùng.*
 
@@ -90,13 +90,13 @@ In the convection zone above that line, moving plasma carries much of the energy
 
 That’s the payoff. We started with a motion too small to notice in a normal image. By comparing many vibrations, scientists could put a depth on a change happening inside a star.
 
-**06:45–08:32 | Các dải chuyển động nằm sâu tới đâu?**
+**06:57–08:45 | Các dải chuyển động nằm sâu tới đâu?**
 
 *Dựng — Dùng hình nghiên cứu về các dải quay, phóng vùng biểu đồ liên quan. Hiện hai cột SURFACE DOPPLER và DEPTH INFERRED. Tô 60.000 km với chữ AT LEAST và ghi tên nghiên cứu.*
 
 **ARCHIVIST**
 
-Let’s see what happens when the same method is used on a moving target. On the solar surface, researchers observed bands where the rotation ran a little faster or a little slower than the surrounding material. They wanted to know whether those bands were only a surface effect.
+Before we get to the missing particles, let's push this method twice more. First, on a moving target. On the solar surface, researchers observed bands where the rotation ran a little faster or a little slower than the surrounding material. They wanted to know whether those bands were only a surface effect.
 
 A Doppler image can help show motion at the top. A set of oscillation frequencies adds another clue: rotation affects the frequencies of waves travelling with or against the flow. Use many patterns that sample different depths, and the differences help constrain how rotation changes beneath the surface.
 
@@ -106,7 +106,7 @@ Put that next to the convection-zone result. In the first investigation we used 
 
 The difference is the question you ask. For the boundary, it was where the sound-speed profile changes slope. For the flow, it was how rotation changes with depth and latitude. In each case, the surface motion gives you a way to test the answer.
 
-**08:32–10:36 | Kiểm tra ở mặt khuất**
+**08:45–10:50 | Kiểm tra ở mặt khuất**
 
 *Dựng — Dùng ba hình SOHO của cùng một vùng hoạt động: trước, trong và sau khi đi qua mặt khuất. Ghi MAGNETIC MAP cho hai ảnh trực tiếp, SEISMIC INFERENCE cho ảnh giữa. Khi lời dẫn nói "Sound waves from the hidden hemisphere…", chèn sơ đồ sóng phản xạ một lần từ mặt khuất sang mặt trước (SCHEMATIC), rồi quay lại ba ảnh và dừng 5 giây để so.*
 
@@ -122,37 +122,29 @@ There’s still a limit. Knowing that an active region is present gives forecast
 
 So keep your eye on that middle image. One side of the Sun supplies the measurements. The result tells us something about a region we can’t see from that position. It’s a good picture of the general principle: a wave can carry information from somewhere the telescope can’t see directly.
 
-**10:36–11:52 | Bản đồ nói được đến đâu?**
+**10:50–11:42 | Bản đồ nói được đến đâu?**
 
-*Dựng — Quay lại ba khung MEASURED MOTION, MODE FREQUENCIES và INFERRED INTERIOR. Kết bằng mặt cắt để sáng vùng lõi, giữ mạch sang tập về neutrino.*
+*Dựng — Quay lại ba khung MEASURED MOTION, MODE FREQUENCIES và INFERRED INTERIOR. Kết bằng mặt cắt để sáng vùng lõi, giữ mặt cắt để sáng vùng lõi làm nền chuyển sang hai cột Homestake.*
 
 **ARCHIVIST**
 
-Here are the three parts of the investigation. First, motion measured at the surface. Second, frequencies pulled out of the changing motion. Third, a model of the interior tested against those frequencies.
+So keep three things separate. Motion measured at the surface. Frequencies pulled out of that motion. And an interior inferred from those frequencies. The first two are measurements. The cutaway is an interpretation, and it earns trust by surviving new tests.
 
-It’s worth keeping those three things separate. The velocity measurements are evidence. The cutaway is the result of interpreting that evidence. It’s useful because the predictions can be tested against another set of measurements.
+Here's the test that matters for the rest of this file. By the mid-1990s, sound speeds inferred from the Sun's vibrations agreed with the standard solar model to within about two-tenths of a percent. Sound speed depends on temperature and composition together, so this couldn't confirm every detail of the core. But it left very little room for an easy fix. And that same model predicted how many neutrinos the core should send us.
 
-There's one more reason this matters, and it reaches all the way to the core. By the mid-1990s, sound speeds inferred from the Sun's vibrations agreed with the standard solar model to within about two-tenths of a percent. That same model predicts how many neutrinos the core should send us. And for nearly thirty years, detectors had been catching far fewer than it said — in one experiment, about a third.
-
-If the model passed the sound test, what was happening to the particles?
-
-To see why that question was so hard to answer, look at what the detector actually measured.
-
-**11:52–12:43 | Chỗ trống trong phép đo**
+**11:42–12:22 | Chỗ trống trong phép đo**
 
 *Dựng — Dùng hai cột HOMESTAKE: MODEL PREDICTION 7,6 SNU và MEASURED RATE 2,56 SNU. Hiện cột dự đoán trước rồi đến số đo. Ghi SNU là đơn vị tốc độ phản ứng trong thí nghiệm; dẫn bài giảng Davis cùng năm của số đo và dự đoán.*
 
 **ARCHIVIST**
 
-Take a look at these two bars. The taller one is what a model predicted a detector would count. The shorter one is what the experiment actually measured. It came to about a third of the prediction. And the gap refused to go away for more than thirty years.
+Here's what the detectors were up against. The taller bar is what the model predicted one detector should record. The shorter bar is what it actually measured: about a third. And that gap refused to go away for more than thirty years.
 
-The particles were neutrinos. The source was supposed to be the Sun.
+So what went wrong? Was the model of the Sun missing something after all? Were the measurements off? Or were the particles doing something nobody had accounted for?
 
-So what went wrong? Was the model of the Sun missing something? Were the measurements off? Or were the particles doing something nobody had accounted for?
+To answer that, the investigation goes underground, into a gold mine and a tank of dry-cleaning fluid.
 
-A different detector would eventually check what kind of particle was arriving. But the investigation starts in a gold mine with a tank of dry-cleaning fluid.
-
-**12:43–14:01 | Hai dấu vết từ lõi**
+**12:22–13:41 | Hai dấu vết từ lõi**
 
 *Dựng — Mặt cắt theo NASA. Hai đường độc lập: ENERGY TRANSPORT qua các lớp, và NEUTRINO từ vùng lõi thoát ra. Gắn SCHEMATIC. Dùng ~8 MINUTES cho hành trình ánh sáng từ gần bề mặt đến Trái Đất.*
 
@@ -160,13 +152,13 @@ A different detector would eventually check what kind of particle was arriving. 
 
 The Sun shines because nuclear reactions deep inside it convert hydrogen into helium. Some of the energy ultimately reaches us as sunlight. But the light in the sky tells us about the Sun’s visible surface. To use it as a record of the core, you have to account for everything that happens to the energy on the way out.
 
-In the radiative zone, energy moves outward through many interactions. Farther out, moving plasma carries energy through the convection zone. Only after light escapes does it cross the distance to Earth in about eight minutes.
+You've already seen those layers: radiation carries the energy through the deep interior, and convection carries it the rest of the way up. Only after light escapes does it cross the distance to Earth, in about eight minutes.
 
 The reactions in the core also produce electron neutrinos. These particles interact so rarely that most can pass out of the Sun and travel through Earth without leaving a trace. That makes them a useful record of reactions in the core, and a frustrating thing to put in a detector.
 
 What you want is a material that will occasionally react with one. Then you need a way to find that rare reaction among everything else happening around it.
 
-**14:01–15:54 | Thí nghiệm dưới mỏ vàng**
+**13:41–15:21 | Thí nghiệm dưới mỏ vàng**
 
 *Dựng — Dùng ảnh Homestake có chú thích khi tìm được bản phù hợp. Nếu phục dựng, ghi RECONSTRUCTION. Hiện sơ đồ chlorine → argon, SCHEMATIC. Khi hiện số, ghi rõ đo 2,56 SNU theo Cleveland và cộng sự 1998, dự đoán 7,6 SNU theo mô hình dẫn trong bài giảng Davis.*
 
@@ -178,11 +170,11 @@ Every so often, an electron neutrino with enough energy could react with a chlor
 
 Everything depended on a very small count. So Davis and his colleagues worked to check how well they could recover and count the argon. Even after years of measurements, the gap persisted. A comparison Davis presented in his Nobel lecture put the measured rate at 2.56 solar neutrino units against a model prediction of 7.6 for that detector.
 
-And the solar model? By the mid-1990s it had faced a separate test. The Sun's vibrations, which we looked at earlier, matched the model's sound speeds to within a fraction of a percent. That didn't prove the core was right, but it made a quick fix to the model much harder to defend.
+And the solar model? The vibrations had already made an easy fix hard to defend. So attention turned to the detector, and to the particles themselves.
 
 Here’s the catch. The tank had a specific response to the particles it was intended to find. A result below the prediction could reflect fewer solar neutrinos arriving. It could also mean that some were arriving in a form this experiment couldn’t register.
 
-**15:54–16:23 | Một hạt được tính như thế nào?**
+**15:21–15:51 | Một hạt được tính như thế nào?**
 
 *Dựng — Giữ sơ đồ tích lũy và tách argon với nhãn SCHEMATIC. Hiện SNU là tốc độ phản ứng tính theo hạt nhân đích và đánh dấu độ nhạy với neutrino electron trên ngưỡng năng lượng.*
 
@@ -190,7 +182,7 @@ Here’s the catch. The tank had a specific response to the particles it was int
 
 Pause at that first chart. SNU is a rate per target atom, not a count of particles, so the short bar doesn't mean the team saw two and a half neutrinos. And the tank only responded to electron neutrinos above a certain energy. A low number could mean fewer neutrinos, or neutrinos the tank couldn't register. Telling those apart needed a detector that worked differently.
 
-**16:23–18:05 | Một máy khác thấy dấu vết hướng về Mặt Trời**
+**15:51–17:33 | Một máy khác thấy dấu vết hướng về Mặt Trời**
 
 *Dựng — Dùng biểu đồ hướng electron tán xạ của Super-Kamiokande. Ghi trục theo bài báo, chỉ vùng sự kiện tập trung cùng hướng Mặt Trời. Không so trực tiếp với SNU.*
 
@@ -206,7 +198,7 @@ But direction only helps with one part of the puzzle. It tells you where the sig
 
 At this point in the file we have two different ways to study the Sun, and both leave a question about the expected count. What we need next is a measurement designed to make that question answerable.
 
-**18:05–19:08 | Cần một phép đo mới**
+**17:33–18:35 | Cần một phép đo mới**
 
 *Dựng — Hiện ba nhãn ELECTRON, MUON, TAU. Thẻ Homestake đặt dấu nhận biết ở electron. Gắn SCHEMATIC và ghi rõ đây là sơ đồ độ nhạy, không phải ba máy dò riêng.*
 
@@ -220,7 +212,7 @@ The comparison mattered because the explanations made different predictions. If 
 
 That’s the test the Sudbury Neutrino Observatory was built to make possible.
 
-**19:08–20:21 | Hai kiểu tương tác trong cùng một bể**
+**18:35–19:49 | Hai kiểu tương tác trong cùng một bể**
 
 *Dựng — Dùng ảnh bể SNO có nguồn hoặc mặt cắt SCHEMATIC. Hiện lần lượt hai đường để lại dấu vết: phản ứng CC nhạy với electron neutrino ở năng lượng đang xét, phản ứng NC nhạy với cả ba loại hoạt động. Giữ hai ô kết quả chưa có số để người xem suy đoán trước cảnh tiết lộ.*
 
@@ -234,7 +226,7 @@ The flashes aren’t labels saying electron, muon or tau. The team had to use th
 
 Now put the two measurements next to each other. One estimates the electron part. The other estimates the combined flux of active flavors. Both describe the same population of high-energy solar neutrinos arriving at Earth.
 
-**20:21–21:43 | Đọc hai dấu vết của Sudbury**
+**19:49–21:10 | Đọc hai dấu vết của Sudbury**
 
 *Dựng — Dùng hình hoặc sơ đồ bể nước nặng, ảnh phơi sáng chỉ dùng nếu có nguồn. Minh họa vị trí, hướng và ánh sáng thu được là dấu hiệu thống kê. Dùng đồ họa tự dựng có nhãn khi diễn giải.*
 
@@ -248,21 +240,21 @@ Here's the test, and it works before you even check the solar model. If every ar
 
 So the next chart is about two questions. Are we seeing more than electron neutrinos? And is the combined amount consistent with what the solar model predicted?
 
-**21:43–23:09 | Cột còn lại xuất hiện**
+**21:10–22:42 | Cột còn lại xuất hiện**
 
-*Dựng — Chuyển toàn màn hình từ HOMESTAKE · RATE (SNU) sang SUDBURY · FLUX (triệu/cm²/giây). Ghi BORON-8 SOLAR NEUTRINOS. Ba cột đứng riêng cạnh nhau, không xếp chồng. Thứ tự hiện: ELECTRON ≈1,76 → ALL ACTIVE ≈5,09 → NON-ELECTRON ≈3,41 (5,3σ), mỗi cột kèm sai số theo bài báo SNO (với NON-ELECTRON: ±0,45 thống kê, +0,48/−0,45 hệ thống, hoặc +0,66/−0,64 khi ghép). Ghi chú nhỏ dưới biểu đồ: SEPARATE ESTIMATES — NOT A SUM. Giữ 5 giây sau khi đủ ba cột.*
+*Dựng — Chuyển toàn màn hình từ HOMESTAKE · RATE (SNU) sang SUDBURY · FLUX (triệu/cm²/giây). Ghi BORON-8 SOLAR NEUTRINOS. Ba cột đứng riêng cạnh nhau, không xếp chồng. Thứ tự hiện: ELECTRON ≈1,76 → ALL ACTIVE ≈5,09 → NON-ELECTRON ≈3,41 (5,3σ), mỗi cột kèm sai số theo bài báo SNO (với NON-ELECTRON: ±0,45 thống kê, +0,48/−0,45 hệ thống, hoặc +0,66/−0,64 khi ghép). Ghi chú nhỏ dưới biểu đồ: ROUNDED VALUES FROM THE PAPER — THEY DON'T ADD EXACTLY. Không xếp chồng cột. Giữ 5 giây sau khi đủ ba cột.*
 
 **ARCHIVIST**
 
 In its 2002 result, Sudbury put the electron-neutrino flux at about 1.76 million per square centimeter per second. The flux of all active flavors combined was about 5.09 million.
 
-The team also reported the part that wasn't electron flavor: about 3.4 million, more than five standard deviations above zero. Those neutrinos had left the Sun as electron neutrinos and arrived as something else. And the combined total agreed with the solar-model prediction within the uncertainties.
+The team also reported the part that wasn't electron flavor: about 3.4 million, more than five standard deviations above zero. Each number is estimated separately, so they don't add up exactly. Those neutrinos had left the Sun as electron neutrinos and arrived as something else. And the combined total agreed with the solar-model prediction within the uncertainties.
 
 That settles the case for the high-energy boron-8 neutrinos, which also made most of the signal in Davis's tank. The chlorine experiment had counted correctly. It simply couldn't see neutrinos that arrived in another flavor. Working out how the effect changes across the full range of solar energies took further experiments.
 
-There are two separate charts in this file. The first compares a prediction with the reaction rate in Davis’s chlorine experiment. The second compares two estimates of neutrino flux at Sudbury. They have different units. The reason they belong together is that the second experiment could distinguish explanations the first could only leave open.
+There are two neutrino charts in this file. The first compares a prediction with the reaction rate in Davis’s chlorine experiment. The second compares two estimates of neutrino flux at Sudbury. They have different units. The reason they belong together is that the second experiment could distinguish explanations the first could only leave open.
 
-**23:09–24:08 | Sau khi tìm ra phần thiếu, còn đo được gì?**
+**22:42–23:59 | Sau khi tìm ra phần thiếu, còn đo được gì?**
 
 *Dựng — Gắn BORON-8 cho biểu đồ Sudbury. Khi chuyển sang Borexino, dùng một khung riêng cho phép đo proton–proton năng lượng thấp. Thêm thẻ NEUTRINOS HAVE MASS · NOBEL 2015.*
 
@@ -272,9 +264,11 @@ One detail about that chart. Sudbury measured high-energy neutrinos from boron-e
 
 And the change of flavor carried a cost for physics itself. A neutrino can only change identity if it has mass. The standard theory of particle physics had treated it as massless. In 2015, the discovery of these oscillations won the Nobel Prize in Physics.
 
-At the start, waves told us about the Sun's structure. Here, particles from the core told us something new about the particles themselves.
+So two very different witnesses ended up backing the same picture of the Sun. Waves at the surface tested its structure. Particles from the core, once every flavor was counted, matched what the model said the core produces. And along the way, the particles revealed a surprise of their own.
 
 The first number was low. It took a second way of counting to learn why.
+
+If you want the next file opened, subscribe. The archive is far from empty.
 
 **Nguồn để dựng và kiểm chứng**
 
