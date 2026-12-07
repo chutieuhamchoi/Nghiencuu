@@ -303,7 +303,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
         <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
         <dt>Kịch bản</dt><dd>V3 · sẵn sàng thu · khoảng 21:14</dd>
       </dl>
-      <div class="actions"><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/6c24979bf6b659e9b7b8bd892cec38fd82cb3d25/the-masked-archivist/ocean-beneath-the-seafloor-script-draft.md" target="_blank" rel="noopener">Đọc kịch bản V3 trên GitHub ↗</a></div>
+      <div class="actions"><a class="btn" href="06-ocean/Masked-Archivist-Tap06-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/6c24979bf6b659e9b7b8bd892cec38fd82cb3d25/the-masked-archivist/ocean-beneath-the-seafloor-script-draft.md" target="_blank" rel="noopener">Đọc kịch bản V3 trên GitHub ↗</a></div>
     </article>
   </div>
 </section>
@@ -514,6 +514,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'ocean-06': {href:'06-ocean/Masked-Archivist-Tap06-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'mariana-05': {href:'05-mariana/Masked-Archivist-Tap05-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'solar-04': {href:'ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'archive-3': {href:'https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk', label:'Hồ sơ sản xuất · Drive'},
