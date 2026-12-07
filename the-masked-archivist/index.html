@@ -243,6 +243,17 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <p>Gói V3 dùng cho một video, gồm kịch bản, lời dẫn, 19 mốc dựng và 12 chapter YouTube.</p>
       <div class="actions"><a class="btn" href="ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="#tap-04" data-open="solar-04">Đọc kịch bản bản gộp</a></div>
     </article>
+    <article class="case" data-episode="mariana-05">
+      <div class="case-top"><span class="ep">Tập 05</span><span class="chip" data-g="work">Đã chốt kịch bản</span></div>
+      <h3>Hồ sơ rãnh Mariana</h3>
+      <p class="en">What Did They Actually See at the Bottom of the Mariana Trench?</p>
+      <dl class="meta">
+        <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
+        <dt>Định dạng</dt><dd>Một video · khoảng 20:40 · 11 đoạn</dd>
+      </dl>
+      <p>Gói V3 sẵn sàng giao dựng, gồm kịch bản, lời dẫn, mốc dựng và chapter YouTube.</p>
+      <div class="actions"><a class="btn" href="05-mariana/Masked-Archivist-Tap05-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="#tap-05-mariana" data-open="mariana-05">Đọc kịch bản V3</a></div>
+    </article>
   </div>
 </section>
 
@@ -304,12 +315,14 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'mariana-05': {href:'05-mariana/Masked-Archivist-Tap05-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'solar-04': {href:'ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'archive-3': {href:'https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk', label:'Hồ sơ sản xuất · Drive'},
   'archive-1': {href: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk', label: 'Gói ZIP · Drive'},
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+  'mariana-05': {path:'05-mariana/kich-ban.md'},
   'solar-04': {path:'ben-duoi-be-mat-mat-troi/kich-ban-ban-gop.md'},
   'archive-3': {path:'03-joyita/kich-ban.md'},
   'archive-1': {path:'01-mayotte/kich-ban.md'},
@@ -357,6 +370,14 @@ const initialTopics = [
     "source": "https://science.nasa.gov/svs/sounds-of-the-sun/",
     "due": "",
     "notes": "Làm sao xác định cấu trúc bên trong và kiểm chứng các phản ứng ở lõi Mặt Trời?\n\nBản gộp đầy đủ V3 gồm một video dài khoảng 23:59, nối địa chấn học Mặt Trời với phép đo neutrino. Gói bàn giao V3 đã có. Kịch bản chờ duyệt."
+  },
+  {
+    "id": "mariana-05",
+    "title": "Hồ sơ rãnh Mariana",
+    "stage": "Đã chốt kịch bản",
+    "source": "https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+    "due": "",
+    "notes": "Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng."
   },
   {
     "id": "archive-4",
@@ -811,6 +832,7 @@ function el(tag, text, cls) {
 }
 function numberOf(item) {
   if (item.id === 'solar-04') return '04';
+  if (item.id === 'mariana-05') return '05';
   const n = item.id.match(/^archive-(\d+)$/)?.[1];
   return n ? n.padStart(2, '0') : '';
 }
@@ -881,7 +903,7 @@ function render() {
   }
   for (const item of shown) {
     const row = rows.insertRow();
-    row.insertCell().append(item.id === 'solar-04' ? 'Tập 04' : numberOf(item) || '—');
+    row.insertCell().append(item.id === 'solar-04' ? 'Tập 04' : item.id === 'mariana-05' ? 'Tập 05' : numberOf(item) || '—');
     row.cells[0].className = 'num';
     const title = row.insertCell();
     title.className = 'ttl';
@@ -897,7 +919,7 @@ function render() {
     more.setAttribute('aria-controls', 'detail-' + item.id);
     more.onclick = () => { toggle(item.id); };
     title.append(el('br'), more);
-    if (numberOf(item)) row.id = item.id === 'archive-4' ? 'de-tai-04' : 'tap-' + numberOf(item);
+    if (numberOf(item)) row.id = item.id === 'archive-4' ? 'de-tai-04' : item.id === 'mariana-05' ? 'tap-05-mariana' : 'tap-' + numberOf(item);
     if (isOpen) row.classList.add('open');
     const st = row.insertCell();
     st.className = 'stage';
@@ -974,7 +996,7 @@ function fact(label, text) {
 const topicTypes = ["Hiện tượng tự nhiên và dấu vết khoa học","Tín hiệu, tàu thăm dò và bí ẩn vũ trụ","Hồ sơ bí ẩn trên Trái Đất"];
 const openingTopicTypes = [0,1,2,1,0,2,1,0,2,1];
 function topicType(item) {
-  if (item.id === 'solar-04') return topicTypes[0];
+  if (item.id === 'solar-04' || item.id === 'mariana-05') return topicTypes[0];
   const episode = Number(item.id.match(/^archive-(\d+)$/)?.[1]);
   if (episode >= 1 && episode <= 10) return topicTypes[openingTopicTypes[episode - 1]];
   if (episode >= 11 && episode <= 24) return topicTypes[2];
@@ -1146,8 +1168,9 @@ function clearCatalogueFilters() {
 function openFromHash() {
   const solar = /^#tap-04(?:-phan-[12])?$/.test(location.hash);
   const m = location.hash.match(/^#tap-(\d+)$/);
-  if (!solar && !m && location.hash !== '#de-tai-04') return;
-  const id = solar ? 'solar-04' : m ? 'archive-' + Number(m[1]) : 'archive-4';
+  const mariana = location.hash === '#tap-05-mariana';
+  if (!solar && !mariana && !m && location.hash !== '#de-tai-04') return;
+  const id = solar ? 'solar-04' : mariana ? 'mariana-05' : m ? 'archive-' + Number(m[1]) : 'archive-4';
   if (!topics.some(t => t.id === id)) return;
   clearCatalogueFilters();
   openIds.add(id);
