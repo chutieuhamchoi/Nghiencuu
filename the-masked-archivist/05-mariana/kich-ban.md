@@ -2,24 +2,24 @@
 
 **Tiêu đề làm việc:** *What Did They Actually See at the Bottom of the Mariana Trench?*  
 **Thumbnail đề xuất:** Cửa sổ tàu Trieste và mặt cắt xuống Challenger Deep, chữ **A FISH DOWN HERE?**  
-**Thời lượng:** Khoảng 20:59 (2701 từ lời ARCHIVIST ở 132 từ/phút, cộng 31 giây giữ hình). Kịch bản V1 chờ phản biện.  
+**Thời lượng:** Khoảng 20:28 (2634 từ lời ARCHIVIST ở 132 từ/phút, cộng 31 giây giữ hình). Kịch bản V2 — đã sửa theo phản biện, chờ duyệt.  
 **Câu hỏi trung tâm:** Lời kể về cá dẹt năm 1960 đứng vững đến đâu khi đối chiếu với footage và mẫu vật thu được sau đó?
 
-**00:00–01:29 | A fish in the deepest place on Earth?**
+**00:00–01:24 | A fish in the deepest place on Earth?**
 
-*Dựng — Mở bằng ảnh Trieste trước chuyến lặn. Hiện lời kể bằng thẻ EYEWITNESS REPORT · 1960. Giữ hình con vật ngoài khung. Sau câu hỏi, hiện ảnh chuẩn Archivist theo hướng dẫn nhận diện. Giữ hình 4 giây khi cần đọc vật chứng.*
+*Dựng — Mở bằng ảnh Trieste trước chuyến lặn. Hiện lời kể bằng thẻ EYEWITNESS REPORT · 1960. Giữ hình con vật ngoài khung. Hai mốc trên hình ghi rõ 8,336 m · IZU–OGASAWARA TRENCH · FILMED 2022 và 10,935 m · CHALLENGER DEEP. Sau câu hỏi, hiện ảnh chuẩn Archivist theo hướng dẫn nhận diện. Giữ hình 4 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
-On January twenty-third, nineteen sixty, two men reached the deepest known part of the ocean. They had one small window into a place nobody had ever visited. One of the things reported from that dive was a flatfish, alive on the bottom.
+On January twenty-third, nineteen sixty, two men reached the deepest known part of the ocean. Through one small window, they reported something nobody expected: a flatfish, shaped something like a sole, lying on the bottom before it lifted away into the dark. Was there really a fish down there?
 
-Now look at the two depths on this screen. The first is where later researchers filmed a fish and put its depth on the record. The second is Challenger Deep, the floor that those two men had reached. There are more than two and a half kilometers of water between those marks. For the fish report to be right, there is an enormous gap to explain.
+Look at the two depths on this screen. The first is the deepest fish anyone has ever filmed. Not here, but in a trench south of Japan. The second is Challenger Deep, the floor those two men reached. More than two and a half kilometers of water separate those marks.
 
 That gap leaves us with three pieces of evidence to examine. There is the original account from the window. There are cameras that returned to the bottom decades later. And there are fish that actually turned up farther up the trench, where researchers could film them or bring specimens back. Each tells us something different about what lives down there.
 
 I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
 
-**01:29–03:19 | Find the right place on the map**
+**01:24–03:15 | Find the right place on the map**
 
 *Dựng — Bản đồ Thái Bình Dương → Guam → rãnh Mariana → Challenger Deep. Dùng thước độ sâu từ mặt biển và đánh dấu 10,935 ±6 m theo Greenaway 2021. Khi hiện mốc cá, gắn Izu–Ogasawara cho mốc 8,336 m. Giữ hình 2 giây khi cần đọc vật chứng.*
 
@@ -33,7 +33,7 @@ How do you measure a place no ruler can reach? A ship can send a pulse of sound 
 
 For this case, the difference between two instruments reading a few meters apart is small. The distance between a confirmed fish observation and the deepest floor is measured in kilometers.
 
-**03:19–05:20 | A vessel built to reach the floor**
+**03:15–05:16 | A vessel built to reach the floor**
 
 *Dựng — Dùng ảnh Trieste của Hải quân Mỹ và sơ đồ có nhãn SCHEMATIC. Tách phao, cầu thép, cửa quan sát. Không minh họa vết nứt ở cửa chịu áp cạnh người lái. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -41,13 +41,13 @@ For this case, the difference between two instruments reading a few meters apart
 
 To understand that first sighting, look at the vehicle. Trieste was a bathyscaphe. The two men sat inside a steel sphere beneath a much larger float. The float held gasoline, a liquid lighter than seawater. Ballast made the vehicle heavy enough to descend. Releasing ballast made it light enough to rise. This was a way to go down and return without dangling from a cable thousands of meters long.
 
-The steel sphere had a different job. It had to preserve a habitable space while the pressure outside climbed. Near eleven kilometers, the water pressure is roughly eleven hundred times atmospheric pressure at sea level. The entire journey depends on the hull doing its work while the crew stays behind one little window.
+The steel sphere had a different job. It had to preserve a habitable space while the pressure outside climbed. Near eleven kilometers, the water pressure is more than a thousand times atmospheric pressure at sea level. The entire journey depends on the hull doing its work while the crew stays behind one little window.
 
 On board were Jacques Piccard and US Navy Lieutenant Don Walsh. They were carrying out Project Nekton. The first human descent to Challenger Deep was the culmination of that work. Much of what we know about the dive comes through records and recollections assembled afterward, including accounts published by the Navy.
 
 There is a moment in that history which shows how hard it is to interpret a sound or a sight under these conditions. During the descent, the men heard a sharp noise. The Navy account attributes it to cracking in an outer Plexiglas window, separate from the window that held back the pressure at the crew sphere. They continued. Reaching the bottom was an engineering achievement. Once the lights reached sediment, though, the question changed from whether they could get there to what they could reliably see.
 
-**05:20–07:22 | What the window could tell them**
+**05:16–07:18 | What the window could tell them**
 
 *Dựng — Hiện sơ đồ góc nhìn hẹp và bùn lơ lửng. Dùng RECONSTRUCTION cho hoạt họa mô phỏng. Thẻ FLATFISH-LIKE ANIMAL · REPORTED. Không dựng con cá rõ nét theo lời kể. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -61,9 +61,9 @@ A short encounter has real value. It tells us what a person remembered seeing an
 
 Keep that distinction on screen. The dive is established. The identification of a flatfish is disputed. Being certain about the first fact does not make the second one certain. The best way to move this case forward was to go back with instruments that could leave a record others could examine.
 
-**07:22–09:15 | Return with a camera**
+**07:18–09:12 | Return with a camera**
 
-*Dựng — Dùng ảnh DEEPSEA CHALLENGER và timeline 1960 → 2012 → bài báo 2015. Làm rõ 10,908 m là độ sâu chuyến lặn được bài báo dùng, không gắn 10,935 m cho Cameron. Giữ hình 2 giây khi cần đọc vật chứng.*
+*Dựng — Dùng ảnh DEEPSEA CHALLENGER và timeline 1960 → 2012 → bài báo 2015. Làm rõ 10,908 m là độ sâu chuyến lặn được bài báo dùng, không gắn 10,935 m cho Cameron. Chỉ dùng footage xác định là chuyến Deepsea Challenger 2012. Không ghép cảnh Nereus 2009 hay các chuyến lặn từ 2019 trở đi vào nhãn 10,908 m. Giữ hình 2 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
@@ -75,23 +75,23 @@ A team led by Natalya Gallo analyzed footage from the expedition. The published 
 
 The paper gives us something the flatfish report did not. It describes a community using records that can be reviewed. That changes the question. Instead of asking whether the floor looked empty to one visitor, we can ask which organisms were actually documented there.
 
-**09:15–11:13 | What the Challenger Deep footage documented**
+**09:12–10:47 | What the Challenger Deep footage documented**
 
-*Dựng — Tách ba thẻ HOLOTHURIANS, AMPHIPODS và XENOPHYOPHORES. Chỉ ghi cảnh quay Challenger Deep nếu nguồn xác định đúng chuyến và độ sâu. Hình thay thế dùng nhãn SPECIMEN IMAGE hoặc SCHEMATIC. Giữ hình 3 giây khi cần đọc vật chứng.*
+*Dựng — Tách ba thẻ HOLOTHURIANS, AMPHIPODS và XENOPHYOPHORES. Chỉ ghi cảnh quay Challenger Deep nếu nguồn xác định đúng chuyến và độ sâu. Hình thay thế dùng nhãn SPECIMEN IMAGE hoặc SCHEMATIC. Chỉ dùng footage xác định là chuyến Deepsea Challenger 2012. Không ghép cảnh Nereus 2009 hay các chuyến lặn từ 2019 trở đi vào nhãn 10,908 m. Giữ hình 3 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
-The researchers documented sea cucumbers, amphipods and xenophyophores at Challenger Deep. Put those names next to the right images. Sea cucumbers are animals. Amphipods are crustaceans. Xenophyophores belong to a group of single-celled organisms that can grow large enough to stand out on the seafloor. They are three very different kinds of life in the same frame of evidence.
+The researchers documented sea cucumbers, amphipods and xenophyophores at Challenger Deep. And one thing is missing from that list. The study reports no fish at the hadal sites it examined, Challenger Deep included. That does not prove no fish could ever pass through. A few hours of footage cannot cover a whole trench. But the camera that returned to the floor did not confirm the 1960 report. Put those names next to the right images. Sea cucumbers are animals. Amphipods are crustaceans. Xenophyophores belong to a group of single-celled organisms that can grow large enough to stand out on the seafloor. They are three very different kinds of life in the same frame of evidence.
 
-Look at a sea cucumber first. A pale body on pale sediment does not give a camera much contrast. Once you have a clear image or a sequence, its form has context. A field of them across the floor says more than one indistinct shape appearing at the edge of a window. It also gives a reason to be careful with names. An unfamiliar animal seen briefly from an awkward angle can give you a familiar silhouette.
+A pale sea cucumber against pale sediment can be hard to make out. In a brief glimpse, an unfamiliar animal can look like a shape you already know.
 
-You may see suggestions that the Trieste crew mistook a sea cucumber for a fish. The later record shows that sea cucumbers belong on the list of plausible animals found there. It does not identify the individual shape from nineteen sixty. There is no shared frame or specimen linking the two observations. Keep the sea cucumber as a possible explanation on the evidence board, with a question mark.
+A sea cucumber is one possible explanation for the shape Trieste reported.
 
 And this is where the empty-looking floor becomes interesting in its own right. The expedition did not need to find the reported fish for the dive to reveal something important. It produced evidence for a community of organisms living under the pressure that made the original sighting so surprising.
 
-**11:13–13:13 | How a fish became a specimen**
+**10:47–13:07 | How a fish became a specimen**
 
-*Dựng — Chỉ các mốc 6,898–7,966 m trên sơ đồ rãnh Mariana, rồi mở ảnh mẫu Pseudoliparis swirei từ bài báo. Minh họa CAMERA và SPECIMEN bằng hai thẻ. Không ghép hình cá vào cảnh 10,908 m. Giữ hình 2 giây khi cần đọc vật chứng.*
+*Dựng — Chỉ các mốc 6,898–7,966 m trên sơ đồ rãnh Mariana, rồi mở ảnh mẫu Pseudoliparis swirei từ bài báo. Minh họa CAMERA và SPECIMEN bằng hai thẻ. Không ghép hình cá vào cảnh 10,908 m. Ảnh mẫu vật ghi SPECIMEN · 6,898–7,966 m. Clip JAMSTEC ghi FILMED · MARIANA · 8,178 m · 2017. Không dùng chung một nhãn cho hai loại tư liệu. Giữ hình 2 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
@@ -103,51 +103,51 @@ Here the evidence becomes unusually tangible. A video can show a fish arriving u
 
 A baited camera or trap still has a limited view. It records animals that come close enough or enter the trap. Anything that avoids it can go unrecorded. But the moment one fish is found, there is positive evidence for a fish at that place and depth. That is the value of the Mariana specimens. They give us fish we can put on the map rather than a silhouette we have to interpret from memory.
 
+Cameras in the same trench have filmed snailfish a little deeper, down to about eight thousand one hundred seventy-eight meters in twenty seventeen. But a video is not a specimen, and even that record sits more than two and a half kilometers above Challenger Deep.
+
 And on that same map, the deepest of those specimens still sits nearly three kilometers above the reference line for Challenger Deep. The two discoveries belong in the same trench. They belong at very different heights on the depth scale.
 
-**13:13–15:12 | An even deeper fish in a different trench**
+**13:07–15:15 | An even deeper fish in a different trench**
 
-*Dựng — Chuyển bản đồ từ Mariana sang Izu–Ogasawara. Dùng footage của nhóm UWA nếu có quyền; ghi 8,336 m · FILMED và SPECIES UNDETERMINED. Không ghi bắt được cá ở mốc này. Giữ hình 2 giây khi cần đọc vật chứng.*
+*Dựng — Chuyển bản đồ từ Mariana sang Izu–Ogasawara. Dùng footage của nhóm UWA nếu có quyền; ghi 8,336 m · FILMED và SPECIES UNDETERMINED. Không ghi bắt được cá ở mốc này. Ảnh cá bắt được ghi 8,022 m · JAPAN TRENCH · CAPTURED · PSEUDOLIPARIS BELYAEVI. Không đặt ảnh này đứng riêng sau clip 8,336 m mà thiếu nhãn. Giữ hình 2 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
 There is another fish video we need to place correctly. In twenty twenty-two, a team working with the University of Western Australia and Tokyo University of Marine Science and Technology filmed a snailfish at eight thousand three hundred thirty-six meters. If you have seen a clip of a pale fish next to bait with that number attached, check the location on the expedition map. It is the Izu–Ogasawara Trench, south of Japan.
 
-That filmed observation matters. The fish itself is visible and the depth is documented. It also has a limit the researchers were careful to describe. The animal at that depth was not recovered as a specimen. The published report could identify it as a snailfish, while leaving its precise species unresolved. Fish caught during related work belong to separate observations and have separate depth records.
+That filmed observation matters. The fish itself is visible and the depth is documented. It also has a limit the researchers were careful to describe. The animal at that depth was not recovered as a specimen. The published report could identify it as a snailfish, while leaving its precise species unresolved. A few days later, the same team trapped two snailfish in the neighboring Japan Trench at eight thousand twenty-two meters, the first fish ever brought up from below eight thousand. But they came from a different trench, at a shallower depth, and they are not the animal in this video.
 
-Put three cards beside each other. Mariana specimens at depths up to seven thousand nine hundred sixty-six meters. A fish filmed at eight thousand three hundred thirty-six meters in a different trench. And the disputed eyewitness report from close to eleven thousand meters. There is enough evidence here to say that fish can live remarkably deep. There is an important gap before any of those records establishes a fish at the bottom of Challenger Deep.
+Put three cards beside each other. Mariana specimens at depths up to seven thousand nine hundred sixty-six meters. A fish filmed at eight thousand three hundred thirty-six meters in a different trench. And the disputed eyewitness report from close to eleven thousand meters. There is enough evidence here to say that fish can live remarkably deep.
 
 What could account for such a gap? It is tempting to reach for the bluntest explanation: pressure. But look at the other organisms on the floor. They are under the same pressure. The answer, if there is one, needs to say something about how a fish works.
 
-**15:12–17:10 | A clue from inside the fish**
+**15:15–17:14 | A clue from inside the fish**
 
-*Dựng — Minh họa protein và TMAO bằng sơ đồ, gắn HYPOTHESIS · YANCEY ET AL. 2014. Hiện cả mốc ước tính ~8,200 m và quan sát 8,336 m để cho thấy hai loại kết quả khác nhau. Giữ hình 3 giây khi cần đọc vật chứng.*
+*Dựng — Minh họa protein và TMAO bằng sơ đồ, gắn HYPOTHESIS · YANCEY ET AL. 2014. Tô mờ dải 8,000–8,500 m, nhãn HYPOTHESIS · ESTIMATED RANGE · YANCEY ET AL. 2014. Đặt chấm 8,336 m · FILMED nằm trong dải. Giữ hình 3 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
 Pressure can interfere with the way proteins do their jobs. Fish that live deep in the sea have chemical ways to help keep their proteins working. One compound studied in this context is trimethylamine N-oxide. On screen we will call it TMAO. It can help stabilize proteins under pressure.
 
-Paul Yancey and colleagues compared fish from a range of depths and found that the concentration of TMAO tended to rise with depth. Imagine extending that relationship down the graph. At some point, the extra dissolved material inside a fish would bring the concentration of its body fluids closer to that of the surrounding seawater. The study suggested that this trade-off could help explain why fish are scarce or absent below a certain depth. Their extrapolation put that transition near eight thousand two hundred meters.
+Paul Yancey and colleagues compared fish from a range of depths and found that the concentration of TMAO tended to rise with depth. Imagine extending that relationship down the graph. At some point, the extra dissolved material inside a fish would bring the concentration of its body fluids closer to that of the surrounding seawater. The study suggested that this trade-off could help explain why fish are scarce or absent below a certain depth. Their extrapolation put that transition near eight thousand two hundred meters, within a broader band of roughly eight thousand to eight and a half thousand. The fish filmed at eight thousand three hundred thirty-six meters falls inside that band, not beyond it. Researchers involved in that discovery describe the likely limit as somewhere between eight thousand two hundred and eight thousand four hundred meters. So the record does not break the hypothesis. It tests it right at the edge. And it still leaves more than two and a half kilometers of water above the floor of Challenger Deep.
 
-Look at the wording there. The researchers extrapolated from a measured pattern and proposed a biological constraint. A camera later filmed a fish deeper than that estimate. That observation matters because it shows that an approximate prediction should never be treated as a line nothing can cross. It does not make the underlying chemistry irrelevant. It gives later work a result the explanation has to accommodate.
+The proposal helps us think about why a fish might reach a different limit from a sea cucumber or an amphipod. That chemical explanation leaves the identity of the shape reported in nineteen sixty unresolved.
 
-The proposal helps us think about why a fish might reach a different limit from a sea cucumber or an amphipod. It cannot tell us which silhouette appeared in a window in nineteen sixty. That requires evidence about the sighting itself. These two questions can inform each other, but they remain two questions.
+**17:14–18:47 | The parts of the trench a dive cannot show**
 
-**17:10–19:17 | The parts of the trench a dive cannot show**
-
-*Dựng — Minh họa dấu chân camera, vùng ngoài khung và các loại quan sát. Hiện thẻ SOURCE · SITE · DEPTH · EVIDENCE trên mỗi ví dụ. Nếu dùng âm Challenger Deep, lấy bản có chú giải NOAA và ghi loại tín hiệu khi phát. Giữ hình 4 giây khi cần đọc vật chứng.*
+*Dựng — Minh họa dấu chân camera, vùng ngoài khung và các loại quan sát. Hiện thẻ SOURCE · SITE · DEPTH · EVIDENCE trên mỗi ví dụ. Nếu dùng âm Challenger Deep, lấy bản có chú giải NOAA và ghi loại tín hiệu khi phát. Nếu phát âm thanh, gắn SOURCE: DISTANT, không đặt nguồn phát lên đáy. Giữ hình 4 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
 There is one last mistake to avoid when looking at this record. A camera facing the seafloor can show what passed through its field of view during a deployment. It cannot show the rest of the trench at the same time. Even at one site, a camera pointed down samples a different set of things from a microphone listening in the water.
 
-In twenty fifteen, a NOAA-led research team deployed a hydrophone in Challenger Deep. The resulting record included sounds from several sources. The study showed that even this remote floor is connected acoustically to processes far beyond the patch a light could illuminate. That is a useful reminder of what an instrument selects. A sound can reach the recorder from elsewhere. Its presence in the record does not necessarily put the source on the seabed. The same attention to method is needed when we interpret the footage.
+In twenty fifteen, a NOAA-led team lowered a hydrophone into Challenger Deep, where it picked up sounds from far away. A camera sees only a few meters in front of its lens in a typical close-up. Each instrument selects what it records, so the place where you record a sound and the place where it was made can be far apart.
 
-What do we do with the gaps? We can narrow a claim to what was observed. A recorded dive found particular organisms at a geolocated site. A trap returned specimens from a measured range of depths. A fish video from Japan expands the known range of observations, but it does not fill an empty spot on a map of Mariana.
+Each observation belongs with its own site, depth and instrument.
 
 The missing pieces are still interesting. How much does the community vary across the different parts of Challenger Deep? How often do animals move through a camera's field of view? Those are questions future visits can test. They are more specific than the claim that the ocean is mysterious, and they tell us what a useful next expedition would have to record.
 
-**19:17–20:59 | Return to the window**
+**18:47–20:28 | Return to the window**
 
 *Dựng — Đặt ba thẻ cạnh nhau: REPORTED · TRIESTE 1960, DOCUMENTED · CHALLENGER DEEP 2012 và VERIFIED FISH RECORDS · SITE AND DEPTH. Kết bằng ảnh thật Trieste hoặc sơ đồ cửa sổ, tránh ghép footage khác chuyến vào hình. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -165,12 +165,16 @@ If you want to see what the next camera brings back, subscribe. The archive is f
 
 - [US Naval History and Heritage Command · Project Nekton và lịch sử Trieste](https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html) — ngày lặn, điều kiện quan sát, thời gian dưới đáy và tranh luận về lời kể cá dẹt. [Ảnh Trieste trước chuyến lặn](https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-96000/NH-96797.html). [Hồ sơ cấu tạo và tài liệu giáo dục của Hải quân Mỹ](https://www.history.navy.mil/content/history/museums/nmusn/education/additional-activities/trieste.html). Rà chú thích ảnh trước khi dựng.
 - [Greenaway và cộng sự · Revised depth of the Challenger Deep](https://repository.library.noaa.gov/view/noaa/33477/noaa_33477_DS1.pdf) — 10.935 ±6 m ở khoảng tin cậy 95%; xem phần phương pháp để phân biệt độ sâu quy đổi từ áp suất và độ cao trên đáy. [NOAA · Vị trí Challenger Deep](https://oceanservice.noaa.gov/facts/oceandepth.html).
-- [Gallo và cộng sự 2015 · Phân tích quan sát từ tàu lặn và lander](https://www.sciencedirect.com/science/article/pii/S0967063715000060) — ghi rõ 10.908 m cho quan sát Challenger Deep, cùng holothurians, amphipods và xenophyophores. [Tóm tắt dự án Scripps](https://scripps.ucsd.edu/news/vibrant-mix-marine-life-found-extreme-ocean-depths-scripps-analysis-reveals).
+- [Gallo và cộng sự 2015 · Phân tích quan sát từ tàu lặn và lander](https://www.sciencedirect.com/science/article/pii/S0967063715000060) — ghi rõ 10.908 m cho quan sát Challenger Deep, cùng holothurians, amphipods và xenophyophores. Tóm tắt ghi không quan sát thấy cá ở các điểm hadal. [Tóm tắt dự án Scripps](https://scripps.ucsd.edu/news/vibrant-mix-marine-life-found-extreme-ocean-depths-scripps-analysis-reveals).
 - [Gerringer và cộng sự · Mô tả Pseudoliparis swirei](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.4358.1.7) — 37 mẫu ở 6.898–7.966 m tại Mariana. Đây là khoảng độ sâu của bộ mẫu được mô tả, không phải toàn bộ phạm vi sinh sống.
 - [Jamieson và cộng sự · Quan sát cá ở 8.336 m](https://research-repository.uwa.edu.au/en/publications/new-maximum-depth-record-for-bony-fish-teleostei-scorpaeniformes-/) — Izu–Ogasawara, cá được ghi hình, không có mẫu vật ở đúng mốc này. [UWA · Video của nhóm khảo sát](https://www.uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish).
 - [Yancey và cộng sự · Giả thuyết giới hạn sinh hóa của cá](https://doi.org/10.1073/pnas.1322003111) — dùng từ estimate hoặc hypothesis khi ghi mốc khoảng 8.200 m. [Nghiên cứu về cá ốc vùng hadal](https://doi.org/10.1093/iob/obz004) hỗ trợ cách trình bày áp suất.
 - [Dziak và cộng sự · Âm thanh ghi tại Challenger Deep](https://repository.library.noaa.gov/view/noaa/61542/noaa_61542_DS1.pdf) — hydrophone triển khai năm 2015; phân biệt nơi đặt máy ghi với nguồn phát âm.
 - [Yesterday · Why the Mariana Trench Still Terrifies Scientists](https://www.youtube.com/watch?v=W5v_IrhO-1w) — tham khảo nhịp kể. Dùng các nguồn gốc ở trên cho dữ kiện và hình tư liệu.
+
+- [JAMSTEC/NHK · Công bố năm 2017](https://www.jamstec.go.jp/e/about/press_release/archive/2017/20170824.pdf) và [clip gốc ở 8.178 m](https://www.youtube.com/watch?v=3yG_sfow11Q) — cá ốc được quay tại Mariana. [Scientific American · Bài về mô tả Pseudoliparis swirei](https://www.scientificamerican.com/blog/artful-amoeba/worlds-new-deepest-fish-is-not-much-to-look-at-video/).
+- [UWA · 03/04/2023](https://www.uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish) — hai mẫu Pseudoliparis belyaevi bắt ở rãnh Nhật Bản tại 8.022 m, tách khỏi cá quay ở 8.336 m tại Izu–Ogasawara.
+- [Guinness World Records · Phỏng vấn Alan Jamieson, 04/2023](https://www.guinnessworldrecords.com/news/2023/4/snailfish-sink-to-new-lows-to-extend-their-record-as-the-worlds-deepest-fish-743278) — Jamieson nêu giới hạn ước tính khoảng 8.200–8.400 m và lưu ý vai trò của nhiệt độ.
 
 ## Quy ước bàn giao cho dựng
 
