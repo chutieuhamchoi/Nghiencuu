@@ -57,7 +57,6 @@ Here’s the catch. The tank had a specific response to the particles it was int
 **ARCHIVIST**
 
 Pause at that first chart. SNU is a rate per target atom, not a count of particles, so the short bar doesn't mean the team saw two and a half neutrinos. And the tank only responded to electron neutrinos above a certain energy. A low number could mean fewer neutrinos, or neutrinos the tank couldn't register. Telling those apart needed a detector that worked differently.
-Giữ ghi chú dựng của đoạn này, rút ngắn cho khớp lời mới.
 
 **04:43–06:25 | Một máy khác thấy dấu vết hướng về Mặt Trời**
 
@@ -113,13 +112,13 @@ Imagine opening the data before the researchers have worked out which signals ca
 
 The result comes from looking at the sample as a whole. Where in the detector did the events occur? How much light did they make? How were their directions distributed relative to the Sun? Those patterns help separate contributions statistically. The clean categories we draw on screen describe what the analysis is testing. Individual flashes don’t arrive with those categories attached.
 
-That is a useful prediction because it sets a test even before you compare the result with how many neutrinos a solar model says the core should produce. If the combined estimate is substantially higher than the electron estimate, there’s evidence of other active flavors in the arriving population.
+Here's the test, and it works before you even check the solar model. If every arriving neutrino were still an electron neutrino, the two estimates should agree. If the combined estimate is substantially higher than the electron estimate, other active flavors must be arriving.
 
 So the next chart is about two questions. Are we seeing more than electron neutrinos? And is the combined amount consistent with what the solar model predicted?
 
 **10:05–11:32 | Cột còn lại xuất hiện**
 
-*Dựng — Chuyển toàn màn hình từ HOMESTAKE · RATE (SNU) sang SUDBURY · FLUX (triệu/cm²/giây). Mở cột ELECTRON ≈1,76 trước, sau đó cột ALL ACTIVE ≈5,09 trên cùng thang SNO; hiện sai số theo bài báo và ghi BORON-8 SOLAR NEUTRINOS. Giữ 5 giây. Hiện thêm cột NON-ELECTRON ≈3,41 kèm 5.3σ. Chép sai số theo SNO: ±0,45 (thống kê), +0,48/−0,45 (hệ thống), hoặc +0,66/−0,64 khi ghép hai sai số. Đây là ước tính được bài báo công bố.*
+*Dựng — Chuyển toàn màn hình từ HOMESTAKE · RATE (SNU) sang SUDBURY · FLUX (triệu/cm²/giây). Ghi BORON-8 SOLAR NEUTRINOS. Ba cột đứng riêng cạnh nhau, không xếp chồng. Thứ tự hiện: ELECTRON ≈1,76 → ALL ACTIVE ≈5,09 → NON-ELECTRON ≈3,41 (5,3σ), mỗi cột kèm sai số theo bài báo SNO (với NON-ELECTRON: ±0,45 thống kê, +0,48/−0,45 hệ thống, hoặc +0,66/−0,64 khi ghép). Ghi chú nhỏ dưới biểu đồ: SEPARATE ESTIMATES — NOT A SUM. Giữ 5 giây sau khi đủ ba cột.*
 
 **ARCHIVIST**
 
@@ -155,4 +154,4 @@ The first number was low. It took a second way of counting to learn why.
 - **Tín hiệu hướng Mặt Trời:** Hình 4 của báo cáo năm 1998 cho phân bố góc electron tán xạ so với hướng Mặt Trời. Dùng hình này để giải thích nguồn, giữ khác biệt giữa biểu đồ hướng và số đếm Homestake. [Báo cáo thí nghiệm Super-Kamiokande](https://arxiv.org/pdf/astro-ph/9808098#page=4) · [Kết quả 300 ngày đầu](https://arxiv.org/abs/hep-ex/9805021)
 - **Sau Sudbury:** Borexino đo neutrino từ phản ứng proton–proton sơ cấp. Dùng như phép đo bổ sung với dải năng lượng khác. [Borexino Collaboration, Nature 2014](https://www.nature.com/articles/nature13702)
 
-- **Đối chiếu mô hình bằng địa chấn học Mặt Trời:** Mức khớp tốc độ âm thanh hạn chế các cách sửa mô hình, nhưng phép đối chiếu khi đó chưa loại trừ hoàn toàn lời giải từ mô hình Mặt Trời. [Bahcall](https://arxiv.org/pdf/hep-ph/9711358) · [Degl’Innocenti và cộng sự](https://arxiv.org/pdf/astro-ph/9702094)
+- **Đối chiếu mô hình bằng địa chấn học Mặt Trời:** Mức khớp tốc độ âm thanh hạn chế các cách sửa mô hình, nhưng phép đối chiếu khi đó chưa loại trừ hoàn toàn lời giải từ mô hình Mặt Trời. [Bahcall](https://arxiv.org/pdf/hep-ph/9711358) · [Christensen-Dalsgaard](https://arxiv.org/pdf/astro-ph/9702094)
