@@ -233,12 +233,12 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <div class="actions"><a class="btn" id="open-03" href="#tap-03" data-open="archive-3">Đọc kịch bản</a><a class="sub" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/03-joyita/kich-ban.md">Bản trên GitHub ↗</a><a class="btn" href="https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk" target="_blank" rel="noopener">Tải hồ sơ sản xuất (ZIP) ↗</a><a class="sub" href="https://drive.google.com/drive/folders/1qPNZXO31WtLsgOHlfdmSR9hmGn7vmC4B" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
     </article>
     <article class="case" data-episode="solar-04">
-      <div class="case-top"><span class="ep">Tập 04 · 2 phần</span><span class="chip" data-g="work">Chờ duyệt kịch bản</span></div>
+      <div class="case-top"><span class="ep">Tập 04 · 2 phần</span><span class="chip" data-g="work">Đã chốt kịch bản</span></div>
       <h3>Bên dưới bề mặt Mặt Trời có gì?</h3>
       <dl class="meta">
         <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
-        <dt>Phần 1</dt><dd>How Scientists See Inside the Sun · khoảng 15 phút</dd>
-        <dt>Phần 2</dt><dd>The Case of the Sun’s Missing Particles · khoảng 15 phút</dd>
+        <dt>Phần 1</dt><dd>How Scientists See Inside the Sun · 11:48</dd>
+        <dt>Phần 2</dt><dd>The Case of the Sun’s Missing Particles · 12:30</dd>
       </dl>
       <div class="actions"><a class="btn" href="#tap-04-phan-1" data-open="solar-04">Đọc Phần 1</a><a class="btn" href="#tap-04-phan-2" data-open="solar-04">Đọc Phần 2</a></div>
     </article>
@@ -299,9 +299,9 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 <script>
 'use strict';
 const key = 'nghiencuu.the-masked-archivist.v1';
-const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch bản','Dựng video','Đã bàn giao','Sẵn sàng đăng','Đã xuất bản'];
-const stageColors = ['#4b5257','#66737d','#8a9eac','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
-const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= 4 ? 'done' : 'work';
+const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch bản','Đã chốt kịch bản','Dựng video','Đã bàn giao','Sẵn sàng đăng','Đã xuất bản'];
+const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
+const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
   'archive-3': {href:'https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk', label:'Hồ sơ sản xuất · Drive'},
   'archive-1': {href: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk', label: 'Gói ZIP · Drive'},
@@ -354,10 +354,10 @@ const initialTopics = [
   {
     "id": "solar-04",
     "title": "Bên dưới bề mặt Mặt Trời có gì?",
-    "stage": "Viết kịch bản",
+    "stage": "Đã chốt kịch bản",
     "source": "https://science.nasa.gov/svs/sounds-of-the-sun/",
     "due": "",
-    "notes": "Làm sao xác định cấu trúc bên trong và kiểm chứng các phản ứng ở lõi Mặt Trời?\n\nGợi ý minh họa: Phần 1 dùng dữ liệu SOHO, bản đồ dao động và mặt cắt suy ra. Phần 2 dùng phép đo Homestake, Super-Kamiokande, Sudbury và Borexino.\n\nHai bản lời khoảng 15 phút mỗi phần, chờ duyệt."
+    "notes": "Làm sao xác định cấu trúc bên trong và kiểm chứng các phản ứng ở lõi Mặt Trời?\n\nGợi ý minh họa: Phần 1 dùng dữ liệu SOHO, bản đồ dao động và mặt cắt suy ra. Phần 2 dùng phép đo Homestake, Super-Kamiokande, Sudbury và Borexino.\n\nHai kịch bản đã được duyệt ngày 07/12/2026. Mốc dựng Phần 1 là 11:48 và Phần 2 là 12:30. Sẵn sàng giao dựng."
   },
   {
     "id": "archive-4",
@@ -775,7 +775,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
-    if (item.id === 'archive-2' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
+    if ((item.id === 'archive-2' || item.id === 'solar-04') && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
     if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube});
     if (['archive-1', 'archive-2'].includes(item.id) && savedItem?.stage === 'Chờ nghiên cứu' || item.id === 'archive-3' && ['Chờ nghiên cứu', 'Kiểm chứng nguồn'].includes(savedItem?.stage)) {
       return {...savedItem, stage: item.stage};

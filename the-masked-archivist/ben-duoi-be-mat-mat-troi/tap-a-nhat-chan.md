@@ -2,7 +2,7 @@
 
 **Tiêu đề đề xuất:** *How Scientists See Inside the Sun*  
 **Thumbnail đề xuất:** Ảnh Doppler của đĩa Mặt Trời cạnh đường dao động, chữ **LISTEN TO THE SUN**.  
-**Thời lượng:** Khoảng 11:48 (1537 từ lời ARCHIVIST ở nhịp 132 từ/phút, 11:39 lời dẫn và 9 giây dừng xem vật chứng). Bản nháp chờ duyệt.
+**Thời lượng:** Khoảng 11:48 (1537 từ lời ARCHIVIST ở nhịp 132 từ/phút, 11:39 lời dẫn và 9 giây dừng xem vật chứng). Đã duyệt kịch bản ngày 07/12/2026. Sẵn sàng giao dựng.
 
 **00:00–00:56 | Một âm thanh không thu bằng micro**
 

@@ -2,7 +2,7 @@
 
 **Tiêu đề đề xuất:** *The Case of the Sun’s Missing Particles*  
 **Thumbnail đề xuất:** Một biểu đồ với hai cột **EXPECTED** và **DETECTED**, chữ **WHERE DID THEY GO?** Dùng số liệu Homestake và dự đoán cùng đơn vị.  
-**Thời lượng:** Khoảng 12:30 (1640 từ lời ARCHIVIST ở nhịp 132 từ/phút, 12:25 lời dẫn và 5 giây dừng xem vật chứng). Bản nháp chờ duyệt.
+**Thời lượng:** Khoảng 12:30 (1640 từ lời ARCHIVIST ở nhịp 132 từ/phút, 12:25 lời dẫn và 5 giây dừng xem vật chứng). Đã duyệt kịch bản ngày 07/12/2026. Sẵn sàng giao dựng.
 
 **00:00–00:57 | Chỗ trống trong phép đo**
 
