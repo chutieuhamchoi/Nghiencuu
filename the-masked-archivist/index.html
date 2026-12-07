@@ -185,6 +185,43 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 .filter-field select{min-width:0;max-width:100%;text-overflow:ellipsis}
 .case[hidden]{display:none}
 @media(max-width:520px){.filter-field{width:100%;display:grid}.filter-field select{width:100%}}
+
+/* Tabs */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 22px;overflow-x:auto}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font-weight:650;padding:10px 14px;min-height:44px;white-space:nowrap}
+.tabs button:hover{color:var(--text)}
+.tabs button[aria-selected=true]{color:var(--accent);border-bottom-color:var(--accent)}
+.tabs b{font-weight:600;font-size:.8rem;margin-left:6px;border:1px solid var(--line);border-radius:999px;padding:0 7px;color:var(--muted)}
+[role=tabpanel][hidden]{display:none}
+
+/* Music library */
+.lib-intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:16px}
+.lib-box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.lib-box h3{font-size:.95rem;margin-bottom:8px}
+.lib-box p{margin:0 0 6px;font-size:.92rem;color:#d9dad5}
+.lib-box p:last-child{margin-bottom:0}
+.lib-box ul{margin:0;padding-left:18px;font-size:.9rem;color:#d9dad5}
+.lib-box li{margin-bottom:4px}
+.lib-box .codes{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.codes li{border:1px solid var(--line);border-radius:6px;padding:2px 8px;font-size:.84rem;background:var(--surface2)}
+.codes li[data-reserved]{border-style:dashed;color:var(--muted)}
+.codes code,.trk code{font:600 .85rem/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--accent)}
+.tracks{display:grid;gap:12px}
+.trk{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:14px 18px;display:grid;gap:10px}
+.trk-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.trk h3{font:700 1.15rem/1.2 Georgia,"Times New Roman",serif;margin-right:auto}
+.trk .facts-line{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.88rem;color:var(--muted);margin:0}
+.trk p{margin:0}
+.trk audio{width:100%;max-width:520px;height:40px}
+.trk .actions{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.trk .btn{min-height:40px;padding:8px 14px}
+.trk details{border-top:1px solid var(--line);padding-top:8px}
+.trk summary{cursor:pointer;font-weight:600;font-size:.9rem;color:var(--muted)}
+.trk pre{white-space:pre-wrap;background:#111315;border:1px solid var(--line);border-radius:7px;padding:10px 12px;margin:8px 0 0;font:.86rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#d9dad5}
+.copy{background:transparent;border:1px solid #4a5157;color:var(--text);border-radius:6px;padding:4px 10px;font-size:.84rem;font-weight:600;min-height:32px}
+.copy:hover{border-color:var(--accent)}
+.mood{display:inline-flex;align-items:center;gap:6px;padding:2px 9px;border-radius:999px;border:1px solid #7a6638;background:#2b2618;font-size:.82rem;font-weight:600;white-space:nowrap}
+#lib-status{color:#f1d08a;font-weight:600;min-height:1.4em;margin:0}
 </style></head>
 <body>
 <header><div class="wrap bar">
@@ -193,6 +230,11 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 </div></header>
 
 <main class="wrap">
+<div class="tabs" role="tablist" aria-label="Mục của trang hồ sơ">
+  <button type="button" role="tab" id="tab-ho-so" aria-controls="panel-ho-so" aria-selected="true">Hồ sơ tập</button>
+  <button type="button" role="tab" id="tab-nhac-nen" aria-controls="panel-nhac-nen" aria-selected="false" tabindex="-1">Nhạc nền<b id="lib-count-tab">…</b></button>
+</div>
+<div id="panel-ho-so" role="tabpanel" aria-labelledby="tab-ho-so">
 <section aria-labelledby="now">
   <div class="section-head"><h2 id="now">Đã và đang thực hiện</h2><p>Cập nhật gần nhất <time datetime="2026-12-07">07/12/2026</time></p></div>
   <p><a href="https://drive.google.com/drive/folders/1lkHrIQmjden07RnLt4D-hiuWMrwImdi4">Thư mục sản xuất trên Drive</a> · <a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/nhan-dien-nhan-vat.md">Ảnh chuẩn và hướng dẫn dùng Archivist</a> · Mỗi tập có thư mục riêng trong 6. The-masked-archivist để lưu toàn bộ tệp bàn giao.</p>
@@ -306,8 +348,156 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
     </div>
   </div>
 </details>
+</div>
+
+<section id="panel-nhac-nen" role="tabpanel" aria-labelledby="tab-nhac-nen" hidden>
+  <div class="section-head"><h2 id="lib-title">Kho nhạc nền</h2><p id="lib-updated"></p></div>
+  <div class="lib-intro">
+    <div class="lib-box">
+      <h3>Dùng chung cho mọi video</h3>
+      <p>Nhạc không lời, đã cắt khoảng lặng và chuẩn hóa cùng mức -18 LUFS, MP3 320 kbps. Khi dựng, kéo nhạc xuống khoảng -20 đến -24 dB dưới giọng đọc.</p>
+      <p><a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/nhac-nen">Thư mục kho trên GitHub</a> · <a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/nhac-nen/README.md">Quy ước và cách thêm bài</a></p>
+    </div>
+    <div class="lib-box">
+      <h3>Mã bài BGM-&lt;NHÓM&gt;-&lt;SỐ&gt;</h3>
+      <ul class="codes" id="lib-moods"></ul>
+      <p style="margin-top:8px;font-size:.84rem;color:var(--muted)">Viền đứt: nhóm đã đặt chỗ, chưa có bài.</p>
+    </div>
+    <div class="lib-box">
+      <h3>Chọn nhạc theo đoạn</h3>
+      <ul id="lib-segments"></ul>
+    </div>
+  </div>
+  <div class="tools" role="group" aria-label="Lọc kho nhạc nền">
+    <label class="search"><span class="sr">Tìm bài nhạc</span><input id="lib-query" type="search" placeholder="Tìm theo mã, tên, phong cách hoặc mục đích dùng…" autocomplete="off"></label>
+    <label class="filter-field">Nhóm<select id="lib-mood"><option value="">Mọi nhóm</option></select></label>
+    <p class="count" id="lib-shown" role="status" aria-live="polite"></p>
+  </div>
+  <p id="lib-status" role="status"></p>
+  <div class="tracks" id="lib-tracks"><p class="loading">Đang tải danh mục nhạc nền…</p></div>
+</section>
 </main>
 <footer><div class="wrap"><a href="../">Về trang Nghiên cứu</a> · <a href="../youtube-ai-giai-doan-4/bao-cao-tong-hop.html">Báo cáo tổng hợp YouTube AI</a> · <a href="../kenh-youtube-ky-thuat-1/thu-nghiem.html">Thử nghiệm</a> · <a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/the-masked-archivist">Hồ sơ trên GitHub</a></div></footer>
+<script>
+'use strict';
+// Tabs + music library. Runs before the main script so its hashchange handler shows the right panel first.
+(() => {
+  const tabs = [...document.querySelectorAll('[role=tab]')];
+  const panelOf = tab => document.getElementById(tab.getAttribute('aria-controls'));
+  const select = (tab, focus) => {
+    for (const t of tabs) {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      panelOf(t).hidden = !on;
+    }
+    if (focus) tab.focus();
+  };
+  const musicTab = document.getElementById('tab-nhac-nen');
+  const fileTab = document.getElementById('tab-ho-so');
+  const fromHash = () => {
+    if (location.hash === '#nhac-nen') select(musicTab);
+    else if (location.hash) select(fileTab);
+  };
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => {
+      select(tab);
+      const url = location.pathname + location.search + (tab === musicTab ? '#nhac-nen' : '');
+      history.replaceState(null, '', url);
+    });
+    tab.addEventListener('keydown', e => {
+      const n = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1}[e.key];
+      if (n === undefined) return;
+      e.preventDefault();
+      const next = tabs[(n + tabs.length) % tabs.length];
+      select(next, true);
+      next.click();
+    });
+  });
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+
+  const pagesBase = 'https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/';
+  const sources = [new URL('../nhac-nen/catalog.json', location.href).href, 'https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/nhac-nen/catalog.json'];
+  const $ = id => document.getElementById(id);
+  const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter(k => k != null)); return n; };
+  const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  const fmtDate = d => d.split('-').reverse().join('/');
+  let data = null;
+  let fileBase = '';
+  const copy = async (text, btn, label) => {
+    try { await navigator.clipboard.writeText(text); btn.textContent = 'Đã chép'; }
+    catch { btn.textContent = 'Không chép được'; }
+    setTimeout(() => { btn.textContent = label; }, 1500);
+  };
+  const card = t => {
+    const mood = data.moods.find(m => m.id === t.mood);
+    const href = fileBase + t.file;
+    const shareUrl = pagesBase + t.file;
+    const name = t.file.split('/').pop();
+    const copyCode = el('button', {type: 'button', className: 'copy', textContent: 'Chép mã'});
+    copyCode.onclick = () => copy(t.code, copyCode, 'Chép mã');
+    const copyLink = el('button', {type: 'button', className: 'copy', textContent: 'Chép link'});
+    copyLink.onclick = () => copy(shareUrl, copyLink, 'Chép link');
+    const copyPrompt = el('button', {type: 'button', className: 'copy', textContent: 'Chép prompt'});
+    copyPrompt.onclick = () => copy('Style:\n' + t.style_prompt + '\n\nExclude:\n' + t.exclude, copyPrompt, 'Chép prompt');
+    return el('article', {className: 'trk', id: t.code},
+      el('div', {className: 'trk-top'}, el('code', {textContent: t.code}), el('h3', {textContent: t.title}), el('span', {className: 'mood', textContent: mood ? mood.name : t.mood})),
+      el('p', {className: 'facts-line'},
+        el('span', {textContent: 'Thời lượng ' + mmss(t.duration)}),
+        el('span', {textContent: 'Nhịp mục tiêu ' + t.bpm_target + ' BPM'}),
+        el('span', {textContent: t.loudness_lufs + ' LUFS'}),
+        t.loopable ? el('span', {textContent: 'Lặp được'}) : null,
+        el('span', {textContent: t.source})),
+      el('p', {textContent: t.description}),
+      el('p', {}, el('strong', {textContent: 'Dùng cho: '}), t.use_for.join(' · ')),
+      t.used_in && t.used_in.length ? el('p', {style: 'color:var(--muted);font-size:.9rem'}, 'Đã dùng: ' + t.used_in.join(' · ')) : null,
+      el('audio', {controls: true, preload: 'none', src: href}),
+      el('div', {className: 'actions'},
+        el('a', {className: 'btn', href, download: name, textContent: 'Tải MP3'}),
+        copyCode, copyLink),
+      el('details', {},
+        el('summary', {textContent: 'Phong cách và prompt Suno'}),
+        el('pre', {textContent: 'Style:\n' + t.style_prompt + '\n\nExclude:\n' + t.exclude}),
+        el('p', {style: 'margin-top:8px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.86rem;color:var(--muted)'}, copyPrompt, t.license_note || '')));
+  };
+  const render = () => {
+    const q = $('lib-query').value.trim().toLowerCase();
+    const m = $('lib-mood').value;
+    const list = data.tracks.filter(t => (!m || t.mood === m) && (!q || [t.code, t.title, t.description, t.style_prompt, t.use_for.join(' '), t.tags.join(' ')].join(' ').toLowerCase().includes(q)));
+    $('lib-tracks').replaceChildren(...(list.length ? list.map(card) : [el('p', {className: 'empty', textContent: 'Không có bài khớp bộ lọc.'})]));
+    $('lib-shown').textContent = 'Hiển thị ' + list.length + '/' + data.tracks.length + ' bài';
+  };
+  const load = async () => {
+    for (const src of sources) {
+      try {
+        const res = await fetch(src, {cache: 'no-cache'});
+        if (!res.ok) continue;
+        data = await res.json();
+        fileBase = src.startsWith(pagesBase.replace('/nhac-nen/', '')) || src.startsWith(location.origin) ? new URL('.', src).href : pagesBase;
+        break;
+      } catch {}
+    }
+    if (!data) { $('lib-tracks').replaceChildren(); $('lib-status').textContent = 'Không tải được danh mục nhạc nền. Mở thư mục kho trên GitHub để xem.'; $('lib-count-tab').textContent = '?'; return; }
+    const total = data.tracks.reduce((s, t) => s + t.duration, 0);
+    $('lib-count-tab').textContent = data.tracks.length;
+    $('lib-title').textContent = 'Kho nhạc nền · ' + data.tracks.length + ' bài';
+    $('lib-updated').textContent = 'Tổng ' + mmss(total) + ' · cập nhật ' + fmtDate(data.updated);
+    $('lib-moods').replaceChildren(...data.moods.map(mo => {
+      const n = data.tracks.filter(t => t.mood === mo.id).length;
+      const li = el('li', {title: mo.desc}, el('code', {textContent: mo.id}), ' ' + mo.name + (n ? ' · ' + n : ''));
+      if (mo.reserved && !n) li.dataset.reserved = '';
+      return li;
+    }));
+    $('lib-segments').replaceChildren(...data.segments.map(s => el('li', {}, s.segment + ': ', ...s.codes.flatMap((c, i) => [i ? ', ' : '', el('code', {textContent: c})]))));
+    for (const mo of data.moods) if (data.tracks.some(t => t.mood === mo.id)) $('lib-mood').append(el('option', {value: mo.id, textContent: mo.id + ' · ' + mo.name}));
+    $('lib-query').oninput = render;
+    $('lib-mood').onchange = render;
+    render();
+  };
+  load();
+})();
+</script>
 <script>
 'use strict';
 const key = 'nghiencuu.the-masked-archivist.v1';

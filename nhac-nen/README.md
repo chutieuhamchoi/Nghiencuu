@@ -1,0 +1,48 @@
+# Kho nhạc nền dùng chung
+
+Nhạc nền không lời cho mọi kênh và loại video trong dự án Nghiên cứu. Xem, nghe thử và tải trên trang: [The Masked Archivist · tab Nhạc nền](https://chutieuhamchoi.github.io/Nghiencuu/the-masked-archivist/#nhac-nen).
+
+- `catalog.json`: danh mục máy đọc được. Trang hồ sơ kênh đọc tệp này để hiện tab Nhạc nền.
+- `mp3/`: tệp nhạc đã xử lý, tên tệp bắt đầu bằng mã bài.
+
+## Quy ước mã
+
+`BGM-<NHÓM>-<SỐ>`, ví dụ `BGM-MYS-001`. Số chạy riêng trong từng nhóm, ba chữ số. Tên tệp: `<MÃ>_<ten-bai-khong-dau>.mp3`.
+
+| Nhóm | Ý nghĩa | Dùng cho |
+|---|---|---|
+| MYS | Bí ẩn | Cold open, lời chứng, đặt câu hỏi |
+| TEN | Căng thẳng tăng dần | Bản đồ, phương tiện, hành trình |
+| INV | Điều tra, phân tích | Bằng chứng, số liệu, so sánh nguồn |
+| WON | Kỳ thú, khám phá | Sinh vật, thiên nhiên, cơ chế khoa học |
+| RES | Khép hồ sơ, lắng đọng | Đoạn kết, outro |
+| THM | Nhạc chủ đề kênh | Intro, outro nhận diện (chưa có bài) |
+| EMO | Cảm xúc, bi kịch | Mất mát, thảm họa (chưa có bài) |
+| URG | Khẩn cấp, hành động | Sự cố, chạy đua thời gian (chưa có bài) |
+| TEC | Công nghệ, hiện đại | Video kỹ thuật, AI (chưa có bài) |
+
+## Danh sách bài
+
+| Mã | Tên | Thời lượng | Dùng cho | Tải |
+|---|---|---|---|---|
+| BGM-MYS-001 | The Window | 2:36 | Cold open, lời chứng | [MP3](mp3/BGM-MYS-001_the-window.mp3) |
+| BGM-TEN-001 | The Descent | 3:27 | Bản đồ, phương tiện, hành trình | [MP3](mp3/BGM-TEN-001_the-descent.mp3) |
+| BGM-INV-001 | Evidence Board | 1:53 | Bằng chứng, số liệu (lặp được) | [MP3](mp3/BGM-INV-001_evidence-board.mp3) |
+| BGM-WON-001 | Hadal Life | 3:33 | Sinh vật, cơ chế khoa học | [MP3](mp3/BGM-WON-001_hadal-life.mp3) |
+| BGM-RES-001 | Return to the Window | 3:02 | Đoạn kết, outro | [MP3](mp3/BGM-RES-001_return-to-the-window.mp3) |
+
+Link tải trực tiếp có dạng `https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/<tên tệp>`.
+
+## Xử lý kỹ thuật
+
+Mọi bài đã được cắt khoảng lặng đầu và cuối, fade 0,05 giây đầu và 0,5 giây cuối, rồi chuẩn hóa về -18 LUFS (true peak dưới -1,5 dBTP, tăng giảm tuyến tính, không nén). Xuất MP3 320 kbps, 48 kHz, stereo. Khi dựng, kéo nhạc xuống khoảng -20 đến -24 dB dưới giọng đọc.
+
+Bản WAV gốc không lưu trong repo để kho không phình to. Lưu WAV trên Drive nếu cần.
+
+## Thêm bài mới
+
+1. Tạo trên Suno, bật Instrumental, lưu lại Style và Exclude đã dùng.
+2. Chọn nhóm, lấy số tiếp theo trong nhóm đó.
+3. Xử lý như trên, đặt tệp vào `mp3/`.
+4. Thêm một mục vào `tracks` trong `catalog.json` và một dòng vào bảng ở trên.
+5. Ghi gói Suno lúc tạo vào `license_note` trước khi dùng cho video bật kiếm tiền.
