@@ -240,7 +240,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
         <dt>Phần 1</dt><dd>How Scientists See Inside the Sun · 11:48</dd>
         <dt>Phần 2</dt><dd>The Case of the Sun’s Missing Particles · 12:30</dd>
       </dl>
-      <div class="actions"><a class="btn" href="#tap-04-phan-1" data-open="solar-04">Đọc Phần 1</a><a class="btn" href="#tap-04-phan-2" data-open="solar-04">Đọc Phần 2</a></div>
+      <div class="actions"><a class="btn" href="ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-Handoff.zip" download>Tải gói bàn giao (ZIP)</a><a class="btn" href="#tap-04-phan-1" data-open="solar-04">Đọc Phần 1</a><a class="btn" href="#tap-04-phan-2" data-open="solar-04">Đọc Phần 2</a></div>
     </article>
   </div>
 </section>
@@ -303,6 +303,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'solar-04': {href:'ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-Handoff.zip', label:'Gói bàn giao · ZIP'},
   'archive-3': {href:'https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk', label:'Hồ sơ sản xuất · Drive'},
   'archive-1': {href: 'https://drive.google.com/file/d/1A3cRbGip9vacY7o5Gk5uTdfV2elRybn_/view?usp=drivesdk', label: 'Gói ZIP · Drive'},
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
