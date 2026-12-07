@@ -1,6 +1,6 @@
 # The Masked Archivist — Why Hasn't the Ocean Drained Into the Earth?
 
-**Bản V2 · đã sửa theo phản biện của Tèo · chờ duyệt lời**
+**Bản V3 · chốt lời · sẵn sàng thu**
 
 **Tiêu đề chính thức:** Why Hasn't the Ocean Drained Into the Earth?
 
@@ -38,7 +38,7 @@ I’m the Masked Archivist. Let’s open the case.
 
 Start by following the water in the opposite direction. Back through the vent, down into the rock, and away from the patch of clams. Somewhere beneath those clams, seawater had found a way into the crust, picked up heat, and found a way back out.
 
-The Galápagos Rift is a spreading center. Two tectonic plates move apart there, and new oceanic crust forms between them. The rock fractures as it cools and shifts. Where those fractures connect, seawater can circulate. As it passes through hotter rock, it warms and reacts with the minerals around it. The heated fluid becomes buoyant relative to the surrounding cold water. Where it finds an open route upward, it can discharge back into the sea.
+The Galápagos Rift is a spreading center. Two tectonic plates move apart there, and new oceanic crust forms between them. The rock fractures as it cools and shifts. Where those fractures connect, seawater can circulate. As it passes through hotter rock, it warms and reacts with the minerals around it. The heated fluid is lighter than the cold water around it, so it rises. Where it finds an open route upward, it can discharge back into the sea.
 
 The cold water going in and the warm fluid coming out are parts of the same circulation. You can have both at once, a short distance apart.
 
@@ -46,7 +46,7 @@ Now follow the warm fluid after it leaves the vent. It mixes with cold seawater.
 
 At the surface, sunlight supplies the energy for most food webs. Down here, the chemistry of water that has passed through rock can sustain a community in the dark.
 
-Two years after the Galápagos discovery, *Alvin* visited another spreading center, the East Pacific Rise. The vents found there made the process easier to see. Dark plumes poured from mineral chimneys. Some vent fluids reached about 350 degrees Celsius. At that depth, the pressure is high enough for fluid at that temperature to emerge without boiling the way water would in a kitchen. The black plume comes from tiny mineral particles that form as the hot fluid meets cold seawater.
+Two years after the Galápagos discovery, *Alvin* visited another spreading center, the East Pacific Rise. The vents found there made the process easier to see. Dark plumes poured from mineral chimneys. Some vent fluids reached about 350 degrees Celsius. Down there, the pressure is so high that water this hot doesn't boil the way it would in a kitchen. The black plume comes from tiny mineral particles that form as the hot fluid meets cold seawater.
 
 *Hình: Cận dòng phun, rồi kéo ra để thấy lại hai mũi tên. Dừng đủ lâu để người xem đọc chiều dòng chảy.*
 
@@ -54,7 +54,7 @@ The clams at Galápagos and the black plume on the East Pacific Rise give us two
 
 So there’s our first answer. Some of the water that goes through the seafloor is circulating through it. Now zoom in on one of those cracks. What would have to happen for water to keep going down?
 
-## 04:07–06:08 — A crack needs somewhere to lead
+## 04:07–06:07 — A crack needs somewhere to lead
 
 *Giữ hình ngoài lời dẫn: 5 giây (ước tính).*
 
@@ -74,7 +74,7 @@ On Russia's Kola Peninsula, a Soviet borehole went more than twelve kilometers i
 
 So far, we’ve been treating the rock as stationary and asking how water gets through it. At the edge of the Pacific, the rock itself is about to move. That gives the ocean a second way down.
 
-## 06:08–11:30 — The second route | The seafloor goes down with it
+## 06:07–11:18 — The second route | The seafloor goes down with it
 
 *Giữ hình ngoài lời dẫn: 12 giây (ước tính).*
 
@@ -88,13 +88,11 @@ That gives the descending plate several ways to carry water. Sediment can hold s
 
 The distinction matters as the plate sinks. Squeeze wet sediment and some of its pore water can escape. Water incorporated into minerals may remain with the plate until it reaches conditions where those minerals break down. So the amount of water arriving at a trench can be very different from the amount reaching farther into the Earth.
 
-How do you find out how much gets in? At the Mariana Trench, a team led by Chen Cai put seismic instruments on the ocean floor and used recordings from nearby islands. They listened for more than a year, with nineteen seismometers on the seafloor and seven on nearby islands, recording everything from earthquakes to the background hum of the ocean. Their evidence came from the way seismic waves traveled through the approaching plate.
-
-Picture two signals taking similar routes through rock. One passes through a region where the waves travel more slowly. It arrives later. Collect enough recordings from different directions and you can work backward to estimate where the slower region lies.
+How do you find out how much gets in? At the Mariana Trench, a team led by Chen Cai listened for more than a year, with nineteen seismometers on the seafloor and seven on nearby islands, recording everything from earthquakes to the background hum of the ocean. Waves that travel along the seafloor slow down where the rock is hotter, more fractured, or holding water. Longer waves feel deeper rock than shorter ones. Compare enough of them, and you can map where the slow rock sits, and how deep it goes.
 
 A slow region has several possible explanations. Its temperature can affect the waves. So can the minerals present, the orientation of fractures, and water. The team had to interpret the shape and depth of the slow region together with what they knew about the plate. Their interpretation was that hydration extended well into the mantle portion of the plate, beneath its oceanic crust.
 
-When they added estimates for the water carried in the crust and sediment, they calculated that this part of the Mariana system takes in at least four point three times as much water as earlier calculations for the region. That number is about water entering the subduction zone. It also depends on how the team translated slow seismic waves into water content, which is why the same method needs testing at other trenches.
+When they added estimates for the water carried in the plate's crust, they calculated that this part of the Mariana system takes in at least four point three times more water than earlier estimates for the region. That number is about water entering the subduction zone. It also depends on how the team translated slow seismic waves into water content, which is why the same method needs testing at other trenches.
 
 *Hình: Hiện “≥4.3× previous regional estimate · WATER INPUT”. Giữ chữ “regional” trên màn hình. Sau đó chuyển sang mặt cắt Trung Mỹ cùng tỷ lệ.*
 
@@ -110,7 +108,7 @@ Every clue so far comes from instruments looking down at the plate from above. O
 
 To know what rock that deep can hold, you need a piece of it that came back up. One did, though not from Mariana. Half a world away, in Brazil, a volcanic eruption carried a diamond up from the deep mantle. It can't tell us where Mariana's water ends up. It can tell us what deep rock is able to hold.
 
-## 11:30–16:35 — The diamond | Water carried by solid rock
+## 11:18–16:22 — The diamond | Water carried by solid rock
 
 *Giữ hình ngoài lời dẫn: 13 giây (ước tính).*
 
@@ -122,7 +120,7 @@ A year later, a graduate student named John McNeill was scanning diamonds like t
 
 A mineral at the surface will sometimes tell you very little about what it was hundreds of kilometers underground. Bring it up, change the pressure and temperature, and it can transform. A diamond can protect a small inclusion during that journey. For a geologist, the material inside can be a rare piece of the deep Earth that survived the trip.
 
-This grain was ringwoodite. It was the first ringwoodite ever found from Earth itself. Until then, the mineral had turned up only in meteorites and in laboratory experiments. At the pressures found in the deeper part of the mantle transition zone, atoms in a common mantle mineral can arrange themselves into this more compact structure. Lab experiments had already shown that ringwoodite can accommodate hydrogen in its crystal. The diamond gave researchers a chance to test a natural sample.
+This grain was ringwoodite. It was the first ringwoodite ever found from Earth itself. Until then, the mineral had turned up only in meteorites and in laboratory experiments. At the pressures found in the deeper part of the mantle transition zone, the atoms of olivine, a common mantle mineral, pack themselves into this tighter structure. Lab experiments had already shown that ringwoodite can accommodate hydrogen in its crystal. The diamond gave researchers a chance to test a natural sample.
 
 They used the way the inclusion absorbed infrared light to look for the signature of hydroxyl, a hydrogen atom bonded to oxygen. Their first estimate was about one and a half percent of the grain's weight. A later recalibration put it near one point four. Either way, it's close to the most this mineral is known to hold, and it shows that at least one part of the deep mantle was wet.
 
@@ -130,25 +128,27 @@ They used the way the inclusion absorbed infrared light to look for the signatur
 
 Look at what the measurement is telling us. If we imagine a drop of seawater on a workbench, its molecules can move past one another. In ringwoodite, hydrogen can sit in defects in the crystal structure, bonded to oxygen. The two forms look completely different. Both matter when scientists try to account for where the planet’s water can be stored.
 
-Now move the camera back. In our diagram, the mantle transition zone extends from around 410 to 660 kilometers beneath the surface. Some of the minerals in that zone can hold appreciable amounts of water. Spread even a small fraction by weight through that much rock and the total could be very large. You may have seen headlines about an ocean beneath our feet. There's no hidden sea down there. If the transition zone holds that much water, it's held as hydrogen inside solid crystals. The crucial word there is *would*. The diamond tells us what was present in one grain from one part of the mantle. It doesn’t tell us how often we would find that concentration across the planet.
+Now move the camera back. In our diagram, the mantle transition zone extends from around 410 to 660 kilometers beneath the surface. Some of the minerals in that zone can hold appreciable amounts of water. Spread even a small fraction by weight through that much rock and the total could be very large. The crucial word is *could*. The diamond tells us what was present in one grain from one part of the mantle. It doesn't tell us how often we'd find that concentration across the planet.
+
+You may have seen headlines about an ocean beneath our feet. There's no hidden sea down there. If the transition zone does hold that much water, it's held as hydrogen inside solid crystals.
 
 A separate study tried to investigate part of that larger picture. Brandon Schmandt and colleagues examined seismic signals from beneath North America. In the lab, they recreated conditions near the bottom of the transition zone. When hydrated ringwoodite transformed into minerals stable at greater depths, it could release water and help generate a little melt. In some places where mantle rock was inferred to be descending, the seismic signals were consistent with that process.
 
 Two clues, with different strengths: a grain scientists could test directly, and seismic waves that cover far more ground but leave more room for interpretation. What neither can do yet is connect the water going in at the trenches to the water stored deep below. That takes one more step: accounting for what leaves the plate on its way down.
 
-## 16:35–19:50 — What comes back up?
+## 16:22–19:37 — What comes back up?
 
 *Giữ hình ngoài lời dẫn: 9 giây (ước tính).*
 
 *Hình: Dùng lại lát cắt hút chìm để người xem nhận ra địa hình. Dừng mũi tên ở ba nơi: nước thoát ở phần nông, khoáng vật giải phóng nước ở sâu hơn, phần còn lại đi theo mảng. Cho mũi tên đi vào vùng manti phía trên mảng trước khi hiện magma đi lên.*
 
+As the plate descends, it encounters increasing pressure and generally higher temperatures. Minerals that held water near the trench may become unstable. When some of them break down, they release water into the surrounding system.
+
 *Hình: Bản đồ tiền cung Mariana, đánh dấu Yinazao, Fantangisña, Asùt Tesoru. Nhãn SERPENTINITE MUD VOLCANO · IODP EXP. 366. Không gắn nhãn 'ocean water' cho bùn.*
 
-Some of the evidence for that return comes from the Mariana system itself. On the seafloor between the trench and the volcanic islands rise enormous mounds of mud, some up to fifty kilometers across. They are serpentinite mud volcanoes. Faults let fluids from the subduction zone seep upward, and those fluids turn mantle rock into serpentinite, a mineral that carries water in its structure.
+Some of the evidence for that release comes from the Mariana system itself. On the seafloor between the trench and the volcanic islands rise enormous mounds of mud, some up to fifty kilometers across. They are serpentinite mud volcanoes. Faults let fluids from the subduction zone seep upward, and those fluids turn mantle rock into serpentinite, a rock made largely of water-bearing serpentine minerals.
 
 A drilling expedition, IODP Expedition 366, cored three of them. The mud carried fragments of mantle rock altered by fluids released from the sinking plate, along with pieces of the plate itself. Here, at least, is rock we can hold that the descending plate's water has touched on its way back up.
-
-As the plate descends, it encounters increasing pressure and generally higher temperatures. Minerals that held water near the trench may become unstable. When some of them break down, they release water into the surrounding system.
 
 Some of that water moves into the hotter mantle above the plate. There, it can lower the temperature at which the rock begins to melt. A small amount of melt forms, collects, and can rise. Processes like this help explain why chains of volcanoes rise on the overriding plate, running roughly parallel to the trench.
 
@@ -160,7 +160,7 @@ If we were trying to calculate the fate of the ocean, each route would need its 
 
 We can now answer the question we began with. At a spreading center, much of the water that enters the crust can find its way back out. At a trench, a moving plate can carry some water deeper. Along that second route, some is released and can return to the surface, and some can remain in the interior for a very long time.
 
-## 19:50–21:26 — Closing | A planet can keep water in its rocks
+## 19:37–21:14 — Closing | A planet can keep water in its rocks
 
 *Giữ hình ngoài lời dẫn: 7 giây (ước tính).*
 
@@ -176,6 +176,14 @@ We began by asking where the ocean could go. The diamond shows just how much the
 
 *Hình: Giữ cảnh viên kim cương rồi cắt về dòng nước đang thoát ra khỏi đá. Để tiếng nền chạy qua điểm cắt và hiện end screen.*
 
+### Phát âm cho người thu
+
+- Juína: zhoo-EE-nuh
+- Chen Cai: chen TSAI
+- ringwoodite: RING-wood-ite
+- serpentinite: ser-PEN-tin-ite
+- hydroxyl: hy-DROX-il
+
 ### Nguồn đối chiếu theo cảnh
 
 - **Galápagos và East Pacific Rise** — [Corliss và cộng sự, 1979](https://pubs.usgs.gov/publication/70012604) · [Spiess và cộng sự, 1980](https://pubmed.ncbi.nlm.nih.gov/17779602/) · [Hồ sơ WHOI về hệ sinh thái miệng phun](https://www.whoi.edu/feature/history-hydrothermal-vents/impacts/view.html).
@@ -190,6 +198,7 @@ We began by asking where the ocean could go. The diamond shows just how much the
 1. Lát cắt sống núi và rãnh trong cùng một khung. Nước tuần hoàn qua đá rồi trở lại biển ở sống núi. Ở rãnh, mảng đá mang nước xuống sâu như băng chuyền.
 2. Phóng từ viên kim cương đến hạt 40 µm rồi vào nhóm OH trong mạng tinh thể, kèm bản đồ nhỏ Brazil. Cho thấy hydro gắn với oxy trong khối rắn.
 3. Sổ cái bốn ô “TRENCH INPUT”, “SHALLOW RELEASE”, “VOLCANIC RETURN” và “DEEP TRANSPORT”. Chỉ đặt “≥4.3×” ở ô đầu.
+4. Bộ ký hiệu dùng xuyên suốt tập: mũi tên xanh liền = nước đang chảy; chấm xanh = nước trong lỗ rỗng; lục giác vàng có chữ OH = nước gắn trong khoáng vật. Lục giác vàng phải xuất hiện trên mảng hút chìm (đồ họa 1), trong mạng tinh thể (đồ họa 2) và trên bùn serpentinite.
 
 ### Nguồn bổ sung
 
@@ -198,10 +207,8 @@ We began by asking where the ocean could go. The diamond shows just how much the
 - Núi lửa bùn — [IODP Expedition 366 Summary](https://publications.iodp.org/proceedings/366/101/366_101.html) · [Debret và cộng sự, Lithos](https://www.repository.cam.ac.uk/handle/1810/288466).
 - Galápagos — [WHOI Oceanus, The Discovery of Hydrothermal Vents](https://www.whoi.edu/oceanus/feature/the-discovery-of-hydrothermal-vents/) · [Ảnh ANGUS, WHOI](https://www.whoi.edu/ocean-learning-hub/multimedia/first-glimpse/).
 
-### Thời lượng V2
+### Thời lượng V3
 
-- 2.650 từ lời dẫn tiếng Anh. Từ có gạch nối tính là một từ. Tổng thời gian giữ hình ngoài lời dẫn ước tính 63 giây.
-- 130 từ/phút — đọc 20:23, tổng 21:26. Timeline dựa trên tốc độ này.
-- 140 từ/phút — đọc 18:56, tổng 19:59.
-
-*Điểm cần duyệt trước khi thu: câu C2 giữ nguyên lời Tèo gửi, trong đó gọi serpentinite là “a mineral”. IODP mô tả serpentinite là đá chứa khoáng vật nhóm serpentine.*
+- 2.623 từ lời dẫn tiếng Anh. Từ có gạch nối tính là một từ. Tổng thời gian giữ hình ngoài lời dẫn ước tính 63 giây.
+- 130 từ/phút — đọc 20:11, tổng 21:14. Timeline dựa trên tốc độ này.
+- 140 từ/phút — đọc 18:44, tổng 19:47.
