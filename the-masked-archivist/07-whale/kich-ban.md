@@ -1,6 +1,6 @@
 # The Masked Archivist — How Do Sperm Whales Hunt in Total Darkness?
 
-**V3 · Full script for review · Episode 07**
+**V4 · Recording script · Episode 07**
 
 **Target runtime:** 19:10, provisional. Allow space for the listening comparisons, diagrams and a read-through at documentary pace. Timecodes are editorial targets.
 
@@ -114,10 +114,6 @@ Follow one reconstructed squid with an unobtrusive “Visual reconstruction” l
 
 **Narration**
 
-Listen again to that transition.
-
-[PAUSE] 6 seconds.
-
 At a distance, the clicks are spaced out. Now, as the whale closes in, they come so quickly they merge into a buzz. In tag recordings studied by Alexandre Fais and colleagues, this terminal buzz involved two changes at once. The gaps became much shorter. The estimated sound level of each click also fell.
 
 The shorter gaps are easy to hear. The drop in level is harder, so we've kept both clips at the same playback level. Listen for two changes: how often the whale clicks, and how much sound goes into each click.
@@ -142,7 +138,7 @@ Between the first echo and the final buzz, the whale has closed the gap, picked 
 
 **Picture and sound**
 
-Review the long-range and close-range examples without music. Use the same audio treatment for the comparison. End on a breath and a wide surface shot. Leave room for an end screen.
+Review the long-range and close-range examples without music. Use the same audio treatment for the comparison. End on a breath and a wide surface shot. Leave room for an end screen. If designed audio is used, show the 'Estimated source levels' graphic during 'You might expect…'.
 
 **Narration**
 
@@ -154,7 +150,7 @@ Listen once more to the first sound.
 
 [PAUSE] 5 seconds.
 
-There is room between the clicks for echoes to return from animals ahead of the whale. The tag from Tønnesen’s study gives us a sense of how much information can come back during that part of the dive. Some returns form tracks. Only a small share of the animals behind those tracks became targets.
+There is room between the clicks for echoes to return from animals ahead of the whale. The tag from Tønnesen’s study gives us a sense of how much information can come back during that part of the dive. Some returns form tracks. Fewer than one in ten of the animals behind those tracks became targets.
 
 And here is the second sound.
 
@@ -162,7 +158,7 @@ And here is the second sound.
 
 The gaps shorten until the individual clicks almost blur together. The whale is dealing with a target close enough for quick updates to matter. In many tag recordings, the buzz ends with a sudden movement near the head. Together, they point to an attempt to catch the prey. Whether it succeeded, the tag cannot say.
 
-You might expect a whale closing in on its prey to get louder. Listen for what really changes. It sends pulses more often. And in the approaches researchers measured, each pulse carried less sound, not more.
+You might expect a whale closing in on its prey to get louder. In the approaches researchers measured, it did the opposite. It sent pulses more often, and each pulse carried less sound.
 
 That is how a sperm whale can hunt in darkness. It sends a pulse into the water and listens for what returns. It samples again as it swims, closing on a target from among the many animals ahead. And in the last part of that approach, it changes the timing of its clicks to keep up.
 
@@ -179,7 +175,7 @@ On the surface, the whale takes another breath. Below it, the prey are still mov
 
 **Reconstruction and graphic labels**
 
-Cue times are V3 estimates. Match each cue to the narration and confirm timing after the read-through.
+Cue times are editorial estimates. Match each cue to the narration and confirm timing after the read-through.
 
 | Review cue | On-screen treatment |
 |---|---|
@@ -194,7 +190,10 @@ Cue times are V3 estimates. Match each cue to the narration and confirm timing a
 
 - Clear playback rights for the opening (00:00–00:20), descent clicks (end of chapter 2, ~03:44), spaced clicks (after “Try listening to the spaced clicks again”), transition to buzz (end of “The view from a tag” and start of “The last metres”), level comparison (~11:20), and final replay (16:32–18:14).
 - The ~11:20 comparison and the level recap during 16:32–18:14 require clips from the same calibrated recording at matched playback gain. Preserve the relative levels when mixing. The opening uses matched gain as well. If the cues are designed audio, label them “Audio illustration.” Use the current opening bridge when cleared tag audio is unavailable.
-- If only designed or uncalibrated audio is available, use this at the ~11:20 comparison: “The shorter gaps are easy to hear. The drop in level is harder to judge by ear, so this graphic shows the estimated change instead.” Use this at the final replay (16:32–18:14): “You might expect a whale closing in on its prey to get louder. In the approaches researchers measured, it did the opposite: it sent pulses more often, and each pulse carried less sound.” Use the “Estimated source levels · Fais et al. 2016.” graphic for both comparisons. Keep the optional numeric comparison on screen only.
+- If only designed or uncalibrated audio is available, use this at the ~11:20 comparison: “The shorter gaps are easy to hear. The drop in level is harder to judge by ear, so this graphic shows the estimated change instead.” Use this at the final replay (16:32–18:14): “You might expect a whale closing in on its prey to get louder. In the approaches researchers measured, it did the opposite. It sent pulses more often, and each pulse carried less sound.” Use the “Estimated source levels · Fais et al. 2016.” graphic for both comparisons. Keep the optional numeric comparison on screen only.
+- For the ~11:20 fallback, keep the 12-second pause. Play two clips labelled “Audio illustration” and overlay “Estimated source levels · Fais et al. 2016”.
+- Record both versions of the ~11:20 comparison in the same session. Choose the take in the edit according to recording rights and calibration. The final replay uses the same narration in either version.
+- Pronunciation guide for the recording session. Tønnesen = “TUN-uh-sen”.
 - [Zenodo 3981161](https://zenodo.org/records/3981161) lists analysis scripts and MATLAB data for the echo display, with no standalone playable audio files. The record lists CC0 for the deposited files. Check the rights for any separately sourced audio.
 
 **Editorial notes**

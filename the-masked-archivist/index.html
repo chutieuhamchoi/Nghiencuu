@@ -306,10 +306,10 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <div class="actions"><a class="btn" href="06-ocean/Masked-Archivist-Tap06-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/6c24979bf6b659e9b7b8bd892cec38fd82cb3d25/the-masked-archivist/ocean-beneath-the-seafloor-script-draft.md" target="_blank" rel="noopener">Đọc kịch bản V3 trên GitHub ↗</a></div>
     </article>
     <article class="case" data-episode="whale-07" id="ho-so-whale-07">
-      <div class="case-top"><span class="ep">Tập 07</span><span class="chip" data-g="work">Viết kịch bản</span></div>
+      <div class="case-top"><span class="ep">Tập 07</span><span class="chip" data-g="done">Đã bàn giao</span></div>
       <h3>How Do Sperm Whales Hunt in Total Darkness?</h3>
-      <dl class="meta"><dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd><dt>Kịch bản</dt><dd>V2 · chờ duyệt · khoảng 19:10</dd></dl>
-      <div class="actions"><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/07-whale/kich-ban.md" target="_blank" rel="noopener">Đọc kịch bản đầy đủ V2 ↗</a></div>
+      <dl class="meta"><dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd><dt>Kịch bản</dt><dd>V4 · chốt thu · khoảng 19:10</dd></dl>
+      <div class="actions"><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/07-whale/kich-ban.md" target="_blank" rel="noopener">Đọc kịch bản V4 ↗</a><a class="btn" href="07-whale/Masked-Archivist-Tap07-V4-Handoff.zip" download>Tải hồ sơ bàn giao V4 (ZIP)</a></div>
       <details><summary>Xem đề cương ban đầu</summary>
 <p>Mục tiêu 19–21 phút. Theo một chuyến lặn từ mặt biển đến lúc áp sát con mồi để giải thích cách cá nhà táng định vị bằng tiếng vọng.</p>
 <ol>
@@ -549,6 +549,7 @@ const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c'
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
   'ocean-06': {href:'06-ocean/Masked-Archivist-Tap06-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
+  'whale-07': {href:'07-whale/Masked-Archivist-Tap07-V4-Handoff.zip', label:'Hồ sơ bàn giao V4 · ZIP'},
   'mariana-05': {href:'05-mariana/Masked-Archivist-Tap05-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'solar-04': {href:'ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'archive-3': {href:'https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk', label:'Hồ sơ sản xuất · Drive'},
@@ -628,10 +629,10 @@ const initialTopics = [
   {
     "id": "whale-07",
     "title": "How Do Sperm Whales Hunt in Total Darkness?",
-    "stage": "Viết kịch bản",
+    "stage": "Đã bàn giao",
     "source": "https://www.youtube.com/watch?v=CzVCh4nkMpw",
     "due": "",
-    "notes": "How Do Sperm Whales Hunt in Total Darkness?\n\nGợi ý minh họa: Theo cá nhà táng xuống sâu để giải thích cách nó dùng tiếng vọng tìm và áp sát con mồi.\n\nV2 · chờ duyệt, khoảng 19:10. Mở hồ sơ Tập 07 ở mục Đã và đang thực hiện để đọc kịch bản."
+    "notes": "How Do Sperm Whales Hunt in Total Darkness?\n\nGợi ý minh họa: Theo cá nhà táng xuống sâu để giải thích cách nó dùng tiếng vọng tìm và áp sát con mồi.\n\nV4 · chốt thu, khoảng 19:10. Đã bàn giao kịch bản, lời dẫn, mốc dựng và chapter YouTube."
   },
   {
     "id": "blue-hole-08",
@@ -1058,6 +1059,7 @@ try {
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
     if (item.id === 'ocean-06' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage, notes: savedItem.notes === 'V3 · sẵn sàng thu · khoảng 21:14' ? item.notes : savedItem.notes};
+    if (item.id === 'whale-07' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: /V2 · chờ duyệt|Đề cương 19–21 phút/.test(savedItem.notes) ? item.notes : savedItem.notes};
     if (item.id === 'mariana-05' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage, notes: savedItem.notes === 'Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng.' ? item.notes : savedItem.notes};
     if (item.id === 'solar-04' && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube, notes: savedItem.notes === item.notes.replace('Đã bổ sung link YouTube.', 'Kịch bản chờ duyệt.') ? item.notes : savedItem.notes});
     if (item.id === 'archive-2' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
