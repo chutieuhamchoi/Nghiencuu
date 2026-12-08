@@ -70,7 +70,9 @@ Now add another animal. A single click can send back more than one echo. The nea
 
 Try listening to the spaced clicks again.
 
-[PAUSE] 6 seconds. The silence between them gives the returning sound time to get back. Each new click gives the whale another chance to sample the water ahead. A useful echo might come back from well beyond the reach of a lamp.
+[PAUSE] 6 seconds.
+
+The silence between them gives the returning sound time to get back. Each new click gives the whale another chance to sample the water ahead. A useful echo might come back from well beyond the reach of a lamp.
 
 Sperm whales make these powerful clicks in their enormous nose. The outgoing sound is directional, so where the head is pointing matters. A beam diagram helps us see that. The water outside the beam is still full of animals, but our illustration follows the portion the whale is sweeping with sound at that moment.
 
@@ -150,11 +152,15 @@ From above, that is almost the same scene we started with. A breath at the surfa
 
 Listen once more to the first sound.
 
-[PAUSE] 5 seconds. There is room between the clicks for echoes to return from animals ahead of the whale. The tag from Tønnesen’s study gives us a sense of how much information can come back during that part of the dive. Some returns form tracks. Only a small share of the animals behind those tracks became targets.
+[PAUSE] 5 seconds.
+
+There is room between the clicks for echoes to return from animals ahead of the whale. The tag from Tønnesen’s study gives us a sense of how much information can come back during that part of the dive. Some returns form tracks. Only a small share of the animals behind those tracks became targets.
 
 And here is the second sound.
 
-[PAUSE] 5 seconds. The gaps shorten until the individual clicks almost blur together. The whale is dealing with a target close enough for quick updates to matter. In many tag recordings, the buzz ends with a sudden movement near the head. Together, they point to an attempt to catch the prey. Whether it succeeded, the tag cannot say.
+[PAUSE] 5 seconds.
+
+The gaps shorten until the individual clicks almost blur together. The whale is dealing with a target close enough for quick updates to matter. In many tag recordings, the buzz ends with a sudden movement near the head. Together, they point to an attempt to catch the prey. Whether it succeeded, the tag cannot say.
 
 You might expect a whale closing in on its prey to get louder. Listen for what really changes. It sends pulses more often. And in the approaches researchers measured, each pulse carried less sound, not more.
 
