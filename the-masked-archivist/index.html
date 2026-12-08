@@ -286,14 +286,14 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <div class="actions"><a class="btn" href="ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="#tap-04" data-open="solar-04">Đọc kịch bản bản gộp</a></div>
     </article>
     <article class="case" data-episode="mariana-05">
-      <div class="case-top"><span class="ep">Tập 05</span><span class="chip" data-g="work">Đã chốt kịch bản</span></div>
+      <div class="case-top"><span class="ep">Tập 05</span><span class="chip" data-g="done">Đã bàn giao</span></div>
       <h3>Hồ sơ rãnh Mariana</h3>
       <p class="en">What Did They Actually See at the Bottom of the Mariana Trench?</p>
       <dl class="meta">
         <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
         <dt>Định dạng</dt><dd>Một video · khoảng 20:40 · 11 đoạn</dd>
       </dl>
-      <p>Gói V3 sẵn sàng giao dựng, gồm kịch bản, lời dẫn, mốc dựng và chapter YouTube.</p>
+      <p>Đã bàn giao gói V3 để dựng, gồm kịch bản, lời dẫn, mốc dựng và chapter YouTube.</p>
       <div class="actions"><a class="btn" href="05-mariana/Masked-Archivist-Tap05-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="#tap-05-mariana" data-open="mariana-05">Đọc kịch bản V3</a></div>
     </article>
     <article class="case" data-episode="ocean-06">
@@ -610,10 +610,10 @@ const initialTopics = [
   {
     "id": "mariana-05",
     "title": "Hồ sơ rãnh Mariana",
-    "stage": "Đã chốt kịch bản",
+    "stage": "Đã bàn giao",
     "source": "https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
     "due": "",
-    "notes": "Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng."
+    "notes": "Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Đã bàn giao gói ZIP V3 để dựng."
   },
   {
     "id": "ocean-06",
@@ -1055,6 +1055,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
+    if (item.id === 'mariana-05' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage, notes: savedItem.notes === 'Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng.' ? item.notes : savedItem.notes};
     if (item.id === 'solar-04' && savedItem?.stage === 'Đã chốt kịch bản') return {...savedItem, stage: item.stage, notes: item.notes};
     if ((item.id === 'archive-2' || item.id === 'solar-04') && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
     if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube});
