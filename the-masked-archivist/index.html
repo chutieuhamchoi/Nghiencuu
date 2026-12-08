@@ -275,7 +275,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <div class="actions"><a class="btn" id="open-03" href="#tap-03" data-open="archive-3">Đọc kịch bản</a><a class="sub" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/03-joyita/kich-ban.md">Bản trên GitHub ↗</a><a class="btn" href="https://drive.google.com/file/d/1U3KKNYd7p1Mwjyr-JIey6lZQCvHpWlLH/view?usp=drivesdk" target="_blank" rel="noopener">Tải hồ sơ sản xuất (ZIP) ↗</a><a class="sub" href="https://drive.google.com/drive/folders/1qPNZXO31WtLsgOHlfdmSR9hmGn7vmC4B" target="_blank" rel="noopener">Mở thư mục tập trên Drive ↗</a></div>
     </article>
     <article class="case" data-episode="solar-04">
-      <div class="case-top"><span class="ep">Tập 04</span><span class="chip" data-g="work">Bản gộp đầy đủ chờ duyệt</span></div>
+      <div class="case-top"><span class="ep">Tập 04</span><span class="chip" data-g="done">Đã xuất bản</span></div>
       <h3>Bên dưới bề mặt Mặt Trời có gì?</h3>
       <p class="en">How We See Inside the Sun — and Why Its Particles Went Missing</p>
       <dl class="meta">
@@ -602,10 +602,11 @@ const initialTopics = [
   {
     "id": "solar-04",
     "title": "Bên dưới bề mặt Mặt Trời có gì?",
-    "stage": "Viết kịch bản",
+    "stage": "Đã xuất bản",
+    "youtube": "https://youtu.be/ygfhGL-B2LE?si=mQ5sD21NnZznGECG",
     "source": "https://science.nasa.gov/svs/sounds-of-the-sun/",
     "due": "",
-    "notes": "Làm sao xác định cấu trúc bên trong và kiểm chứng các phản ứng ở lõi Mặt Trời?\n\nBản gộp đầy đủ V3 gồm một video dài khoảng 23:59, nối địa chấn học Mặt Trời với phép đo neutrino. Gói bàn giao V3 đã có. Kịch bản chờ duyệt."
+    "notes": "Làm sao xác định cấu trúc bên trong và kiểm chứng các phản ứng ở lõi Mặt Trời?\n\nBản gộp đầy đủ V3 gồm một video dài khoảng 23:59, nối địa chấn học Mặt Trời với phép đo neutrino. Gói bàn giao V3 đã có. Đã bổ sung link YouTube."
   },
   {
     "id": "mariana-05",
@@ -1057,8 +1058,8 @@ try {
     const savedItem = savedById.get(item.id);
     if (item.id === 'ocean-06' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage, notes: savedItem.notes === 'V3 · sẵn sàng thu · khoảng 21:14' ? item.notes : savedItem.notes};
     if (item.id === 'mariana-05' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage, notes: savedItem.notes === 'Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng.' ? item.notes : savedItem.notes};
-    if (item.id === 'solar-04' && savedItem?.stage === 'Đã chốt kịch bản') return {...savedItem, stage: item.stage, notes: item.notes};
-    if ((item.id === 'archive-2' || item.id === 'solar-04') && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
+    if (item.id === 'solar-04' && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube, notes: savedItem.notes === item.notes.replace('Đã bổ sung link YouTube.', 'Kịch bản chờ duyệt.') ? item.notes : savedItem.notes});
+    if (item.id === 'archive-2' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage};
     if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube});
     if (['archive-1', 'archive-2'].includes(item.id) && savedItem?.stage === 'Chờ nghiên cứu' || item.id === 'archive-3' && ['Chờ nghiên cứu', 'Kiểm chứng nguồn'].includes(savedItem?.stage)) {
       return {...savedItem, stage: item.stage};
