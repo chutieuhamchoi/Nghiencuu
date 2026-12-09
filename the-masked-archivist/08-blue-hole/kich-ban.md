@@ -1,14 +1,14 @@
 # Why Are There Stalactites Under the Sea?
 
-**The Masked Archivist · Tập 08 · V1 · Chờ duyệt**
+**The Masked Archivist · Tập 08 · V2 · Chờ duyệt**
 
-**Thời lượng dự kiến** · 20:55 ở 132 từ/phút, gồm khoảng 21 giây giữ hình ngoài lời dẫn. Mốc cần căn theo bản thu.
+**Thời lượng dự kiến** · 19:57 (2.588 từ ở 132 từ/phút), gồm khoảng 21 giây giữ hình ngoài lời dẫn. Mốc cần căn theo bản thu.
 
 **Thumbnail đề xuất** · Cận nhũ đá dưới mái hang, đèn chiếu ngang, nền nước xanh. Chữ “A CAVE UNDERWATER?”
 
 ## 00:00–01:03 | Stone that remembers air
 
-*Dựng — 0–3 giây không lời. Mở cận nhũ đá dưới mép đá, vệt đèn quét ngang làm hiện đầu nhũ và hạt lơ lửng. Dùng cảnh được xác minh đúng Great Blue Hole hoặc gắn RECONSTRUCTION. Đến câu hỏi, cắt giữa nhũ dưới biển và giọt rơi từ đầu nhũ cùng bố cục. Trước giây 30 hiện NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR. Chỉ lên ảnh chuẩn Archivist đúng câu giới thiệu. Giữ hình ngoài lời dẫn khoảng 3 giây.*
+*Dựng — 0–3 giây không lời. Khung đầu tiên đã có đèn rọi lên nhũ, nhũ chiếm ít nhất nửa khung, đèn trượt dọc thân nhũ xuống đầu nhũ để tạo chuyển động, thấy rõ hạt lơ lửng. Không mở từ khung tối. Dùng cảnh được xác minh đúng Great Blue Hole hoặc gắn RECONSTRUCTION. Đến câu hỏi, cắt giữa nhũ dưới biển và giọt rơi từ đầu nhũ cùng bố cục. Trước giây 30 hiện NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR. Chỉ lên ảnh chuẩn Archivist đúng câu giới thiệu. Giữ hình ngoài lời dẫn khoảng 3 giây.*
 
 **ARCHIVIST**
 
@@ -66,7 +66,7 @@ One sample at fifty meters can't tell us what happened simultaneously in every c
 
 ## 09:07–12:30 | Moving the coastline
 
-*Dựng — Cố định vách đá trên màn hình. Hạ rồi nâng mực nước. Gắn SCHEMATIC · RELATIVE SEA LEVEL. Đặt ba thẻ AIR-FILLED CAVE → TRANSITIONAL WETLAND → MARINE ở đoạn lõi trầm tích. Giữ hình ngoài lời dẫn khoảng 3 giây.*
+*Dựng — Cố định vách đá trên màn hình. Hạ rồi nâng mực nước. Gắn SCHEMATIC · RELATIVE SEA LEVEL. Khi hạ mực nước, hiện SEA LEVEL ≥60 m LOWER WHEN THIS STALACTITE GREW · DILL ET AL. 1998. Ở cảnh lõi trầm tích, hiện FULLY MARINE BY ~5,700 YEARS AGO · SCHMITT ET AL. 2025. Đặt ba thẻ TERRESTRIAL → SWAMP → MARINE ở đoạn lõi trầm tích. Giữ hình ngoài lời dẫn khoảng 3 giây.*
 
 **ARCHIVIST**
 
@@ -82,7 +82,7 @@ Imagine holding the core and the stalactite beside each other. In the stalactite
 
 That's the time story. The next problem faced by the team going down in 2018 was much more immediate. How do you see the shape of a place that doesn't fit inside the reach of your lights?
 
-## 12:30–15:04 | Down through poor visibility
+## 12:30–14:40 | Down through poor visibility
 
 *Dựng — Mặt cắt hạ tàu lặn. Dùng hình chuyến khảo sát có quyền hoặc mô phỏng gắn nhãn. Đánh dấu ~300 FT · SULFIDE-BEARING WATER theo nhật ký Bergman, giữ khung dễ đọc trên điện thoại. Giữ hình ngoài lời dẫn khoảng 2 giây.*
 
@@ -94,9 +94,9 @@ Pilot Erika Bergman described visibility changing with the reach of the lights a
 
 The bottom, when they approached it on an initial descent, arrived sooner on the altimeter than they expected. They had come down over a ridge of sand near the side. There was deeper floor elsewhere. It was a reminder that a number can be both right and easy to misread. Distance to the ground beneath the vehicle is exactly what the pilot needs in that moment. It doesn't instantly tell them whether they've reached the deepest part of the hole.
 
-Picture two pilots approaching the same ridge from different sides. One sees it climb and takes a bearing. The other approaches a low trough and has to climb out. There might be enough detail in their accounts to work out where they crossed paths, or the details might fit more than one place. The expedition had a way to supplement the descriptions. Instead of relying on where the lamps happened to point, they could use sound to measure where surfaces were and then fit those measurements together.
+The expedition had a way to supplement the descriptions. Instead of relying on where the lamps happened to point, they could use sound to measure where surfaces were and then fit those measurements together.
 
-## 15:04–18:54 | Drawing a wall with echoes
+## 14:40–17:56 | Drawing a wall with echoes
 
 *Dựng — SCHEMATIC: xung đi/về → cự ly → đổi góc tàu nhẹ → bù tư thế → lượt quét chồng nhau. Dùng điểm có số đo, để trống vùng khuất. Bản quét gốc chỉ dùng khi có quyền. Giữ hình ngoài lời dẫn khoảng 3 giây.*
 
@@ -110,13 +110,11 @@ The survey used equipment at the surface and on the submersibles. The perspectiv
 
 Even then, some parts can be hidden. The absence of returns in a patch can mean the instrument never had a good path to see it. A finished model can look like a continuous object; check which areas came from measured returns before treating every smooth surface as equally certain. This is also why a close-up image remains valuable. The survey can put a ledge in the right place and relate it to the floor. Imagery can show a feature on it. Neither tells you, just by looking, which mineral was deposited before the sea arrived. For that, we'd still want the sample.
 
-Return to the sand ridge the pilot described. In one frame it can look like the bottom rises into the headlights. In a survey you can ask what the ridge is connected to, where it slopes, and which side still has a trough. The instruments don't erase the first impression. They give it a position, so the story someone tells about that first descent can be checked against the shape that other measurements imply.
-
 That is the trick of the Great Blue Hole. It gives you one clean circle at the surface. To make sense of the stone inside it, you have to look from more than one direction, and across more than one stretch of time.
 
-## 18:54–20:55 | Back at the ledge
+## 17:56–19:57 | Back at the ledge
 
-*Dựng — Trở lại đúng khung mở. Lặp hai hình cùng góc, lần lượt UNDERWATER TODAY / AIR-FILLED DURING GROWTH. Kết ở hình thật đã xác minh hoặc mô phỏng có nhãn. Giữ hình ngoài lời dẫn khoảng 2 giây.*
+*Dựng — Trở lại đúng khung mở. Lặp hai hình cùng góc, lần lượt UNDERWATER TODAY / AIR-FILLED DURING GROWTH. Nhắc lại thẻ SEA LEVEL ≥60 m LOWER một lần khi biển dâng trở lại khung. Kết ở hình thật đã xác minh hoặc mô phỏng có nhãn. Giữ hình ngoài lời dẫn khoảng 2 giây.*
 
 **ARCHIVIST**
 
@@ -131,8 +129,9 @@ The next time you see the Blue Hole from the air, look at the circle's edge. Som
 ## Nguồn và ghi chú dựng
 
 - [Dill và cộng sự, 1998 · Mẫu nhũ đá ở Lighthouse Reef](https://experts.mcmaster.ca/scholarly-works/1409513). Căn cứ cho mẫu ở bậc sâu khoảng 50 m, dấu tích giai đoạn tiếp xúc với không khí và xi măng khoáng hình thành trong môi trường biển. Dùng ảnh mặt cắt có nguồn hoặc sơ đồ minh họa, ghi rõ loại hình.
-- [Gischler và cộng sự · Lõi trầm tích Great Blue Hole](https://onlinelibrary.wiley.com/doi/10.1002/dep2.70021). Căn cứ cho chuỗi chuyển tiếp trên cạn, đầm lầy rồi hoàn toàn dưới biển.
+- [Gischler và cộng sự · Lõi trầm tích Great Blue Hole](https://onlinelibrary.wiley.com/doi/10.1002/dep2.70021). Căn cứ cho chuỗi chuyển tiếp trên cạn, đầm lầy rồi hoàn toàn dưới biển. Mục 4.2 (trang 16 của bản PDF) mô tả đầm lầy có rừng ngập mặn trong khoảng 7.200–5.700 năm trước.
+- [Schmitt và cộng sự, 2025 · Science Advances](https://www.science.org/doi/10.1126/sciadv.ads5624). Căn cứ cho lõi trầm tích dài khoảng 30 m và các mốc ngập biển. Khoảng 7.200 năm trước bắt đầu giai đoạn biển hạn chế. Môi trường hoàn toàn dưới biển bắt đầu khoảng 5.700 năm trước (lớp C).
 - [Fabien Cousteau Ocean Learning Center · Hồ sơ chuyến khảo sát](https://fabiencousteau.com/project/belize-blue-hole-expedition/) và [nhật ký của phi công Erika Bergman](https://www.southernfriedscience.com/logs-from-a-majestic-pit-of-acid-diving-belizes-blue-hole-with-erika-bergman/). Căn cứ cho góc nhìn của đoàn tàu lặn, lớp nước chứa sulfua và gờ cát.
 - [SBG Systems · Thiết bị định vị và sonar](https://www.sbg-systems.com/case-studies/survey-great-blue-hole-ellipse-ins/). Dùng để đối chiếu thiết bị và nguyên lý ghép dữ liệu khảo sát.
 - [Nhận diện nhân vật](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/nhan-dien-nhan-vat.md). Dùng ảnh chuẩn tại câu “I'm the Masked Archivist”.
-- [Video tham khảo của LetsGoSwimmin’](https://www.youtube.com/watch?v=LWY1Fq8YA3g). Chưa xác minh được đoạn mở thực tế trong phiên này.
+- [Video tham khảo của LetsGoSwimmin’](https://www.youtube.com/watch?v=LWY1Fq8YA3g). Đã xác minh: video tham khảo mở bằng mặt biển, người lặn hoạt hình và thẻ PITCH-BLACK NOTHINGNESS, không trùng đoạn mở của tập này.
