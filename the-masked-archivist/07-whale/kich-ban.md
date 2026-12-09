@@ -1,6 +1,6 @@
 # The Masked Archivist — How Do Sperm Whales Hunt in Total Darkness?
 
-**V4 · Recording script · Episode 07**
+**V4.1 · Recording script · Episode 07**
 
 **Target runtime:** 19:10, provisional. Allow space for the listening comparisons, diagrams and a read-through at documentary pace. Timecodes are editorial targets.
 
@@ -10,7 +10,15 @@
 
 **Picture and sound**
 
-Open with spaced clicks, then a short buzz. Let the first sounds play without music. Use cleared recordings or label designed audio “Audio illustration.” Reveal the title, then cut to the whale at the surface. Play the clicks and the buzz at matched playback gain.
+0:00–0:03: Open on a close-up of a sperm whale's head swimming slowly toward camera in bright blue water near the surface. Use cleared, sourced footage only. Each click sends a white pulse ring outward from the head, labelled AUDIO ILLUSTRATION.
+On 'One click. A gap. Another click.': run a waveform strip along the bottom of the frame, one spike per click, synced to the audio, labelled CLICK. During the first 3-second pause, show one pulse travelling to a faint squid silhouette and a small echo returning to the whale's head, labelled SCHEMATIC.
+On 'Now listen…' and the second pause: the spikes bunch into a dense band labelled BUZZ, pulse rings follow each other continuously, and the squid silhouette is now close. Show CLICK and BUZZ side by side for one beat.
+On 'So how does a sperm whale find a meal down there?': the whale dives and the frame darkens with depth.
+On 'The first can carry far enough to bring back echoes…': replay the outgoing pulse and returning echo graphic.
+On 'From the surface…': real footage of the whale breathing and lifting its flukes.
+Cut to the standard Archivist image exactly on the word 'I'm' and hold through 'Let's open the case.'
+Reveal the title after 'Let's open the case.', then cut to the whale diving to lead into 01:40.
+Let the first sounds play without music. Use cleared recordings or label designed audio 'Audio illustration.' Play the clicks and the buzz at matched playback gain.
 
 **Narration**
 
@@ -24,11 +32,11 @@ Now listen to what happens when the gap almost disappears.
 
 [PAUSE] 3 seconds.
 
+So how does a sperm whale find a meal down there? And once it has found something, how does it stay with it long enough to catch it?
+
 Both sounds are made by a sperm whale. The first can carry far enough to bring back echoes from animals well ahead of it. The second comes as the whale closes in. By then, the animal it is pursuing may be moving, turning, or trying to escape. The whale keeps clicking.
 
 From the surface, all we see is a back, a breath, and a tail rising out of the water. Then the whale is gone. Underneath it lies a world where daylight fades and the animals it hunts can be hard to see even at close range.
-
-So how does a sperm whale find a meal down there? And once it has found something, how does it stay with it long enough to catch it?
 
 To answer that, we'll follow one dive and hear what those sounds are like. And one of those two sounds hides a surprise. We'll come back to it.
 
