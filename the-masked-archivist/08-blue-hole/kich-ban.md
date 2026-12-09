@@ -1,6 +1,6 @@
 # Why Are There Stalactites Under the Sea?
 
-**The Masked Archivist · Tập 08 · V2 · Chờ duyệt**
+**The Masked Archivist · Tập 08 · V2 · Chốt thu và dựng**
 
 **Thời lượng dự kiến** · 19:57 (2.588 từ ở 132 từ/phút), gồm khoảng 21 giây giữ hình ngoài lời dẫn. Mốc cần căn theo bản thu.
 
