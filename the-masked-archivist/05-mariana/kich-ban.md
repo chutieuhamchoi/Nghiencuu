@@ -2,12 +2,12 @@
 
 **Tiêu đề làm việc:** *What Did They Actually See at the Bottom of the Mariana Trench?*  
 **Thumbnail đề xuất:** Cửa sổ tàu Trieste và mặt cắt xuống Challenger Deep, chữ **A FISH DOWN HERE?**  
-**Thời lượng:** Khoảng 20:40 (2660 từ lời ARCHIVIST ở 132 từ/phút, cộng 31 giây giữ hình). Kịch bản V3 — chốt, giao dựng.  
+**Thời lượng:** Khoảng 20:43 (2660 từ lời ARCHIVIST ở 132 từ/phút, cộng 34 giây giữ hình). Kịch bản V3.1 — chốt, giao dựng.  
 **Câu hỏi trung tâm:** Lời kể về cá dẹt năm 1960 đứng vững đến đâu khi đối chiếu với footage và mẫu vật thu được sau đó?
 
-**00:00–01:24 | A fish in the deepest place on Earth?**
+**00:00–01:27 | A fish in the deepest place on Earth?**
 
-*Dựng — Mở bằng ảnh Trieste trước chuyến lặn. Hiện lời kể bằng thẻ EYEWITNESS REPORT · 1960. Giữ hình con vật ngoài khung. Hai mốc trên hình ghi rõ 8,336 m · IZU–OGASAWARA TRENCH · FILMED 2022 và 10,935 m · CHALLENGER DEEP. Sau câu hỏi, hiện ảnh chuẩn Archivist theo hướng dẫn nhận diện. Giữ hình 4 giây khi cần đọc vật chứng.*
+*Dựng — 0:00–0:03 không lời: góc nhìn qua ô cửa tròn Trieste, đèn rọi bùn, một vệt hình nhạt mờ nhấc lên tan vào bùn, chỉ số độ sâu chạy ở góc, nhãn RECONSTRUCTION, không dựng cá rõ nét. Câu 1: ảnh Trieste của Hải quân Mỹ. Câu 2: trở lại ô cửa, thẻ EYEWITNESS REPORT · 1960. Ngay câu 'Was there really a fish down there?': hiện hai mốc 8,336 m · IZU–OGASAWARA TRENCH · FILMED 2022 và 10,935 m · CHALLENGER DEEP kèm vạch khoảng cách. Chỉ hiện ảnh chuẩn Archivist ở câu 'I'm the Masked Archivist'. Giữ hình 7 giây khi cần đọc vật chứng.*
 
 **ARCHIVIST**
 
@@ -19,7 +19,7 @@ That gap leaves us with three pieces of evidence to examine. There is the origin
 
 I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
 
-**01:24–03:15 | Find the right place on the map**
+**01:27–03:18 | Find the right place on the map**
 
 *Dựng — Bản đồ Thái Bình Dương → Guam → rãnh Mariana → Challenger Deep. Dùng thước độ sâu từ mặt biển và đánh dấu 10,935 ±6 m theo Greenaway 2021. Khi hiện mốc cá, gắn Izu–Ogasawara cho mốc 8,336 m. Giữ hình 2 giây khi cần đọc vật chứng.*
 
@@ -33,7 +33,7 @@ How do you measure a place no ruler can reach? A ship can send a pulse of sound 
 
 For this case, the difference between two instruments reading a few meters apart is small. The distance between a confirmed fish observation and the deepest floor is measured in kilometers.
 
-**03:15–05:16 | A vessel built to reach the floor**
+**03:18–05:19 | A vessel built to reach the floor**
 
 *Dựng — Dùng ảnh Trieste của Hải quân Mỹ và sơ đồ có nhãn SCHEMATIC. Tách phao, cầu thép, cửa quan sát. Không minh họa vết nứt ở cửa chịu áp cạnh người lái. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -47,7 +47,7 @@ On board were Jacques Piccard and US Navy Lieutenant Don Walsh. They were carryi
 
 There is a moment in that history which shows how hard it is to interpret a sound or a sight under these conditions. During the descent, the men heard a sharp noise. The Navy account attributes it to cracking in an outer Plexiglas window, separate from the window that held back the pressure at the crew sphere. They continued. Reaching the bottom was an engineering achievement. Once the lights reached sediment, though, the question changed from whether they could get there to what they could reliably see.
 
-**05:16–07:18 | What the window could tell them**
+**05:19–07:21 | What the window could tell them**
 
 *Dựng — Hiện sơ đồ góc nhìn hẹp và bùn lơ lửng. Dùng RECONSTRUCTION cho hoạt họa mô phỏng. Thẻ FLATFISH-LIKE ANIMAL · REPORTED. Không dựng con cá rõ nét theo lời kể. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -61,7 +61,7 @@ A short encounter has real value. It tells us what a person remembered seeing an
 
 Keep that distinction on screen. The dive is established. The identification of a flatfish is disputed. Being certain about the first fact does not make the second one certain. The best way to move this case forward was to go back with instruments that could leave a record others could examine.
 
-**07:18–09:12 | Return with a camera**
+**07:21–09:15 | Return with a camera**
 
 *Dựng — Dùng ảnh DEEPSEA CHALLENGER và timeline 1960 → 2012 → bài báo 2015. Làm rõ 10,908 m là độ sâu chuyến lặn được bài báo dùng, không gắn 10,935 m cho Cameron. Chỉ dùng footage xác định là chuyến Deepsea Challenger 2012. Không ghép cảnh Nereus 2009 hay các chuyến lặn từ 2019 trở đi vào nhãn 10,908 m. Giữ hình 2 giây khi cần đọc vật chứng.*
 
@@ -75,7 +75,7 @@ A team led by Natalya Gallo analyzed footage from the expedition. The published 
 
 The paper gives us something the flatfish report did not. It describes a community using records that can be reviewed. That changes the question. Instead of asking whether the floor looked empty to one visitor, we can ask which organisms were actually documented there.
 
-**09:12–10:47 | What the Challenger Deep footage documented**
+**09:15–10:50 | What the Challenger Deep footage documented**
 
 *Dựng — Tách ba thẻ HOLOTHURIANS, AMPHIPODS và XENOPHYOPHORES. Chỉ ghi cảnh quay Challenger Deep nếu nguồn xác định đúng chuyến và độ sâu. Hình thay thế dùng nhãn SPECIMEN IMAGE hoặc SCHEMATIC. Chỉ dùng footage xác định là chuyến Deepsea Challenger 2012. Không ghép cảnh Nereus 2009 hay các chuyến lặn từ 2019 trở đi vào nhãn 10,908 m. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -89,7 +89,7 @@ A sea cucumber is one possible explanation for the shape Trieste reported.
 
 And this is where the empty-looking floor becomes interesting in its own right. The expedition did not need to find the reported fish for the dive to reveal something important. It produced evidence for a community of organisms living under the pressure that made the original sighting so surprising.
 
-**10:47–13:09 | How a fish became a specimen**
+**10:50–13:12 | How a fish became a specimen**
 
 *Dựng — Chỉ các mốc 6,898–7,966 m trên sơ đồ rãnh Mariana, rồi mở ảnh mẫu Pseudoliparis swirei từ bài báo. Minh họa CAMERA và SPECIMEN bằng hai thẻ. Không ghép hình cá vào cảnh 10,908 m. Ảnh mẫu vật ghi SPECIMEN · 6,898–7,966 m. Clip JAMSTEC ghi FILMED · MARIANA · 8,178 m · 2017 · ID NOT CONFIRMED. Không dùng chung một nhãn cho hai loại tư liệu. Giữ hình 2 giây khi cần đọc vật chứng.*
 
@@ -107,7 +107,7 @@ Cameras in the same trench have filmed a fish a little deeper, believed to be a 
 
 And on that same map, the deepest of those specimens still sits nearly three kilometers above the reference line for Challenger Deep. The two discoveries belong in the same trench. They belong at very different heights on the depth scale.
 
-**13:09–15:26 | An even deeper fish in a different trench**
+**13:12–15:29 | An even deeper fish in a different trench**
 
 *Dựng — Chuyển bản đồ từ Mariana sang Izu–Ogasawara. Dùng footage của nhóm UWA nếu có quyền; ghi 8,336 m · IZU–OGASAWARA TRENCH · FILMED · SPECIES UNDETERMINED. Không ghi bắt được cá ở mốc này. Ảnh cá bắt được ghi 8,022 m · JAPAN TRENCH · CAPTURED · PSEUDOLIPARIS BELYAEVI. Không đặt ảnh này đứng riêng sau clip 8,336 m mà thiếu nhãn. Giữ hình 2 giây khi cần đọc vật chứng.*
 
@@ -121,7 +121,7 @@ Put three cards beside each other. Mariana specimens at depths up to seven thous
 
 What could account for such a gap? It is tempting to reach for the bluntest explanation: pressure. But look at the other organisms on the floor. They are under the same pressure. The answer, if there is one, needs to say something about how a fish works.
 
-**15:26–17:26 | A clue from inside the fish**
+**15:29–17:29 | A clue from inside the fish**
 
 *Dựng — Minh họa protein và TMAO bằng sơ đồ. Tô mờ dải 8,000–8,500 m, nhãn HYPOTHESIS · ESTIMATED RANGE · YANCEY ET AL. 2014. Đặt chấm 8,336 m · FILMED nằm trong dải. Giữ hình 3 giây khi cần đọc vật chứng.*
 
@@ -133,7 +133,7 @@ Paul Yancey and colleagues compared fish from a range of depths and found that t
 
 The proposal helps us think about why a fish might reach a different limit from a sea cucumber or an amphipod. That chemical explanation leaves the identity of the shape reported in nineteen sixty unresolved.
 
-**17:26–18:58 | The parts of the trench a dive cannot show**
+**17:29–19:01 | The parts of the trench a dive cannot show**
 
 *Dựng — Minh họa dấu chân camera, vùng ngoài khung và các loại quan sát. Hiện thẻ SOURCE · SITE · DEPTH · EVIDENCE trên mỗi ví dụ. Nếu dùng âm Challenger Deep, lấy bản có chú giải NOAA và ghi loại tín hiệu khi phát. Nếu phát âm thanh, gắn SOURCE: DISTANT, không đặt nguồn phát lên đáy. Giữ hình 4 giây khi cần đọc vật chứng.*
 
@@ -147,7 +147,7 @@ Each observation belongs with its own site, depth and instrument.
 
 The missing pieces are still interesting. How much does the community vary across the different parts of Challenger Deep? How often do animals move through a camera's field of view? Those are questions future visits can test. They are more specific than the claim that the ocean is mysterious, and they tell us what a useful next expedition would have to record.
 
-**18:58–20:40 | Return to the window**
+**19:01–20:43 | Return to the window**
 
 *Dựng — Đặt ba thẻ cạnh nhau: REPORTED · TRIESTE 1960, DOCUMENTED · CHALLENGER DEEP 2012 và VERIFIED FISH RECORDS · SITE AND DEPTH. Kết bằng ảnh thật Trieste hoặc sơ đồ cửa sổ, tránh ghép footage khác chuyến vào hình. Giữ hình 3 giây khi cần đọc vật chứng.*
 
