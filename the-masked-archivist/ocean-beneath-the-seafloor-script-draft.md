@@ -16,7 +16,7 @@
 
 *Giữ hình ngoài lời dẫn: 12 giây (ước tính).*
 
-*Hình: Mở bằng NASA SVS #4823 “Draining the Oceans” (bản 4K có chỉ số mực nước). Giữ 4 giây đầu không lời. Câu 1–2: làm sáng sống núi Đông Thái Bình Dương. Câu 3: làm sáng rãnh Mariana. “And yet…”: tua ngược để nước lấp lại. “So where does it go?”: cắt đen 1 giây. Đoạn 1977: vào thẳng cận cảnh nước lung linh giữa đàn nghêu. Gắn nhãn góc “NASA SVS · data visualization” và credit “NASA's Scientific Visualization Studio”. Ảnh đầu tiên về đàn nghêu do bệ máy ảnh kéo ANGUS chụp. Nếu dùng ảnh này, ghi ANGUS TOWED CAMERA · 1977. Cảnh trong tàu Alvin ghi ALVIN · 1977. Gắn “Visual reconstruction” cho cảnh phục dựng. Không dùng chữ 'divers'. Nếu video tham khảo cũng mở bằng đoạn NASA này, dùng phương án dự phòng: mở bằng cận cảnh nước lung linh trên đàn nghêu.*
+*Hình: Mở bằng NASA SVS #4823 “Draining the Oceans” (bản 4K có chỉ số mực nước). Giữ 4 giây đầu không lời. Câu 1–2: làm sáng sống núi Đông Thái Bình Dương. Câu 3: làm sáng rãnh Mariana. “And yet…”: tua ngược để nước lấp lại. “So where does it go?”: cắt đen 1 giây. Đoạn 1977: vào thẳng cận cảnh nước lung linh giữa đàn nghêu. Gắn nhãn góc “NASA SVS · data visualization” và credit “NASA's Scientific Visualization Studio”. Ảnh đầu tiên về đàn nghêu do bệ máy ảnh kéo ANGUS chụp. Nếu dùng ảnh này, ghi ANGUS TOWED CAMERA · 1977. Cảnh trong tàu Alvin ghi ALVIN · 1977. Gắn “Visual reconstruction” cho cảnh phục dựng. Không dùng chữ 'divers'. Đã xác minh: video tham khảo không mở bằng đoạn NASA (mở bằng cảnh mặt biển từ trên cao và chữ 1.3 BILLION km³). Dùng NASA làm cảnh mở.*
 
 **Narration**
 
