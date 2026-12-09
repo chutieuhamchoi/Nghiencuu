@@ -283,7 +283,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
         <dt>Định dạng</dt><dd>Một video · khoảng 23:59</dd>
       </dl>
       <p>Gói V3 dùng cho một video, gồm kịch bản, lời dẫn, 19 mốc dựng và 12 chapter YouTube.</p>
-      <div class="actions"><a class="btn" href="ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="#tap-04" data-open="solar-04">Đọc kịch bản bản gộp</a></div>
+      <div class="actions"><a class="btn" href="ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3.1 (ZIP)</a><a class="btn" href="#tap-04" data-open="solar-04">Đọc kịch bản bản gộp</a></div>
     </article>
     <article class="case" data-episode="mariana-05">
       <div class="case-top"><span class="ep">Tập 05</span><span class="chip" data-g="done">Đã bàn giao</span></div>
@@ -301,9 +301,9 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <h3>Why Hasn't the Ocean Drained Into the Earth?</h3>
       <dl class="meta">
         <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
-        <dt>Kịch bản</dt><dd>V3 · đã bàn giao để thu và dựng · khoảng 21:14</dd>
+        <dt>Kịch bản</dt><dd>V3.1 · đã bàn giao để thu và dựng · khoảng 21:18</dd>
       </dl>
-      <div class="actions"><a class="btn" href="06-ocean/Masked-Archivist-Tap06-V3-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/6c24979bf6b659e9b7b8bd892cec38fd82cb3d25/the-masked-archivist/ocean-beneath-the-seafloor-script-draft.md" target="_blank" rel="noopener">Đọc kịch bản V3 trên GitHub ↗</a></div>
+      <div class="actions"><a class="btn" href="06-ocean/Masked-Archivist-Tap06-V3.1-Handoff.zip" download>Tải hồ sơ bàn giao V3 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/ocean-beneath-the-seafloor-script-draft.md" target="_blank" rel="noopener">Đọc kịch bản V3.1 trên GitHub ↗</a></div>
     </article>
     <article class="case" data-episode="whale-07" id="ho-so-whale-07">
       <div class="case-top"><span class="ep">Tập 07</span><span class="chip" data-g="done">Đã bàn giao</span></div>
@@ -548,7 +548,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
-  'ocean-06': {href:'06-ocean/Masked-Archivist-Tap06-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
+  'ocean-06': {href:'06-ocean/Masked-Archivist-Tap06-V3.1-Handoff.zip', label:'Hồ sơ bàn giao V3.1 · ZIP'},
   'whale-07': {href:'07-whale/Masked-Archivist-Tap07-V4-Handoff.zip', label:'Hồ sơ bàn giao V4 · ZIP'},
   'mariana-05': {href:'05-mariana/Masked-Archivist-Tap05-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'solar-04': {href:'ben-duoi-be-mat-mat-troi/Masked-Archivist-Tap04-V3-Handoff.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
@@ -624,7 +624,7 @@ const initialTopics = [
     "stage": "Đã bàn giao",
     "source": "",
     "due": "",
-    "notes": "V3 · đã bàn giao để thu và dựng · khoảng 21:14"
+    "notes": "V3.1 · đã bàn giao để thu và dựng · khoảng 21:18"
   },
   {
     "id": "whale-07",
@@ -1058,7 +1058,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
-    if (item.id === 'ocean-06' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage, notes: savedItem.notes === 'V3 · sẵn sàng thu · khoảng 21:14' ? item.notes : savedItem.notes};
+    if (item.id === 'ocean-06' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: ['V3 · sẵn sàng thu · khoảng 21:14', 'V3 · đã bàn giao để thu và dựng · khoảng 21:14'].includes(savedItem.notes) ? item.notes : savedItem.notes};
     if (item.id === 'whale-07' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: /V2 · chờ duyệt|Đề cương 19–21 phút/.test(savedItem.notes) ? item.notes : savedItem.notes};
     if (item.id === 'mariana-05' && savedItem && stages.indexOf(savedItem.stage) < stages.indexOf(item.stage)) return {...savedItem, stage: item.stage, notes: savedItem.notes === 'Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng.' ? item.notes : savedItem.notes};
     if (item.id === 'solar-04' && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube, notes: savedItem.notes === item.notes.replace('Đã bổ sung link YouTube.', 'Kịch bản chờ duyệt.') ? item.notes : savedItem.notes});

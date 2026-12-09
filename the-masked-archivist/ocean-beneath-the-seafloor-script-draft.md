@@ -1,6 +1,6 @@
 # The Masked Archivist — Why Hasn't the Ocean Drained Into the Earth?
 
-**Bản V3 · chốt lời · sẵn sàng thu**
+**Bản V3.1 · chốt lời · sẵn sàng thu**
 
 **Tiêu đề chính thức:** Why Hasn't the Ocean Drained Into the Earth?
 
@@ -12,11 +12,11 @@
 
 *Ghi chú thumbnail: Tiêu đề sát video tham khảo. Thumbnail phải khác hẳn video đó: dùng viên kim cương thô hoặc nhân vật mặt nạ, không dùng lát cắt Trái Đất kiểu phổ biến.*
 
-## 00:00–00:56 — Cold open | Something was coming out
+## 00:00–01:00 — Cold open | Something was coming out
 
-*Giữ hình ngoài lời dẫn: 8 giây (ước tính).*
+*Giữ hình ngoài lời dẫn: 12 giây (ước tính).*
 
-*Hình: Mở từ góc nhìn qua cửa sổ tàu lặn. Dùng hình lưu trữ có nguồn hoặc ghi “Visual reconstruction” nếu dựng lại. Ánh đèn quét qua nền bazan, rồi dừng ở cụm vỏ sò và dòng nước làm hình ảnh phía sau dao động. Cho hình chạy vài giây trước câu hỏi chính. Ảnh đầu tiên về đàn nghêu do bệ máy ảnh kéo ANGUS chụp. Nếu dùng ảnh này, ghi ANGUS TOWED CAMERA · 1977. Cảnh trong tàu Alvin ghi ALVIN · 1977. Không dùng chữ 'divers'.*
+*Hình: Mở bằng NASA SVS #4823 “Draining the Oceans” (bản 4K có chỉ số mực nước). Giữ 4 giây đầu không lời. Câu 1–2: làm sáng sống núi Đông Thái Bình Dương. Câu 3: làm sáng rãnh Mariana. “And yet…”: tua ngược để nước lấp lại. “So where does it go?”: cắt đen 1 giây. Đoạn 1977: vào thẳng cận cảnh nước lung linh giữa đàn nghêu. Gắn nhãn góc “NASA SVS · data visualization” và credit “NASA's Scientific Visualization Studio”. Ảnh đầu tiên về đàn nghêu do bệ máy ảnh kéo ANGUS chụp. Nếu dùng ảnh này, ghi ANGUS TOWED CAMERA · 1977. Cảnh trong tàu Alvin ghi ALVIN · 1977. Gắn “Visual reconstruction” cho cảnh phục dựng. Không dùng chữ 'divers'. Nếu video tham khảo cũng mở bằng đoạn NASA này, dùng phương án dự phòng: mở bằng cận cảnh nước lung linh trên đàn nghêu.*
 
 **Narration**
 
@@ -30,7 +30,7 @@ The last clue in this case is far smaller: a speck of crystal inside a diamond, 
 
 I’m the Masked Archivist. Let’s open the case.
 
-## 00:56–04:07 — The first route | A loop in the crust
+## 01:00–04:11 — The first route | A loop in the crust
 
 *Giữ hình ngoài lời dẫn: 9 giây (ước tính).*
 
@@ -54,7 +54,7 @@ The clams at Galápagos and the black plume on the East Pacific Rise give us two
 
 So there’s our first answer. Some of the water that goes through the seafloor is circulating through it. Now zoom in on one of those cracks. What would have to happen for water to keep going down?
 
-## 04:07–06:07 — A crack needs somewhere to lead
+## 04:11–06:11 — A crack needs somewhere to lead
 
 *Giữ hình ngoài lời dẫn: 5 giây (ước tính).*
 
@@ -74,7 +74,7 @@ On Russia's Kola Peninsula, a Soviet borehole went more than twelve kilometers i
 
 So far, we’ve been treating the rock as stationary and asking how water gets through it. At the edge of the Pacific, the rock itself is about to move. That gives the ocean a second way down.
 
-## 06:07–11:18 — The second route | The seafloor goes down with it
+## 06:11–11:22 — The second route | The seafloor goes down with it
 
 *Giữ hình ngoài lời dẫn: 12 giây (ước tính).*
 
@@ -108,7 +108,7 @@ Every clue so far comes from instruments looking down at the plate from above. O
 
 To know what rock that deep can hold, you need a piece of it that came back up. One did, though not from Mariana. Half a world away, in Brazil, a volcanic eruption carried a diamond up from the deep mantle. It can't tell us where Mariana's water ends up. It can tell us what deep rock is able to hold.
 
-## 11:18–16:22 — The diamond | Water carried by solid rock
+## 11:22–16:26 — The diamond | Water carried by solid rock
 
 *Giữ hình ngoài lời dẫn: 13 giây (ước tính).*
 
@@ -136,7 +136,7 @@ A separate study tried to investigate part of that larger picture. Brandon Schma
 
 Two clues, with different strengths: a grain scientists could test directly, and seismic waves that cover far more ground but leave more room for interpretation. What neither can do yet is connect the water going in at the trenches to the water stored deep below. That takes one more step: accounting for what leaves the plate on its way down.
 
-## 16:22–19:37 — What comes back up?
+## 16:26–19:41 — What comes back up?
 
 *Giữ hình ngoài lời dẫn: 9 giây (ước tính).*
 
@@ -160,7 +160,7 @@ If we were trying to calculate the fate of the ocean, each route would need its 
 
 We can now answer the question we began with. At a spreading center, much of the water that enters the crust can find its way back out. At a trench, a moving plate can carry some water deeper. Along that second route, some is released and can return to the surface, and some can remain in the interior for a very long time.
 
-## 19:37–21:14 — Closing | A planet can keep water in its rocks
+## 19:41–21:18 — Closing | A planet can keep water in its rocks
 
 *Giữ hình ngoài lời dẫn: 7 giây (ước tính).*
 
@@ -207,8 +207,8 @@ We began by asking where the ocean could go. The diamond shows just how much the
 - Núi lửa bùn — [IODP Expedition 366 Summary](https://publications.iodp.org/proceedings/366/101/366_101.html) · [Debret và cộng sự, Lithos](https://www.repository.cam.ac.uk/handle/1810/288466).
 - Galápagos — [WHOI Oceanus, The Discovery of Hydrothermal Vents](https://www.whoi.edu/oceanus/feature/the-discovery-of-hydrothermal-vents/) · [Ảnh ANGUS, WHOI](https://www.whoi.edu/ocean-learning-hub/multimedia/first-glimpse/).
 
-### Thời lượng V3
+### Thời lượng V3.1
 
-- 2.623 từ lời dẫn tiếng Anh. Từ có gạch nối tính là một từ. Tổng thời gian giữ hình ngoài lời dẫn ước tính 63 giây.
-- 130 từ/phút — đọc 20:11, tổng 21:14. Timeline dựa trên tốc độ này.
-- 140 từ/phút — đọc 18:44, tổng 19:47.
+- 2.623 từ lời dẫn tiếng Anh. Từ có gạch nối tính là một từ. Tổng thời gian giữ hình ngoài lời dẫn ước tính 67 giây.
+- 130 từ/phút — đọc 20:11, tổng 21:18. Timeline dựa trên tốc độ này.
+- 140 từ/phút — đọc 18:44, tổng 19:51.
