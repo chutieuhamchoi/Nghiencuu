@@ -19,7 +19,8 @@
 .saved{font-size:.8rem;color:#405e59}
 @media(max-width:560px){.stagepanel{padding:13px}.row{grid-template-columns:1fr}.wrap{width:calc(100% - 26px)}.summary{font-size:.8rem}.summary div{padding:5px 6px}}
 .research-script{margin:12px 0;padding:10px 12px;border:1px solid currentColor;border-radius:8px}
-.research-script summary{cursor:pointer;font-weight:600}
+.research-script summary{cursor:pointer;font-weight:700;color:#075f50}
+.research-script{background:#fbfdfc;border-color:#b9cfca;scroll-margin-top:12px}
 .research-script article{overflow-wrap:anywhere;line-height:1.6}
 .research-script h5,.research-script h6{margin:1rem 0 .45rem}
 .research-script p{margin:.4rem 0}
@@ -1226,7 +1227,7 @@ STAGES.forEach((st, si) => {
 });
 stagesEl.addEventListener('keydown', e => rovingKeys(e, () => [...stagesEl.querySelectorAll('button')]));
 
-function buildResearchScript(blocks){
+function buildResearchScript(n, blocks){
   const article = el('article', {lang:'en'});
   for (const block of blocks) {
     if (block.startsWith('### ')) {
@@ -1249,14 +1250,15 @@ function buildResearchScript(blocks){
       article.append(paragraph);
     }
   }
-  return el('details', {class:'research-script'},
-    el('summary', {text:'Đọc kịch bản mới nhất'}), article);
+  return el('details', {class:'research-script', id:`kich-ban-${pad(n)}`},
+    el('summary', {text:`Đọc kịch bản mới nhất · Tập ${pad(n)}`}), article);
 }
 
 function buildEpisode(ep){
   const n = ep.n;
   const p = el('div',{role:'tabpanel',id:`tap-${pad(n)}`,'aria-labelledby':`ep-tab-${n}`,hidden:'',tabindex:'0'});
   p.append(el('h3',{},`Tập ${pad(n)} · `, el('span',{lang:'en',html:ep.title})));
+  if (RESEARCH_SCRIPTS[n]) p.append(buildResearchScript(n, RESEARCH_SCRIPTS[n]));
   const grid = el('div',{class:'tracks'});
   for (const t of ['video','short']) {
     const box = el('section',{class:'track','aria-label':`${TRACKS[t].label} – tập ${pad(n)}`});
@@ -1269,8 +1271,6 @@ function buildEpisode(ep){
     paint();
     sel.addEventListener('change',()=>{ save(statusKey(n,t),sel.value); paint(); refresh(); });
     box.append(el('div',{class:'field'}, el('label',{for:sel.id,text:'Trạng thái'}), sel));
-    const publishedScript = t === 'video' && RESEARCH_SCRIPTS[n];
-    if (publishedScript) box.append(buildResearchScript(publishedScript));
     let row = null;
     for (const f of FIELDS) {
       if (f.only && f.only!==t) continue;
@@ -1363,8 +1363,9 @@ function setHash(){
   history.replaceState(null,'', n ? `#tap-${pad(n)}` : `#chang-${state.stage+1}`);
 }
 function fromHash(){
-  const m = location.hash.match(/^#tap-(\d+)$/), c = location.hash.match(/^#chang-(\d)$/);
-  if (m) { const n = +m[1]; const si = STAGES.findIndex(s=>s.episodes.some(e=>e.n===n)); if (si>=0) { if (!matches(n)) { fStatus.value=''; refresh(); } selectStage(si); selectEp(si,n); return; } }
+  const script = location.hash.match(/^#kich-ban-(\d+)$/);
+  const m = script || location.hash.match(/^#tap-(\d+)$/), c = location.hash.match(/^#chang-(\d)$/);
+  if (m) { const n = +m[1]; const si = STAGES.findIndex(s=>s.episodes.some(e=>e.n===n)); if (si>=0) { if (!matches(n)) { fStatus.value=''; refresh(); } selectStage(si); selectEp(si,n); if (script) { const reader = document.getElementById(`kich-ban-${pad(n)}`); if (reader) { reader.open = true; reader.scrollIntoView({block:'start'}); } } return; } }
   if (c && STAGES[+c[1]-1]) { selectStage(+c[1]-1); return; }
   selectStage(0);
 }
