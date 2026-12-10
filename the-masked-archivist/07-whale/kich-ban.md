@@ -1,6 +1,6 @@
 # The Masked Archivist — How Do Sperm Whales Hunt in Total Darkness?
 
-**V4.1 · Recording script · Episode 07**
+**V4.2 · Recording script · Episode 07**
 
 **Target runtime:** 19:10, provisional. Allow space for the listening comparisons, diagrams and a read-through at documentary pace. Timecodes are editorial targets.
 
@@ -10,7 +10,7 @@
 
 **Picture and sound**
 
-0:00–0:03: Open on a close-up of a sperm whale's head swimming slowly toward camera in bright blue water near the surface. Use cleared, sourced footage only. Each click sends a white pulse ring outward from the head, labelled AUDIO ILLUSTRATION.
+0:00–0:03: Open on a close-up of a sperm whale's head swimming slowly toward camera in bright blue water near the surface. Use cleared, sourced footage only. Each click sends a white pulse ring outward from the head, labelled SCHEMATIC.
 On 'One click. A gap. Another click.': run a waveform strip along the bottom of the frame, one spike per click, synced to the audio, labelled CLICK. During the first 3-second pause, show one pulse travelling to a faint squid silhouette and a small echo returning to the whale's head, labelled SCHEMATIC.
 On 'Now listen…' and the second pause: the spikes bunch into a dense band labelled BUZZ, pulse rings follow each other continuously, and the squid silhouette is now close. Show CLICK and BUZZ side by side for one beat.
 On 'So how does a sperm whale find a meal down there?': the whale dives and the frame darkens with depth.
@@ -19,6 +19,11 @@ On 'From the surface…': real footage of the whale breathing and lifting its fl
 Cut to the standard Archivist image exactly on the word 'I'm' and hold through 'Let's open the case.'
 Reveal the title after 'Let's open the case.', then cut to the whale diving to lead into 01:40.
 Let the first sounds play without music. Use cleared recordings or label designed audio 'Audio illustration.' Play the clicks and the buzz at matched playback gain.
+
+If cleared whale footage is unavailable for any surface or dive shot, use a CG sperm whale silhouette over a matching surface or water gradient, labelled “Visual reconstruction”. Do not replace footage with a text card on a plain background.
+
+- During pause: First 3 s: show the outgoing pulse and returning echo against the squid silhouette. Text: CLICK. Label: SCHEMATIC. Exit on "Now listen to what happens when the gap almost disappears." (after "One click. A gap. Another click.").
+- During pause: Second 3 s: keep the close squid visible with successive pulse rings and the BUZZ band. Label: SCHEMATIC. For either opening pause, add Audio illustration only for designed audio. Exit on "So how does a sperm whale find a meal down there?" (after "Now listen to what happens when the gap almost disappears.").
 
 **Narration**
 
@@ -46,7 +51,15 @@ I’m the Masked Archivist. Let’s open the case.
 
 **Picture and sound**
 
-Follow the flukes under. Show a simple surface-to-depth profile and place 28 minutes inside the 45-minute dive bar. Label the 45/28/9-minute timeline “averages.” Briefly animate oxygen stores in blood and muscle. Introduce the first regular clicks before leaving this chapter.
+| On (narration) | Picture and source | Text | Label | Exit on | Fallback |
+|---|---|---|---|---|---|
+| "The whale takes a breath." | Follow the flukes under into an authored surface-to-depth profile; use cleared whale footage. | — | If CG: Visual reconstruction | "Imagine starting a timer there." | If cleared whale footage is unavailable for any surface or dive shot, use a CG sperm whale silhouette over a matching surface or water gradient, labelled “Visual reconstruction”. Do not replace footage with a text card on a plain background. |
+| "Imagine starting a timer there." | Build a 45-minute dive bar with 28 foraging minutes inside it and 9 surface minutes after it; Watwood et al. 2006. | "45 min dive · 28 min foraging · 9 min at surface · averages" | Illustration | "The travel time matters" | Animate the same values on the depth profile; Illustration. |
+| "The travel time matters" | Animate oxygen stores in muscle and blood; Mirceta et al. 2013 and Ponganis et al. 2011. | "Muscle · Blood" | Illustration | "While the whale goes down, a second clock is running" | Use a two-compartment diagram; Illustration. |
+| "While the whale goes down, a second clock is running" | Animate the outbound pulse and returning echo against a running clock; authored schematic. | "Pulse · Echo" | Explanatory graphic | "And the search starts on the way down." | Use a two-event timing diagram; Explanatory graphic. |
+| "And the search starts on the way down." | Return to the descending whale and introduce regular clicks; Watwood et al. 2006. | "CLICK" | Illustration | "Imagine a single click leaving the whale’s head." | Use the descending silhouette and synced waveform; Illustration. |
+
+- During pause: 8 s: follow the whale silhouette down the depth profile; sync one spike per click in the CLICK strip. Label: Illustration. Exit on "Imagine a single click leaving the whale’s head." (after "If a whale can pick up signs of prey while still descending").
 
 **Narration**
 
@@ -66,7 +79,17 @@ And the search starts on the way down. Watwood's team found the whales making re
 
 **Picture and sound**
 
-Animate a pulse leaving the head and a return reaching the whale. First isolate a single target, then add a nearer and a farther return. Mark graphics as explanatory and slow the wave animation visibly.
+| On (narration) | Picture and source | Text | Label | Exit on | Fallback |
+|---|---|---|---|---|---|
+| "Imagine a single click leaving the whale’s head." | Animate the outgoing pulse and faint return from one target; authored schematic. | "Click · Echo" | Explanatory graphic | "On a screen, we can draw that as two events." | Use two animated markers on a timing line; Explanatory graphic. |
+| "On a screen, we can draw that as two events." | Show the click and echo on one time axis, then move the echo marker for nearer and farther distances; authored schematic. | "Round-trip delay" | Explanatory graphic | "Now add another animal." | Use two side-by-side timing strips; Explanatory graphic. |
+| "Now add another animal." | Add a second target and animate successive returns as the whale and targets change position; authored schematic. | "Nearer return · Farther return" | Explanatory graphic | "Try listening to the spaced clicks again." | Use moving return markers; Explanatory graphic. |
+| "Try listening to the spaced clicks again." | Replay the single-target pulse and echo; use cleared clicks or designed playback labelled Audio illustration. | "CLICK" | Explanatory graphic | "The silence between them gives the returning sound time to get back." | Use the timing strip with synced pulse markers; Explanatory graphic. |
+| "The silence between them gives the returning sound time to get back." | Show an echo returning before the next click and compare the illustrated lamp reach; authored schematic. | — | Explanatory graphic | "Sperm whales make these powerful clicks" | Use one returning ring on the existing diagram; Explanatory graphic. |
+| "Sperm whales make these powerful clicks" | Show the directional beam sweeping with the head, then reveal several returns; authored schematic. | "Directional beam" | Explanatory graphic | "For years, scientists could record" | Use a top-down beam diagram; Explanatory graphic. |
+| "For years, scientists could record" | Compare a distant hydrophone with a recorder near the front of the whale’s head; authored graphic informed by Tønnesen et al. 2020. | "Distant hydrophone · Tag near the head" | Illustration | "In a study led by Pernille Tønnesen" | Use two positions on a whale silhouette; Illustration. |
+
+- During pause: 6 s: replay the single-target pulse and echo, one ring per click, synced. Label: Explanatory graphic. Exit on "The silence between them gives the returning sound time to get back." (after "Try listening to the spaced clicks again.").
 
 **Narration**
 
@@ -92,7 +115,18 @@ For years, scientists could record sperm whales clicking and buzzing. But a micr
 
 **Picture and sound**
 
-Show an illustrated tag near the front of the whale’s head. Build an illustrative echo display click by click. Display “144 m • one recording” and “<10% targeted for capture (not caught) • organisms detected in that recording.”
+| On (narration) | Picture and source | Text | Label | Exit on | Fallback |
+|---|---|---|---|---|---|
+| "In a study led by Pernille Tønnesen" | Place an illustrated tag near the front of the head; Tønnesen et al. 2020. | — | Illustration | "The team identified" | Use a whale profile with a tag marker; Illustration. |
+| "The team identified more than six thousand echo streams" | Populate the display with many faint traces; authored illustration based on Tønnesen et al. 2020. | "6,000+ echo streams · 144 m · one recording" | Illustrative echo display | "Picture one of those traces." | Animate a simplified field of echo tracks; Illustrative echo display. |
+| "Picture one of those traces." | Isolate one trace and add an earlier echo dot on each successive click; Tønnesen et al. 2020. | "delay shrinking = distance closing" | Illustrative echo display | "But which trace should we follow?" | Use successive dots on a timing strip; Illustrative echo display. |
+| "But which trace should we follow?" | Pull back to the echo field; Tønnesen et al. 2020. | — | Illustrative echo display | "Imagine highlighting each echo as it comes in" | Use a simplified gray echo field; Illustrative echo display. |
+| "Imagine highlighting each echo as it comes in" | Turn all traces gray, then highlight fewer than one in ten in amber; Tønnesen et al. 2020. | "&lt;10% targeted · capture not confirmed" | Illustrative echo display | "That is a more interesting problem" | Use a simplified gray and amber track display; Illustrative echo display. |
+| "That is a more interesting problem" | Remove the statistic and follow an amber target past the remaining gray echoes; Tønnesen et al. 2020. | — | Illustrative echo display | "The study also found that fewer than one in five buzzes" | Use a simplified moving echo trace; Illustrative echo display. |
+| "The study also found that fewer than one in five buzzes" | Shade the busiest 50 m encounter band and animate buzz markers mostly outside it; Tønnesen et al. 2020. | "&lt;1 in 5 buzzes inside the busiest 50 m band" | Illustration | "Let’s pick one target for our reconstruction." | Use a schematic water column with band and pursuit markers; Illustration. |
+| "Let’s pick one target for our reconstruction." | Turn one amber trace into a squid. Animate the closing gap at “At first, the squid is a small echo among many.” Keep the reconstruction label whenever the squid sequence is visible through the chapter 5 cutaway; authored reconstruction. | — | Visual reconstruction | "This is where the reconstruction cuts away." | Use animated whale and squid silhouettes; Visual reconstruction. |
+
+- During pause: 6 s: keep the reconstructed squid close to the whale; collapse the CLICK strip into the BUZZ band. Label: Visual reconstruction; add Audio illustration if the audio is designed. Exit on "At a distance, the clicks are spaced out." (after "A few seconds later, the slow pulse you heard at the start of this film breaks into a rapid buzz.").
 
 **Narration**
 
@@ -118,7 +152,21 @@ At first, the squid is a small echo among many. Then that return keeps appearing
 
 **Picture and sound**
 
-Follow one reconstructed squid with an unobtrusive “Visual reconstruction” label. Synchronize the faster clicks with acceleration on a separate tag-data illustration. After 'how much sound goes into each click,' play a spaced-click clip, then a buzz clip, from the same calibrated recording at matched playback gain, with two seconds of silence between them. If no calibrated recording is cleared, use the fallback line and the 'Estimated source levels' graphic. Avoid a guaranteed catch or a shock-wave effect.
+| On (narration) | Picture and source | Text | Label | Exit on | Fallback |
+|---|---|---|---|---|---|
+| "At a distance, the clicks are spaced out." | Continue the whale and squid approach, showing the transition from spaced rings to a buzz; Fais et al. 2016. | "CLICK · BUZZ" | Visual reconstruction | "The shorter gaps are easy to hear." | Use animated whale and squid silhouettes with pulse rings; Visual reconstruction. |
+| "The shorter gaps are easy to hear." | Prepare the fixed-scale waveform comparison and follow the 12-second pause cue. Use the calibrated take or the existing alternate take in Tap07-loi-dan.txt. | "SPACED CLICKS · SAME RECORDING / BUZZ · SAME RECORDING" | Waveform (calibrated take) | "That change of pace makes sense" | Use designed audio strips labelled Audio illustration and the Fais et al. 2016 two-bar graphic as specified in During pause. |
+| "That change of pace makes sense" | Resume the reconstructed chase; sync pulses and echoes as the squid crosses the whale’s path; authored reconstruction. | — | Visual reconstruction | "To investigate what happened in those final moments" | Use moving whale and squid silhouettes with pulse rings; Visual reconstruction. |
+| "To investigate what happened in those final moments" | Synchronize faster clicks with head acceleration on a separate tag-data illustration alongside the chase; Fais et al. 2016. | "Buzz · Head acceleration" | Illustration; Visual reconstruction on the chase panel | "There is another question here." | Use aligned illustrative timing strips; Illustration. |
+| "There is another question here." | Show sound reaching the squid with an authored directional diagram; avoid a shock wave. | "Could sound stun the prey?" | Explanatory graphic | "Here is what the recordings showed." | Use a whale-to-squid pulse diagram; Explanatory graphic. |
+| "Here is what the recordings showed." | Recall the estimated level comparison from Fais et al. 2016, then clear it before the distance cue. | "Estimated source levels · Fais et al. 2016" | Illustration | "buzzes typically began about twenty-four metres from the prey" | Show the directional pulse changing in the labelled explanatory diagram; Explanatory graphic. Keep any required fallback comparison in the 12-second cue. |
+| "buzzes typically began about twenty-four metres from the prey" | Draw a whale-to-squid distance bar, mark 24 m and shade the 17–30 m range; Tønnesen et al. 2020. | "Median 24 m (IQR 17–30 m) · Tønnesen et al. 2020" | Illustration; Visual reconstruction if the chase is visible | "Watch our squid turn." | Use a distance bracket with endpoints; Illustration. |
+| "Watch our squid turn." | Show the turn, shifting echo and brief acceleration; cut away at the cue before depicting a catch; Fais et al. 2016 and authored reconstruction. | — | Visual reconstruction | "This is where the reconstruction cuts away." | Use a path diagram showing the turn; Visual reconstruction. |
+| "This is where the reconstruction cuts away." | Cut to the tag motion graphic with a marker for the attempt; Fais et al. 2016. | "Capture attempt" | Illustration | "There are more chances on the same dive." | Use a synced movement marker on the tag timeline; Illustration. |
+| "There are more chances on the same dive." | Return to the Watwood et al. 2006 dive profile. At “the whales averaged about eighteen buzzes per dive” add 18 BUZZ ticks along the foraging phase and reveal the statistic. | "~18 buzzes per dive · average · Watwood et al. 2006 · attempts, not catches" | Illustration | "Between the first echo and the final buzz" | Animate 18 ticks over the same dive bar; Illustration. |
+| "Between the first echo and the final buzz" | Replay the echo-to-buzz progression on the authored pursuit diagram. | "Echo → Buzz → Attempt" | Illustration | "The whale turns upward." | Use three moving markers on a short timeline; Illustration. |
+
+- During pause: 12 s, calibrated take: split screen, same recording and matched playback gain, with two waveforms on one fixed vertical scale. 0–5 s: SPACED CLICKS · SAME RECORDING; 5–7 s: silence; 7–12 s: BUZZ · SAME RECORDING. Fallback take: same layout and timing, both strips labelled Audio illustration. Add a separate two-bar graphic labelled Estimated source levels · Fais et al. 2016; reveal the corresponding bar with each clip. Treat waveform amplitudes as illustrative in this take. Exit on "That change of pace makes sense" (after "how much sound goes into each click.").
 
 **Narration**
 
@@ -146,7 +194,21 @@ Between the first echo and the final buzz, the whale has closed the gap, picked 
 
 **Picture and sound**
 
-Review the long-range and close-range examples without music. Use the same audio treatment for the comparison. End on a breath and a wide surface shot. Leave room for an end screen. If designed audio is used, show the 'Estimated source levels' graphic during 'You might expect…'.
+| On (narration) | Picture and source | Text | Label | Exit on | Fallback |
+|---|---|---|---|---|---|
+| "The whale turns upward." | Follow the whale toward brighter water and cut to a breath at the surface; use cleared whale footage. | — | If CG: Visual reconstruction | "From above, that is almost the same scene we started with." | If cleared whale footage is unavailable for any surface or dive shot, use a CG sperm whale silhouette over a matching surface or water gradient, labelled “Visual reconstruction”. Do not replace footage with a text card on a plain background. |
+| "From above, that is almost the same scene we started with." | Hold on the surface breath and the water passing over the back; use cleared whale footage. | — | If CG: Visual reconstruction | "Listen once more to the first sound." | If cleared whale footage is unavailable for any surface or dive shot, use a CG sperm whale silhouette over a matching surface or water gradient, labelled “Visual reconstruction”. Do not replace footage with a text card on a plain background. |
+| "Listen once more to the first sound." | Replay the opening long-range shot and follow the first five-second pause cue. Play without music. | "CLICK" | SCHEMATIC; Audio illustration if designed | "There is room between the clicks" | Use the authored long-range pulse and echo diagram; SCHEMATIC. |
+| "There is room between the clicks" | Show the long-range ring and echo tracks building one click at a time; Tønnesen et al. 2020. | — | Illustrative echo display | "Fewer than one in ten of the animals behind those tracks became targets." | Use the authored echo strip; Illustrative echo display. |
+| "Fewer than one in ten of the animals behind those tracks became targets." | Reuse the gray and amber echo display; Tønnesen et al. 2020. | "&lt;10% targeted · capture not confirmed" | Illustrative echo display | "And here is the second sound." | Use a simplified gray and amber echo display; Illustrative echo display. |
+| "And here is the second sound." | Replay the opening close-range pulse sequence; follow the second five-second pause cue. Use the same audio treatment as the first replay, without music. | "BUZZ" | SCHEMATIC; Audio illustration if designed | "The gaps shorten" | Use the authored close-range pulse diagram; SCHEMATIC. |
+| "The gaps shorten" | Show the close-range pulses and synchronized head-motion marker; Fais et al. 2016. | "Buzz · Head movement" | Illustration | "You might expect a whale closing in on its prey to get louder." | Use two aligned timing strips; Illustration. |
+| "You might expect a whale closing in on its prey to get louder." | Compare timing and level. If playback is calibrated, use matched-gain same-recording strips; the estimated-level graphic is optional. | "Estimated source levels · Fais et al. 2016 (when shown)" | Illustration for estimated levels; Audio illustration for designed audio | "That is how a sperm whale can hunt in darkness." | With designed or uncalibrated audio, show the Fais estimated-source-level bars; Illustration, with Audio illustration on designed strips. |
+| "That is how a sperm whale can hunt in darkness." | Recap pulse, echo, target selection and buzz on the authored diagram, advancing with the narration. | "Pulse · Echo · Buzz" | Explanatory graphic | "On the surface, the whale takes another breath." | Use the existing opening and echo-display graphics; Explanatory graphic. |
+| "On the surface, the whale takes another breath." | End on a breath and a wide surface shot with space for the end screen; use cleared whale footage. | — | If CG: Visual reconstruction | End screen | If cleared whale footage is unavailable for any surface or dive shot, use a CG sperm whale silhouette over a matching surface or water gradient, labelled “Visual reconstruction”. Do not replace footage with a text card on a plain background. |
+
+- During pause: 5 s: reuse the opening CLICK strip and one echo ring. Labels: CLICK and SCHEMATIC. Add Audio illustration if the audio is designed. Exit on "There is room between the clicks" (after "Listen once more to the first sound.").
+- During pause: 5 s: reuse the opening BUZZ band and close-range pulse sequence. Labels: BUZZ and SCHEMATIC. Add Audio illustration if the audio is designed. Exit on "The gaps shorten" (after "And here is the second sound.").
 
 **Narration**
 
@@ -171,7 +233,6 @@ You might expect a whale closing in on its prey to get louder. In the approaches
 That is how a sperm whale can hunt in darkness. It sends a pulse into the water and listens for what returns. It samples again as it swims, closing on a target from among the many animals ahead. And in the last part of that approach, it changes the timing of its clicks to keep up.
 
 On the surface, the whale takes another breath. Below it, the prey are still moving. Soon the tail rises, and somewhere in the dark, the gaps between those first clicks begin again.
-
 ## Source and fact-check notes
 
 - [Watwood et al. (2006)](https://doi.org/10.1111/j.1365-2656.2006.01101.x) supports the sample of 37 whales, average dive and surface intervals, the average 28-minute foraging phase within the dive, regular clicks on descent and the average 18 buzzes per dive. Buzz counts are proxies for attempts.
@@ -181,26 +242,30 @@ On the surface, the whale takes another breath. Below it, the prey are still mov
 
 ## Production checklist
 
-**Reconstruction and graphic labels**
+**Reconstruction, graphics and listening cues**
 
-Cue times are editorial estimates. Match each cue to the narration and confirm timing after the read-through.
+Times are editorial estimates. Confirm alignment with the quoted narration after the read-through. Remove cards at their exit cues. Verify each visual and each listening pause against the narration before delivery.
 
-| Review cue | On-screen treatment |
-|---|---|
-| 01:40–03:52 · Depth profile, 45/28/9-minute timeline and oxygen animation | “Illustration · averages, Watwood et al. 2006.” Apply the averages attribution to the timing data. Credit the oxygen-store sources separately. |
-| 03:52–06:58 · Sound pulse, echo and beam diagrams | “Explanatory graphic” |
-| 06:58–10:16 · Illustrated tag and echo display | “Illustrative echo display.” Label the depth-band graphic “Illustration.” |
-| 10:16–15:34 · Squid, pursuit path and acceleration graphic | Keep “Visual reconstruction” visible throughout the sequence. |
-| ~11:20 · Graphic comparison of sound levels | “Estimated source levels · Fais et al. 2016.” Optional graphic only. In the terminal buzz, inter-click intervals and estimated source levels decreased by one to two orders of magnitude. |
-| 15:52 · Ascent, if CG | “Visual reconstruction” |
+| Review cue | On (narration) | On-screen and audio treatment |
+|---|---|---|
+| 00:00 | "Listen." | Opening pulse rings: SCHEMATIC. Add Audio illustration only for designed audio. |
+| 01:40 | "The whale takes a breath." | Depth profile. Reveal the Watwood averages on “Imagine starting a timer there.” Credit oxygen sources separately. |
+| ~03:44 | "If a whale can pick up signs of prey while still descending" | Eight-second descent-click pause follows. |
+| 03:52 | "Imagine a single click leaving the whale’s head." | Pulse, echo and beam: Explanatory graphic. Cue the spaced replay on “Try listening to the spaced clicks again.” |
+| 06:58 | "In a study led by Pernille Tønnesen" | Tag: Illustration. Use Illustrative echo display for the tracks and Illustration for the depth band. |
+| 10:16 | "Let’s pick one target for our reconstruction." | Start the labelled squid reconstruction within chapter 4. |
+| 11:05 | "At a distance, the clicks are spaced out." | Start chapter 5 and continue the pursuit. |
+| ~11:20 | "how much sound goes into each click." | Twelve-second comparison follows. Estimated source levels graphic required for the fallback and optional for the calibrated take. |
+| 15:34 | "This is where the reconstruction cuts away." | End the squid reconstruction and cut to the tag motion graphic. |
+| 15:52 | "The whale turns upward." | Label the CG ascent Visual reconstruction. |
+| 16:32–18:14 | "Listen once more to the first sound." | Cue the second replay on “And here is the second sound.” Show Estimated source levels · Fais et al. 2016 on “You might expect a whale closing in on its prey to get louder.” for designed or uncalibrated audio. Exit on “That is how a sperm whale can hunt in darkness.” |
 
 **Click recordings and level comparison**
 
-- Clear playback rights for the opening (00:00–00:20), descent clicks (end of chapter 2, ~03:44), spaced clicks (after “Try listening to the spaced clicks again”), transition to buzz (end of “The view from a tag” and start of “The last metres”), level comparison (~11:20), and final replay (16:32–18:14).
-- The ~11:20 comparison and the level recap during 16:32–18:14 require clips from the same calibrated recording at matched playback gain. Preserve the relative levels when mixing. The opening uses matched gain as well. If the cues are designed audio, label them “Audio illustration.” Use the current opening bridge when cleared tag audio is unavailable.
-- If only designed or uncalibrated audio is available, use this at the ~11:20 comparison: “The shorter gaps are easy to hear. The drop in level is harder to judge by ear, so this graphic shows the estimated change instead.” Use this at the final replay (16:32–18:14): “You might expect a whale closing in on its prey to get louder. In the approaches researchers measured, it did the opposite. It sent pulses more often, and each pulse carried less sound.” Use the “Estimated source levels · Fais et al. 2016.” graphic for both comparisons. Keep the optional numeric comparison on screen only.
-- For the ~11:20 fallback, keep the 12-second pause. Play two clips labelled “Audio illustration” and overlay “Estimated source levels · Fais et al. 2016”.
-- Record both versions of the ~11:20 comparison in the same session. Choose the take in the edit according to recording rights and calibration. The final replay uses the same narration in either version.
+- Clear playback rights for each listening cue. Match playback gain on comparisons and preserve relative levels for clips from the same calibrated recording. Keep the opening and final listening replays free of music.
+- Record both versions of the main comparison after “how much sound goes into each click.” Use the existing fallback take in Tap07-loi-dan.txt if only designed or uncalibrated audio is available. Keep the twelve-second pause in either take and follow its During pause cue. Keep optional numeric comparisons on screen only.
+- The final replay uses the same narration in either version. Follow the two five-second During pause cues and the narration cue for the final level graphic.
+- Keep visual and audio labels separate. Distinguish estimated source-level bars from illustrative waveform amplitudes.
 - Pronunciation guide for the recording session. Tønnesen = “TUN-uh-sen”.
 - [Zenodo 3981161](https://zenodo.org/records/3981161) lists analysis scripts and MATLAB data for the echo display, with no standalone playable audio files. The record lists CC0 for the deposited files. Check the rights for any separately sourced audio.
 

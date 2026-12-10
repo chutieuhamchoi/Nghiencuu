@@ -10,3 +10,15 @@
 - Hình mở phải có nguồn hoặc nhãn. README ghi đúng tên tệp cần tải.
 - Đối chiếu đoạn mở của video tham khảo và ghi kết quả đã xác minh. Bỏ câu điều kiện “nếu…”.
 - Khi thêm giây ở đoạn mở, lùi mọi mốc phía sau. Cập nhật kịch bản, lời dẫn TXT có mốc, CSV, chapters và README, rồi đóng lại ZIP.
+
+## Chỉ dẫn hình viết theo cue (10/12/2026)
+
+1. Mỗi khi lời dẫn chuyển sang vật chứng hoặc ý mới, trích nguyên văn câu kích hoạt và ghi đủ hình + nguồn/tệp, chữ trên hình, nhãn, điểm gỡ (Exit on) và hình thay thế (Fallback).
+2. Mỗi [PAUSE] có dòng During pause: mô tả hình trong suốt khoảng nghe và chia giây nếu có nhiều clip. Khi có hai phương án âm thanh, ghi hình cho cả hai.
+3. Mỗi thẻ chữ, số liệu hoặc biểu đồ chỉ phục vụ một ý và phải có điểm gỡ. Thẻ đứng yên không quá khoảng 8 giây nếu không có chuyển động.
+4. Khi lời dẫn yêu cầu nhìn một hình (“look at”, “picture”, “here is”, “put … next to”, “watch”), hiện hình đó. Nền tối dùng được nếu hình hoặc đồ họa vẫn truyền đạt đúng ý lời dẫn.
+5. Mỗi footage hoặc ảnh tư liệu cần quyền phải có Fallback kèm nhãn. Hình thay thế phải minh họa được ý, kể cả khi dùng nền trơn.
+6. Tách nhãn hình và âm thanh. Dữ liệu thật giữ nhãn nguồn, tránh gắn “Mock data”.
+7. Mọi mốc giờ trong checklist, CSV và README phải neo bằng câu kích hoạt.
+8. Giữ cue giống nhau trong kịch bản, CSV và README. Ghi rõ ZIP cũ đã được phiên bản hiện hành thay thế.
+9. Khi nghiệm thu, dò từng cue và từng [PAUSE] theo lời dẫn. Trả lại dựng nếu cảnh chỉ có chữ trong lúc lời dẫn yêu cầu hình.
