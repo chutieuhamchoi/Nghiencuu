@@ -1,4 +1,4 @@
-# Tập 07 · Hồ sơ bàn giao V4.2
+# Tập 07 · Hồ sơ bàn giao V4.3
 
 **How Do Sperm Whales Hunt in Total Darkness?**
 
@@ -9,7 +9,11 @@
 - `Tap07-moc-dung.csv` — Mốc sáu chương và các chỉ dẫn hình, âm thanh.
 - `Tap07-chapters.txt` — Chapter YouTube dự kiến, đối chiếu lại với bản xuất cuối.
 
-V4.2 bổ sung cue hình theo câu lời dẫn, hình trong tám khoảng nghe, phương án thay thế và nhãn hình/âm thanh. Mốc dựng và lời dẫn giữ nguyên. Gói hiện hành: `Masked-Archivist-Tap07-V4.2-Handoff.zip`. ZIP V4 và V4.1 đã được V4.2 thay thế và lưu để đối chiếu.
+V4.2 bổ sung cue hình theo câu lời dẫn, hình trong tám khoảng nghe, phương án thay thế và nhãn hình/âm thanh. Mốc dựng và lời dẫn giữ nguyên ở V4.2.
+
+V4.3 đổi “To answer that” thành “To find out” trong lời dẫn mở đầu và bản dùng khi có quyền sử dụng âm thanh thẻ ghi âm. Bổ sung vị trí hai tiếng click, nền tối cho lớp xung và con mực từ khoảng nghỉ đầu, và cảnh mặt nước riêng ở “From the surface…”.
+
+Gói hiện hành là `Masked-Archivist-Tap07-V4.3-Handoff.zip`. V4.3 thay thế các ZIP V4, V4.1 và V4.2. Các ZIP cũ được giữ để đối chiếu.
 
 Dựng thử đoạn mở và đoạn so sánh mức âm trước khi duyệt. Thu thêm take dự phòng trong cùng buổi. Gói chứa tài liệu sản xuất và cần lấy riêng tư liệu theo quyền sử dụng.
 

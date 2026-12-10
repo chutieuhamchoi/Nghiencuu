@@ -1,6 +1,6 @@
 # The Masked Archivist — How Do Sperm Whales Hunt in Total Darkness?
 
-**V4.2 · Recording script · Episode 07**
+**V4.3 · Recording script · Episode 07**
 
 **Target runtime:** 19:10, provisional. Allow space for the listening comparisons, diagrams and a read-through at documentary pace. Timecodes are editorial targets.
 
@@ -11,11 +11,14 @@
 **Picture and sound**
 
 0:00–0:03: Open on a close-up of a sperm whale's head swimming slowly toward camera in bright blue water near the surface. Use cleared, sourced footage only. Each click sends a white pulse ring outward from the head, labelled SCHEMATIC.
+0:00–0:04: Place click 1 right after "One click.", leave the gap clean under "A gap.", place click 2 right after "Another click." Keep narration and clicks from overlapping.
 On 'One click. A gap. Another click.': run a waveform strip along the bottom of the frame, one spike per click, synced to the audio, labelled CLICK. During the first 3-second pause, show one pulse travelling to a faint squid silhouette and a small echo returning to the whale's head, labelled SCHEMATIC.
+Keep the bright surface close-up for 0:00–0:03 only. From the first 3-second pause, move the pulse and squid layers onto a darker water gradient labelled SCHEMATIC, so the hunt does not read as happening at the surface.
 On 'Now listen…' and the second pause: the spikes bunch into a dense band labelled BUZZ, pulse rings follow each other continuously, and the squid silhouette is now close. Show CLICK and BUZZ side by side for one beat.
 On 'So how does a sperm whale find a meal down there?': the whale dives and the frame darkens with depth.
 On 'The first can carry far enough to bring back echoes…': replay the outgoing pulse and returning echo graphic.
 On 'From the surface…': real footage of the whale breathing and lifting its flukes.
+Use a separate surface shot, not the opening whale resurfacing; no continuity with the 0:15 dive is implied.
 Cut to the standard Archivist image exactly on the word 'I'm' and hold through 'Let's open the case.'
 Reveal the title after 'Let's open the case.', then cut to the whale diving to lead into 01:40.
 Let the first sounds play without music. Use cleared recordings or label designed audio 'Audio illustration.' Play the clicks and the buzz at matched playback gain.
@@ -43,7 +46,7 @@ Both sounds are made by a sperm whale. The first can carry far enough to bring b
 
 From the surface, all we see is a back, a breath, and a tail rising out of the water. Then the whale is gone. Underneath it lies a world where daylight fades and the animals it hunts can be hard to see even at close range.
 
-To answer that, we'll follow one dive and hear what those sounds are like. And one of those two sounds hides a surprise. We'll come back to it.
+To find out, we'll follow one dive and hear what those sounds are like. And one of those two sounds hides a surprise. We'll come back to it.
 
 I’m the Masked Archivist. Let’s open the case.
 
@@ -271,6 +274,6 @@ Times are editorial estimates. Confirm alignment with the quoted narration after
 
 **Editorial notes**
 
-- The opening uses the supplied fallback pending confirmation of cleared tag audio. If cleared tag audio is available, replace the first sentence of the opening bridge with “To answer that, we'll follow one dive, using recordings from tags that rode along with whales.”
+- The opening uses the supplied fallback pending confirmation of cleared tag audio. If cleared tag audio is available, replace the first sentence of the opening bridge with “To find out, we'll follow one dive, using recordings from tags that rode along with whales.”
 - The Tønnesen distance is expressed as a median of 24 m to avoid implying that every buzz started beyond 20 m.
 - Fais et al. describe DTAGs on the neck near the skull crest, so the references to acceleration or movement near the head are retained.
