@@ -1,37 +1,238 @@
 <!doctype html>
 <html lang="vi">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Alien Trail | Nghiencuu</title>
-<style>*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:#172d32;font:16px/1.62 system-ui,sans-serif}.wrap{width:min(1040px,calc(100% - 36px));margin:auto}header{background:#102f33;color:white;padding:32px 0 0}header p{color:#d0e6e0;margin:0 0 20px}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.06;letter-spacing:-.045em;margin:0 0 12px}h2,h3{line-height:1.25}h2{margin-top:32px}h3{margin:0 0 8px}a{color:#075f50;text-underline-offset:.17em}nav{display:flex;flex-wrap:wrap;gap:7px}nav a{padding:9px 14px;border-radius:8px 8px 0 0;background:#24484b;color:#fff;text-decoration:none;font-weight:700}nav a[aria-current=page]{background:#f4f7f6;color:#123637}main{padding:24px 0 52px}.card,details{background:white;border:1px solid #cddeda;border-radius:12px;padding:16px 20px;margin:12px 0}.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}summary{cursor:pointer;font-weight:700}.script{max-width:75ch}.script h3{margin-top:24px}.scene{color:#405e59}.check{display:flex;align-items:baseline;gap:9px;margin:9px 0}.check input{accent-color:#075f50}a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #328f7f;outline-offset:3px}footer{border-top:1px solid #cddeda;padding:18px 0}@media(max-width:520px){.card,details{padding:13px}.wrap{width:calc(100% - 26px)}}
-.episodes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.episodes .card{margin:0}.episodes label{display:block;font-size:.875rem}.episodes select{display:block;width:100%;font:inherit;padding:6px;border:1px solid #78978f;border-radius:5px;background:white;color:#172d32}.episodes select:focus-visible{outline:3px solid #328f7f;outline-offset:3px}
+<style>*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:#172d32;font:16px/1.62 system-ui,sans-serif}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}header{background:#102f33;color:white;padding:32px 0 0}header p{color:#d0e6e0;margin:0 0 20px}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.06;letter-spacing:-.045em;margin:0 0 12px}h2,h3{line-height:1.25}h2{margin-top:28px}h3{margin:0 0 8px}a{color:#075f50;text-underline-offset:.17em}nav{display:flex;flex-wrap:wrap;gap:7px}nav a{padding:9px 14px;border-radius:8px 8px 0 0;background:#24484b;color:#fff;text-decoration:none;font-weight:700}nav a[aria-current=page]{background:#f4f7f6;color:#123637}main{padding:24px 0 52px}.card{background:white;border:1px solid #cddeda;border-radius:12px;padding:16px 20px;margin:12px 0}a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #328f7f;outline-offset:2px}footer{border-top:1px solid #cddeda;padding:18px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end}.toolbar label{font-size:.875rem;font-weight:600}.toolbar select{display:block;min-width:190px}select,input,textarea{font:inherit;padding:6px 8px;border:1px solid #78978f;border-radius:6px;background:white;color:#172d32}textarea{width:100%;resize:vertical}button{font:inherit;cursor:pointer}
+.btn{border:1px solid #78978f;background:white;color:#123637;border-radius:6px;padding:6px 12px;font-weight:600}.btn:hover{background:#e7f0ee}
+#result{margin:0;color:#405e59;font-size:.95rem}
+.summary{display:grid;grid-template-columns:auto repeat(4,1fr);gap:0;font-size:.9rem;margin-top:14px;border:1px solid #cddeda;border-radius:8px;overflow:hidden}.summary div{padding:6px 10px;border-top:1px solid #e3ecea}.summary .h{font-weight:700;background:#eef4f2;border-top:0}
+.stages{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px;border-bottom:2px solid #102f33}.stages button{border:0;border-radius:8px 8px 0 0;background:#d8e6e2;color:#123637;padding:10px 16px;font-weight:700}.stages button[aria-selected=true]{background:#102f33;color:white}.stages .count{font-weight:400;opacity:.85}
+.stagepanel{background:white;border:1px solid #cddeda;border-top:0;border-radius:0 0 12px 12px;padding:18px 20px}
+.eps{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}.eps button{border:1px solid #b9cfca;background:#f4f7f6;color:#172d32;border-radius:999px;padding:6px 12px;font-size:.9rem;text-align:left}.eps button[aria-selected=true]{background:#075f50;border-color:#075f50;color:white}.eps button[hidden]{display:none}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-left:6px;vertical-align:middle;border:1px solid rgba(0,0,0,.25)}
+.s0{background:#c3cfcc}.s1{background:#e8a33a}.s2{background:#3d7fd1}.s3{background:#1f9d5b}
+.badge{display:inline-block;padding:1px 9px;border-radius:999px;font-size:.8rem;font-weight:700;color:#172d32}.badge.s2,.badge.s3{color:white}
+.empty{color:#405e59;font-style:italic}
+.tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}.track{border:1px solid #cddeda;border-radius:10px;padding:14px 16px;background:#fbfdfc}.track h4{margin:0 0 4px;font-size:1.05rem}.plan{color:#405e59;margin:0 0 12px}
+.field{margin:10px 0}.field>label{display:block;font-size:.875rem;font-weight:600;margin-bottom:3px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.row .field{margin:0}.field input,.field select{width:100%}.linkrow{display:flex;gap:8px;align-items:center}.linkrow input{flex:1}.linkrow a{white-space:nowrap;font-size:.9rem}.linkrow a[hidden]{display:none}
+.saved{font-size:.8rem;color:#405e59}
+@media(max-width:560px){.stagepanel{padding:13px}.row{grid-template-columns:1fr}.wrap{width:calc(100% - 26px)}.summary{font-size:.8rem}.summary div{padding:5px 6px}}
 </style></head>
 <body><header><div class="wrap"><h1>The Alien Trail</h1><p lang="en">Following the evidence for extraterrestrial intelligence.</p><nav aria-label="Điều hướng dự án"><a href="../">Nghiên cứu</a><a href="../youtube-ai-giai-doan-4/bao-cao-tong-hop.html">Báo cáo tổng hợp YouTube AI</a><a href="../kenh-youtube-ky-thuat-1/thu-nghiem.html">Thử nghiệm</a><a href="../the-masked-archivist/">The Masked Archivist</a><a href="./" aria-current="page">The Alien Trail</a></nav></div></header>
-<main class="wrap"><h2>Kế hoạch 20 tập đầu</h2><p>Lần theo dấu vết trí tuệ ngoài Trái Đất qua hai tuyến sản xuất song song. Video nghiên cứu dài 12–18 phút. Short AI dài 20–35 giây, là cảnh giả tưởng lấy cảm hứng từ câu hỏi của tập dài.</p><p id="storage-note" aria-live="polite">Trạng thái theo dõi được lưu trong trình duyệt này.</p>
-<section><h2>Tín hiệu vô tuyến</h2><div class="episodes"><article class="card"><h3>01 · <span lang="en">The Wow! Signal</span></h3><p><strong>Video nghiên cứu</strong><br>Bản in gốc và lý do tín hiệu đáng điều tra.</p><label>Trạng thái video nghiên cứu <select data-key="1-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Máy in trong đài bỏ hoang in tiếp tín hiệu.</p><label>Trạng thái Short AI <select data-key="1-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>02 · <span lang="en">What Would an Alien Signal Look Like?</span></h3><p><strong>Video nghiên cứu</strong><br>Phân biệt tín hiệu công nghệ với nhiễu.</p><label>Trạng thái video nghiên cứu <select data-key="2-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Đài quan sát ngoài hành tinh giải mã âm thanh Trái Đất.</p><label>Trạng thái Short AI <select data-key="2-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>03 · <span lang="en">The Signal from the Direction of Proxima</span></h3><p><strong>Video nghiên cứu</strong><br>Truy nguồn tín hiệu ứng viên BLC1.</p><label>Trạng thái video nghiên cứu <select data-key="3-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Hai hành tinh cùng nhận tín hiệu và nghi ngờ lẫn nhau.</p><label>Trạng thái Short AI <select data-key="3-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>04 · <span lang="en">The Second Telescope</span></h3><p><strong>Video nghiên cứu</strong><br>Xác minh bằng phép đo độc lập.</p><label>Trạng thái video nghiên cứu <select data-key="4-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Hai kính dõi theo một nguồn phát di chuyển.</p><label>Trạng thái Short AI <select data-key="4-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>05 · <span lang="en">How Much of the Sky Have We Really Searched?</span></h3><p><strong>Video nghiên cứu</strong><br>Phạm vi tìm kiếm theo hướng, dải tần và thời gian.</p><label>Trạng thái video nghiên cứu <select data-key="5-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Máy phát bật khi kính Trái Đất vừa quay đi.</p><label>Trạng thái Short AI <select data-key="5-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article></div></section>
-<section><h2>Dấu vết công nghệ</h2><div class="episodes"><article class="card"><h3>06 · <span lang="en">The Star That Kept Dimming</span></h3><p><strong>Video nghiên cứu</strong><br>Các cách giải thích độ sáng bất thường của Tabby’s Star.</p><label>Trạng thái video nghiên cứu <select data-key="6-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Các tấm thu năng lượng lần lượt che khuất một ngôi sao.</p><label>Trạng thái Short AI <select data-key="6-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>07 · <span lang="en">Where Would an Alien City Hide Its Heat?</span></h3><p><strong>Video nghiên cứu</strong><br>Tìm dấu vết công nghệ qua nhiệt thải.</p><label>Trạng thái video nghiên cứu <select data-key="7-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Thành phố tắt đèn vẫn hiện trên ảnh hồng ngoại.</p><label>Trạng thái Short AI <select data-key="7-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>08 · <span lang="en">Could We Detect Alien Industry?</span></h3><p><strong>Video nghiên cứu</strong><br>Dấu hiệu công nghiệp trong phổ khí quyển.</p><label>Trạng thái video nghiên cứu <select data-key="8-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Một đứa trẻ nhìn những nhà máy ngoài hành tinh sáng đèn.</p><label>Trạng thái Short AI <select data-key="8-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>09 · <span lang="en">The Visitor Called ʻOumuamua</span></h3><p><strong>Video nghiên cứu</strong><br>Đối chiếu giả thuyết với quan sát vật thể liên sao.</p><label>Trạng thái video nghiên cứu <select data-key="9-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Con tàu thu ăng-ten và trôi qua một hệ sao.</p><label>Trạng thái Short AI <select data-key="9-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>10 · <span lang="en">Could Another World Detect Earth?</span></h3><p><strong>Video nghiên cứu</strong><br>Dấu vết Trái Đất nhìn từ xa.</p><label>Trạng thái video nghiên cứu <select data-key="10-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Nhà nghiên cứu ngoài hành tinh mở hồ sơ Trái Đất.</p><label>Trạng thái Short AI <select data-key="10-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article></div></section>
-<section><h2>Tìm sự sống</h2><div class="episodes"><article class="card"><h3>11 · <span lang="en">Where Should We Look for Life First?</span></h3><p><strong>Video nghiên cứu</strong><br>Chọn mục tiêu theo khả năng quan sát và lấy mẫu.</p><label>Trạng thái video nghiên cứu <select data-key="11-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Tàu khảo sát chỉ đủ nhiên liệu cho một lần hạ cánh.</p><label>Trạng thái Short AI <select data-key="11-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>12 · <span lang="en">What’s Beneath Europa’s Ice?</span></h3><p><strong>Video nghiên cứu</strong><br>Cách khảo sát đại dương dưới băng.</p><label>Trạng thái video nghiên cứu <select data-key="12-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Sinh vật dưới băng bật sáng đáp lại đèn robot.</p><label>Trạng thái Short AI <select data-key="12-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>13 · <span lang="en">Can Enceladus Send Us a Sample?</span></h3><p><strong>Video nghiên cứu</strong><br>Khảo sát vật chất phun ra ngoài không gian.</p><label>Trạng thái video nghiên cứu <select data-key="13-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Một chấm sáng bám theo đầu lấy mẫu.</p><label>Trạng thái Short AI <select data-key="13-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>14 · <span lang="en">The Case for Life on Mars</span></h3><p><strong>Video nghiên cứu</strong><br>Phân biệt dấu vết sinh học giả định với quá trình địa chất.</p><label>Trạng thái video nghiên cứu <select data-key="14-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Nhà khảo cổ ngoài hành tinh soi các lớp đá.</p><label>Trạng thái Short AI <select data-key="14-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>15 · <span lang="en">If We Find Life, How Close Are We to Finding Intelligence?</span></h3><p><strong>Video nghiên cứu</strong><br>Một phát hiện vi sinh sẽ thay đổi cuộc tìm kiếm ra sao?</p><label>Trạng thái video nghiên cứu <select data-key="15-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Từ tế bào phân đôi đến một thành phố tưởng tượng.</p><label>Trạng thái Short AI <select data-key="15-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article></div></section>
-<section><h2>Kiểm tra hồ sơ và xác minh</h2><div class="episodes"><article class="card"><h3>16 · <span lang="en">The Tic Tac Encounter</span></h3><p><strong>Video nghiên cứu</strong><br>Đặt lời kể cạnh dữ liệu công khai.</p><label>Trạng thái video nghiên cứu <select data-key="16-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Phi công ngoài hành tinh phát hiện vật thể lạ trên biển.</p><label>Trạng thái Short AI <select data-key="16-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>17 · <span lang="en">What a UFO Camera Can’t Tell You</span></h3><p><strong>Video nghiên cứu</strong><br>Góc nhìn và chuyển động ảnh hưởng cách đọc hình ảnh.</p><label>Trạng thái video nghiên cứu <select data-key="17-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Đổi góc quay làm một vật thể tưởng đang lao đi hiện ra đứng yên.</p><label>Trạng thái Short AI <select data-key="17-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>18 · <span lang="en">What Would an Alien Probe Leave Behind?</span></h3><p><strong>Video nghiên cứu</strong><br>Dữ liệu cần có để kiểm tra nguồn gốc một vật thể.</p><label>Trạng thái video nghiên cứu <select data-key="18-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Robot Mặt Trăng tìm thấy vật thể chôn vùi vẫn còn ấm.</p><label>Trạng thái Short AI <select data-key="18-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>19 · <span lang="en">What Would Count as Proof?</span></h3><p><strong>Video nghiên cứu</strong><br>So sánh các loại bằng chứng và khả năng xác minh.</p><label>Trạng thái video nghiên cứu <select data-key="19-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Ba trạm nhận thông điệp giống nhau.</p><label>Trạng thái Short AI <select data-key="19-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article><article class="card"><h3>20 · <span lang="en">If the Signal Came Back Tonight</span></h3><p><strong>Video nghiên cứu</strong><br>Áp dụng quy trình xác minh vào tình huống giả định.</p><label>Trạng thái video nghiên cứu <select data-key="20-video"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label><p><strong>Short AI · Giả tưởng</strong><br>Đài Trái Đất hướng kính lên trời khi một sinh vật bật máy phát.</p><label>Trạng thái Short AI <select data-key="20-short"><option>Lên kế hoạch</option><option>Đang thực hiện</option><option>Đã hoàn thành</option><option>Đã đăng</option></select></label></article></div></section></main>
+<main class="wrap"><h2>Kế hoạch 20 tập đầu</h2><p>Lần theo dấu vết trí tuệ ngoài Trái Đất qua hai tuyến sản xuất song song. Video nghiên cứu dài 12–18 phút. Short AI dài 20–35 giây, là cảnh giả tưởng lấy cảm hứng từ câu hỏi của tập dài.</p><p id="storage-note" aria-live="polite">Trạng thái, kịch bản và liên kết được lưu trong trình duyệt này. Dùng nút Xuất dữ liệu để sao lưu hoặc chuyển sang máy khác.</p>
+
+<section class="card" aria-labelledby="filter-title"><h3 id="filter-title">Bộ lọc và tổng quan</h3>
+<div class="toolbar">
+<label>Trạng thái<select id="f-status"><option value="">Tất cả trạng thái</option></select></label>
+<label>Áp dụng cho<select id="f-scope"><option value="any">Video hoặc Short</option><option value="video">Video nghiên cứu</option><option value="short">Short AI</option><option value="both">Cả hai tuyến</option></select></label>
+<button type="button" class="btn" id="f-reset">Bỏ lọc</button>
+<span style="flex:1"></span>
+<button type="button" class="btn" id="export">Xuất dữ liệu (JSON)</button>
+<label class="btn" style="font-weight:600">Nhập dữ liệu<input type="file" id="import" accept="application/json,.json" class="sr"></label>
+</div>
+<p id="result" aria-live="polite"></p>
+<div class="summary" id="summary" role="table" aria-label="Số tập theo trạng thái"></div>
+<p class="saved" style="margin:10px 0 0">Hai chấm cạnh tên tập: chấm trái là video nghiên cứu, chấm phải là Short AI. <span class="dot s0" style="margin:0"></span> Lên kế hoạch · <span class="dot s1" style="margin:0"></span> Đang thực hiện · <span class="dot s2" style="margin:0"></span> Đã hoàn thành · <span class="dot s3" style="margin:0"></span> Đã đăng.</p>
+</section>
+
+<div class="stages" role="tablist" aria-label="Các chặng" id="stages"></div>
+<div id="panels"></div>
+</main>
 <footer><div class="wrap"><a href="../">Về trang Nghiên cứu</a></div></footer>
 <script>
-const storagePrefix = 'nghiencuu:the-alien-trail:';
-const storageNote = document.querySelector('#storage-note');
+const STAGES = [{"name": "Tín hiệu vô tuyến", "episodes": [{"n": 1, "title": "The Wow! Signal", "video": "Bản in gốc và lý do tín hiệu đáng điều tra.", "short": "Máy in trong đài bỏ hoang in tiếp tín hiệu."}, {"n": 2, "title": "What Would an Alien Signal Look Like?", "video": "Phân biệt tín hiệu công nghệ với nhiễu.", "short": "Đài quan sát ngoài hành tinh giải mã âm thanh Trái Đất."}, {"n": 3, "title": "The Signal from the Direction of Proxima", "video": "Truy nguồn tín hiệu ứng viên BLC1.", "short": "Hai hành tinh cùng nhận tín hiệu và nghi ngờ lẫn nhau."}, {"n": 4, "title": "The Second Telescope", "video": "Xác minh bằng phép đo độc lập.", "short": "Hai kính dõi theo một nguồn phát di chuyển."}, {"n": 5, "title": "How Much of the Sky Have We Really Searched?", "video": "Phạm vi tìm kiếm theo hướng, dải tần và thời gian.", "short": "Máy phát bật khi kính Trái Đất vừa quay đi."}]}, {"name": "Dấu vết công nghệ", "episodes": [{"n": 6, "title": "The Star That Kept Dimming", "video": "Các cách giải thích độ sáng bất thường của Tabby’s Star.", "short": "Các tấm thu năng lượng lần lượt che khuất một ngôi sao."}, {"n": 7, "title": "Where Would an Alien City Hide Its Heat?", "video": "Tìm dấu vết công nghệ qua nhiệt thải.", "short": "Thành phố tắt đèn vẫn hiện trên ảnh hồng ngoại."}, {"n": 8, "title": "Could We Detect Alien Industry?", "video": "Dấu hiệu công nghiệp trong phổ khí quyển.", "short": "Một đứa trẻ nhìn những nhà máy ngoài hành tinh sáng đèn."}, {"n": 9, "title": "The Visitor Called ʻOumuamua", "video": "Đối chiếu giả thuyết với quan sát vật thể liên sao.", "short": "Con tàu thu ăng-ten và trôi qua một hệ sao."}, {"n": 10, "title": "Could Another World Detect Earth?", "video": "Dấu vết Trái Đất nhìn từ xa.", "short": "Nhà nghiên cứu ngoài hành tinh mở hồ sơ Trái Đất."}]}, {"name": "Tìm sự sống", "episodes": [{"n": 11, "title": "Where Should We Look for Life First?", "video": "Chọn mục tiêu theo khả năng quan sát và lấy mẫu.", "short": "Tàu khảo sát chỉ đủ nhiên liệu cho một lần hạ cánh."}, {"n": 12, "title": "What’s Beneath Europa’s Ice?", "video": "Cách khảo sát đại dương dưới băng.", "short": "Sinh vật dưới băng bật sáng đáp lại đèn robot."}, {"n": 13, "title": "Can Enceladus Send Us a Sample?", "video": "Khảo sát vật chất phun ra ngoài không gian.", "short": "Một chấm sáng bám theo đầu lấy mẫu."}, {"n": 14, "title": "The Case for Life on Mars", "video": "Phân biệt dấu vết sinh học giả định với quá trình địa chất.", "short": "Nhà khảo cổ ngoài hành tinh soi các lớp đá."}, {"n": 15, "title": "If We Find Life, How Close Are We to Finding Intelligence?", "video": "Một phát hiện vi sinh sẽ thay đổi cuộc tìm kiếm ra sao?", "short": "Từ tế bào phân đôi đến một thành phố tưởng tượng."}]}, {"name": "Kiểm tra hồ sơ và xác minh", "episodes": [{"n": 16, "title": "The Tic Tac Encounter", "video": "Đặt lời kể cạnh dữ liệu công khai.", "short": "Phi công ngoài hành tinh phát hiện vật thể lạ trên biển."}, {"n": 17, "title": "What a UFO Camera Can’t Tell You", "video": "Góc nhìn và chuyển động ảnh hưởng cách đọc hình ảnh.", "short": "Đổi góc quay làm một vật thể tưởng đang lao đi hiện ra đứng yên."}, {"n": 18, "title": "What Would an Alien Probe Leave Behind?", "video": "Dữ liệu cần có để kiểm tra nguồn gốc một vật thể.", "short": "Robot Mặt Trăng tìm thấy vật thể chôn vùi vẫn còn ấm."}, {"n": 19, "title": "What Would Count as Proof?", "video": "So sánh các loại bằng chứng và khả năng xác minh.", "short": "Ba trạm nhận thông điệp giống nhau."}, {"n": 20, "title": "If the Signal Came Back Tonight", "video": "Áp dụng quy trình xác minh vào tình huống giả định.", "short": "Đài Trái Đất hướng kính lên trời khi một sinh vật bật máy phát."}]}];
+const STATUSES = ['Lên kế hoạch','Đang thực hiện','Đã hoàn thành','Đã đăng'];
+const TRACKS = {
+  video: {label:'Video nghiên cứu', duration:'12–18 phút'},
+  short: {label:'Short AI · Giả tưởng', duration:'20–35 giây'}
+};
+const FIELDS = [
+  {id:'duration', label:'Thời lượng đề xuất', type:'text', half:true},
+  {id:'date', label:'Ngày đăng dự kiến', type:'date', half:true},
+  {id:'scriptLink', label:'Link kịch bản (Docs, GitHub…)', type:'url'},
+  {id:'script', label:'Kịch bản', type:'textarea', rows:7},
+  {id:'prompt', label:'Prompt dựng AI', type:'textarea', rows:4, only:'short'},
+  {id:'videoLink', label:'Link video đã đăng', type:'url'},
+  {id:'notes', label:'Ghi chú (nguồn, tư liệu, kết quả sau đăng)', type:'textarea', rows:3}
+];
+const PREFIX = 'nghiencuu:the-alien-trail:';
+const note = document.querySelector('#storage-note');
+let storageOk = true;
+function load(k){ try { return localStorage.getItem(PREFIX+k); } catch { storageOk=false; return null; } }
+function save(k,v){ try { localStorage.setItem(PREFIX+k,v); } catch { storageOk=false; note.textContent='Không thể lưu trong trình duyệt này.'; } }
+const pad = n => String(n).padStart(2,'0');
+const statusKey = (n,t) => `${n}-${t}`;              // giữ khóa cũ của bản trước
+const fieldKey = (n,t,f) => `${n}-${t}-${f}`;
+function getStatus(n,t){ const v = load(statusKey(n,t)); return STATUSES.includes(v) ? v : STATUSES[0]; }
+function getField(n,t,f){ const v = load(fieldKey(n,t,f)); if (v !== null) return v; return f==='duration' ? TRACKS[t].duration : ''; }
+const isUrl = s => /^https?:\/\/\S+$/i.test(s.trim());
+const el = (tag, attrs={}, ...kids) => { const e=document.createElement(tag); for (const [k,v] of Object.entries(attrs)) { if (k==='text') e.textContent=v; else if (k==='html') e.innerHTML=v; else e.setAttribute(k,v); } for (const c of kids) if (c) e.append(c); return e; };
 
-for (const select of document.querySelectorAll('select[data-key]')) {
-  const key = storagePrefix + select.dataset.key;
-  try {
-    const saved = localStorage.getItem(key);
-    if (Array.from(select.options).some(option => option.value === saved)) {
-      select.value = saved;
-    }
-  } catch {
-    storageNote.textContent = 'Trình duyệt hiện không cho phép lưu trạng thái.';
-  }
+/* ----- dựng giao diện ----- */
+const fStatus = document.querySelector('#f-status'), fScope = document.querySelector('#f-scope');
+STATUSES.forEach(s => fStatus.append(el('option',{value:s,text:s})));
+const stagesEl = document.querySelector('#stages'), panelsEl = document.querySelector('#panels');
+const state = {stage:0, ep:{}};
 
-  select.addEventListener('change', () => {
-    try {
-      localStorage.setItem(key, select.value);
-    } catch {
-      storageNote.textContent = 'Không thể lưu trạng thái trong trình duyệt này.';
-    }
+STAGES.forEach((st, si) => {
+  const tab = el('button',{type:'button',role:'tab',id:`stage-tab-${si}`,'aria-controls':`stage-${si}`,'aria-selected':'false',tabindex:'-1'});
+  tab.append(`${si+1}. ${st.name} `, el('span',{class:'count'}));
+  tab.addEventListener('click',()=>selectStage(si,true));
+  stagesEl.append(tab);
+
+  const panel = el('section',{class:'stagepanel',role:'tabpanel',id:`stage-${si}`,'aria-labelledby':`stage-tab-${si}`,hidden:''});
+  const epList = el('div',{class:'eps',role:'tablist','aria-label':`Các tập của chặng ${st.name}`});
+  panel.append(epList, el('p',{class:'empty',hidden:'',text:'Không có tập nào trong chặng này khớp bộ lọc.'}));
+  st.episodes.forEach(ep => {
+    const n = ep.n;
+    const b = el('button',{type:'button',role:'tab',id:`ep-tab-${n}`,'aria-controls':`tap-${pad(n)}`,'aria-selected':'false',tabindex:'-1','data-n':n});
+    b.append(`${pad(n)} · `, el('span',{lang:'en',html:ep.title}), el('span',{class:'dot','data-dot':'video'}), el('span',{class:'dot','data-dot':'short'}), el('span',{class:'sr','data-sr':''}));
+    b.addEventListener('click',()=>selectEp(si,n,true));
+    epList.append(b);
+    panel.append(buildEpisode(ep));
   });
+  epList.addEventListener('keydown', e => rovingKeys(e, () => [...epList.querySelectorAll('button:not([hidden])')]));
+  panelsEl.append(panel);
+});
+stagesEl.addEventListener('keydown', e => rovingKeys(e, () => [...stagesEl.querySelectorAll('button')]));
+
+function buildEpisode(ep){
+  const n = ep.n;
+  const p = el('div',{role:'tabpanel',id:`tap-${pad(n)}`,'aria-labelledby':`ep-tab-${n}`,hidden:'',tabindex:'0'});
+  p.append(el('h3',{},`Tập ${pad(n)} · `, el('span',{lang:'en',html:ep.title})));
+  const grid = el('div',{class:'tracks'});
+  for (const t of ['video','short']) {
+    const box = el('section',{class:'track','aria-label':`${TRACKS[t].label} – tập ${pad(n)}`});
+    const badge = el('span',{class:'badge'});
+    box.append(el('h4',{},TRACKS[t].label,' ',badge), el('p',{class:'plan',html:t==='video'?ep.video:ep.short}));
+    const sel = el('select',{'data-key':statusKey(n,t),id:`st-${n}-${t}`});
+    STATUSES.forEach(s => sel.append(el('option',{text:s})));
+    sel.value = getStatus(n,t);
+    const paint = () => { badge.className = 'badge s'+STATUSES.indexOf(sel.value); badge.textContent = sel.value; };
+    paint();
+    sel.addEventListener('change',()=>{ save(statusKey(n,t),sel.value); paint(); refresh(); });
+    box.append(el('div',{class:'field'}, el('label',{for:sel.id,text:'Trạng thái'}), sel));
+    let row = null;
+    for (const f of FIELDS) {
+      if (f.only && f.only!==t) continue;
+      const id = `f-${n}-${t}-${f.id}`;
+      const input = f.type==='textarea' ? el('textarea',{id,rows:f.rows}) : el('input',{id,type:f.type, ...(f.type==='url'?{placeholder:'https://'}:{})});
+      input.value = getField(n,t,f.id);
+      input.dataset.field = fieldKey(n,t,f.id);
+      let inner = input;
+      if (f.type==='url') {
+        const a = el('a',{target:'_blank',rel:'noopener',text:'Mở ↗'});
+        const upd = () => { const ok = isUrl(input.value); a.hidden = !ok; if (ok) a.href = input.value.trim(); };
+        upd(); input.addEventListener('input',upd);
+        inner = el('div',{class:'linkrow'}, input, a);
+      }
+      input.addEventListener('input',()=>save(fieldKey(n,t,f.id),input.value));
+      const wrap = el('div',{class:'field'}, el('label',{for:id,text:f.label}), inner);
+      if (f.half) { if (!row) { row = el('div',{class:'row'}); box.append(row); } row.append(wrap); if (row.children.length===2) row=null; }
+      else box.append(wrap);
+    }
+    grid.append(box);
+  }
+  p.append(grid);
+  return p;
 }
+
+function rovingKeys(e, list){
+  const keys = {ArrowRight:1, ArrowDown:1, ArrowLeft:-1, ArrowUp:-1};
+  if (!(e.key in keys) && e.key!=='Home' && e.key!=='End') return;
+  const items = list(); const i = items.indexOf(document.activeElement); if (i<0) return;
+  e.preventDefault();
+  const j = e.key==='Home' ? 0 : e.key==='End' ? items.length-1 : (i+keys[e.key]+items.length)%items.length;
+  items[j].focus(); items[j].click();
+}
+
+/* ----- lọc ----- */
+function matches(n){
+  const s = fStatus.value; if (!s) return true;
+  const v = getStatus(n,'video')===s, sh = getStatus(n,'short')===s;
+  return {any:v||sh, video:v, short:sh, both:v&&sh}[fScope.value];
+}
+function refresh(){
+  let shown = 0, total = 0;
+  STAGES.forEach((st,si) => {
+    const panel = document.querySelector(`#stage-${si}`);
+    let c = 0;
+    st.episodes.forEach(ep => {
+      total++;
+      const b = document.querySelector(`#ep-tab-${ep.n}`);
+      const ok = matches(ep.n); b.hidden = !ok; if (ok) { c++; shown++; }
+      const sv = getStatus(ep.n,'video'), ss = getStatus(ep.n,'short');
+      b.querySelector('[data-dot=video]').className = 'dot s'+STATUSES.indexOf(sv);
+      b.querySelector('[data-dot=short]').className = 'dot s'+STATUSES.indexOf(ss);
+      b.querySelector('[data-sr]').textContent = ` (Video: ${sv}; Short: ${ss})`;
+      b.title = `Video: ${sv} · Short: ${ss}`;
+    });
+    document.querySelector(`#stage-tab-${si} .count`).textContent = fStatus.value ? `(${c}/${st.episodes.length})` : `(${st.episodes.length})`;
+    panel.querySelector('.empty').hidden = c>0;
+    const cur = state.ep[si];
+    if (cur===undefined || !matches(cur)) { const first = st.episodes.find(ep=>matches(ep.n)); selectEp(si, first ? first.n : null, false); }
+  });
+  document.querySelector('#result').textContent = fStatus.value ? `Đang hiện ${shown}/${total} tập khớp bộ lọc.` : `Hiện đủ ${total} tập.`;
+  const sum = document.querySelector('#summary'); sum.innerHTML = '';
+  const cell = (t,cls) => el('div',{role:'cell',class:cls||'',text:t});
+  const head = el('div',{role:'row',style:'display:contents'}, cell('Tuyến','h'), ...STATUSES.map(s=>cell(s,'h')));
+  sum.append(head);
+  for (const t of ['video','short']) {
+    const counts = STATUSES.map(s => STAGES.flatMap(x=>x.episodes).filter(ep=>getStatus(ep.n,t)===s).length);
+    sum.append(el('div',{role:'row',style:'display:contents'}, cell(t==='video'?'Video nghiên cứu':'Short AI','h'), ...counts.map(c=>cell(String(c)))));
+  }
+}
+[fStatus,fScope].forEach(x=>x.addEventListener('change',refresh));
+document.querySelector('#f-reset').addEventListener('click',()=>{ fStatus.value=''; fScope.value='any'; refresh(); });
+
+/* ----- chọn tab ----- */
+function selectStage(si, updateHash){
+  state.stage = si;
+  stagesEl.querySelectorAll('button').forEach((b,i)=>{ b.setAttribute('aria-selected', i===si); b.tabIndex = i===si?0:-1; });
+  panelsEl.querySelectorAll('.stagepanel').forEach((p,i)=>p.hidden = i!==si);
+  if (updateHash) setHash();
+}
+function selectEp(si, n, updateHash){
+  state.ep[si] = n ?? undefined;
+  const panel = document.querySelector(`#stage-${si}`);
+  panel.querySelectorAll('.eps button').forEach(b=>{ const on = +b.dataset.n===n; b.setAttribute('aria-selected',on); b.tabIndex = on?0:-1; });
+  panel.querySelectorAll('[id^=tap-]').forEach(p=>p.hidden = p.id!==`tap-${pad(n)}`);
+  if (updateHash) setHash();
+}
+function setHash(){
+  const n = state.ep[state.stage];
+  history.replaceState(null,'', n ? `#tap-${pad(n)}` : `#chang-${state.stage+1}`);
+}
+function fromHash(){
+  const m = location.hash.match(/^#tap-(\d+)$/), c = location.hash.match(/^#chang-(\d)$/);
+  if (m) { const n = +m[1]; const si = STAGES.findIndex(s=>s.episodes.some(e=>e.n===n)); if (si>=0) { if (!matches(n)) { fStatus.value=''; refresh(); } selectStage(si); selectEp(si,n); return; } }
+  if (c && STAGES[+c[1]-1]) { selectStage(+c[1]-1); return; }
+  selectStage(0);
+}
+
+/* ----- sao lưu ----- */
+document.querySelector('#export').addEventListener('click',()=>{
+  const data = {};
+  try { for (let i=0;i<localStorage.length;i++){ const k = localStorage.key(i); if (k.startsWith(PREFIX)) data[k.slice(PREFIX.length)] = localStorage.getItem(k); } } catch {}
+  const blob = new Blob([JSON.stringify({page:'the-alien-trail',exported:new Date().toISOString(),data},null,2)],{type:'application/json'});
+  const a = el('a',{href:URL.createObjectURL(blob),download:`the-alien-trail-${new Date().toISOString().slice(0,10)}.json`});
+  document.body.append(a); a.click(); a.remove();
+});
+document.querySelector('#import').addEventListener('change', async e => {
+  const file = e.target.files[0]; if (!file) return;
+  try {
+    const json = JSON.parse(await file.text());
+    if (json.page!=='the-alien-trail' || typeof json.data!=='object') throw 0;
+    for (const [k,v] of Object.entries(json.data)) if (/^\d+-(video|short)(-[a-zA-Z]+)?$/.test(k) && typeof v==='string') save(k,v);
+    note.textContent = `Đã nhập ${Object.keys(json.data).length} mục từ ${file.name}. Đang tải lại…`;
+    setTimeout(()=>location.reload(),600);
+  } catch { note.textContent = 'Tệp không đúng định dạng sao lưu của trang The Alien Trail.'; }
+  e.target.value = '';
+});
+
+refresh();
+fromHash();
+window.addEventListener('hashchange', fromHash);
+if (!storageOk) note.textContent = 'Trình duyệt hiện không cho phép lưu trạng thái.';
 </script></body></html>
