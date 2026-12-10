@@ -1,6 +1,6 @@
 # Why Are There Stalactites Under the Sea?
 
-**The Masked Archivist · Tập 08 · V2 · Chốt thu và dựng**
+**The Masked Archivist · Tập 08 · V2.1 · Chốt thu và dựng**
 
 **Thời lượng dự kiến** · 19:57 (2.588 từ ở 132 từ/phút), gồm khoảng 21 giây giữ hình ngoài lời dẫn. Mốc cần căn theo bản thu.
 
@@ -8,7 +8,13 @@
 
 ## 00:00–01:03 | Stone that remembers air
 
-*Dựng — 0–3 giây không lời. Khung đầu tiên đã có đèn rọi lên nhũ, nhũ chiếm ít nhất nửa khung, đèn trượt dọc thân nhũ xuống đầu nhũ để tạo chuyển động, thấy rõ hạt lơ lửng. Không mở từ khung tối. Dùng cảnh được xác minh đúng Great Blue Hole hoặc gắn RECONSTRUCTION. Đến câu hỏi, cắt giữa nhũ dưới biển và giọt rơi từ đầu nhũ cùng bố cục. Trước giây 30 hiện NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR. Chỉ lên ảnh chuẩn Archivist đúng câu giới thiệu. Giữ hình ngoài lời dẫn khoảng 3 giây.*
+**Picture and sound**
+
+- On “This stalactite hangs from a ledge under the sea.” Open 0:00–0:03 before the line on a lit stalactite filling half the mobile frame. Slide the beam along the stone. Use verified, cleared Belize footage or a textured blue-water RECONSTRUCTION. At “How did it get there?” match-cut to a lit drip falling through air. Reveal NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR before 0:30; clear on the locator. Exit sequence on “We're off the coast of Belize, at the Great Blue Hole.”.
+- On “We're off the coast of Belize, at the Great Blue Hole.” Use the credited NASA overhead image or an authored locator over light teal water; move from Belize to the reef and show the cut specimen illustration when layers are mentioned. Exit sequence on “I'm the Masked Archivist.”.
+- On “I'm the Masked Archivist.” Show the approved Archivist portrait on this line, after 0:30; clear at the overhead view. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 3 s at the start: follow the beam down the stone.
 
 **ARCHIVIST**
 
@@ -20,7 +26,14 @@ I'm the Masked Archivist. This channel opens real case files on Earth and scienc
 
 ## 01:03–03:16 | What the circle hides
 
-*Dựng — Bản đồ Belize → Lighthouse Reef, rồi từ ảnh nhìn thẳng xuống chuyển sang mặt cắt SCHEMATIC. Cho mép nhô che phần vách ngay bên dưới. Dùng thước độ sâu chung cho đáy và mẫu ở khoảng 50 m. Giữ hình ngoài lời dẫn khoảng 2 giây.*
+**Picture and sound**
+
+- On “From above, the Great Blue Hole is a dark circle in a shallow part of Lighthouse Reef.” Push in on the credited NASA image or an authored locator. Keep the reef rim visible. Exit sequence on “Now move your eye from the center to the edge.”.
+- On “Now move your eye from the center to the edge.” Pan from the rim into a blue-gray cutaway labelled SCHEMATIC. Keep the outline of the overhang legible. Exit sequence on “One specimen we'll come back to was collected from a terrace about fifty meters underwater.”.
+- On “One specimen we'll come back to was collected from a terrace about fifty meters underwater.” Mark ~50 m · RECOVERY TERRACE separately from the bottom. Use an authored cutaway based on Dill et al. 1998. Exit sequence on “The ledge tells you where to look.”.
+- On “The ledge tells you where to look.” Match the side-lit hanging deposit to an outlined roof and floor pair. Use a labelled RECONSTRUCTION if no clear image is available. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 2 s: retain the cutaway and terrace marker before the rain shot.
 
 **ARCHIVIST**
 
@@ -34,7 +47,15 @@ The ledge tells you where to look. The shape of the stone tells you what to ask.
 
 ## 03:16–06:03 | A ceiling that grows
 
-*Dựng — Giọt nước trên trần → cận vành canxit → nhiều lớp qua thời gian. Dùng SCHEMATIC cho cơ chế, không cắt từ hình giọt sang cảnh ngập khi chưa phân biệt hai giai đoạn. Giữ hình ngoài lời dẫn khoảng 3 giây.*
+**Picture and sound**
+
+- On “Start on the ground above a limestone cave.” Show rain on representative limestone terrain labelled ILLUSTRATIVE FOOTAGE, or use a textured rock schematic. Exit sequence on “Follow that water to the ceiling of an air-filled chamber.”.
+- On “Follow that water to the ceiling of an air-filled chamber.” Match-cut to a lit cave ceiling and forming drop. Use representative cave footage with an illustrative label or a warm gray RECONSTRUCTION. Exit sequence on “If you could watch from the side, the event you would see is a drop falling.”.
+- On “If you could watch from the side, the event you would see is a drop falling.” Follow the drop from tip to floor against a softly lit rock wall; keep the macro subject legible. Exit sequence on “There are two jobs being done by water here.”.
+- On “There are two jobs being done by water here.” Animate dissolution in fractures and redeposition on the lit cave surface. Label SCHEMATIC and retain the rock texture. Exit sequence on “Now fill the chamber with seawater.”.
+- On “Now fill the chamber with seawater.” Raise the seawater in a fixed cutaway labelled SCHEMATIC. Keep rock and water visually distinct. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 3 s: hold the cave cutaway before the sample chapter.
 
 **ARCHIVIST**
 
@@ -50,7 +71,15 @@ Now fill the chamber with seawater. Imagine the same flow reaching the same poin
 
 ## 06:03–09:07 | What a slice of stone can prove
 
-*Dựng — Hiện vị trí mẫu trước, sau đó mặt cắt mẫu hoặc sơ đồ gắn nhãn. Giữ ranh giới EARLIER CAVE DEPOSIT / LATER MARINE CEMENTS, không minh họa toàn thân là cùng một khoáng vật. Giữ hình ngoài lời dẫn khoảng 3 giây.*
+**Picture and sound**
+
+- On “Researchers took a large stalactite collected from that submerged terrace and examined what was inside it.” Draw the southern overhang and terrace based on Dill et al. 1998. Mark ~30 m · CEILING STUB and ~50 m · RECOVERY TERRACE. Show the fallen sample on the terrace; label SCHEMATIC. Exit sequence on “Think about the line between two layers.”.
+- On “Think about the line between two layers.” Use a cleared sample image or authored SCHEMATIC on a neutral gray background. Reveal EARLIER CAVE DEPOSIT then LATER MARINE CEMENTS. Exit sequence on “There is an easy mistake to make with dates in a story like this.”.
+- On “There is an easy mistake to make with dates in a story like this.” Keep the cut face visible and attach the date cue to an individual layer. Clear the dating cue at the silhouette comparison. Exit sequence on “The sample also gives us a way to test what we inferred from the shape.”.
+- On “The sample also gives us a way to test what we inferred from the shape.” Pair the hanging silhouette with the specimen cross section. Use a labelled reconstruction for the hanging deposit if needed. Exit sequence on “One sample at fifty meters can't tell us what happened simultaneously in every chamber and every passage.”.
+- On “One sample at fifty meters can't tell us what happened simultaneously in every chamber and every passage.” Return to the two-depth cutaway and hold briefly before the glacial landscape. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 3 s: hold both depth markers before the glacial shot.
 
 **ARCHIVIST**
 
@@ -66,13 +95,22 @@ One sample at fifty meters can't tell us what happened simultaneously in every c
 
 ## 09:07–12:30 | Moving the coastline
 
-*Dựng — Cố định vách đá trên màn hình. Hạ rồi nâng mực nước. Gắn SCHEMATIC · RELATIVE SEA LEVEL. Khi hạ mực nước, hiện SEA LEVEL ≥60 m LOWER WHEN THIS STALACTITE GREW · DILL ET AL. 1998. Ở cảnh lõi trầm tích, hiện FULLY MARINE BY ~5,700 YEARS AGO · SCHMITT ET AL. 2025. Đặt ba thẻ TERRESTRIAL → SWAMP → MARINE ở đoạn lõi trầm tích. Giữ hình ngoài lời dẫn khoảng 3 giây.*
+**Picture and sound**
+
+- On “During the last glacial period, enormous amounts of water were stored on land as ice.” Show an illustrative ice or exposed limestone landscape with ILLUSTRATIVE FOOTAGE or RECONSTRUCTION. Exit sequence on “Put the present shoreline on a cross section.”.
+- On “Put the present shoreline on a cross section.” Lower the waterline over fixed rock; label SCHEMATIC · RELATIVE SEA LEVEL. On the corrected sentence, separate the ceiling stub (~30 m today) and recovery terrace (~50 m today). In the low-water state reveal SEA LEVEL ≥60 m LOWER WHEN THIS STALACTITE GREW · DILL ET AL. 1998. Exit sequence on “As climate warmed and ice sheets lost mass, sea level rose.”.
+- On “As climate warmed and ice sheets lost mass, sea level rose.” Clear the low-water card as the waterline rises. Keep the cave roof legible through the transition. Exit sequence on “There's another archive in the Great Blue Hole that helps flesh out that transition.”.
+- On “There's another archive in the Great Blue Hole that helps flesh out that transition.” Use a cleared core image or a textured labelled core illustration. Animate TERRESTRIAL → SWAMP → MARINE. At the marine unit reveal FULLY MARINE BY ~5,700 YEARS AGO · SCHMITT ET AL. 2025. Exit sequence on “Imagine holding the core and the stalactite beside each other.”.
+- On “Imagine holding the core and the stalactite beside each other.” Show core and sample side by side on a neutral gray background; use labelled authored sections if necessary. Exit sequence on “That's the time story.”.
+- On “That's the time story.” Bridge to a readable launch or surface shot, or a labelled submersible reconstruction. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 3 s: hold the readable launch or surface image before descent.
 
 **ARCHIVIST**
 
 During the last glacial period, enormous amounts of water were stored on land as ice. As more water was locked up there, the ocean stood lower. A shelf that is underwater today could be exposed. Rain could fall on its limestone, work its way underground, and reach a chamber with air in it. The position of the ocean changes which part of that landscape is available for rain and cave growth.
 
-Put the present shoreline on a cross section. Then lower the sea and keep the rock fixed in the drawing. What was offshore comes into view. You don't need to pick up a stalactite and carry it down to fifty meters. You can leave it attached to the ceiling and move the waterline past it. That change in reference is easy to miss when every depth you hear is measured from the modern surface.
+Put the present shoreline on a cross section. Then lower the sea and keep the rock fixed in the drawing. What was offshore comes into view. Keep the cave ceiling fixed and move the waterline past it. The terrace fifty meters down is where researchers recovered the specimen after it fell from the ceiling above. That change in reference is easy to miss when every depth you hear is measured from the modern surface.
 
 As climate warmed and ice sheets lost mass, sea level rose. At any particular cave, the local story depends on the water level relative to the land and on the shape of the available passages. The first path water takes into a low place may be out of view. A rising water table can change an underground chamber before the surface view starts to look like an inlet. And different elevations can record the transition at different times. An illustration can show this order without pretending that we watched the flood happen.
 
@@ -84,7 +122,14 @@ That's the time story. The next problem faced by the team going down in 2018 was
 
 ## 12:30–14:40 | Down through poor visibility
 
-*Dựng — Mặt cắt hạ tàu lặn. Dùng hình chuyến khảo sát có quyền hoặc mô phỏng gắn nhãn. Đánh dấu ~300 FT · SULFIDE-BEARING WATER theo nhật ký Bergman, giữ khung dễ đọc trên điện thoại. Giữ hình ngoài lời dẫn khoảng 2 giây.*
+**Picture and sound**
+
+- On “The 2018 expedition took submersibles into the hole and collected both imagery and measurements.” Use cleared 2018 expedition imagery or a labelled RECONSTRUCTION with a lit hull, beam and rock edge on blue-gray water. Exit sequence on “Pilot Erika Bergman described visibility changing with the reach of the lights and the murkiness of the water.”.
+- On “Pilot Erika Bergman described visibility changing with the reach of the lights and the murkiness of the water.” When the wall disappears, cut to a readable SCHEMATIC showing the vessel, depth scale and ~300 FT · SULFIDE-BEARING WATER. Hold that composition for 2 seconds before the ridge cue. Exit sequence on “The bottom, when they approached it on an initial descent, arrived sooner on the altimeter than they expected.”.
+- On “The bottom, when they approached it on an initial descent, arrived sooner on the altimeter than they expected.” Show the sand ridge and deeper floor together. Draw the altimeter line to the ridge first; label SCHEMATIC. Exit sequence on “The expedition had a way to supplement the descriptions.”.
+- On “The expedition had a way to supplement the descriptions.” Bridge from the lit craft into the pulse diagram. Keep the hull legible with a rim light. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 2 s: hold the vehicle and layer scale before the ridge cue.
 
 **ARCHIVIST**
 
@@ -98,7 +143,15 @@ The expedition had a way to supplement the descriptions. Instead of relying on w
 
 ## 14:40–17:56 | Drawing a wall with echoes
 
-*Dựng — SCHEMATIC: xung đi/về → cự ly → đổi góc tàu nhẹ → bù tư thế → lượt quét chồng nhau. Dùng điểm có số đo, để trống vùng khuất. Bản quét gốc chỉ dùng khi có quyền. Giữ hình ngoài lời dẫn khoảng 3 giây.*
+**Picture and sound**
+
+- On “A sonar sends a sound pulse into the water.” Show cleared equipment imagery or a labelled vessel reconstruction. Overlay one outbound and returning pulse in a mid-tone SCHEMATIC; reveal range on the return. Exit sequence on “Hold your arm straight ahead and imagine a wall three meters from your fingertips.”.
+- On “Hold your arm straight ahead and imagine a wall three meters from your fingertips.” Show a lit arm and matte wall, then match its rotation to the survey vehicle. Use an authored diagram if needed. Exit sequence on “The survey used equipment at the surface and on the submersibles.”.
+- On “The survey used equipment at the surface and on the submersibles.” Alternate surface and submersible positions and show the two paths around the overhang. SBG Systems is the equipment reference. Exit sequence on “Even then, some parts can be hidden.”.
+- On “Even then, some parts can be hidden.” Keep craft and point markers visible. Leave only the unmeasured patch empty. If real data are unavailable, use SCHEMATIC with ILLUSTRATIVE RETURNS. Exit sequence on “That is the trick of the Great Blue Hole.”.
+- On “That is the trick of the Great Blue Hole.” Match-cut from a credited overhead image of the rim to a lit or reconstructed ledge. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 3 s: keep measured and unmeasured regions readable before the return to the ledge.
 
 **ARCHIVIST**
 
@@ -114,7 +167,14 @@ That is the trick of the Great Blue Hole. It gives you one clean circle at the s
 
 ## 17:56–19:57 | Back at the ledge
 
-*Dựng — Trở lại đúng khung mở. Lặp hai hình cùng góc, lần lượt UNDERWATER TODAY / AIR-FILLED DURING GROWTH. Nhắc lại thẻ SEA LEVEL ≥60 m LOWER một lần khi biển dâng trở lại khung. Kết ở hình thật đã xác minh hoặc mô phỏng có nhãn. Giữ hình ngoài lời dẫn khoảng 2 giây.*
+**Picture and sound**
+
+- On “Go back to the ledge where we began.” Use the opening framing and readable lit tip. Pair UNDERWATER TODAY with AIR-FILLED DURING GROWTH using the same rock profile. Use RECONSTRUCTION if cleared footage is unavailable. Exit sequence on “Bring the sea back into the frame.”.
+- On “Bring the sea back into the frame.” Keep the ceiling edge visible as sea returns. Show SEA LEVEL ≥60 m LOWER in the prior low-water state and clear as water rises. Exit sequence on “So why are there stalactites under the sea?”.
+- On “So why are there stalactites under the sea?” Recap with the matched rock framing and labelled sample section; keep the younger coating distinguishable. Exit sequence on “The next time you see the Blue Hole from the air, look at the circle's edge.”.
+- On “The next time you see the Blue Hole from the air, look at the circle's edge.” Move from the overhead rim to a readable ledge. Keep the lit edge and tip visible through the final 2-second hold. Exit sequence on the next chapter or end screen.
+
+- During visual hold: 2 s at the end: hold the lit tip and ledge edge.
 
 **ARCHIVIST**
 
@@ -125,6 +185,12 @@ Bring the sea back into the frame. The old ceiling is still there. Later deposit
 So why are there stalactites under the sea? In Belize, the best answer is written in that order. Limestone was exposed when sea level was lower. In an air-filled cave, dripping water left deposits hanging from the rock. The sea rose, flooded the cave, and left the formations below the surface we measure from today. Some of the stone carries the later marine growth as well. The two settings belong to the same object, separated by a boundary you can see when the rock is cut.
 
 The next time you see the Blue Hole from the air, look at the circle's edge. Somewhere beneath it is a ledge where the sea now covers a place a drop of water once fell through air.
+
+## Visual sources
+
+- [NASA astronaut image](https://science.nasa.gov/earth/earth-observatory/lighthouse-reef-and-the-great-blue-hole-147158/) for the locator and rim; retain credit.
+- [Dill et al. 1998, figs. 1–2](https://scientific-papers.s3.amazonaws.com/Dill_etal1998.pdf#page=2) for the redrawn cutaway. Check reuse rights before using the published image itself.
+- Expedition, specimen, core and sonar imagery require separate clearance. Use the authored fallback in each cue when cleared media are unavailable.
 
 ## Nguồn và ghi chú dựng
 

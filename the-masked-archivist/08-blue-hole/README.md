@@ -2,9 +2,19 @@
 
 **Why Are There Stalactites Under the Sea?**
 
-V2 đã chốt. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2 đã chốt](https://github.com/chutieuhamchoi/Nghiencuu/blob/278856fa5e95c91ac52c263e597350d8baea5352/the-masked-archivist/08-blue-hole/kich-ban.md).
+V2.1 đã chốt bàn giao. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2.1](./kich-ban.md).
 
 **Thumbnail** · Cận nhũ đá dưới mái hang, đèn chiếu ngang, nền nước xanh, chữ **A CAVE UNDERWATER?**
+
+Gói hiện hành là `Masked-Archivist-Tap08-V2.1-Handoff.zip`. Gói V2 được giữ để đối chiếu. V2.1 làm rõ gốc nhũ ~30 m và bậc thu mẫu ~50 m, đồng bộ cue và phương án thay thế.
+
+## Nguồn hình và thời lượng
+
+Mục tiêu hình chân thực hoặc tái hiện sát thực tế khoảng 13:00/19:57. Đây là phân bổ dự kiến theo tám chương (00:48 / 01:35 / 01:50 / 02:00 / 01:55 / 01:40 / 01:25 / 01:45). Cue và điểm chuyển nằm trong kịch bản và CSV.
+
+- [Ảnh NASA Lighthouse Reef](https://science.nasa.gov/earth/earth-observatory/lighthouse-reef-and-the-great-blue-hole-147158/) dùng cho cảnh định vị và mép hố. Giữ credit.
+- [Dill et al. 1998, Fig. 1–2](https://scientific-papers.s3.amazonaws.com/Dill_etal1998.pdf#page=2) là căn cứ vẽ lại mặt cắt. Kiểm tra quyền nếu dùng nguyên hình.
+- Kiểm tra quyền trước khi dùng hình đoàn khảo sát, mẫu/lõi hoặc dữ liệu sonar; dùng phương án có nhãn trong cue khi thiếu tư liệu. Video tham khảo dùng để đối chiếu cách mở.
 
 ## Giao việc cho đội sản xuất
 
@@ -36,7 +46,7 @@ V2 đã chốt. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng
 
 ## Tệp trong ZIP
 
-- `kich-ban.md` · Kịch bản V2 đã chốt, ghi chú dựng và nguồn.
+- `kich-ban.md` · Kịch bản V2.1 đã chốt, ghi chú dựng và nguồn.
 - `README.md` · Hướng dẫn bàn giao, nhãn và tư liệu.
 - `Tap08-loi-dan.txt` · Lời dẫn ARCHIVIST theo 8 đoạn.
 - `Tap08-moc-dung.csv` · Mốc vào, ra, tên đoạn và ghi chú dựng.

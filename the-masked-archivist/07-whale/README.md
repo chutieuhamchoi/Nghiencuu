@@ -1,4 +1,4 @@
-# Tập 07 · Hồ sơ bàn giao V4.3
+# Tập 07 · Hồ sơ bàn giao V4.4
 
 **How Do Sperm Whales Hunt in Total Darkness?**
 
@@ -13,7 +13,11 @@ V4.2 bổ sung cue hình theo câu lời dẫn, hình trong tám khoảng nghe, 
 
 V4.3 đổi “To answer that” thành “To find out” trong lời dẫn mở đầu và bản dùng khi có quyền sử dụng âm thanh thẻ ghi âm. Bổ sung vị trí hai tiếng click, nền tối cho lớp xung và con mực từ khoảng nghỉ đầu, và cảnh mặt nước riêng ở “From the surface…”.
 
-Gói hiện hành là `Masked-Archivist-Tap07-V4.3-Handoff.zip`. V4.3 thay thế các ZIP V4, V4.1 và V4.2. Các ZIP cũ được giữ để đối chiếu.
+V4.4 làm rõ cảnh chuyển sau giây 3, giữ viền cá voi và mực rõ trong nước tối, tăng tương phản lớp tiếng vọng và giữ cả hai waveform trong khoảng im lặng của đoạn so sánh. Lời dẫn 2.053 từ, các mốc và thời lượng dự kiến 19:10 giữ nguyên.
+
+Dùng cảnh cá nhà táng đã xác minh và có quyền cho các cảnh mặt nước. Khi thiếu, dùng tái hiện trên nền nước có chuyển sắc, ghi nhãn như trong cue. Giữ đồ họa xung, thẻ ghi âm và waveform ở những đoạn giải thích; mục tiêu hình chân thực của Tập 08 không áp trực tiếp cho các đoạn nghe này. Nguồn nghiên cứu trong kịch bản hỗ trợ dựng sơ đồ. Âm thanh và footage cần quyền riêng.
+
+Gói hiện hành là `Masked-Archivist-Tap07-V4.4-Handoff.zip`. V4.4 thay thế các ZIP V4, V4.1, V4.2 và V4.3. Các ZIP cũ được giữ để đối chiếu.
 
 Dựng thử đoạn mở và đoạn so sánh mức âm trước khi duyệt. Thu thêm take dự phòng trong cùng buổi. Gói chứa tài liệu sản xuất và cần lấy riêng tư liệu theo quyền sử dụng.
 
