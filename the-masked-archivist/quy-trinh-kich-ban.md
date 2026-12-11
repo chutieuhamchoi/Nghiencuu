@@ -9,7 +9,7 @@
 - Ưu tiên sửa bằng hình và chữ trên hình, hạn chế đổi lời dẫn.
 - Hình mở phải có nguồn hoặc nhãn. README ghi đúng tên tệp cần tải.
 - Đối chiếu đoạn mở của video tham khảo và ghi kết quả đã xác minh. Bỏ câu điều kiện “nếu…”.
-- Khi thêm giây ở đoạn mở, lùi mọi mốc phía sau. Cập nhật kịch bản, lời dẫn TXT có mốc, CSV, chapters và README, rồi đóng lại ZIP.
+- Khi thêm giây ở đoạn mở, lùi mọi mốc phía sau. Cập nhật kịch bản, lời dẫn TXT có mốc, CSV, chapters, phụ đề tiếng Việt và README, rồi đóng lại ZIP.
 
 ## Chỉ dẫn hình viết theo cue (10/12/2026)
 
@@ -22,3 +22,9 @@
 7. Mọi mốc giờ trong checklist, CSV và README phải neo bằng câu kích hoạt.
 8. Giữ cue giống nhau trong kịch bản, CSV và README. Ghi rõ ZIP cũ đã được phiên bản hiện hành thay thế.
 9. Khi nghiệm thu, dò từng cue và từng [PAUSE] theo lời dẫn. Trả lại dựng nếu cảnh chỉ có chữ trong lúc lời dẫn yêu cầu hình.
+
+## Phụ đề tiếng Việt trong hồ sơ bàn giao
+
+- Mỗi tập có một tệp SRT UTF-8 tên `TapXX-phu-de-vi.srt`, dịch đủ lời thu cuối cùng. Đóng tệp vào ZIP và ghi trong README.
+- Khi chưa có âm thanh, căn mốc dự kiến theo lời thu, tốc độ đọc, mốc chương và khoảng nghỉ. Ghi là mốc dự kiến. Sau khi thu, căn lại theo âm thanh thực tế trước khi phát hành.
+- Khi lời thu hoặc mốc đổi, cập nhật bản dịch và timecode cùng hồ sơ. Kiểm tra số cue liên tục, mốc tăng dần, không chồng lấn và chữ dễ đọc.

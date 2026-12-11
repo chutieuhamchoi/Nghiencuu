@@ -10,7 +10,8 @@ V0.4 thay bản nháp V0.3. Các gói V0.3 và V0.2 được giữ để đối 
 - `Tap09-loi-dan.txt` · Lời thu có mốc chương.
 - `Tap09-moc-dung.csv` · Cue và khoảng giữ hình.
 - `Tap09-chapters.txt` · Chapters dự kiến.
-- `README.md` · Tài liệu này. Cả năm tệp nằm trong `Masked-Archivist-Tap09-V0.4-Draft.zip`.
+- `Tap09-phu-de-vi.srt` · Phụ đề tiếng Việt dịch từ toàn bộ lời thu. Mốc dự kiến theo chương và nhịp đọc 120 từ/phút, đã tính khoảng nghỉ. Căn lại theo âm thanh sau khi thu.
+- `README.md` · Tài liệu này. Cả sáu tệp nằm trong `Masked-Archivist-Tap09-V0.4-Draft.zip`.
 
 ## Mở tập và quyền hình
 
