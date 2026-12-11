@@ -1,6 +1,6 @@
 # Why Are There Stalactites Under the Sea?
 
-**The Masked Archivist · Tập 08 · V2.3 · Chốt thu và dựng**
+**The Masked Archivist · Tập 08 · V2.3.1 · Chốt thu và dựng**
 
 **Thời lượng dự kiến** · 19:57 (2.588 từ ở 132 từ/phút), gồm khoảng 21 giây giữ hình ngoài lời dẫn. Mốc cần căn theo bản thu.
 
@@ -131,7 +131,7 @@ One sample at fifty meters can't tell us what happened simultaneously in every c
 - On "As climate warmed and ice sheets lost mass, sea level rose." / Picture + source: Clear the low-stand card and raise the waterline; keep the rock fixed and readable. / Text: — / Label: SCHEMATIC / Exit on: "There's another archive" / Fallback: Use two water levels on the same outlined section.
 - On "There's another archive" / Picture + source: Use a cleared core image based on Schmitt et al. 2025; animate facies in order and reveal the age on the marine unit. / Text: TERRESTRIAL → SWAMP → MARINE; FULLY MARINE BY ~5,700 YEARS AGO · SCHMITT ET AL. 2025 / Label: Main: SCHMITT ET AL. 2025. Fallback: SCHEMATIC. / Exit on: "Imagine holding the core" / Fallback: Use a textured authored core strip.
 - On "Imagine holding the core" / Picture + source: Place core and specimen side by side on a neutral gray background. / Text: — / Label: SCHEMATIC / Exit on: "That's the time story." / Fallback: Use two labelled authored sections.
-- On "That's the time story." / Picture + source: Bridge with a cleared expedition launch or surface image. / Text: — / Label: Main: source credit. Fallback: RECONSTRUCTION. / Exit on: next chapter or end screen / Fallback: Use a rim-lit submersible launch reconstruction.
+- On "That's the time story." / Picture + source: Bridge with a rim-lit submersible launch reconstruction. / Text: — / Label: Main: RECONSTRUCTION / Exit on: next chapter or end screen / Fallback: Use an authored launch schematic labelled SCHEMATIC.
 
 - During visual hold: 3 s on the readable launch shot before descent.
 
@@ -177,17 +177,18 @@ The expedition had a way to supplement the descriptions. Instead of relying on w
 
 **Picture and sound**
 
-- On "A sonar sends" / Picture + source: Show cleared gear or a labelled vessel reconstruction; animate a bright outbound and return pulse against a mid-tone section. / Text: — / Label: SCHEMATIC / Exit on: "Hold your arm straight" / Fallback: Use a simplified pulse-and-range diagram.
+- On "A sonar sends" / Picture + source: Show a reconstructed vessel; animate a bright outbound and returning pulse against a mid-tone section. / Text: — / Label: Main: RECONSTRUCTION + SCHEMATIC pulse / Exit on: "Hold your arm straight" / Fallback: Use a simplified pulse-and-range diagram labelled SCHEMATIC.
 - On "Hold your arm straight" / Picture + source: Reconstruct a lit arm against a matte wall. Rotate it so the aim moves. / Text: — / Label: RECONSTRUCTION / Exit on: "A sonar mounted on a moving boat" / Fallback: Use an authored arm-and-wall diagram labelled SCHEMATIC.
 - On "A sonar mounted on a moving boat" / Picture + source: Match the arm's rotation to the vessel's changing attitude. / Text: — / Label: SCHEMATIC / Exit on: "Get the orientation wrong" / Fallback: Rotate an outlined craft and its beam in the diagram.
 - On "Get the orientation wrong" / Picture + source: Show the displaced return, then align corrected passes on the ledge. / Text: — / Label: SCHEMATIC / Exit on: "The survey used equipment" / Fallback: Use two contrasting footprints on the same schematic.
 - On "The survey used equipment" / Picture + source: Show surface and submersible positions and compare paths around the overhang; use the SBG Systems case study for equipment. / Text: — / Label: SCHEMATIC / Exit on: "Even then, some parts can be hidden." / Fallback: Use a two-angle authored cutaway.
-- On "Even then, some parts can be hidden." / Picture + source: Show the unmodified Aquatica Submarines sonar image on neutral gray if cleared; add credit only. / Text: — / Label: Main: AQUATICA SUBMARINES. Fallback: SCHEMATIC. / Exit on: "The absence of returns in a patch" / Fallback: Use an authored survey schematic without implying measured data.
-- On "The absence of returns in a patch" / Picture + source: Switch to the authored schematic to illustrate the unmeasured patch. Keep the sonar image unaltered. Hold the labelled schematic for 3 s before the ledge close-up. / Text: ILLUSTRATIVE RETURNS / Label: SCHEMATIC / Exit on: "This is also why a close-up image remains valuable" / Fallback: Use a simplified authored schematic with the same visual cue.
-- On "This is also why a close-up image remains valuable" / Picture + source: Cut to a cleared close-up of the ledge or a labelled, lit reconstruction. Use edge light to show the surface texture. / Text: — / Label: Source credit or RECONSTRUCTION / Exit on: "That is the trick" / Fallback: Reuse the lit ledge reconstruction.
+- On "Even then, some parts can be hidden." / Picture + source: Show an authored two-angle survey from the surface and the submersible. / Text: — / Label: SCHEMATIC / Exit on: "The absence of returns in a patch" / Fallback: Use a simplified two-angle cutaway.
+- On "The absence of returns in a patch" / Picture + source: Use the authored survey schematic to illustrate the unmeasured patch. / Text: ILLUSTRATIVE RETURNS / Label: SCHEMATIC / Exit on: "A finished model can look like a continuous object" / Fallback: Use a simplified authored schematic with the same marked patch.
+- On "A finished model can look like a continuous object" / Picture + source: Main: show the unmodified Aquatica Submarines sonar image on neutral gray if cleared. Add credit only. / Text: — / Label: Main: AQUATICA SUBMARINES. Fallback: SCHEMATIC. / Exit on: "This is also why a close-up image remains valuable" / Fallback: Show an authored smooth model with illustrative measured points marked.
+- On "This is also why a close-up image remains valuable" / Picture + source: Show the Aquatica Submarines terraces photo, Bergman log, if cleared. Keep the ledge texture visible. / Text: — / Label: Main: AQUATICA SUBMARINES. Fallback: RECONSTRUCTION. / Exit on: "That is the trick" / Fallback: Reuse the lit ledge reconstruction.
 - On "That is the trick" / Picture + source: Match the overhead rim in NASA ISS062-E-81945 to the lit ledge. / Text: — / Label: NASA credit or RECONSTRUCTION / Exit on: next chapter or end screen / Fallback: Use the authored locator and opening reconstruction.
 
-- During visual hold: 3 s at the end of “The absence of returns in a patch”; hold the labelled schematic until the ledge close-up.
+- During visual hold: 3 s at the end of “A finished model can look like a continuous object”; hold the credited image or labelled model until the ledge close-up.
 
 **ARCHIVIST**
 

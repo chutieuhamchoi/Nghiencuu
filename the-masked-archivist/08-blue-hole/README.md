@@ -2,11 +2,11 @@
 
 **Why Are There Stalactites Under the Sea?**
 
-V2.3 đã chốt bàn giao. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2.3](./kich-ban.md).
+V2.3.1 đã chốt bàn giao. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2.3.1](./kich-ban.md).
 
 **Thumbnail** · Cận nhũ đá dưới mái hang, đèn chiếu ngang, nền nước xanh, chữ **A CAVE UNDERWATER?**
 
-Gói hiện hành là `Masked-Archivist-Tap08-V2.3-Handoff.zip`. V2.3 thay thế V2.2. Các ZIP V2.2, V2.1 và V2 được giữ để đối chiếu. V2.3 đồng bộ cue theo lời dẫn, thẻ chữ, nhãn, điểm thoát và phương án thay thế.
+Gói hiện hành là `Masked-Archivist-Tap08-V2.3.1-Handoff.zip`. V2.3.1 thay thế V2.3. Các ZIP V2.3, V2.2, V2.1 và V2 được giữ để đối chiếu. V2.3.1 đồng bộ cue theo lời dẫn, thẻ chữ, nhãn, điểm thoát và phương án thay thế.
 
 ## Nguồn hình và thời lượng
 
@@ -26,9 +26,9 @@ Cột giây phân bổ đủ 1.197 giây theo mốc chương và tỷ lệ từ 
 | 1 | How did it get there? | tái hiện | 9 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
 | 1 | But today, water surrounds | tái hiện | 4 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
 | 1 | We're off the coast | NASA | 10 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
-| 1 | The evidence that tells us | cần xin quyền | 11 | Dill et al. 1998, Figs. 4–5 | Chờ cấp quyền; dự kiến bổ sung 8–11 s nếu có quyền, trước đó dùng fallback trong cue |
-| 1 | Some of those layers grew in a cave. | đồ họa | 4 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
-| 1 | Others formed after the sea got in. | đồ họa | 10 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 1 | The evidence that tells us | cần xin quyền | 11 | Dill et al. 1998, Figs. 4–5 | Ảnh cấp quyền có thể thay 8–11 s sơ đồ |
+| 1 | Some of those layers grew in a cave. | đồ họa | 4 | Slab tự dựng; Dill et al. 1998, Figs. 4–5 | Ảnh cấp quyền có thể thay 3–4 s sơ đồ |
+| 1 | Others formed after the sea got in. | đồ họa | 10 | Slab tự dựng; Dill et al. 1998, Figs. 4–5 | Ảnh cấp quyền có thể thay 5–10 s sơ đồ |
 | 1 | I'm the Masked Archivist. | ảnh nhận diện | 8 | Ảnh Archivist đã duyệt | Tài sản dự án |
 | 2 | From above | NASA | 15 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
 | 2 | The opening is roughly | NASA | 4 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
@@ -52,7 +52,7 @@ Cột giây phân bổ đủ 1.197 giây theo mốc chương và tỷ lệ từ 
 | 3 | Now fill the chamber | đồ họa | 24 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 3 | An underwater crust may be younger | đồ họa | 15 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 4 | Researchers took | đồ họa | 7 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
-| 4 | A photograph of the outside | cần xin quyền | 28 | Dill et al. 1998, Figs. 4–5 | Chờ cấp quyền; dự kiến bổ sung 22–28 s nếu có quyền, trước đó dùng fallback trong cue |
+| 4 | A photograph of the outside | cần xin quyền | 28 | Dill et al. 1998, Figs. 4–5 | Ảnh cấp quyền có thể thay 22–28 s sơ đồ |
 | 4 | Think about the line | đồ họa | 23 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 4 | The Belize sample preserves cave growth associated with exposure to air | đồ họa | 5 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 4 | and later mineral cementation associated with marine submergence. | đồ họa | 13 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
@@ -71,24 +71,25 @@ Cột giây phân bổ đủ 1.197 giây theo mốc chương và tỷ lệ từ 
 | 5 | The terrace fifty meters down | đồ họa | 8 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 5 | That change in reference | đồ họa | 9 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 5 | As climate warmed and ice sheets lost mass, sea level rose. | đồ họa | 41 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
-| 5 | There's another archive | cần xin quyền | 34 | Schmitt et al. 2025, ảnh lõi | Chờ cấp quyền; dự kiến bổ sung 22–34 s nếu có quyền, trước đó dùng fallback trong cue |
+| 5 | There's another archive | đồ họa | 34 | Sơ đồ lõi tự dựng theo Schmitt et al. 2025; ảnh lõi chưa chốt tệp | Ảnh lõi chưa tính vào trần |
 | 5 | Imagine holding the core | đồ họa | 42 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
-| 5 | That's the time story. | cần xin quyền | 20 | Tư liệu phóng tàu của đoàn khảo sát, chưa chốt tệp | Chờ cấp quyền; dự kiến bổ sung 15–20 s nếu có quyền, trước đó dùng fallback trong cue |
-| 6 | The 2018 expedition | cần xin quyền | 42 | Ảnh mở đầu Aquatica Submarines, nhật ký Bergman | Chờ cấp quyền; dự kiến bổ sung 30–42 s nếu có quyền, trước đó dùng fallback trong cue |
+| 5 | That's the time story. | tái hiện | 20 | Cảnh phóng tàu tự dựng | Tính 20 s tái hiện hiện tại; tư liệu phóng tàu chưa có tệp nằm ngoài ước tính trần |
+| 6 | The 2018 expedition | cần xin quyền / tái hiện | 42 | Ảnh mở đầu Aquatica Submarines, nhật ký Bergman; fallback tàu tự dựng | Tính 25 s tái hiện hiện tại. Cảnh có quyền thay cùng thời lượng; có thể thay thêm 3–17 s đồ họa |
 | 6 | Pilot Erika Bergman | tái hiện | 8 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
 | 6 | Around three hundred feet down | đồ họa | 7 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 6 | Their oxygen measurements indicated anoxic conditions below it. | đồ họa | 4 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 6 | Those are findings about the water column. | đồ họa | 17 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
-| 6 | The bottom, when they approached | cần xin quyền | 37 | Ảnh gờ cát Gaelin Rosenwaks, nhật ký Bergman | Chờ cấp quyền; dự kiến bổ sung 24–37 s nếu có quyền, trước đó dùng fallback trong cue |
+| 6 | The bottom, when they approached | cần xin quyền | 37 | Ảnh gờ cát Gaelin Rosenwaks, nhật ký Bergman; sơ đồ đo sâu tự dựng | Ảnh cấp quyền có thể thay 5–19 s sơ đồ; giữ đoạn đo sâu |
 | 6 | The expedition had a way | tái hiện | 15 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
-| 7 | A sonar sends | cần xin quyền | 37 | Tư liệu thiết bị khảo sát, chưa chốt tệp; đối chiếu SBG Systems | Chờ cấp quyền; dự kiến bổ sung 22–37 s nếu có quyền, trước đó dùng fallback trong cue |
-| 7 | Hold your arm straight | tái hiện | 19 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 7 | A sonar sends | tái hiện + đồ họa | 37 | Tàu tự dựng và sơ đồ xung tự dựng | Tính 11 s phần tàu vào hiện tại; 26 s đồ họa |
+| 7 | Hold your arm straight | minh họa động tác | 19 | Cánh tay và tường tự dựng | Giữ trong timeline, loại khỏi tỷ lệ tư liệu chân thực |
 | 7 | A sonar mounted on a moving boat | đồ họa | 17 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 7 | Get the orientation wrong | đồ họa | 11 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
 | 7 | The survey used equipment | đồ họa | 43 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
-| 7 | Even then, some parts can be hidden. | cần xin quyền | 3 | Ảnh sonar Aquatica Submarines, nhật ký Bergman | Chờ cấp quyền; dự kiến bổ sung 3–3 s nếu có quyền, trước đó dùng fallback trong cue |
-| 7 | The absence of returns in a patch | đồ họa | 22 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
-| 7 | This is also why a close-up image remains valuable | cần xin quyền | 24 | Cảnh cận gờ đá đúng địa điểm, chưa chốt tệp | Chờ cấp quyền; dự kiến bổ sung 11–24 s nếu có quyền, trước đó dùng fallback trong cue |
+| 7 | Even then, some parts can be hidden. | đồ họa | 3 | Sơ đồ khảo sát hai góc tự dựng | Tài sản tự dựng |
+| 7 | The absence of returns in a patch | đồ họa | 7 | Sơ đồ vùng không có hồi âm tự dựng | Tài sản tự dựng |
+| 7 | A finished model can look like a continuous object | cần xin quyền | 15 | Ảnh sonar Aquatica Submarines, nhật ký Bergman; mô hình tự dựng | Ảnh cấp quyền có thể thay 2–7 s đồ họa; giữ 3 s cuối trong ô này |
+| 7 | This is also why a close-up image remains valuable | cần xin quyền / tái hiện | 24 | Ảnh terraces Aquatica Submarines, nhật ký Bergman; fallback gờ đá tự dựng | Tính 24 s tái hiện hiện tại. Ảnh cấp quyền chỉ thay phần đã tính |
 | 7 | That is the trick | NASA | 20 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
 | 8 | Go back to the ledge | tái hiện | 8 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
 | 8 | Imagine the thin film running down the last few centimeters | tái hiện | 14 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
@@ -97,7 +98,7 @@ Cột giây phân bổ đủ 1.197 giây theo mốc chương và tỷ lệ từ 
 | 8 | So why are there stalactites | tái hiện + đồ họa | 39 | Tái hiện gờ đá và mẫu cắt tự dựng | Tài sản tự dựng; tính 9 s tái hiện, 30 s đồ họa |
 | 8 | The next time you see | NASA | 19 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
 
-**Hiện tại khoảng 28%** (334/1.197 giây; ảnh NASA và tái hiện). **Nếu có đủ quyền khoảng 41–48%** (491–570/1.197 giây). Khoảng dao động tính theo lượng tư liệu cấp quyền có thể dùng trực tiếp hoặc xen với đồ họa. Phần bổ sung theo từng cue dùng cùng ô thời lượng hiện có, không cộng vào tổng thời lượng tập.
+**Hiện tại khoảng 33%** (395/1.197 giây). Tính ảnh NASA và tái hiện, gồm phương án thay thế đã phân bổ, loại 19 giây minh họa cánh tay. **Nếu đủ quyền với các nguồn đã xác định, khoảng 37–41%** (443–491/1.197 giây). Tư liệu cấp quyền thay hình trong cùng ô thời lượng. Chỉ phần thay cho đồ họa chưa tính mới làm tăng tỷ lệ (48–96 giây). Ảnh lõi chưa chốt tệp, tư liệu phóng tàu chưa có tệp và nguồn thiết bị chưa xác định nằm ngoài ước tính trần.
 
 Các cụm như “if cleared”, “Main” và “Fallback” là chỉ dẫn dựng. Trên hình chỉ hiện nội dung Text, Label và credit của nhánh được dùng.
 
@@ -131,7 +132,7 @@ Các cụm như “if cleared”, “Main” và “Fallback” là chỉ dẫn 
 
 ## Tệp trong ZIP
 
-- `kich-ban.md` · Kịch bản V2.3 đã chốt, ghi chú dựng và nguồn.
+- `kich-ban.md` · Kịch bản V2.3.1 đã chốt, ghi chú dựng và nguồn.
 - `README.md` · Hướng dẫn bàn giao, nhãn và tư liệu.
 - `Tap08-loi-dan.txt` · Lời dẫn ARCHIVIST theo 8 đoạn.
 - `Tap08-moc-dung.csv` · Mốc vào, ra, tên đoạn và ghi chú dựng.
