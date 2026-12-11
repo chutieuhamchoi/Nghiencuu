@@ -1,7 +1,7 @@
 # The Crew Left. The Ship Kept Turning Up.
 
-**The Masked Archivist · Episode 09 · V0.3 production draft**  
-**Estimated runtime:** 17:39 at 120 words per minute. **Narration:** 2,026 words, plus 46 seconds of visual holds.  
+**The Masked Archivist · Episode 09 · V0.4 production draft**  
+**Estimated runtime:** 17:38 at 120 words per minute. **Narration:** 2,024 words, plus 46 seconds of visual holds.  
 **Thumbnail:** ABANDONED IN 1931  
 **Pronunciation:** Baychimo approximately “bay-CHIGH-moh” (Hudson’s Bay Company Archives).
 
@@ -66,12 +66,12 @@ A storm came in late November. The HBC ship history dates Baychimo's disappearan
 
 **Picture and sound**
 
-- On “In early December” / Picture + source: Put a separate dot at Skull Cliff and show the Iñupiat report at full size. / Text: DECEMBER 1931 · SKULL CLIFF / Label: MAP / Exit on: “Some of the people returning to the vessel” / Fallback: Use a labelled Skull Cliff marker beside a fur-bale icon.
-- On “Some of the people returning to the vessel” / Picture + source: Place separate markers for locals from Barrow and Wainwright, then show cargo icons coming ashore. Reuther & Rogers 2016, pp. 464, 466–467. / Text: — / Label: MAP / Exit on: “The recovery had a second consequence” / Fallback: Use two coastal cards and a cargo icon; omit a continuous track.
-- On “The recovery had a second consequence” / Picture + source: Show a fur bale near the hold and a separate specimen box icon with the ship name, keeping their paths distinct. / Text: — / Label: SCHEMATIC / Exit on: “This is stronger than a second glimpse” / Fallback: Use two cargo cards labelled FURS and COLLECTION MATERIAL.
+- On “In early December” / Picture + source: Place a marker at Skull Cliff on the coastal map. / Text: DEC 1931 · IÑUPIAT HUNTERS AND TRAPPERS · REUTHER & ROGERS 2016 / Label: MAP / Exit on: “This is stronger than a second glimpse” / Fallback: Use a labelled Skull Cliff marker beside a fur-bale icon.
 - On “This is stronger than a second glimpse” / Picture + source: Show a fur bale lifted clear of the hold; cite Reuther & Rogers for the recovery. / Text: CARGO RECOVERED / Label: RECONSTRUCTION / Exit on: “If we want to understand” / Fallback: Animate a plain bale icon moving from hold to ice.
 - On “If we want to understand” / Picture + source: Move a cluster of ice pieces and hull past a fixed shoreline. / Text: PACK ICE CAN DRIFT / Label: SCHEMATIC / Exit on: “Baychimo disappeared from view again” / Fallback: Translate a cluster of ice icons past a stationary coastline.
-- On “Baychimo disappeared from view again” / Picture + source: Remove the hull marker and show the party evacuation date. / Text: FEBRUARY 1932 · SHORE PARTY EVACUATED / Label: MAP / Exit on: “For our next firm scene” / Fallback: Use a standalone year card over the empty coastline.
+- On “Baychimo disappeared from view again” / Picture + source: Remove the hull marker and show the party evacuation date. / Text: FEBRUARY 1932 · SHORE PARTY EVACUATED / Label: MAP / Exit on: “Some of the people returning to the vessel” / Fallback: Use a standalone year card over the empty coastline.
+- On “Some of the people returning to the vessel” / Picture + source: Place separate markers for locals from Barrow and Wainwright, then show cargo icons coming ashore. Reuther & Rogers 2016, pp. 464, 466–467. / Text: — / Label: MAP / Exit on: “The recovery had a second consequence” / Fallback: Use two coastal cards and a cargo icon; omit a continuous track.
+- On “The recovery had a second consequence” / Picture + source: Show a fur bale near the hold and a separate specimen box icon with the ship name, keeping their paths distinct. / Text: — / Label: SCHEMATIC / Exit on: “For our next firm scene” / Fallback: Use two cargo cards labelled FURS and COLLECTION MATERIAL.
 - On “For our next firm scene” / Picture + source: Show Wainwright as a separate location and cut to the Trader encounter card. / Text: AUGUST 1933 · OFF WAINWRIGHT / Label: MAP / Exit on: next chapter or end / Fallback: Use a standalone Wainwright card with date and no route line.
 
 - During hold: 8 s: drift gently toward the Wainwright map marker; leave the intervening route blank.
@@ -80,19 +80,19 @@ A storm came in late November. The HBC ship history dates Baychimo's disappearan
 
 The next report came from people who knew that coast. In early December, Iñupiat hunters and trappers found Baychimo near Skull Cliff, south of Barrow. They recovered bales of furs from the hold and notified the shore party. On the map, add a second marker at Skull Cliff. A blank gap stays between the two markers.
 
-Some of the people returning to the vessel came from coastal communities that already knew those waters. Reuther and Rogers describe salvage by people from the Wainwright and Barrow areas over the years after abandonment. The December recovery is a specific case: Iñupiat hunters and trappers took bales from the hold. Later reports of salvage give us a pattern of visits, with fewer details tying individual items to individual trips.
-
-The recovery had a second consequence. It meant objects from the ship could already be on land before another vessel managed to get alongside. When a piece of equipment or an item of clothing turns up later, a connection to Baychimo may tell us where it came from without telling us which boat or which hands brought it ashore. Keep that possibility open as we head toward Wainwright.
-
 This is stronger than a second glimpse of a dark object offshore. The account describes people reaching the vessel and taking cargo from inside. It establishes a new point in the story: Baychimo had survived the storm and was accessible from the ice for at least part of that encounter. Its survival beyond that date would need another witness.
 
 If we want to understand how that can happen, draw the ice in pieces. When the pieces press together around a hull, the vessel can be unable to manoeuvre relative to the surrounding ice. The whole pack can still move. In the diagram, watch the position of the ship relative to three nearby pieces. Now watch the coastline. The ship barely changes position among those pieces, while the group changes position relative to land.
 
 Baychimo disappeared from view again. In February nineteen thirty-two the remaining shore party was evacuated. From that point, we no longer have even the limited view provided by a party waiting for the ship. Any account has to begin with who happened to be in a position to notice it, and what they actually recorded.
 
+Some of the people returning to the vessel came from coastal communities that already knew those waters. Reuther and Rogers describe salvage by people from the Wainwright and Barrow areas over the years after abandonment. The December recovery is a specific case: Iñupiat hunters and trappers took bales from the hold. Later reports of salvage give us a pattern of visits, with fewer details tying individual items to individual trips.
+
+The recovery had a second consequence. It meant objects from the ship could already be on land before another vessel managed to get alongside. When a piece of equipment or an item of clothing turns up later, a connection to Baychimo may tell us where it came from without telling us which boat or which hands brought it ashore. Keep that possibility open as we head toward Wainwright.
+
 For our next firm scene we move down the coast to Wainwright, and forward to August nineteen thirty-three. This time a crew arrives in a vessel of its own. They intend to bring Baychimo somewhere it can be salvaged. They have lines, a working boat and a ship they can actually reach.
 
-## 07:25–12:24 · A tow fails. A record survives.
+## 07:25–12:23 · A tow fails. A record survives.
 
 **Picture and sound**
 
@@ -106,11 +106,11 @@ For our next firm scene we move down the coast to Wainwright, and forward to Aug
 - On “Hutchison eventually donated material” / Picture + source: Show the Cambridge destination card and then place Finnie’s recognition beside it; Reuther & Rogers 2016, pp. 466–467, 472. / Text: CAMBRIDGE · MUSEUM OF ARCHAEOLOGY AND ANTHROPOLOGY / Label: SCHEMATIC / Exit on: “There is another possible trail” / Fallback: Use a Cambridge museum card and a separate Finnie evidence card.
 - On “There is another possible trail” / Picture + source: Cut from the Cambridge card to an authored close-up of the Alaska collection box label; Reuther & Rogers 2016, p. 464. / Text: LABEL · 'BEYCHIMO' / Label: SCHEMATIC / Exit on: next chapter or end / Fallback: Typeset the recorded spelling on a neutral label, without fabricating a facsimile.
 
-- During hold: 8 s: keep the drawer-label visual and move slowly toward the recorded spelling.
+- During hold: 8 s: keep the box-label visual and move slowly toward the recorded spelling.
 
 **ARCHIVIST**
 
-On August eleventh, nineteen thirty-three, the crew of the Trader visited Baychimo off Wainwright. We can follow this encounter in the study by Joshua Reuther and Jason Rogers. Among the people aboard Trader were a crew member, Peter Palsson, and the Scottish botanist Isobel Wylie Hutchison. We can give this encounter names as well as a place.
+On August eleventh, nineteen thirty-three, the crew of the Trader visited Baychimo off Wainwright. We can follow this encounter in the study by Joshua Reuther and Jason Rogers. Among the people aboard Trader were its captain, Peter Palsson, and the Scottish botanist Isobel Wylie Hutchison. We can give this encounter names as well as a place.
 
 Bring the vessels side by side in a simple overhead view. The Trader's crew secured lines and tried to pull the steamship free. Picture the towline pulling tight while the ice still grips Baychimo. The attempt ended with Baychimo still held by the ice.
 
@@ -118,7 +118,7 @@ The Trader was too small to free the larger vessel from the ice. But the visit g
 
 When Hutchison went aboard, she found remnants of an ordinary working ship: crockery in the saloon, charts in the captain's cabin and equipment still in the hold. A letter she wrote from Trader days later gives a detail that brings the visit close. She used the company stationery she had picked up aboard the derelict. She also recorded that Pete and Kari Palsson had obtained the ship's compass. By then, much of the cargo worth salvaging had already been removed.
 
-Back aboard Trader, the two vessels could be seen under very different conditions. As recounted in a published summary of Hutchison's memoir, Trader worked its way through the floes close to the coast. Farther offshore, the pack carried Baychimo past it. It was the same ship they had just failed to pull free. From the smaller boat, they could watch ice accomplish what their towline could not. That account gives us relative positions at that encounter, rather than a track for the following decades.
+Back aboard Trader, the two vessels could be seen under very different conditions. As recounted in a published summary of Hutchison's memoir, Trader worked its way through the floes close to the coast. Farther offshore, the pack carried Baychimo past it. It was the same ship they had failed to pull free. From the smaller boat, they could watch ice accomplish what their towline could not. That account gives us relative positions at that encounter, rather than a track for the following decades.
 
 Follow one of those objects instead of following the ship. Before it was cargo, it belonged to a human history on land. Richard Finnie, a filmmaker and photographer working in the Canadian Arctic, had acquired objects from Inuit communities in the course of his travels. He left material and personal gear at Fort Hearne to be picked up on the ship's nineteen thirty-one supply run. The voyage interrupted that shipment, and the boarding changed its destination.
 
@@ -128,12 +128,12 @@ Hutchison eventually donated material to Cambridge University’s Museum of Ethn
 
 There is another possible trail, this time to Alaska. To see how it was reconstructed, leave the ice behind and look at a label in a museum drawer. The ship's name on that label is close to what we know. It is not spelled the way it appears on the ship history. The research starts there.
 
-## 12:24–15:02 · The misspelled ledger
+## 12:23–15:01 · The misspelled ledger
 
 **Picture and sound**
 
-- On “In the collections at the University” / Picture + source: Show a documented object photo. UAMN Acc. 514, UA514-5245 and UA514-5246 (Reuther & Rogers 2016, pp. 467–469, Fig. 5); permission pending. / Text: UNIVERSITY OF ALASKA MUSEUM OF THE NORTH / Label: Photo courtesy of the University of Alaska Museum of the North / Exit on: “A drawer label and an accession ledger” / Fallback: Use a neutral outline of UA514-5245 labelled SCHEMATIC.
-- On “A drawer label and an accession ledger” / Picture + source: From the collection label, cut to a separate ledger card. The year dates the recorded acquisition; Reuther & Rogers 2016, pp. 464–465. / Text: LEDGER · 'PETER BALSSAN' · 1934 / Label: SCHEMATIC / Exit on: “Compare three records.” / Fallback: Use a plain ledger-line graphic with the recorded spelling.
+- On “In the collections at the University” / Picture + source: Show a documented object photo. UAMN Acc. 514, UA514-5245 and UA514-5246 (Reuther & Rogers 2016, pp. 467–469, Fig. 5); permission pending. / Text: UNIVERSITY OF ALASKA MUSEUM OF THE NORTH / Label: Photo courtesy of the University of Alaska Museum of the North / Exit on: “A box label and an accession ledger” / Fallback: Use a neutral outline of UA514-5245 labelled SCHEMATIC.
+- On “A box label and an accession ledger” / Picture + source: From the collection label, cut to a separate ledger card. The year dates the recorded acquisition; Reuther & Rogers 2016, pp. 464–465. / Text: LEDGER · 'PETER BALSSAN' · 1934 / Label: SCHEMATIC / Exit on: “Compare three records.” / Fallback: Use a plain ledger-line graphic with the recorded spelling.
 - On “Compare three records.” / Picture + source: Reveal the three cards sequentially; highlight matching people, dates and places. / Text: SHIP · VISIT · DONATION / Label: SCHEMATIC / Exit on: “Even that explanation has a gap.” / Fallback: Show person, ship and donation as three authored dated cards.
 - On “Even that explanation has a gap.” / Picture + source: Hold the two evidence cards before revealing the possible handoff routes at the next cue. / Text: POSSIBLE HANDOFFS / Label: SCHEMATIC / Exit on: “Two possible paths lead” / Fallback: Use a two-branch arrow graphic marked POSSIBLE HANDOFFS.
 - On “Two possible paths lead” / Picture + source: Draw direct recovery and prior Wainwright salvage as separate paths that join before the donation; Reuther & Rogers 2016, pp. 467, 472. / Text: POSSIBLE HANDOFFS / Label: SCHEMATIC / Exit on: “Try the same test” / Fallback: Show two tentative arrows leading into a single museum accession card.
@@ -144,7 +144,7 @@ There is another possible trail, this time to Alaska. To see how it was reconstr
 
 **ARCHIVIST**
 
-In the collections at the University of Alaska Museum of the North, researchers noticed a small group of objects with an uncertain history. A drawer label and an accession ledger gave names close to Baychimo and Peter Palsson, but the spellings differed. That is enough to start looking. You still need a way to decide whether the similarity is a coincidence.
+In the collections at the University of Alaska Museum of the North, researchers noticed a small group of objects with an uncertain history. A box label and an accession ledger gave names close to Baychimo and Peter Palsson, but the spellings differed. That is enough to start looking. You still need a way to decide whether the similarity is a coincidence.
 
 Compare three records. First, Finnie's account places his collection aboard Baychimo. Second, the Trader visit places Palsson at the vessel in nineteen thirty-three. Third, a museum record links material from the ship to a donation through Otto Geist in nineteen thirty-four. The study also considers what sort of objects the museum actually holds and whether they fit the region and period of Finnie's collection.
 
@@ -154,7 +154,7 @@ Try the same test with an Arctic sighting decades later. If we are given only a 
 
 Now lay out the ship dates again. Nineteen thirty-one. Nineteen thirty-three. And, much farther across the screen, nineteen sixty-nine. Leave enough space between the markers for us to see just how much time we are being asked to account for.
 
-## 15:02–17:39 · The last entry
+## 15:01–17:38 · The last entry
 
 **Picture and sound**
 
@@ -185,7 +185,7 @@ The Trader left us objects we can trace. The archive leaves us one more sighting
 - [Reuther & Rogers 2016, Polar Record 52(265), pp. 464–473](https://doi.org/10.1017/S0032247416000115). Page references use the printed journal pagination:
   - p. 464: local boardings and salvaging by people from around Wainwright and Barrow; collection box label and accession ledger. The drawer housed the boxes; the wording “Beychimo” was on their labels.
   - p. 466: Iñupiat hunters and trappers recovered fur bales near Skull Cliff in December 1931, and the remaining shore party was evacuated in February 1932. The same page dates the Trader visit to 11 August 1933 and introduces Hutchison’s acquisition; see also p. 472 for the visit date.
-  - pp. 466–467: Hutchison’s acquisitions; donation to Cambridge University Museum of Ethnology, now the Museum of Archaeology and Anthropology; Finnie’s recognition of material in her published account. See also p. 472 for the institutional name.
+  - pp. 466–467: Peter Palsson is identified as Trader’s captain in the boarding account; see also the caption to Fig. 7 on p. 471. Hutchison’s acquisitions; donation to Cambridge University Museum of Ethnology, now the Museum of Archaeology and Anthropology; Finnie’s recognition of material in her published account. See also p. 472 for the institutional name.
   - pp. 467, 472: likely direct recovery from the vessel versus possible acquisition from people who had already salvaged objects at Wainwright; later handoff to the Alaska collection.
   - p. 468, Fig. 4 upper: UAF APRCA UAF-2015-0181-00090, Baychimo icebound in 1931. The lower image, UAF-2015-0181-00091, shows the rescue aircraft. Both images are pending permission. Opening fallback: lit hull reconstruction.
   - pp. 467–469 and p. 469, Fig. 5: UAMN accession 514, especially UA514-5245 (musk-ox horn blubber pounder) and UA514-5246 (copper ulu). Photos pending permission. Credit: “Photo courtesy of the University of Alaska Museum of the North”.

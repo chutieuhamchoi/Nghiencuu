@@ -1,8 +1,8 @@
-# Tập 09 · Baychimo · Hồ sơ nháp V0.3
+# Tập 09 · Baychimo · Hồ sơ nháp V0.4
 
 **The Crew Left. The Ship Kept Turning Up.**
 
-V0.3 thay bản nháp V0.2. Gói V0.2 được giữ để đối chiếu. Lời thu tiếng Anh **2.026 từ**. Ở 120 từ/phút, lời dẫn là **16:53**, cộng **46 giây giữ hình**, tổng **17:39**. Mốc chương làm tròn theo thời lượng lũy kế; căn lại theo bản đọc thử.
+V0.4 thay bản nháp V0.3. Các gói V0.3 và V0.2 được giữ để đối chiếu. Lời thu tiếng Anh **2.024 từ**. Ở 120 từ/phút, lời dẫn là **16:52**, cộng **46 giây giữ hình**, tổng **17:38**. Mốc chương làm tròn theo thời lượng lũy kế; căn lại theo bản đọc thử.
 
 ## Gói tệp
 
@@ -10,7 +10,7 @@ V0.3 thay bản nháp V0.2. Gói V0.2 được giữ để đối chiếu. Lời
 - `Tap09-loi-dan.txt` · Lời thu có mốc chương.
 - `Tap09-moc-dung.csv` · Cue và khoảng giữ hình.
 - `Tap09-chapters.txt` · Chapters dự kiến.
-- `README.md` · Tài liệu này. Cả năm tệp nằm trong `Masked-Archivist-Tap09-V0.3-Draft.zip`.
+- `README.md` · Tài liệu này. Cả năm tệp nằm trong `Masked-Archivist-Tap09-V0.4-Draft.zip`.
 
 ## Mở tập và quyền hình
 
