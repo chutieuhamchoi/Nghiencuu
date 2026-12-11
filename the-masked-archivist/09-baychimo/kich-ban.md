@@ -66,7 +66,8 @@ A storm came in late November. The HBC ship history dates Baychimo's disappearan
 
 **Picture and sound**
 
-- On “In early December” / Picture + source: Place a marker at Skull Cliff on the coastal map. / Text: DEC 1931 · IÑUPIAT HUNTERS AND TRAPPERS · REUTHER & ROGERS 2016 / Label: MAP / Exit on: “This is stronger than a second glimpse” / Fallback: Use a labelled Skull Cliff marker beside a fur-bale icon.
+- On “In early December” / Picture + source: Keep the shore-camp marker and add Skull Cliff; leave the gap between them blank. / Text: DEC 1931 · IÑUPIAT HUNTERS AND TRAPPERS · REUTHER & ROGERS 2016 / Label: MAP / Exit on: “On the map, add a second marker at Skull Cliff.” / Fallback: Use a simplified coastal map with both labelled markers and a blank gap.
+- On “On the map, add a second marker at Skull Cliff.” / Picture + source: Clear the date and source card. Keep both location markers visible without a connecting route. / Text: — / Label: MAP / Exit on: “This is stronger than a second glimpse” / Fallback: Hold the simplified two-marker map with the gap left blank.
 - On “This is stronger than a second glimpse” / Picture + source: Show a fur bale lifted clear of the hold; cite Reuther & Rogers for the recovery. / Text: CARGO RECOVERED / Label: RECONSTRUCTION / Exit on: “If we want to understand” / Fallback: Animate a plain bale icon moving from hold to ice.
 - On “If we want to understand” / Picture + source: Move a cluster of ice pieces and hull past a fixed shoreline. / Text: PACK ICE CAN DRIFT / Label: SCHEMATIC / Exit on: “Baychimo disappeared from view again” / Fallback: Translate a cluster of ice icons past a stationary coastline.
 - On “Baychimo disappeared from view again” / Picture + source: Remove the hull marker and show the party evacuation date. / Text: FEBRUARY 1932 · SHORE PARTY EVACUATED / Label: MAP / Exit on: “Some of the people returning to the vessel” / Fallback: Use a standalone year card over the empty coastline.
