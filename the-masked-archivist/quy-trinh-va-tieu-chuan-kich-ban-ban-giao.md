@@ -2,6 +2,19 @@
 
 Tài liệu này có thể dùng trực tiếp khi khởi động project khác. Khi giao việc, cung cấp tên project, chủ đề, khán giả, thời lượng mục tiêu, ngôn ngữ và nơi lưu hồ sơ. Mặc định của The Masked Archivist là lời thu, chữ trên hình và chỉ dẫn dựng bằng tiếng Anh, trao đổi nội bộ và phụ đề bằng tiếng Việt.
 
+## Bộ 10 quy tắc viết và dựng kịch bản
+
+1. **Bắt buộc.** Tiêu đề, câu hỏi trung tâm và câu trả lời ở kết đi cùng một mạch. Kiểm tra câu hỏi trong 30 giây đầu có hỏi đúng điều tiêu đề hỏi.
+2. **Bắt buộc.** Mở theo mốc 3–15–30. Với tiêu đề How/Why, có thể nói trước kết quả. Giữ phát hiện làm đổi cách hiểu tới chương của nó. Giữ kết cục bỏ ngỏ, nếu có, tới phần kết. Khi rà, đánh dấu các tiết lộ trong 60 giây đầu là kết quả hay phát hiện.
+3. **Bắt buộc.** Khối giải thích bám vào vật chứng. Sau khoảng một phút, kiểm tra người xem còn nhận ra vật chứng và hiểu phép đo đang làm gì. Có thể giữ cùng một sơ đồ nếu mỗi bước là một phép đo mới. Cắt lại cảnh vật chứng khi cần định vị hoặc nối phép đo với vật chứng. Quy tắc thẻ đứng yên tối đa khoảng 8 giây vẫn áp dụng với sơ đồ.
+4. **Phép thử bắt buộc, mốc thời gian là gợi ý.** Đoạn kể tiến triển khi trả lời, làm đổi hoặc giúp kiểm tra câu hỏi người xem đang giữ. Đổi hình chỉ tính là nhịp dựng. Khi đọc thử, dùng khối 60–90 giây để ghi câu hỏi ở đầu và cuối khối. Hai phút là mốc gợi ý để rà một đoạn đứng ý. Chỉ dùng câu đẩy cuối chương khi có câu hỏi thật dẫn sang chương sau, nếu không thì chuyển bằng hình.
+5. **Gợi ý.** Giới thiệu nhân vật ngay trước đoạn hành động hoặc quan sát của họ làm đổi hiểu biết. Nếu đoạn đó nằm sau khối giải thích dài đầu tiên, có thể nhắc trước nhân vật bằng một chi tiết gợi tò mò và để dành điểm nhấn cho cảnh chính.
+6. **Gợi ý.** Thử góc kể bằng câu hỏi khán giả và kiểm kê hình trước khi chốt. Chấp nhận phương án thay thế chỉ đích danh, đủ giải thích. Ghi rõ cảnh bằng chứng then chốt nào chỉ có hình thay thế.
+7. **Đơn vị bắt buộc, trục định vị là gợi ý.** Chọn một hệ đơn vị chính cho lời dẫn và đồ họa. Khi trích số đo bằng đơn vị khác, giữ đơn vị gốc và quy đổi ngay tại chỗ. Dùng trục định vị ở nơi người xem cần biết đang ở đâu hoặc ở mốc nào.
+8. **Bắt buộc.** Báo theo cue và số giây. Ghi riêng loại hình (tư liệu thật, tái hiện, đồ họa động, đồ họa tĩnh, cảnh chỉ có chữ) và tình trạng quyền (đã có kèm tệp và căn cứ, đang chờ, hoặc không cần). Tách số giây theo phương án dựng hiện tại và số giây có thể thay nếu có quyền. Hai cột không cộng trùng. Cue ghép thì chia giây theo loại. Chỉ tính đồ họa động khi chuyển động giúp người xem hiểu thêm. Cảnh chỉ có chữ có mục tiêu 15%, trần 20%, vượt trần phải nêu lý do và duyệt riêng.
+9. **Bắt buộc.** Rà mức chắc chắn theo từng nhận định và phân biệt nguồn gốc với bản tóm lược. Số từ rào đón theo chương chỉ là tín hiệu rà, và lời dẫn phải phản ánh mức chắc chắn của bằng chứng.
+10. **Bắt buộc với kịch bản có video tham khảo.** Rà ba lớp theo timestamp: hình mở, câu chữ và trình tự tiết lộ. Kiểm chứng dữ kiện bằng nguồn độc lập. Lời dẫn bác phát biểu và tránh nêu tên kênh. Với phát biểu cụ thể, ghi nguồn và timestamp trong mô tả video, ưu tiên bằng chứng phản bác trên hình. Nguồn phản biện phải trực tiếp trả lời phát biểu đang xét. Chỉ gọi một ngộ nhận là “phổ biến” khi có nguồn trực tiếp ghi nhận mức độ phổ biến (khảo sát, tài liệu giáo khoa hoặc mục giải thích/FAQ chính thức của cơ quan chuyên môn gọi tên ngộ nhận). Khi thiếu căn cứ đó, dùng “One explanation that has been offered…” và dẫn ít nhất một nguồn cho thấy cách giải thích từng được đưa ra.
+
 ## 1. Chốt hướng kể và nghiên cứu
 
 1. Viết câu hỏi trung tâm, câu trả lời mà tập có thể chứng minh và phần còn bỏ ngỏ. Chọn tiêu đề, thumbnail và hình mở cùng hứa hẹn một câu chuyện. Có thể dùng tiêu đề dạng câu hỏi nếu hợp định dạng của kênh.

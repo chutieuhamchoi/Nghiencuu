@@ -1,5 +1,9 @@
 # Quy trình xây dựng kịch bản
 
+## Tiêu chuẩn viết và dựng
+
+Áp dụng đầy đủ [bộ 10 quy tắc viết và dựng kịch bản](./quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md#bộ-10-quy-tắc-viết-và-dựng-kịch-bản), theo mức **Bắt buộc** hoặc **Gợi ý** ghi ở từng mục. Các mục dưới đây là chỉ dẫn triển khai về đoạn mở, cue và phụ đề.
+
 ## Phân cảnh mở theo mốc 3 – 15 – 30 giây
 
 - 0–3 giây: khung đầu có chuyển động, đủ sáng, đọc được trên điện thoại, khớp với tiêu đề và thumbnail. Tránh mở bằng ảnh tĩnh tối, logo hay thẻ chữ. Có thể giữ 3–4 giây không lời.
