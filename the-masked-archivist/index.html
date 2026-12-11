@@ -326,9 +326,9 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
     <article class="case" data-episode="blue-hole-08" id="ho-so-blue-hole-08">
       <div class="case-top"><span class="ep">Tập 08</span><span class="chip" data-g="done">Đã bàn giao</span></div>
       <h3>Why Are There Stalactites Under the Sea?</h3>
-      <dl class="meta"><dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd><dt>Kịch bản</dt><dd>V2.2 · đã bàn giao để thu và dựng · khoảng 19:57</dd></dl>
+      <dl class="meta"><dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd><dt>Kịch bản</dt><dd>V2.3 · đã bàn giao để thu và dựng · khoảng 19:57</dd></dl>
       <p>Nhũ đá từng lớn lên trong hang có không khí. Mẫu đá, lõi trầm tích và bản đồ sonar cho thấy hang đã thay đổi ra sao.</p>
-      <div class="actions"><a class="btn" href="08-blue-hole/Masked-Archivist-Tap08-V2.2-Handoff.zip" download>Tải hồ sơ bàn giao V2.2 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/08-blue-hole/kich-ban.md">Đọc kịch bản V2.2</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/08-blue-hole/README.md" target="_blank" rel="noopener">Đọc ghi chú bàn giao ↗</a></div>
+      <div class="actions"><a class="btn" href="08-blue-hole/Masked-Archivist-Tap08-V2.3-Handoff.zip" download>Tải hồ sơ bàn giao V2.3 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/08-blue-hole/kich-ban.md">Đọc kịch bản V2.3</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/08-blue-hole/README.md" target="_blank" rel="noopener">Đọc ghi chú bàn giao ↗</a></div>
     </article>
   </div>
 </section>
@@ -539,7 +539,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
-  'blue-hole-08': {href:'08-blue-hole/Masked-Archivist-Tap08-V2.2-Handoff.zip', label:'Hồ sơ bàn giao V2.2 · ZIP'},
+  'blue-hole-08': {href:'08-blue-hole/Masked-Archivist-Tap08-V2.3-Handoff.zip', label:'Hồ sơ bàn giao V2.3 · ZIP'},
   'ocean-06': {href:'06-ocean/Masked-Archivist-Tap06-V3.1-Handoff.zip', label:'Hồ sơ bàn giao V3.1 · ZIP'},
   'whale-07': {href:'07-whale/Masked-Archivist-Tap07-V4.4-Handoff.zip', label:'Hồ sơ bàn giao V4.4 · ZIP'},
   'mariana-05': {href:'05-mariana/Masked-Archivist-Tap05-V3.1-Handoff.zip', label:'Hồ sơ bàn giao V3.1 · ZIP'},
@@ -633,7 +633,7 @@ const initialTopics = [
     "stage": "Đã bàn giao",
     "source": "https://www.youtube.com/watch?v=LWY1Fq8YA3g",
     "due": "",
-    "notes": "Đã chốt kịch bản V2.2. Một video khoảng 19:57, 8 đoạn. Đã bàn giao gói ZIP V2.2 để thu và dựng."
+    "notes": "Đã chốt kịch bản V2.3. Một video khoảng 19:57, 8 đoạn. Đã bàn giao gói ZIP V2.3 để thu và dựng."
   },
   {
     "id": "archive-4",
@@ -1051,7 +1051,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
-    if (item.id === 'blue-hole-08' && savedItem) return {...savedItem, title: savedItem.title === 'Why Are There Stalactites Deep Inside the Great Blue Hole?' ? item.title : savedItem.title, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: savedItem.notes === 'Bản nháp V2 · 19:57 dự kiến. Kịch bản tiếng Anh về nhũ đá ở Great Blue Hole, chuyến khảo sát Belize năm 2018 và bằng chứng hang từng có không khí.' || ['V2', 'V2.1'].some(version => savedItem.notes === item.notes.replace('V2.2.', version + '.').replace('ZIP V2.2 ', 'ZIP ' + version + ' ')) || savedItem.notes.startsWith('Why Are There Stalactites Deep Inside the Great Blue Hole?') ? item.notes : savedItem.notes};
+    if (item.id === 'blue-hole-08' && savedItem) return {...savedItem, title: savedItem.title === 'Why Are There Stalactites Deep Inside the Great Blue Hole?' ? item.title : savedItem.title, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: savedItem.notes === 'Bản nháp V2 · 19:57 dự kiến. Kịch bản tiếng Anh về nhũ đá ở Great Blue Hole, chuyến khảo sát Belize năm 2018 và bằng chứng hang từng có không khí.' || ['V2', 'V2.1', 'V2.2'].some(version => savedItem.notes === item.notes.replace('V2.3.', version + '.').replace('ZIP V2.3 ', 'ZIP ' + version + ' ')) || savedItem.notes.startsWith('Why Are There Stalactites Deep Inside the Great Blue Hole?') ? item.notes : savedItem.notes};
     if (item.id === 'ocean-06' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: ['V3 · sẵn sàng thu · khoảng 21:14', 'V3 · đã bàn giao để thu và dựng · khoảng 21:14'].includes(savedItem.notes) ? item.notes : savedItem.notes};
     if (item.id === 'whale-07' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: (/V2 · chờ duyệt|Đề cương 19–21 phút/.test(savedItem.notes) || ['V4.1 · chốt thu', 'V4.3 · đã chốt thu'].some(old => savedItem.notes === item.notes.replace('V4.4 · đã chốt thu', old))) ? item.notes : savedItem.notes};
     if (item.id === 'mariana-05' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: ['Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng.', 'Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Đã bàn giao gói ZIP V3 để dựng.'].includes(savedItem.notes) ? item.notes : savedItem.notes};

@@ -2,39 +2,108 @@
 
 **Why Are There Stalactites Under the Sea?**
 
-V2.2 đã chốt bàn giao. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2.2](./kich-ban.md).
+V2.3 đã chốt bàn giao. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2.3](./kich-ban.md).
 
 **Thumbnail** · Cận nhũ đá dưới mái hang, đèn chiếu ngang, nền nước xanh, chữ **A CAVE UNDERWATER?**
 
-Gói hiện hành là `Masked-Archivist-Tap08-V2.2-Handoff.zip`. V2.2 thay thế V2.1. Hai ZIP V2.1 và V2 được giữ để đối chiếu. V2.2 đồng bộ cue theo lời dẫn, thẻ chữ, nhãn, điểm thoát và phương án thay thế.
+Gói hiện hành là `Masked-Archivist-Tap08-V2.3-Handoff.zip`. V2.3 thay thế V2.2. Các ZIP V2.2, V2.1 và V2 được giữ để đối chiếu. V2.3 đồng bộ cue theo lời dẫn, thẻ chữ, nhãn, điểm thoát và phương án thay thế.
 
 ## Nguồn hình và thời lượng
 
-Phương án mở chính: **RECONSTRUCTION modeled on Dill et al. 1998, Fig. 3**, góc ngước lên từ khoảng 30 m ở trần phía nam. Nếu dùng clip đúng Great Blue Hole đã mua quyền, ghi tên tệp và quyền sử dụng vào hồ sơ sản xuất trước khi thay. Fig. 4–5 dùng cho mẫu đá sau khi xin quyền từ Carbonates & Evaporites; phương án sẵn có là `SCHEMATIC` slab nền xám.
+Phương án mở chính: **RECONSTRUCTION modeled on Dill et al. 1998, Fig. 3**, góc ngước lên từ khoảng 30 m ở trần phía nam. Nếu dùng clip đúng Great Blue Hole đã mua quyền, ghi tên tệp và quyền sử dụng vào hồ sơ sản xuất trước khi thay. Fig. 4–5 dùng cho mẫu đá sau khi xin quyền từ nhà xuất bản đang giữ bản quyền của Carbonates & Evaporites; phương án sẵn có là `SCHEMATIC` slab nền xám.
 
 - [Ảnh NASA ISS062-E-81945](https://science.nasa.gov/earth/earth-observatory/lighthouse-reef-and-the-great-blue-hole-147158/), tệp `iss062e081945_lrg.jpg`. Credit: NASA/JSC · ISS Crew Earth Observations Facility and Earth Science and Remote Sensing Unit · Expedition 62.
 - [Dill et al. 1998, Figs. 1–5](https://scientific-papers.s3.amazonaws.com/Dill_etal1998.pdf#page=2) dùng làm tài liệu tham chiếu cho mặt cắt, cảnh mở và mẫu đá.
 - [Nhật ký Erika Bergman](https://www.southernfriedscience.com/logs-from-a-majestic-pit-of-acid-diving-belizes-blue-hole-with-erika-bergman/) có ảnh lớp H₂S, bậc đá (terraces) và sonar ghi credit **Aquatica Submarines**, cùng ảnh gờ cát (sand berm) ghi credit **Gaelin Rosenwaks**. Xin quyền trước khi dùng. Ảnh sonar đã cấp quyền đặt trên nền xám.
 
-Ước tính theo giây, với A là ảnh thật có nguồn cụ thể, B là tái hiện sát thực tế sẵn phương án, C là phần có thể thay bằng hình thật hoặc ảnh tư liệu nếu có đủ quyền, D là đồ họa và các hình còn lại. Khi C chưa được cấp quyền, dùng phương án sơ đồ hoặc minh họa tương ứng. Các cột phân bổ theo thời lượng dự kiến của từng chương và tránh tính trùng.
+### Danh sách tư liệu theo cue
 
-| Chương | A | B | C | D | Tổng |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 1 | 8 | 36 | 9 | 10 | 63 |
-| 2 | 35 | 23 | 12 | 63 | 133 |
-| 3 | 0 | 70 | 0 | 97 | 167 |
-| 4 | 0 | 37 | 30 | 117 | 184 |
-| 5 | 0 | 37 | 22 | 144 | 203 |
-| 6 | 0 | 47 | 35 | 48 | 130 |
-| 7 | 5 | 30 | 45 | 116 | 196 |
-| 8 | 12 | 43 | 15 | 51 | 121 |
-| **Tổng** | **60** | **323** | **168** | **646** | **1.197** |
+Cột giây phân bổ đủ 1.197 giây theo mốc chương và tỷ lệ từ giữa các cue, cộng 21 giây giữ hình. Đây là ước tính dựng. Bốn cảnh từng đề xuất stock đã chuyển sang tái hiện hoặc sơ đồ tự dựng vì chưa có tệp stock xác định. Không tính stock chưa có tệp vào tỷ lệ hiện tại.
 
-**Hiện có: A + B = 383 giây (~32%)**. **Nếu có đủ quyền: A + B + C = 551 giây (~46%)**. Đây là ước tính dựng theo cue và tình trạng tư liệu, chưa đo trên timeline thực tế.
+| Chương | Cue | Loại | Giây | Nguồn/tệp | Quyền |
+| --- | --- | --- | ---: | --- | --- |
+| 1 | This stalactite hangs | tái hiện | 7 | Tự dựng theo Dill et al. 1998, Fig. 3 | Tài sản tự dựng |
+| 1 | How did it get there? | tái hiện | 9 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 1 | But today, water surrounds | tái hiện | 4 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 1 | We're off the coast | NASA | 10 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
+| 1 | The evidence that tells us | cần xin quyền | 11 | Dill et al. 1998, Figs. 4–5 | Chờ cấp quyền; dự kiến bổ sung 8–11 s nếu có quyền, trước đó dùng fallback trong cue |
+| 1 | Some of those layers grew in a cave. | đồ họa | 4 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 1 | Others formed after the sea got in. | đồ họa | 10 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 1 | I'm the Masked Archivist. | ảnh nhận diện | 8 | Ảnh Archivist đã duyệt | Tài sản dự án |
+| 2 | From above | NASA | 15 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
+| 2 | The opening is roughly | NASA | 4 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
+| 2 | Take a section through it | đồ họa | 13 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 2 | Now move your eye | đồ họa | 29 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 2 | One specimen we'll come back | đồ họa | 27 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 2 | The ledge tells you | tái hiện | 12 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 2 | On the floor of a cave | đồ họa | 13 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 2 | Get the orientation right | đồ họa | 15 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 2 | So where was the air here? | tái hiện | 5 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 3 | Start on the ground | tái hiện | 21 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 3 | Follow that water | tái hiện | 9 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 3 | Some of its dissolved carbon dioxide | đồ họa | 11 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 3 | Then the drop falls. | tái hiện | 2 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 3 | A second drop arrives | tái hiện | 8 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 3 | The exact path over the surface matters | đồ họa | 8 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 3 | If you could watch | tái hiện | 8 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 3 | The event that matters | đồ họa | 15 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 3 | Over many repetitions | đồ họa | 7 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 3 | There are two jobs | đồ họa | 39 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 3 | Now fill the chamber | đồ họa | 24 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 3 | An underwater crust may be younger | đồ họa | 15 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 4 | Researchers took | đồ họa | 7 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 4 | A photograph of the outside | cần xin quyền | 28 | Dill et al. 1998, Figs. 4–5 | Chờ cấp quyền; dự kiến bổ sung 22–28 s nếu có quyền, trước đó dùng fallback trong cue |
+| 4 | Think about the line | đồ họa | 23 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 4 | The Belize sample preserves cave growth associated with exposure to air | đồ họa | 5 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 4 | and later mineral cementation associated with marine submergence. | đồ họa | 13 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 4 | There is an easy mistake | đồ họa | 7 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 4 | Put an age next to a photograph of the hole | NASA | 9 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
+| 4 | But a date measured on one layer | NASA | 5 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg; chuyển sang bản cắt tự dựng | Giữ credit NASA/JSC |
+| 4 | There could already have been a chamber | tái hiện | 10 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 4 | Later material might tell you | đồ họa | 19 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 4 | The sample also gives | tái hiện | 36 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 4 | One sample at fifty | đồ họa | 22 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | During the last glacial period | tái hiện | 32 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 5 | Put the present shoreline | đồ họa | 4 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | Then lower the sea and keep the rock fixed in the drawing. | đồ họa | 5 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | What was offshore comes into view. | đồ họa | 3 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | Keep the cave ceiling fixed and move the waterline past it. | đồ họa | 5 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | The terrace fifty meters down | đồ họa | 8 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | That change in reference | đồ họa | 9 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | As climate warmed and ice sheets lost mass, sea level rose. | đồ họa | 41 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | There's another archive | cần xin quyền | 34 | Schmitt et al. 2025, ảnh lõi | Chờ cấp quyền; dự kiến bổ sung 22–34 s nếu có quyền, trước đó dùng fallback trong cue |
+| 5 | Imagine holding the core | đồ họa | 42 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 5 | That's the time story. | cần xin quyền | 20 | Tư liệu phóng tàu của đoàn khảo sát, chưa chốt tệp | Chờ cấp quyền; dự kiến bổ sung 15–20 s nếu có quyền, trước đó dùng fallback trong cue |
+| 6 | The 2018 expedition | cần xin quyền | 42 | Ảnh mở đầu Aquatica Submarines, nhật ký Bergman | Chờ cấp quyền; dự kiến bổ sung 30–42 s nếu có quyền, trước đó dùng fallback trong cue |
+| 6 | Pilot Erika Bergman | tái hiện | 8 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 6 | Around three hundred feet down | đồ họa | 7 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 6 | Their oxygen measurements indicated anoxic conditions below it. | đồ họa | 4 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 6 | Those are findings about the water column. | đồ họa | 17 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 6 | The bottom, when they approached | cần xin quyền | 37 | Ảnh gờ cát Gaelin Rosenwaks, nhật ký Bergman | Chờ cấp quyền; dự kiến bổ sung 24–37 s nếu có quyền, trước đó dùng fallback trong cue |
+| 6 | The expedition had a way | tái hiện | 15 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 7 | A sonar sends | cần xin quyền | 37 | Tư liệu thiết bị khảo sát, chưa chốt tệp; đối chiếu SBG Systems | Chờ cấp quyền; dự kiến bổ sung 22–37 s nếu có quyền, trước đó dùng fallback trong cue |
+| 7 | Hold your arm straight | tái hiện | 19 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 7 | A sonar mounted on a moving boat | đồ họa | 17 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 7 | Get the orientation wrong | đồ họa | 11 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 7 | The survey used equipment | đồ họa | 43 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 7 | Even then, some parts can be hidden. | cần xin quyền | 3 | Ảnh sonar Aquatica Submarines, nhật ký Bergman | Chờ cấp quyền; dự kiến bổ sung 3–3 s nếu có quyền, trước đó dùng fallback trong cue |
+| 7 | The absence of returns in a patch | đồ họa | 22 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 7 | This is also why a close-up image remains valuable | cần xin quyền | 24 | Cảnh cận gờ đá đúng địa điểm, chưa chốt tệp | Chờ cấp quyền; dự kiến bổ sung 11–24 s nếu có quyền, trước đó dùng fallback trong cue |
+| 7 | That is the trick | NASA | 20 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
+| 8 | Go back to the ledge | tái hiện | 8 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 8 | Imagine the thin film running down the last few centimeters | tái hiện | 14 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 8 | Then it falls | tái hiện | 16 | Tự dựng theo mô tả trong cue | Tài sản tự dựng |
+| 8 | Bring the sea back into the frame. | đồ họa | 25 | Đồ họa tự dựng theo kịch bản | Tài sản tự dựng |
+| 8 | So why are there stalactites | tái hiện + đồ họa | 39 | Tái hiện gờ đá và mẫu cắt tự dựng | Tài sản tự dựng; tính 9 s tái hiện, 30 s đồ họa |
+| 8 | The next time you see | NASA | 19 | NASA ISS062-E-81945 · iss062e081945_lrg.jpg | Giữ credit NASA/JSC |
+
+**Hiện tại khoảng 28%** (334/1.197 giây; ảnh NASA và tái hiện). **Nếu có đủ quyền khoảng 41–48%** (491–570/1.197 giây). Khoảng dao động tính theo lượng tư liệu cấp quyền có thể dùng trực tiếp hoặc xen với đồ họa. Phần bổ sung theo từng cue dùng cùng ô thời lượng hiện có, không cộng vào tổng thời lượng tập.
+
+Các cụm như “if cleared”, “Main” và “Fallback” là chỉ dẫn dựng. Trên hình chỉ hiện nội dung Text, Label và credit của nhánh được dùng.
 
 ## Giao việc cho đội sản xuất
 
-1. Thu theo `Tap08-loi-dan.txt`. Dựng thử đoạn mở 00:00–01:03 trước để duyệt. Khung đầu tiên đã có đèn rọi lên nhũ, nhũ chiếm ít nhất nửa khung, không mở từ khung tối. Thẻ `NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR` phải hiện chậm nhất ở 0:17, neo vào câu “But today, water surrounds this one on every side.”. Ảnh chuẩn Archivist chỉ đặt ở câu “I'm the Masked Archivist”.
+1. Thu theo `Tap08-loi-dan.txt`. Dựng thử đoạn mở 00:00–01:03 trước để duyệt. Khung đầu tiên đã có đèn rọi lên nhũ, nhũ chiếm ít nhất nửa khung, không mở từ khung tối. Thẻ `NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR` hiện theo lời dẫn, khoảng 0:16 ở 132 từ/phút, neo vào câu “But today, water surrounds this one on every side.”. Ảnh chuẩn Archivist chỉ đặt ở câu “I'm the Masked Archivist”.
 2. Đặt mốc theo CSV. Căn lại chapter và phụ đề theo bản thu cuối.
 3. Bàn giao bản duyệt, MP4 16:9, SRT tiếng Anh, thumbnail, tệp dựng chỉnh sửa được và danh sách tư liệu kèm nguồn, quyền sử dụng.
 
@@ -62,7 +131,7 @@ Phương án mở chính: **RECONSTRUCTION modeled on Dill et al. 1998, Fig. 3**
 
 ## Tệp trong ZIP
 
-- `kich-ban.md` · Kịch bản V2.2 đã chốt, ghi chú dựng và nguồn.
+- `kich-ban.md` · Kịch bản V2.3 đã chốt, ghi chú dựng và nguồn.
 - `README.md` · Hướng dẫn bàn giao, nhãn và tư liệu.
 - `Tap08-loi-dan.txt` · Lời dẫn ARCHIVIST theo 8 đoạn.
 - `Tap08-moc-dung.csv` · Mốc vào, ra, tên đoạn và ghi chú dựng.
