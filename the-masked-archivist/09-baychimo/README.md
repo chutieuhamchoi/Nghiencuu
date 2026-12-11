@@ -1,23 +1,24 @@
-# Tập 09 · Baychimo · Hồ sơ nháp V0.2
+# Tập 09 · Baychimo · Hồ sơ nháp V0.3
 
 **The Crew Left. The Ship Kept Turning Up.**
 
-Lời dẫn tiếng Anh gồm **2.099 từ**. Dự kiến **18:18** ở 120 từ/phút và 46 giây giữ hình. Căn lại theo bản đọc thử.
+V0.3 thay bản nháp V0.2. Gói V0.2 được giữ để đối chiếu. Lời thu tiếng Anh **2.026 từ**. Ở 120 từ/phút, lời dẫn là **16:53**, cộng **46 giây giữ hình**, tổng **17:39**. Mốc chương làm tròn theo thời lượng lũy kế; căn lại theo bản đọc thử.
 
-- `kich-ban.md` · Lời dẫn, cue hình, thẻ chữ, nhãn và phương án thay thế.
+## Gói tệp
+
+- `kich-ban.md` · Kịch bản, chỉ dẫn dựng và bảng nguồn theo trang.
 - `Tap09-loi-dan.txt` · Lời thu có mốc chương.
-- `Tap09-moc-dung.csv` · Cue và giữ hình theo kịch bản.
+- `Tap09-moc-dung.csv` · Cue và khoảng giữ hình.
 - `Tap09-chapters.txt` · Chapters dự kiến.
-- `Masked-Archivist-Tap09-V0.2-Draft.zip` · Gói năm tài liệu, gồm README này.
+- `README.md` · Tài liệu này. Cả năm tệp nằm trong `Masked-Archivist-Tap09-V0.3-Draft.zip`.
 
-## Đoạn mở
+## Mở tập và quyền hình
 
-- 0–3 giây trước “The crew left Baychimo in Arctic ice.” · Dùng ảnh Baychimo mắc băng trong bài UAF, credit Alaska and Polar Regions Collections & Archives tại Elmer E. Rasmuson Library nếu được cấp quyền; dùng thân tàu tái hiện có nhãn nếu chưa có quyền. Chưa có tệp ảnh đã duyệt để đưa vào ZIP.
-- Khoảng 17–25 giây · “Some of that cargo” chuyển sang hiện vật; “as late as nineteen sixty-nine” hiện mốc lưu trữ.
-- Khoảng 27,5 giây · “What survived, and what vanished?” nêu câu hỏi. Giữ hình thêm 1 giây sau câu rồi mới vào “I'm the Masked Archivist.”, dự kiến khoảng giây 31.
+- 0–3 giây, trước “The crew left Baychimo in Arctic ice.” · Ảnh UAF APRCA **UAF-2015-0181-00090** (Reuther & Rogers 2016, tr. 468, Fig. 4, ảnh trên) chờ quyền. Ảnh máy bay **UAF-2015-0181-00091** cũng chờ quyền. Phương án mở hiện có là hình tái hiện gắn `RECONSTRUCTION`.
+- “Some of that cargo” · Ảnh **UA514-5245**, **UA514-5246** (UAMN Acc. 514, Fig. 5) chờ quyền. Credit: **Photo courtesy of the University of Alaska Museum of the North**. Dùng silhouette gắn `SCHEMATIC` khi cần.
+- “But the ship reappears” · Giữ thẻ 1969 qua câu hỏi đến khoảng 0:31. “Today we're following two things” chuyển sang `OBJECT TRAIL · SHIP RECORD`.
+- “The Trader's crew changed it again” · Cắt từ tàu sang hiện vật ở Chương 6.
 
-## Tham chiếu và quyền
+Lời dẫn đã bổ sung các lượt thu hồi trong giai đoạn 1931–1933 và lời kể của Hutchison. Nguồn hiện có mô tả Baychimo trôi xa bờ hơn Trader và dịch về phía đông cùng băng. Chưa xác minh được lượt lên tàu bằng umiak diễn ra đồng thời với Trader. Chi tiết đó để ngoài lời dẫn cho đến khi có nguồn đối chiếu.
 
-Reference comparison: the public chapter list for [Crimes & Catastrophe](https://www.youtube.com/watch?v=LXwwCM3-NxM) moves from its opening to ship origins at 0:21 and introduces artifacts at 2:22. This cut brings the recovered object in around 0:17. Frame-by-frame comparison of the reference opening is pending; the chapter list does not establish its first frame.
-
-Đối chiếu nguồn và credit trong kịch bản. Khi chưa có quyền dùng ảnh, thực hiện fallback ghi riêng ở từng cue. Cảnh 1969 chỉ dùng mốc được ghi nhận trong hồ sơ HBC; khoảng trống trên dòng thời gian giữ nguyên. Hồ sơ đang ở bản nháp để rà.
+Đã đối chiếu chapter công khai của video tham khảo. So sánh từng khung hình mở đầu và bản đọc thử vẫn còn.
