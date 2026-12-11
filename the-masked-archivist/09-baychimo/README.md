@@ -1,8 +1,8 @@
-# Tập 09 · Baychimo · Hồ sơ nháp V0.4
+# Tập 09 · Baychimo · Hồ sơ bàn giao V1.0
 
 **How Did Baychimo Keep Reappearing After Its Crew Left?**
 
-V0.4 thay bản nháp V0.3. Các gói V0.3 và V0.2 được giữ để đối chiếu. Lời thu tiếng Anh **2.024 từ**. Ở 120 từ/phút, lời dẫn là **16:52**, cộng **46 giây giữ hình**, tổng **17:38**. Mốc chương làm tròn theo thời lượng lũy kế; căn lại theo bản đọc thử.
+V1.0 là hồ sơ bàn giao chính thức. Các gói nháp V0.4, V0.3 và V0.2 được giữ để đối chiếu. Lời thu tiếng Anh **2.024 từ**. Ở 120 từ/phút, lời dẫn là **16:52**, cộng **46 giây giữ hình**, tổng **17:38**. Mốc chương làm tròn theo thời lượng lũy kế; căn lại theo bản đọc thử.
 
 ## Gói tệp
 
@@ -11,7 +11,7 @@ V0.4 thay bản nháp V0.3. Các gói V0.3 và V0.2 được giữ để đối 
 - `Tap09-moc-dung.csv` · Cue và khoảng giữ hình.
 - `Tap09-chapters.txt` · Chapters dự kiến.
 - `Tap09-phu-de-vi.srt` · Phụ đề tiếng Việt dịch từ toàn bộ lời thu. Mốc dự kiến theo chương và nhịp đọc 120 từ/phút, đã tính khoảng nghỉ. Căn lại theo âm thanh sau khi thu.
-- `README.md` · Tài liệu này. Cả sáu tệp nằm trong `Masked-Archivist-Tap09-V0.4-Draft.zip`.
+- `README.md` · Tài liệu này. Cả sáu tệp nằm trong `Masked-Archivist-Tap09-V1.0-Handoff.zip`.
 
 ## Mở tập và quyền hình
 

@@ -1,6 +1,6 @@
 # How Did Baychimo Keep Reappearing After Its Crew Left?
 
-**The Masked Archivist · Episode 09 · V0.4 production draft**  
+**The Masked Archivist · Episode 09 · V1.0 production handoff**  
 **Estimated runtime:** 17:38 at 120 words per minute. **Narration:** 2,024 words, plus 46 seconds of visual holds.  
 **Thumbnail:** ABANDONED IN 1931  
 **Pronunciation:** Baychimo approximately “bay-CHIGH-moh” (Hudson’s Bay Company Archives).

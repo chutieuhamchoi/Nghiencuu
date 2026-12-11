@@ -539,7 +539,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
-  'archive-11': {href:'09-baychimo/Masked-Archivist-Tap09-V0.4-Draft.zip', label:'Hồ sơ nháp V0.4 · ZIP'},
+  'archive-11': {href:'09-baychimo/Masked-Archivist-Tap09-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'blue-hole-08': {href:'08-blue-hole/Masked-Archivist-Tap08-V2.3.1-Handoff.zip', label:'Hồ sơ bàn giao V2.3.1 · ZIP'},
   'ocean-06': {href:'06-ocean/Masked-Archivist-Tap06-V3.1-Handoff.zip', label:'Hồ sơ bàn giao V3.1 · ZIP'},
   'whale-07': {href:'07-whale/Masked-Archivist-Tap07-V4.4-Handoff.zip', label:'Hồ sơ bàn giao V4.4 · ZIP'},
@@ -642,10 +642,10 @@ const initialTopics = [
   {
     "id": "archive-11",
     "title": "How Did Baychimo Keep Reappearing After Its Crew Left?",
-    "stage": "Viết kịch bản",
+    "stage": "Đã bàn giao",
     "source": "https://www.manitoba.ca/chc/archives/_assets/docs/hbca/ships_histories/baychimo.pdf",
     "due": "",
-    "notes": "Vì sao con tàu bị bỏ trong băng vẫn được báo nhìn thấy nhiều thập kỷ sau, và lần nào để lại vật chứng?\n\nTập 09 · Bản nháp kịch bản tiếng Anh V0.4, khoảng 17:38. Dựng quanh ba mốc: bỏ tàu năm 1931, lên tàu và thu hồi hiện vật năm 1933, lần nhìn thấy muộn nhất ghi trong hồ sơ HBC năm 1969."
+    "notes": "Vì sao con tàu bị bỏ trong băng vẫn được báo nhìn thấy nhiều thập kỷ sau, và lần nào để lại vật chứng?\n\nTập 09 · Hồ sơ bàn giao V1.0, khoảng 17:38. Dựng quanh ba mốc: bỏ tàu năm 1931, lên tàu và thu hồi hiện vật năm 1933, lần nhìn thấy muộn nhất ghi trong hồ sơ HBC năm 1969."
   },
   {
     "id": "archive-4",
@@ -1057,9 +1057,9 @@ try {
     const savedItem = savedById.get(item.id);
     if (item.id === 'archive-11' && savedItem) {
       const legacyNotes = ['Vì sao các ghi nhận về một con tàu bị bỏ lại trong băng có thể kéo dài qua nhiều năm?',
-        ...['Đề xuất kịch bản tiếng Anh, 8–10 phút.', 'Bản nháp kịch bản tiếng Anh V0.1, khoảng 18:14.', 'Bản nháp kịch bản tiếng Anh V0.2, khoảng 18:18.', 'Bản nháp kịch bản tiếng Anh V0.3, khoảng 17:39.'].map(note => item.notes.replace('Bản nháp kịch bản tiếng Anh V0.4, khoảng 17:38.', note))];
+        ...['Đề xuất kịch bản tiếng Anh, 8–10 phút.', 'Bản nháp kịch bản tiếng Anh V0.1, khoảng 18:14.', 'Bản nháp kịch bản tiếng Anh V0.2, khoảng 18:18.', 'Bản nháp kịch bản tiếng Anh V0.3, khoảng 17:39.', 'Bản nháp kịch bản tiếng Anh V0.4, khoảng 17:38.'].map(note => item.notes.replace('Hồ sơ bàn giao V1.0, khoảng 17:38.', note))];
       if (savedItem.title === 'Tàu Baychimo') savedItem.title = item.title;
-      if (legacyNotes.includes(savedItem.notes)) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, source: savedItem.source || item.source, notes: item.notes};
+      return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, source: savedItem.source || item.source, notes: legacyNotes.includes(savedItem.notes) ? item.notes : savedItem.notes};
     }
     if (item.id === 'blue-hole-08' && savedItem) return {...savedItem, title: savedItem.title === 'Why Are There Stalactites Deep Inside the Great Blue Hole?' ? item.title : savedItem.title, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: savedItem.notes === 'Bản nháp V2 · 19:57 dự kiến. Kịch bản tiếng Anh về nhũ đá ở Great Blue Hole, chuyến khảo sát Belize năm 2018 và bằng chứng hang từng có không khí.' || ['V2', 'V2.1', 'V2.2', 'V2.3'].some(version => savedItem.notes === item.notes.replace('V2.3.1.', version + '.').replace('ZIP V2.3.1 ', 'ZIP ' + version + ' ')) || savedItem.notes.startsWith('Why Are There Stalactites Deep Inside the Great Blue Hole?') ? item.notes : savedItem.notes};
     if (item.id === 'ocean-06' && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: ['V3 · sẵn sàng thu · khoảng 21:14', 'V3 · đã bàn giao để thu và dựng · khoảng 21:14', 'V3.1 · đã bàn giao để thu và dựng · khoảng 21:18'].includes(savedItem.notes) ? item.notes : savedItem.notes});
