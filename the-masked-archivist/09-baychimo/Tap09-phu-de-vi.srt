@@ -34,856 +34,774 @@ ghi nhận nó xuất hiện.
 Thứ gì còn lại, và thứ gì đã biến mất?
 
 9
-00:00:31,000 --> 00:00:33,793
-Tôi là Người Lưu Trữ Đeo Mặt Nạ.
+00:00:31,000 --> 00:00:38,419
+Tôi là Người Lưu Trữ Đeo Mặt Nạ. Ta sẽ bắt
+đầu với đoàn đã thực sự lên tàu, rồi xem
 
 10
-00:00:33,863 --> 00:00:40,772
-Hôm nay, ta theo hai dấu vết từ cùng một
-con tàu: những đồ vật và những lần có
+00:00:38,489 --> 00:00:42,930
+có thể tin đến đâu vào những lần nhìn thấy
+sau đó.
 
 11
-00:00:40,842 --> 00:00:42,830
-người báo nhìn thấy nó.
-
-12
-00:00:42,900 --> 00:00:47,930
-Chỉ một dấu vết dẫn đến nơi ta có thể chỉ
-ra trên bản đồ.
-
-13
-00:00:48,000 --> 00:00:56,007
+00:00:43,000 --> 00:00:51,007
 Trên bản đồ bờ biển phía bắc Alaska, đường
 bờ là mốc dễ theo dõi nhất.
 
-14
-00:00:56,077 --> 00:01:03,622
+12
+00:00:51,077 --> 00:00:58,622
 Hãy tìm mũi Barrow, rồi nhìn sang biển
 Chukchi ở phía tây bờ biển.
 
-15
-00:01:03,692 --> 00:01:12,853
+13
+00:00:58,692 --> 00:01:07,853
 Tại đây, Baychimo gặp một vấn đề mà tuyến
 đường trên bản đồ không thể hiện được:
 
-16
-00:01:12,923 --> 00:01:19,430
+14
+00:01:07,923 --> 00:01:14,430
 liệu còn đủ nước không đóng băng để tàu đi
 qua hay không.
 
+15
+00:01:14,500 --> 00:01:23,091
+Hãy nhớ cái tên Isobel Wylie Hutchison. Về
+sau, bà lên Baychimo và nhặt được giấy thư
+
+16
+00:01:23,161 --> 00:01:31,548
+của công ty. Vài ngày sau, bà dùng chính
+giấy ấy để viết thư từ tàu Trader. Giờ hãy
+
 17
-00:01:19,500 --> 00:01:26,762
+00:01:31,618 --> 00:01:35,930
+trở lại mùa đông con tàu bị bỏ lại lần
+đầu.
+
+18
+00:01:36,000 --> 00:01:43,262
 Theo hồ sơ của Công ty Hudson’s Bay, đây
 là tàu hơi nước vỏ thép dài khoảng 230
 
-18
-00:01:26,832 --> 00:01:28,619
+19
+00:01:43,332 --> 00:01:45,119
 feet.
 
-19
-00:01:28,689 --> 00:01:33,538
+20
+00:01:45,189 --> 00:01:50,038
 Tàu tiếp tế cho các trạm buôn bán ở miền
 tây Bắc Cực.
 
-20
-00:01:33,608 --> 00:01:41,241
+21
+00:01:50,108 --> 00:01:57,741
 Hãy hình dung những gì được xếp dưới hầm:
 nhu yếu phẩm cho một cộng đồng, hàng mang
 
-21
-00:01:41,311 --> 00:01:48,574
+22
+00:01:57,811 --> 00:02:05,074
 về từ cộng đồng khác, và đồ cá nhân của
 những người vốn chẳng định qua mùa đông
 
-22
-00:01:48,644 --> 00:01:50,430
+23
+00:02:05,144 --> 00:02:06,930
 trên tàu.
 
-23
-00:01:50,500 --> 00:01:55,214
+24
+00:02:07,000 --> 00:02:11,714
 Đến giữa tháng 10 năm 1931, tàu bị kẹt.
 
-24
-00:01:55,284 --> 00:02:02,942
+25
+00:02:11,784 --> 00:02:19,442
 Phần lớn hành khách và thủy thủ được đưa
 bằng máy bay đến Nome.
 
-25
-00:02:03,012 --> 00:02:09,199
+26
+00:02:19,512 --> 00:02:25,699
 Một nhóm nhỏ ở lại, dựng trại trên bờ để
 trông tàu.
 
-26
-00:02:09,269 --> 00:02:14,964
+27
+00:02:25,769 --> 00:02:31,464
 Giữa trại và tàu là một khoảng bờ biển và
 băng.
 
-27
-00:02:15,034 --> 00:02:20,975
+28
+00:02:31,534 --> 00:02:37,475
 Người ở một nơi, con tàu họ trông ở một
 nơi khác.
 
-28
-00:02:21,045 --> 00:02:29,930
+29
+00:02:37,545 --> 00:02:46,430
 Họ phải quan sát được chuyện xảy ra giữa
 hai điểm ấy mới biết nên làm gì.
 
-29
-00:02:30,000 --> 00:02:34,277
+30
+00:02:46,500 --> 00:02:50,777
 Hồ sơ còn lại cho thấy hai quyết định
 riêng.
 
-30
-00:02:34,347 --> 00:02:41,587
+31
+00:02:50,847 --> 00:02:58,087
 Đưa phần lớn hành khách và thủy thủ đến
 Nome giúp họ thoát hiểm trước mắt.
 
-31
-00:02:41,657 --> 00:02:47,316
+32
+00:02:58,157 --> 00:03:03,816
 Nhóm ở lại theo dõi Baychimo từ bờ khi
 thời tiết cho phép.
 
-32
-00:02:47,386 --> 00:02:52,552
+33
+00:03:03,886 --> 00:03:09,052
 Họ đang trông một con tàu và số hàng vẫn
 còn giá trị.
 
-33
-00:02:52,622 --> 00:03:00,454
+34
+00:03:09,122 --> 00:03:16,954
 Khi thời tiết che khuất tầm nhìn, họ mất
 quyền chủ động trong việc trục vớt tiếp
 
-34
-00:03:00,524 --> 00:03:02,430
+35
+00:03:17,024 --> 00:03:18,930
 theo.
 
-35
-00:03:02,500 --> 00:03:06,237
+36
+00:03:19,000 --> 00:03:22,737
 Cuối tháng 11, một cơn bão ập đến.
 
-36
-00:03:06,307 --> 00:03:13,627
+37
+00:03:22,807 --> 00:03:30,127
 Hồ sơ tàu của Hudson’s Bay ghi Baychimo
 biến mất ngày 26 tháng 11.
 
-37
-00:03:13,697 --> 00:03:19,225
+38
+00:03:30,197 --> 00:03:35,725
 Khi mất dấu con tàu, nhóm trên bờ nghĩ nó
 đã chìm.
 
-38
-00:03:19,295 --> 00:03:22,472
+39
+00:03:35,795 --> 00:03:38,972
 Đó là kết luận của họ lúc ấy.
 
-39
-00:03:22,542 --> 00:03:28,071
+40
+00:03:39,042 --> 00:03:44,571
 Họ thấy tàu trước cơn bão rồi tìm không ra
 sau đó.
 
-40
-00:03:28,141 --> 00:03:31,430
+41
+00:03:44,641 --> 00:03:47,930
 Không ai tận mắt thấy nó chìm.
 
-41
-00:03:39,500 --> 00:03:44,859
+42
+00:03:56,000 --> 00:04:01,359
 Tin tiếp theo đến từ những người am hiểu
 vùng bờ biển ấy.
 
-42
-00:03:44,929 --> 00:03:52,573
+43
+00:04:01,429 --> 00:04:09,073
 Đầu tháng 12, những người săn bắt Iñupiat
 tìm thấy Baychimo gần Skull Cliff, phía
 
-43
-00:03:52,643 --> 00:03:54,478
+44
+00:04:09,143 --> 00:04:10,978
 nam Barrow.
 
-44
-00:03:54,548 --> 00:04:00,668
+45
+00:04:11,048 --> 00:04:17,168
 Họ lấy những kiện lông thú trong hầm tàu
 và báo cho nhóm trên bờ.
 
-45
-00:04:00,738 --> 00:04:04,287
+46
+00:04:17,238 --> 00:04:20,787
 Hãy thêm điểm thứ hai tại Skull Cliff.
 
-46
-00:04:04,357 --> 00:04:07,430
+47
+00:04:20,857 --> 00:04:23,930
 Khoảng giữa hai mốc vẫn để trống.
 
-47
-00:04:07,500 --> 00:04:14,341
-Đây là bằng chứng mạnh hơn một thoáng nhìn
-thấy vật đen ngoài khơi.
-
 48
-00:04:14,411 --> 00:04:20,530
-Lời kể mô tả có người đến được tàu và lấy
-hàng từ bên trong.
+00:04:24,000 --> 00:04:30,637
+Những kiện lông thú là bằng chứng hơn hẳn
+một thoáng nhìn từ bờ. Có người đã vào
 
 49
-00:04:20,600 --> 00:04:28,885
-Ta có thêm một mốc: Baychimo đã qua được
-cơn bão và có lúc người ta tiếp cận được
+00:04:30,707 --> 00:04:37,511
+được hầm tàu. Baychimo sống sót qua cơn
+bão, và người ta có thể tiếp cận nó từ mặt
 
 50
-00:04:28,955 --> 00:04:30,947
-nó từ mặt băng.
+00:04:37,581 --> 00:04:37,930
+băng.
 
 51
-00:04:31,017 --> 00:04:36,930
-Muốn biết nó còn nổi sau ngày đó, cần một
-nhân chứng khác.
-
-52
-00:04:37,000 --> 00:04:41,775
+00:04:38,000 --> 00:04:42,775
 Để hiểu vì sao, hãy vẽ băng thành từng
 mảng.
 
-53
-00:04:41,845 --> 00:04:50,475
+52
+00:04:42,845 --> 00:04:51,475
 Khi các mảng ép quanh thân, tàu có thể
 không xoay trở được so với phần băng sát
 
-54
-00:04:50,545 --> 00:04:52,677
+53
+00:04:51,545 --> 00:04:53,677
 nó.
 
-55
-00:04:52,747 --> 00:04:57,302
+54
+00:04:53,747 --> 00:04:58,302
 Dù vậy, cả khối băng vẫn có thể di chuyển.
 
-56
-00:04:57,372 --> 00:05:02,588
+55
+00:04:58,372 --> 00:05:03,588
 Hãy nhìn vị trí con tàu so với ba mảng gần
 nhất.
 
-57
-00:05:02,658 --> 00:05:05,120
+56
+00:05:03,658 --> 00:05:06,120
 Rồi nhìn sang đường bờ.
 
-58
-00:05:05,190 --> 00:05:13,930
+57
+00:05:06,190 --> 00:05:14,930
 Tàu hầu như đứng yên giữa các mảng băng,
 nhưng cả nhóm lại trôi so với đất liền.
 
-59
-00:05:14,000 --> 00:05:16,312
+58
+00:05:15,000 --> 00:05:17,312
 Baychimo lại mất dạng.
 
-60
-00:05:16,382 --> 00:05:21,834
+59
+00:05:17,382 --> 00:05:22,834
 Tháng 2 năm 1932, nhóm còn lại trên bờ
 được sơ tán.
 
-61
-00:05:21,904 --> 00:05:28,763
+60
+00:05:22,904 --> 00:05:29,763
 Từ đó, ngay cả góc nhìn hạn chế của nhóm
 chờ tàu cũng không còn.
 
-62
-00:05:28,833 --> 00:05:37,641
+61
+00:05:29,833 --> 00:05:38,641
 Mỗi lời kể sau này đều phải bắt đầu bằng
 hai câu hỏi: ai ở vị trí có thể nhìn thấy
 
-63
-00:05:37,711 --> 00:05:41,430
+62
+00:05:38,711 --> 00:05:42,430
 tàu, và họ thực sự ghi lại điều gì?
 
-64
-00:05:41,500 --> 00:05:48,465
-Một số người trở lại tàu đến từ các cộng
-đồng ven biển vốn đã quen vùng nước ấy.
-
-65
-00:05:48,535 --> 00:05:55,237
-Reuther và Rogers ghi lại việc người ở
-vùng Wainwright và Barrow thu hồi hàng
-
-66
-00:05:55,307 --> 00:05:58,226
-trong những năm sau khi tàu bị bỏ.
-
-67
-00:05:58,296 --> 00:06:05,262
-Tháng 12 là một trường hợp cụ thể: những
-người săn bắt Iñupiat lấy các kiện lông
-
-68
-00:06:05,332 --> 00:06:07,020
-thú trong hầm tàu.
-
-69
-00:06:07,090 --> 00:06:13,968
-Những ghi nhận sau cho thấy tàu đã được
-ghé nhiều lần, nhưng ít chi tiết để gắn
-
-70
-00:06:14,038 --> 00:06:16,430
-từng món đồ với từng chuyến.
-
-71
-00:06:16,500 --> 00:06:20,117
-Việc thu hồi hàng còn có một hệ quả.
-
-72
-00:06:20,187 --> 00:06:27,388
-Đồ vật trên tàu đã có thể lên bờ trước khi
-một con tàu khác đến áp mạn.
-
-73
-00:06:27,458 --> 00:06:35,683
-Khi một dụng cụ hay món quần áo xuất hiện
-về sau, mối liên hệ với Baychimo có thể
-
-74
-00:06:35,753 --> 00:06:44,388
-cho ta biết nó đến từ đâu, nhưng chưa chắc
-cho biết ai hoặc thuyền nào đã mang nó lên
-
-75
-00:06:44,458 --> 00:06:46,436
-bờ.
-
-76
-00:06:46,506 --> 00:06:50,430
-Hãy giữ khả năng đó khi đến Wainwright.
-
-77
-00:06:50,500 --> 00:06:55,059
+63
+00:05:42,500 --> 00:05:47,059
 Cảnh tiếp theo có địa điểm và thời gian rõ
 hơn.
 
-78
-00:06:55,129 --> 00:07:01,165
+64
+00:05:47,129 --> 00:05:53,165
 Ta đi dọc bờ biển đến Wainwright và tiến
 tới tháng 8 năm 1933.
 
-79
-00:07:01,235 --> 00:07:04,809
+65
+00:05:53,235 --> 00:05:56,809
 Lần này, một đoàn đến bằng tàu riêng.
 
-80
-00:07:04,879 --> 00:07:09,241
+66
+00:05:56,879 --> 00:06:01,241
 Họ định đưa Baychimo đến nơi có thể trục
 vớt.
 
-81
-00:07:09,311 --> 00:07:16,430
+67
+00:06:01,311 --> 00:06:08,430
 Họ có dây kéo, có tàu đang hoạt động, và
 có thể tiếp cận con tàu cần kéo.
 
-82
-00:07:24,500 --> 00:07:32,144
+68
+00:06:16,500 --> 00:06:24,144
 Ngày 11 tháng 8 năm 1933, thủy thủ tàu
 Trader đến Baychimo ngoài khơi Wainwright.
 
-83
-00:07:32,214 --> 00:07:38,335
+69
+00:06:24,214 --> 00:06:30,335
 Nghiên cứu của Joshua Reuther và Jason
 Rogers ghi lại lần gặp ấy.
 
-84
-00:07:38,405 --> 00:07:46,335
+70
+00:06:30,405 --> 00:06:38,335
 Có mặt trên Trader là thuyền trưởng Peter
 Palsson và nhà thực vật học người Scotland
 
-85
-00:07:46,405 --> 00:07:48,525
+71
+00:06:38,405 --> 00:06:40,525
 Isobel Wylie Hutchison.
 
-86
-00:07:48,595 --> 00:07:52,430
+72
+00:06:40,595 --> 00:06:44,430
 Lần này, ta có cả tên người lẫn địa điểm.
 
-87
-00:07:52,500 --> 00:07:56,615
+73
+00:06:44,500 --> 00:06:48,615
 Hãy nhìn hai tàu cạnh nhau từ trên cao.
 
-88
-00:07:56,685 --> 00:08:02,840
+74
+00:06:48,685 --> 00:06:54,840
 Thủy thủ Trader buộc dây và thử kéo chiếc
 tàu hơi nước ra.
 
-89
-00:08:02,910 --> 00:08:09,708
+75
+00:06:54,910 --> 00:07:01,708
 Hình dung dây kéo căng lên trong khi băng
 vẫn ghì chặt Baychimo.
 
-90
-00:08:09,778 --> 00:08:14,430
+76
+00:07:01,778 --> 00:07:06,430
 Nỗ lực kết thúc, con tàu vẫn mắc trong
 băng.
 
-91
-00:08:14,500 --> 00:08:18,946
+77
+00:07:06,500 --> 00:07:10,946
 Trader quá nhỏ để kéo con tàu lớn hơn khỏi
 băng.
 
-92
-00:08:19,016 --> 00:08:24,778
+78
+00:07:11,016 --> 00:07:16,778
 Nhưng chuyến ghé ấy giúp họ tiếp cận được
 những thứ bên trong.
 
-93
-00:08:24,848 --> 00:08:32,210
+79
+00:07:16,848 --> 00:07:24,210
 Thủy thủ lấy một số đồ, còn Hutchison ghi
 lại việc bà có được quần áo của người
 
-94
-00:08:32,280 --> 00:08:35,315
+80
+00:07:24,280 --> 00:07:27,315
 Inuit và những món khác trên tàu.
 
-95
-00:08:35,385 --> 00:08:38,325
+81
+00:07:27,385 --> 00:07:30,325
 Con tàu họ đến để kéo vẫn ở lại.
 
-96
-00:08:38,395 --> 00:08:41,430
+82
+00:07:30,395 --> 00:07:33,430
 Những món nhỏ hơn rời đi cùng họ.
 
-97
-00:08:41,500 --> 00:08:49,390
+83
+00:07:33,500 --> 00:07:41,390
 Khi lên tàu, Hutchison thấy dấu vết của
 một con tàu từng hoạt động bình thường:
 
-98
-00:08:49,460 --> 00:08:57,349
+84
+00:07:41,460 --> 00:07:49,349
 bát đĩa trong phòng sinh hoạt, hải đồ
 trong buồng thuyền trưởng và thiết bị còn
 
-99
-00:08:57,419 --> 00:08:59,365
+85
+00:07:49,419 --> 00:07:51,365
 dưới hầm.
 
-100
-00:08:59,435 --> 00:09:07,626
+86
+00:07:51,435 --> 00:07:59,626
 Vài ngày sau, bà viết thư từ Trader bằng
 chính giấy thư của công ty nhặt được trên
 
-101
-00:09:07,696 --> 00:09:09,642
+87
+00:07:59,696 --> 00:08:01,642
 con tàu trôi dạt.
 
-102
-00:09:09,712 --> 00:09:16,090
+88
+00:08:01,712 --> 00:08:08,090
 Bà còn ghi rằng Pete và Kari Palsson đã
 lấy được la bàn của tàu.
 
-103
-00:09:16,160 --> 00:09:21,430
+89
+00:08:08,160 --> 00:08:13,430
 Đến lúc đó, phần lớn hàng có giá trị đã
 được mang đi.
 
-104
-00:09:21,500 --> 00:09:27,094
+90
+00:08:13,500 --> 00:08:19,094
 Trở lại Trader, họ thấy hai con tàu ở hai
 vị trí rất khác.
 
-105
-00:09:27,164 --> 00:09:35,198
+91
+00:08:19,164 --> 00:08:27,198
 Theo một bản tóm lược đã công bố về hồi ký
 Hutchison, Trader luồn qua các tảng băng
 
-106
-00:09:35,268 --> 00:09:37,151
+92
+00:08:27,268 --> 00:08:29,151
 gần bờ.
 
-107
-00:09:37,221 --> 00:09:42,131
+93
+00:08:29,221 --> 00:08:34,131
 Xa bờ hơn, khối băng mang Baychimo trôi
 qua Trader.
 
-108
-00:09:42,201 --> 00:09:46,135
+94
+00:08:34,201 --> 00:08:38,135
 Chính là con tàu họ đã không kéo ra được.
 
-109
-00:09:46,205 --> 00:09:52,677
+95
+00:08:38,205 --> 00:08:44,677
 Từ chiếc tàu nhỏ, họ thấy băng làm được
 điều dây kéo không làm nổi.
 
-110
-00:09:52,747 --> 00:10:00,977
+96
+00:08:44,747 --> 00:08:52,977
 Lời kể cho ta vị trí tương đối lúc ấy, chứ
 không cho ta hành trình của tàu suốt những
 
-111
-00:10:01,047 --> 00:10:02,930
+97
+00:08:53,047 --> 00:08:54,930
 thập kỷ sau.
 
-112
-00:10:03,000 --> 00:10:07,060
-Hãy theo dấu một món đồ thay vì theo con
-tàu.
+98
+00:08:55,000 --> 00:09:02,046
+Một phần số hàng có ý nghĩa đặc biệt với
+nhà làm phim và nhiếp ảnh gia Richard
 
-113
-00:10:07,130 --> 00:10:13,027
-Trước khi trở thành hàng hóa, món đồ đã có
-lịch sử trên đất liền.
+99
+00:09:02,116 --> 00:09:09,618
+Finnie. Ông từng thu thập hiện vật từ các
+cộng đồng Inuit ở Bắc Cực thuộc Canada và
 
-114
-00:10:13,097 --> 00:10:20,737
-Richard Finnie, một nhà làm phim và nhiếp
-ảnh gia làm việc tại Bắc Cực thuộc Canada,
+100
+00:09:09,688 --> 00:09:17,190
+để chúng tại Fort Hearne cho Baychimo đến
+lấy năm 1931. Vì biết rõ những món đồ ấy,
 
-115
-00:10:20,807 --> 00:10:27,437
-đã thu thập đồ vật từ các cộng đồng Inuit
-trong những chuyến đi của mình.
+101
+00:09:17,260 --> 00:09:20,930
+về sau ông giúp nhận ra một phần lô hàng.
 
-116
-00:10:27,507 --> 00:10:34,688
-Ông để đồ và tư trang tại Fort Hearne để
-tàu lấy trong chuyến tiếp tế năm 1931.
-
-117
-00:10:34,758 --> 00:10:40,930
-Chuyến đi dang dở, và lần lên tàu đã đổi
-nơi những món đồ ấy sẽ đến.
-
-118
-00:10:41,000 --> 00:10:46,501
-Sự phân biệt đó quan trọng khi ta đưa một
-món đồ lên màn hình.
-
-119
-00:10:46,571 --> 00:10:53,869
-Nó có mặt trong bảo tàng cho ta biết về
-người làm ra và người sử dụng nó, cũng như
-
-120
-00:10:53,939 --> 00:10:58,991
-những nhà sưu tập và khách lữ hành đã mang
-nó đi sau này.
-
-121
-00:10:59,061 --> 00:11:02,585
-Baychimo chỉ là một phần của lịch sử ấy.
-
-122
-00:11:02,655 --> 00:11:10,133
-Lần theo món đồ là hỏi trước hết ai làm ra
-nó, nó đến từ đâu, rồi mới hỏi nó lên tàu
-
-123
-00:11:10,203 --> 00:11:11,930
-bằng cách nào.
-
-124
-00:11:12,000 --> 00:11:19,009
+102
+00:09:21,000 --> 00:09:28,009
 Hutchison sau đó hiến tặng hiện vật cho
 Bảo tàng Dân tộc học của Đại học
 
-125
-00:11:19,079 --> 00:11:24,023
+103
+00:09:28,079 --> 00:09:33,023
 Cambridge, nay là Bảo tàng Khảo cổ học và
 Nhân học.
 
-126
-00:11:24,093 --> 00:11:32,084
+104
+00:09:33,093 --> 00:09:41,084
 Finnie về sau nhận ra trong sách của bà
 những vật từng được ông gửi theo Baychimo.
 
-127
-00:11:32,154 --> 00:11:40,245
+105
+00:09:41,154 --> 00:09:49,245
 Ta có lời kể của người đã lên tàu và lời
 nhận ra hiện vật của người từng gửi chúng.
 
-128
-00:11:40,315 --> 00:11:46,930
+106
+00:09:49,315 --> 00:09:55,930
 Mối liên hệ đó khác với việc ai đó báo
 thấy một bóng tàu ngoài băng.
 
-129
-00:11:47,000 --> 00:11:51,028
+107
+00:09:56,000 --> 00:10:00,028
 Còn một dấu vết khác dẫn đến Alaska.
 
-130
-00:11:51,098 --> 00:12:00,133
+108
+00:10:00,098 --> 00:10:09,133
 Để hiểu người ta lần lại nó ra sao, hãy
 rời vùng băng và nhìn vào một nhãn trong
 
-131
-00:12:00,203 --> 00:12:02,410
+109
+00:10:09,203 --> 00:10:11,410
 ngăn kéo bảo tàng.
 
-132
-00:12:02,480 --> 00:12:11,743
+110
+00:10:11,480 --> 00:10:20,743
 Tên tàu trên nhãn gần với cái tên ta biết,
 nhưng cách viết khác với hồ sơ con tàu.
 
-133
-00:12:11,813 --> 00:12:14,930
+111
+00:10:20,813 --> 00:10:23,930
 Cuộc tìm hiểu bắt đầu từ đó.
 
-134
-00:12:23,000 --> 00:12:31,285
+112
+00:10:32,000 --> 00:10:40,285
 Tại Bảo tàng Miền Bắc của Đại học Alaska,
 các nhà nghiên cứu để ý một nhóm nhỏ hiện
 
-135
-00:12:31,355 --> 00:12:33,399
+113
+00:10:40,355 --> 00:10:42,399
 vật chưa rõ lai lịch.
 
-136
-00:12:33,469 --> 00:12:41,753
+114
+00:10:42,469 --> 00:10:50,753
 Nhãn hộp và sổ nhập hiện vật ghi những cái
 tên gần giống Baychimo và Peter Palsson,
 
-137
-00:12:41,823 --> 00:12:44,371
+115
+00:10:50,823 --> 00:10:53,371
 nhưng cách viết khác nhau.
 
-138
-00:12:44,441 --> 00:12:47,290
+116
+00:10:53,441 --> 00:10:56,290
 Đó là đầu mối để bắt đầu tìm.
 
-139
-00:12:47,360 --> 00:12:53,430
+117
+00:10:56,360 --> 00:11:02,430
 Vẫn cần kiểm tra xem sự giống nhau có phải
 tình cờ hay không.
 
-140
-00:12:53,500 --> 00:12:55,643
+118
+00:11:02,500 --> 00:11:04,643
 Hãy đối chiếu ba tài liệu.
 
-141
-00:12:55,713 --> 00:13:01,175
+119
+00:11:04,713 --> 00:11:10,175
 Thứ nhất, lời Finnie cho biết bộ sưu tập
 của ông đã lên Baychimo.
 
-142
-00:13:01,245 --> 00:13:07,302
+120
+00:11:10,245 --> 00:11:16,302
 Thứ hai, chuyến ghé của Trader cho biết
 Palsson có mặt tại tàu năm 1933.
 
-143
-00:13:07,372 --> 00:13:14,026
+121
+00:11:16,372 --> 00:11:23,026
 Thứ ba, hồ sơ bảo tàng liên hệ đồ vật từ
 con tàu với một đợt hiến tặng qua Otto
 
-144
-00:13:14,096 --> 00:13:15,728
+122
+00:11:23,096 --> 00:11:24,728
 Geist năm 1934.
 
-145
-00:13:15,798 --> 00:13:22,536
+123
+00:11:24,798 --> 00:11:31,536
 Nghiên cứu còn xem xét các hiện vật thực
 tế và liệu chúng có khớp vùng địa lý và
 
-146
-00:13:22,606 --> 00:13:25,430
+124
+00:11:31,606 --> 00:11:34,430
 thời kỳ Finnie thu thập hay không.
 
-147
-00:13:25,500 --> 00:13:29,680
+125
+00:11:34,500 --> 00:11:38,680
 Ngay cả cách giải thích ấy vẫn có một
 khoảng trống.
 
-148
-00:13:29,750 --> 00:13:36,263
+126
+00:11:38,750 --> 00:11:45,263
 Reuther và Rogers cho rằng nhóm hiện vật
 tại Alaska rất có thể đến từ Baychimo,
 
-149
-00:13:36,333 --> 00:13:43,013
+127
+00:11:45,333 --> 00:11:52,013
 nhưng vẫn để ngỏ khả năng chúng được lấy
 lại qua người ở Wainwright đã thu hồi đồ
 
-150
-00:13:43,083 --> 00:13:44,680
+128
+00:11:52,083 --> 00:11:53,680
 từ trước.
 
-151
-00:13:44,750 --> 00:13:50,680
+129
+00:11:53,750 --> 00:11:59,680
 Hai đường có thể dẫn vào bộ sưu tập Alaska
 gặp nhau trước khi hiến tặng.
 
-152
-00:13:50,750 --> 00:13:56,930
+130
+00:11:59,750 --> 00:12:05,930
 Cách trao tay cụ thể vẫn chưa rõ, dù mối
 liên hệ với con tàu có cơ sở vững.
 
+131
+00:12:06,000 --> 00:12:14,061
+Giờ hãy thử kiểm tra các lần nhìn thấy
+tàu. Với từng ghi nhận, hãy hỏi ai nhận
+
+132
+00:12:14,131 --> 00:12:22,713
+diện con tàu, họ ở đâu và còn bằng chứng
+nào ngoài lời kể. Chuyến Trader cho ta một
+
+133
+00:12:22,783 --> 00:12:31,052
+mốc đối chứng: có ngày, địa điểm, người
+lên tàu và hiện vật liên quan. Tiến thêm
+
+134
+00:12:31,122 --> 00:12:35,430
+sáu năm, xem ta còn điền được bao nhiêu ô.
+
+135
+00:12:35,500 --> 00:12:44,011
+Bảo tàng Manitoba ghi rằng thuyền trưởng
+Hugh Polson lên tàu vào tháng 11 năm 1939
+
+136
+00:12:44,081 --> 00:12:52,802
+để thử trục vớt. Theo bảo tàng, băng buộc
+ông phải rời tàu. Ta có tên người quan sát
+
+137
+00:12:52,872 --> 00:13:01,488
+và lời kể về một lần lên tàu. Khi chưa có
+báo cáo gốc của ông, ta chưa thể kiểm tra
+
+138
+00:13:01,558 --> 00:13:06,930
+ông tiếp cận tàu ở đâu hoặc ghi lại cuộc
+gặp ra sao.
+
+139
+00:13:07,000 --> 00:13:14,895
+Bảo tàng cũng ghi một lần thấy tàu khác
+vào tháng 3 năm 1962. Theo lời kể, một
+
+140
+00:13:14,965 --> 00:13:22,655
+nhóm Inuit thấy tàu trôi dọc bờ biển
+Beaufort. Ta có tháng và một vùng rộng.
+
+141
+00:13:22,725 --> 00:13:30,824
+Tài liệu ta xem được không nêu tên từng
+người quan sát hay kèm ảnh. Hãy đánh dấu
+
+142
+00:13:30,894 --> 00:13:35,930
+một dải ven bờ trên bản đồ, không đặt chấm
+tọa độ.
+
+143
+00:13:36,000 --> 00:13:43,257
+Rồi đến năm 1969. Hồ sơ lịch sử tàu của
+Công ty Hudson’s Bay ghi đây là lần nhìn
+
+144
+00:13:43,327 --> 00:13:50,859
+thấy muộn nhất mà họ lưu lại và dẫn sang
+một tài liệu riêng. Bản tóm tắt cho ta một
+
+145
+00:13:50,929 --> 00:13:58,187
+năm, nhưng trang này không đủ để xác minh
+nhân chứng hay vị trí tàu. Chỉ đặt mốc
+
+146
+00:13:58,257 --> 00:14:05,880
+trên dòng thời gian. Ta có thể so độ mạnh
+của các ghi nhận và để trống đường đi giữa
+
+147
+00:14:05,950 --> 00:14:06,430
+chúng.
+
+148
+00:14:06,500 --> 00:14:14,351
+Hãy đặt các mục ấy cạnh lời kể về Trader.
+Một người có tên được ghi là đã lên tàu
+
+149
+00:14:14,421 --> 00:14:22,369
+khác với những người nhận ra thân tàu từ
+xa. Một năm trong kho lưu trữ lại là dạng
+
+150
+00:14:22,439 --> 00:14:30,290
+ghi nhận khác. Hãy giữ cả ba trên màn hình
+đủ lâu để đọc nhãn. Những khoảng trống
+
+151
+00:14:30,360 --> 00:14:32,930
+cũng là một phần của hồ sơ.
+
+152
+00:14:41,000 --> 00:14:48,601
+Từ cơn bão làm mất dấu Baychimo đến lần
+nhìn thấy muộn nhất trong hồ sơ là 38 năm.
+
 153
-00:13:57,000 --> 00:14:03,018
-Thử làm điều tương tự với một lần thấy tàu
-ở Bắc Cực nhiều thập kỷ sau.
+00:14:48,671 --> 00:14:56,085
+Khoảng trống ngắn giữa cơn bão và Skull
+Cliff khép lại khi có người vào được hầm
 
 154
-00:14:03,088 --> 00:14:10,135
-Nếu chỉ có ngày tháng và tên tàu, ta trả
-lời được bao nhiêu câu hỏi như với cuốn sổ
+00:14:56,155 --> 00:15:03,943
+tàu. Các ghi nhận muộn để lại khoảng trống
+lớn hơn. Hãy trở về chuyển động ta có thể
 
 155
-00:14:10,205 --> 00:14:11,850
-kia?
+00:15:04,013 --> 00:15:09,930
+hình dung từ lời nhân chứng: băng mang
+Baychimo trôi qua Trader.
 
 156
-00:14:11,920 --> 00:14:13,565
-Ai nhận ra thân tàu?
-
-157
-00:14:13,635 --> 00:14:15,280
-Từ đâu?
-
-158
-00:14:15,350 --> 00:14:22,054
-Có thể đối chiếu lời kể với ảnh, một đồ
-vật đưa khỏi tàu hay một nhân chứng độc
-
-159
-00:14:22,124 --> 00:14:23,769
-lập không?
-
-160
-00:14:23,839 --> 00:14:30,544
-Thiếu những câu trả lời ấy, báo cáo vẫn
-đáng ghi lại, nhưng chỉ chứng minh được
-
-161
-00:14:30,614 --> 00:14:32,430
-đến một mức nhất định.
-
-162
-00:14:32,500 --> 00:14:40,511
-Bây giờ, hãy đặt lại các mốc của con tàu:
-1931, 1933, và xa hơn trên màn hình là
-
-163
-00:14:40,581 --> 00:14:42,531
-1969.
-
-164
-00:14:42,601 --> 00:14:50,410
-Hãy để đủ khoảng trống giữa các mốc để
-thấy quãng thời gian mà ta đang cố giải
-
-165
-00:14:50,480 --> 00:14:52,430
-thích.
-
-166
-00:15:00,500 --> 00:15:09,780
-Hồ sơ tàu của Công ty Hudson’s Bay liệt kê
-năm 1969 là lần nhìn thấy muộn nhất được
-
-167
-00:15:09,850 --> 00:15:13,047
-ghi trong kho lưu trữ của họ.
-
-168
-00:15:13,117 --> 00:15:17,890
-Ta có một năm và biết hồ sơ được giữ ở
-đâu.
-
-169
-00:15:17,960 --> 00:15:26,677
-Từ đó, ta chưa biết con tàu ở đâu trong
-từng năm xen giữa, hay nơi nào là điểm
-
-170
-00:15:26,747 --> 00:15:28,930
-cuối hành trình.
-
-171
-00:15:29,000 --> 00:15:34,875
-Từ lúc mất dấu năm 1931 đến mục cuối trong
-hồ sơ là 38 năm.
-
-172
-00:15:34,945 --> 00:15:42,936
-Hãy so quãng đó với hai khoảng ngắn hơn:
-vài tuần từ cơn bão đến báo cáo ở Skull
-
-173
-00:15:43,006 --> 00:15:51,098
-Cliff, và thời gian từ lúc Trader lên tàu
-đến khi hiện vật được hiến tặng cho bảo
-
-174
-00:15:51,168 --> 00:15:53,114
-tàng Alaska.
-
-175
-00:15:53,184 --> 00:15:57,950
-Hai khoảng ngắn có người và đồ vật ở cả
-hai đầu.
-
-176
-00:15:58,020 --> 00:16:06,415
-Ở cuối dòng thời gian của con tàu, ta chỉ
-có thể vẽ mốc ghi nhận và khoảng trống sau
-
-177
-00:16:06,485 --> 00:16:08,430
-đó.
-
-178
-00:16:08,500 --> 00:16:12,646
+00:15:10,000 --> 00:15:14,146
 Hãy trở lại cảnh đầu và dừng ở mép băng.
 
-179
-00:16:12,716 --> 00:16:21,604
+157
+00:15:14,216 --> 00:15:23,104
 Nếu ở lại trại trên bờ sau cơn bão, ta hẳn
 đã nhìn mặt biển trống và đoán Baychimo đã
 
-180
-00:16:21,674 --> 00:16:23,712
+158
+00:15:23,174 --> 00:15:25,212
 mất.
 
-181
-00:16:23,782 --> 00:16:30,141
+159
+00:15:25,282 --> 00:15:31,641
 Những người tìm thấy nó tại Skull Cliff đã
 đổi câu chuyện ấy.
 
-182
-00:16:30,211 --> 00:16:35,094
+160
+00:15:31,711 --> 00:15:36,594
 Thủy thủ Trader lại đổi câu chuyện một lần
 nữa.
 
-183
-00:16:35,164 --> 00:16:43,420
+161
+00:15:36,664 --> 00:15:44,920
 Những đồ vật họ mang đi giúp các nhà
 nghiên cứu đời sau dựng lại được một phần.
 
-184
-00:16:43,490 --> 00:16:51,430
+162
+00:15:44,990 --> 00:15:52,930
 Trong các hồ sơ dùng ở đây, mốc cuối không
 đi kèm một vật chứng tương đương.
 
-185
-00:16:51,500 --> 00:16:54,533
+163
+00:15:53,000 --> 00:15:56,033
 Ta có thể kết thúc ở hai nơi.
 
-186
-00:16:54,603 --> 00:16:59,776
+164
+00:15:56,103 --> 00:16:01,276
 Bảo tàng cho ta một nơi để đến và một thứ
 để xem.
 
-187
-00:16:59,846 --> 00:17:06,409
+165
+00:16:01,346 --> 00:16:07,909
 Hồ sơ tàu cho ta một năm và câu hỏi về
 những gì xảy ra sau đó.
 
-188
-00:17:06,479 --> 00:17:15,290
+166
+00:16:07,979 --> 00:16:16,790
 Trên bản đồ, hãy để dấu vết hiện vật dẫn
 tới bảo tàng, còn đường của con tàu dừng ở
 
-189
-00:17:15,360 --> 00:17:17,430
+167
+00:16:16,860 --> 00:16:18,930
 mốc cuối có căn cứ.
 
-190
-00:17:17,500 --> 00:17:21,890
-Trader để lại những hiện vật ta có thể lần
-theo.
+168
+00:16:19,000 --> 00:16:27,044
+Baychimo có thể mắc trong băng mà vẫn di
+chuyển. Gió và dòng chảy đẩy khối băng,
 
-191
-00:17:21,960 --> 00:17:25,328
-Hồ sơ còn ghi thêm một lần nhìn thấy.
+169
+00:16:27,114 --> 00:16:35,260
+còn băng mang theo thân tàu bị kẹt. Từ bờ,
+người ta có thể mất dấu tàu. Ở một nơi
 
-192
-00:17:25,398 --> 00:17:27,930
-Sau đó, mọi ghi chép im bặt.
+170
+00:16:35,330 --> 00:16:43,577
+khác dọc bờ biển, người khác lại có thể
+nhìn thấy. Đó là cách Baychimo có thể xuất
+
+171
+00:16:43,647 --> 00:16:51,996
+hiện trở lại dù không có thủy thủ. Hồ sơ
+còn một lần báo thấy tàu vào năm 1969. Sau
+
+172
+00:16:52,066 --> 00:16:54,430
+đó, mọi ghi chép im bặt.
