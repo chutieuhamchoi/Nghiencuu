@@ -297,11 +297,11 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <div class="actions"><a class="btn" href="05-mariana/Masked-Archivist-Tap05-V3.1-Handoff.zip" download>Tải hồ sơ bàn giao V3.1 (ZIP)</a><a class="btn" href="#tap-05-mariana" data-open="mariana-05">Đọc kịch bản V3.1</a></div>
     </article>
     <article class="case" data-episode="ocean-06">
-      <div class="case-top"><span class="ep">Tập 06</span><span class="chip" data-g="done">Đã bàn giao</span></div>
+      <div class="case-top"><span class="ep">Tập 06</span><span class="chip" data-g="done">Đã xuất bản</span></div>
       <h3>Why Hasn't the Ocean Drained Into the Earth?</h3>
       <dl class="meta">
         <dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd>
-        <dt>Kịch bản</dt><dd>V3.1 · đã bàn giao để thu và dựng · khoảng 21:18</dd>
+        <dt>Kịch bản</dt><dd>V3.1 · khoảng 21:18 · đã xuất bản trên YouTube</dd>
       </dl>
       <div class="actions"><a class="btn" href="06-ocean/Masked-Archivist-Tap06-V3.1-Handoff.zip" download>Tải hồ sơ bàn giao V3.1 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/ocean-beneath-the-seafloor-script-draft.md" target="_blank" rel="noopener">Đọc kịch bản V3.1 trên GitHub ↗</a></div>
     </article>
@@ -616,10 +616,11 @@ const initialTopics = [
   {
     "id": "ocean-06",
     "title": "Why Hasn't the Ocean Drained Into the Earth?",
-    "stage": "Đã bàn giao",
+    "stage": "Đã xuất bản",
+    "youtube": "https://youtu.be/OoA_nBXSmC8?si=SM219niQ-MCxEEXN",
     "source": "",
     "due": "",
-    "notes": "V3.1 · đã bàn giao để thu và dựng · khoảng 21:18"
+    "notes": "V3.1 · khoảng 21:18 · đã xuất bản trên YouTube"
   },
   {
     "id": "whale-07",
@@ -1055,7 +1056,7 @@ try {
     const savedItem = savedById.get(item.id);
     if (item.id === 'archive-11' && savedItem && savedItem.stage === 'Chờ nghiên cứu' && savedItem.notes === 'Vì sao các ghi nhận về một con tàu bị bỏ lại trong băng có thể kéo dài qua nhiều năm?') return {...savedItem, stage: item.stage, source: savedItem.source || item.source, notes: item.notes};
     if (item.id === 'blue-hole-08' && savedItem) return {...savedItem, title: savedItem.title === 'Why Are There Stalactites Deep Inside the Great Blue Hole?' ? item.title : savedItem.title, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: savedItem.notes === 'Bản nháp V2 · 19:57 dự kiến. Kịch bản tiếng Anh về nhũ đá ở Great Blue Hole, chuyến khảo sát Belize năm 2018 và bằng chứng hang từng có không khí.' || ['V2', 'V2.1', 'V2.2', 'V2.3'].some(version => savedItem.notes === item.notes.replace('V2.3.1.', version + '.').replace('ZIP V2.3.1 ', 'ZIP ' + version + ' ')) || savedItem.notes.startsWith('Why Are There Stalactites Deep Inside the Great Blue Hole?') ? item.notes : savedItem.notes};
-    if (item.id === 'ocean-06' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: ['V3 · sẵn sàng thu · khoảng 21:14', 'V3 · đã bàn giao để thu và dựng · khoảng 21:14'].includes(savedItem.notes) ? item.notes : savedItem.notes};
+    if (item.id === 'ocean-06' && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: ['V3 · sẵn sàng thu · khoảng 21:14', 'V3 · đã bàn giao để thu và dựng · khoảng 21:14', 'V3.1 · đã bàn giao để thu và dựng · khoảng 21:18'].includes(savedItem.notes) ? item.notes : savedItem.notes});
     if (item.id === 'whale-07' && savedItem) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: (/V2 · chờ duyệt|Đề cương 19–21 phút/.test(savedItem.notes) || ['V4.1 · chốt thu', 'V4.3 · đã chốt thu'].some(old => savedItem.notes === item.notes.replace('V4.4 · đã chốt thu', old))) ? item.notes : savedItem.notes};
     if (item.id === 'mariana-05' && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: ['Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Hồ sơ sản xuất đã đóng ZIP và sẵn sàng giao dựng.', 'Đã chốt kịch bản V3. Một video khoảng 20:40, 11 đoạn. Đã bàn giao gói ZIP V3 để dựng.', 'Đã chốt kịch bản V3.1. Một video khoảng 20:43, 11 đoạn. Đã bàn giao gói ZIP V3.1 để dựng.'].includes(savedItem.notes) ? item.notes : savedItem.notes});
     if (item.id === 'solar-04' && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube, notes: savedItem.notes === item.notes.replace('Đã bổ sung link YouTube.', 'Kịch bản chờ duyệt.') ? item.notes : savedItem.notes});
