@@ -1,6 +1,6 @@
 # Why Are There Stalactites Under the Sea?
 
-**The Masked Archivist · Tập 08 · V2.1 · Chốt thu và dựng**
+**The Masked Archivist · Tập 08 · V2.2 · Chốt thu và dựng**
 
 **Thời lượng dự kiến** · 19:57 (2.588 từ ở 132 từ/phút), gồm khoảng 21 giây giữ hình ngoài lời dẫn. Mốc cần căn theo bản thu.
 
@@ -10,11 +10,14 @@
 
 **Picture and sound**
 
-- On “This stalactite hangs from a ledge under the sea.” Open 0:00–0:03 before the line on a lit stalactite filling half the mobile frame. Slide the beam along the stone. Use verified, cleared Belize footage or a textured blue-water RECONSTRUCTION. At “How did it get there?” match-cut to a lit drip falling through air. Reveal NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR before 0:30; clear on the locator. Exit sequence on “We're off the coast of Belize, at the Great Blue Hole.”.
-- On “We're off the coast of Belize, at the Great Blue Hole.” Use the credited NASA overhead image or an authored locator over light teal water; move from Belize to the reef and show the cut specimen illustration when layers are mentioned. Exit sequence on “I'm the Masked Archivist.”.
-- On “I'm the Masked Archivist.” Show the approved Archivist portrait on this line, after 0:30; clear at the overhead view. Exit sequence on the next chapter or end screen.
+- On "This stalactite hangs" / Picture + source: Open with a lit stalactite filling at least half the mobile frame; slide the beam along it during the silent first 3 s. Use RECONSTRUCTION modeled on Dill et al. 1998, Fig. 3 (upward view from ~30 m at the southern overhanging ceiling). / Text: — / Label: RECONSTRUCTION / Exit on: "How did it get there?" / Fallback: Use cleared Great Blue Hole footage only if its exact filename and rights are logged.
+- On "How did it get there?" / Picture + source: Match-cut to the same composition in a dry cave; show a drip falling through air. / Text: — / Label: RECONSTRUCTION / Exit on: "But today, water surrounds" / Fallback: Use a warm-lit authored macro with a visible drop path.
+- On "But today, water surrounds" / Picture + source: Split screen, dry cave left and underwater right. Bring in the card by 0:17; verify the narration anchor in the read-through. / Text: NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR / Label: RECONSTRUCTION / Exit on: "We're off the coast" / Fallback: Use paired authored frames with the same rock outline and clear labels.
+- On "We're off the coast" / Picture + source: Move from Belize to Lighthouse Reef using NASA ISS062-E-81945. / Text: — / Label: NASA credit / Exit on: "The evidence that tells us" / Fallback: Use an authored locator over light teal water.
+- On "The evidence that tells us" / Picture + source: Show the cut specimen and indicate the cave deposit and younger marine coating; Dill et al. 1998, Figs. 4–5, subject to clearance. / Text: EARLIER CAVE DEPOSIT / LATER MARINE CEMENTS / Label: Source credit / Exit on: "I'm the Masked Archivist." / Fallback: Use an authored SCHEMATIC slab on a neutral gray background.
+- On "I'm the Masked Archivist." / Picture + source: Show the approved Archivist portrait after 0:30. / Text: — / Label: — / Exit on: next chapter or end screen / Fallback: Use the approved alternate portrait.
 
-- During visual hold: 3 s at the start: follow the beam down the stone.
+- During visual hold: 3 s before narration: track the light down the stalactite.
 
 **ARCHIVIST**
 
@@ -28,12 +31,17 @@ I'm the Masked Archivist. This channel opens real case files on Earth and scienc
 
 **Picture and sound**
 
-- On “From above, the Great Blue Hole is a dark circle in a shallow part of Lighthouse Reef.” Push in on the credited NASA image or an authored locator. Keep the reef rim visible. Exit sequence on “Now move your eye from the center to the edge.”.
-- On “Now move your eye from the center to the edge.” Pan from the rim into a blue-gray cutaway labelled SCHEMATIC. Keep the outline of the overhang legible. Exit sequence on “One specimen we'll come back to was collected from a terrace about fifty meters underwater.”.
-- On “One specimen we'll come back to was collected from a terrace about fifty meters underwater.” Mark ~50 m · RECOVERY TERRACE separately from the bottom. Use an authored cutaway based on Dill et al. 1998. Exit sequence on “The ledge tells you where to look.”.
-- On “The ledge tells you where to look.” Match the side-lit hanging deposit to an outlined roof and floor pair. Use a labelled RECONSTRUCTION if no clear image is available. Exit sequence on the next chapter or end screen.
+- On "From above" / Picture + source: Push in on the reef rim in NASA ISS062-E-81945. / Text: — / Label: NASA credit / Exit on: "The opening is roughly" / Fallback: Use an authored overhead locator.
+- On "The opening is roughly" / Picture + source: Add a horizontal diameter marker across the rim. / Text: ~300 m ACROSS / Label: NASA credit if using the photo / Exit on: "Take a section through it" / Fallback: Use the authored overhead locator with the same marker.
+- On "Take a section through it" / Picture + source: Dissolve to an authored section with a vertical depth scale; keep the wall visible. / Text: >120 m DEEP / Label: SCHEMATIC / Exit on: "Now move your eye" / Fallback: Use a simplified cutaway and depth scale.
+- On "Now move your eye" / Picture + source: Trace rim to ledge and show the roof below the overhang. / Text: — / Label: SCHEMATIC / Exit on: "One specimen we'll come back" / Fallback: Use a side-on section with a clear roof edge.
+- On "One specimen we'll come back" / Picture + source: Mark the recovery terrace separately from bottom depth; Dill et al. 1998. / Text: ~50 m · RECOVERY TERRACE / Label: SCHEMATIC / Exit on: "The ledge tells you" / Fallback: Use a two-level cutaway.
+- On "The ledge tells you" / Picture + source: Show a side-lit deposit; trace where it widens at the roof and tapers downward. / Text: — / Label: RECONSTRUCTION / Exit on: "On the floor of a cave" / Fallback: Use an outlined profile on a blue-gray cutaway.
+- On "On the floor of a cave" / Picture + source: Reveal a mound pointing up beneath the hanging tip. / Text: — / Label: SCHEMATIC / Exit on: "Get the orientation right" / Fallback: Use a roof-and-floor cutaway.
+- On "Get the orientation right" / Picture + source: Animate arrows from roof to tip and then down to the floor. / Text: — / Label: SCHEMATIC / Exit on: "So where was the air here?" / Fallback: Use three sequential arrows on the same section.
+- On "So where was the air here?" / Picture + source: Return to the lit underwater ledge and hold that composition. / Text: — / Label: RECONSTRUCTION / Exit on: next chapter or end screen / Fallback: Reuse the opening reconstruction.
 
-- During visual hold: 2 s: retain the cutaway and terrace marker before the rain shot.
+- During visual hold: 2 s on the underwater ledge
 
 **ARCHIVIST**
 
@@ -49,13 +57,16 @@ The ledge tells you where to look. The shape of the stone tells you what to ask.
 
 **Picture and sound**
 
-- On “Start on the ground above a limestone cave.” Show rain on representative limestone terrain labelled ILLUSTRATIVE FOOTAGE, or use a textured rock schematic. Exit sequence on “Follow that water to the ceiling of an air-filled chamber.”.
-- On “Follow that water to the ceiling of an air-filled chamber.” Match-cut to a lit cave ceiling and forming drop. Use representative cave footage with an illustrative label or a warm gray RECONSTRUCTION. Exit sequence on “If you could watch from the side, the event you would see is a drop falling.”.
-- On “If you could watch from the side, the event you would see is a drop falling.” Follow the drop from tip to floor against a softly lit rock wall; keep the macro subject legible. Exit sequence on “There are two jobs being done by water here.”.
-- On “There are two jobs being done by water here.” Animate dissolution in fractures and redeposition on the lit cave surface. Label SCHEMATIC and retain the rock texture. Exit sequence on “Now fill the chamber with seawater.”.
-- On “Now fill the chamber with seawater.” Raise the seawater in a fixed cutaway labelled SCHEMATIC. Keep rock and water visually distinct. Exit sequence on the next chapter or end screen.
+- On "Start on the ground" / Picture + source: Show rain over limestone terrain and connect it to a fracture. / Text: — / Label: ILLUSTRATIVE FOOTAGE / Exit on: "Follow that water" / Fallback: Use a textured limestone section labelled SCHEMATIC.
+- On "Follow that water" / Picture + source: Move to a warmly lit cave ceiling and a forming drop. / Text: — / Label: ILLUSTRATIVE FOOTAGE / Exit on: "Some of its dissolved carbon dioxide" / Fallback: Use a warm-gray reconstruction with a visible ceiling edge.
+- On "Some of its dissolved carbon dioxide" / Picture + source: Show CO₂ leaving the drip and mineral forming at the tip. / Text: CO₂ OUT → MINERAL LEFT BEHIND / Label: SCHEMATIC / Exit on: "If you could watch" / Fallback: Use a macro section with an outward CO₂ arrow and a ring.
+- On "If you could watch" / Picture + source: Follow one drop from tip toward floor for about 3 s; retain the rock edge under the line until the next anchor. / Text: — / Label: RECONSTRUCTION / Exit on: "The event that matters" / Fallback: Use a macro reconstruction with the drop brighter than the rock.
+- On "The event that matters" / Picture + source: Return to the macro tip and isolate the deposit. / Text: THIN CALCITE RING · STAYS BEHIND / Label: SCHEMATIC / Exit on: "Over many repetitions" / Fallback: Use an authored cutaway of the tip.
+- On "Over many repetitions" / Picture + source: Time-lapse successive rings building onto each other. / Text: — / Label: SCHEMATIC / Exit on: "There are two jobs" / Fallback: Animate a short series of layered cross-sections.
+- On "There are two jobs" / Picture + source: Show dissolve in the fracture and redeposit below the roof in sequence. / Text: — / Label: SCHEMATIC / Exit on: "Now fill the chamber" / Fallback: Use a two-panel rock cutaway.
+- On "Now fill the chamber" / Picture + source: Raise seawater through the fixed cave section, with sufficient rock-water contrast. / Text: — / Label: SCHEMATIC / Exit on: next chapter or end screen / Fallback: Use a simplified section of the same chamber.
 
-- During visual hold: 3 s: hold the cave cutaway before the sample chapter.
+- During visual hold: 3 s on the readable cave cutaway before the specimen chapter.
 
 **ARCHIVIST**
 
@@ -73,13 +84,15 @@ Now fill the chamber with seawater. Imagine the same flow reaching the same poin
 
 **Picture and sound**
 
-- On “Researchers took a large stalactite collected from that submerged terrace and examined what was inside it.” Draw the southern overhang and terrace based on Dill et al. 1998. Mark ~30 m · CEILING STUB and ~50 m · RECOVERY TERRACE. Show the fallen sample on the terrace; label SCHEMATIC. Exit sequence on “Think about the line between two layers.”.
-- On “Think about the line between two layers.” Use a cleared sample image or authored SCHEMATIC on a neutral gray background. Reveal EARLIER CAVE DEPOSIT then LATER MARINE CEMENTS. Exit sequence on “There is an easy mistake to make with dates in a story like this.”.
-- On “There is an easy mistake to make with dates in a story like this.” Keep the cut face visible and attach the date cue to an individual layer. Clear the dating cue at the silhouette comparison. Exit sequence on “The sample also gives us a way to test what we inferred from the shape.”.
-- On “The sample also gives us a way to test what we inferred from the shape.” Pair the hanging silhouette with the specimen cross section. Use a labelled reconstruction for the hanging deposit if needed. Exit sequence on “One sample at fifty meters can't tell us what happened simultaneously in every chamber and every passage.”.
-- On “One sample at fifty meters can't tell us what happened simultaneously in every chamber and every passage.” Return to the two-depth cutaway and hold briefly before the glacial landscape. Exit sequence on the next chapter or end screen.
+- On "Researchers took" / Picture + source: Show the southern overhang and recovery terrace; Dill et al. 1998. / Text: ~30 m · CEILING STUB / ~50 m · RECOVERY TERRACE / Label: SCHEMATIC / Exit on: "A photograph of the outside" / Fallback: Use a two-level authored cutaway.
+- On "A photograph of the outside" / Picture + source: Remove the cave section and show the recovered specimen and cut face; Dill et al. 1998, Figs. 4–5. Obtain reproduction permission from Carbonates & Evaporites before use. / Text: — / Label: DILL ET AL. 1998 · FIGS. 4–5 / Exit on: "Think about the line" / Fallback: Use an authored SCHEMATIC slab on a neutral gray background.
+- On "Think about the line" / Picture + source: Reveal the deposit boundary on the same sample. / Text: EARLIER CAVE DEPOSIT / LATER MARINE CEMENTS / Label: SCHEMATIC / Exit on: "There is an easy mistake" / Fallback: Trace the boundary on the authored slab.
+- On "There is an easy mistake" / Picture + source: Hold the cut face and isolate a single layer. / Text: — / Label: SCHEMATIC / Exit on: "But a date measured" / Fallback: Use the selected region of the authored slab.
+- On "But a date measured" / Picture + source: Attach the date marker to that layer only. / Text: ONE DATE = ONE LAYER / Label: SCHEMATIC / Exit on: "The sample also gives" / Fallback: Use the authored slab with one layer highlighted.
+- On "The sample also gives" / Picture + source: Compare a lit hanging profile with the cut section, retaining source or reconstruction labels. / Text: — / Label: RECONSTRUCTION / Exit on: "One sample at fifty" / Fallback: Use the authored profile and slab side by side.
+- On "One sample at fifty" / Picture + source: Return to both depths in one composition. / Text: — / Label: SCHEMATIC / Exit on: next chapter or end screen / Fallback: Use the simplified two-level cutaway.
 
-- During visual hold: 3 s: hold both depth markers before the glacial shot.
+- During visual hold: 3 s on the two-depth cutaway before the glacial shot.
 
 **ARCHIVIST**
 
@@ -97,14 +110,15 @@ One sample at fifty meters can't tell us what happened simultaneously in every c
 
 **Picture and sound**
 
-- On “During the last glacial period, enormous amounts of water were stored on land as ice.” Show an illustrative ice or exposed limestone landscape with ILLUSTRATIVE FOOTAGE or RECONSTRUCTION. Exit sequence on “Put the present shoreline on a cross section.”.
-- On “Put the present shoreline on a cross section.” Lower the waterline over fixed rock; label SCHEMATIC · RELATIVE SEA LEVEL. On the corrected sentence, separate the ceiling stub (~30 m today) and recovery terrace (~50 m today). In the low-water state reveal SEA LEVEL ≥60 m LOWER WHEN THIS STALACTITE GREW · DILL ET AL. 1998. Exit sequence on “As climate warmed and ice sheets lost mass, sea level rose.”.
-- On “As climate warmed and ice sheets lost mass, sea level rose.” Clear the low-water card as the waterline rises. Keep the cave roof legible through the transition. Exit sequence on “There's another archive in the Great Blue Hole that helps flesh out that transition.”.
-- On “There's another archive in the Great Blue Hole that helps flesh out that transition.” Use a cleared core image or a textured labelled core illustration. Animate TERRESTRIAL → SWAMP → MARINE. At the marine unit reveal FULLY MARINE BY ~5,700 YEARS AGO · SCHMITT ET AL. 2025. Exit sequence on “Imagine holding the core and the stalactite beside each other.”.
-- On “Imagine holding the core and the stalactite beside each other.” Show core and sample side by side on a neutral gray background; use labelled authored sections if necessary. Exit sequence on “That's the time story.”.
-- On “That's the time story.” Bridge to a readable launch or surface shot, or a labelled submersible reconstruction. Exit sequence on the next chapter or end screen.
+- On "During the last glacial period" / Picture + source: Show representative ice and exposed limestone terrain. / Text: — / Label: ILLUSTRATIVE FOOTAGE / Exit on: "Put the present shoreline" / Fallback: Use a textured glacial coastline reconstruction.
+- On "Put the present shoreline" / Picture + source: Keep rock fixed and establish today's zero line; Dill et al. 1998. / Text: — / Label: SCHEMATIC · RELATIVE SEA LEVEL / Exit on: "Keep the cave ceiling fixed and move the waterline past it." / Fallback: Use a simplified section with a relative sea-level scale.
+- On "Keep the cave ceiling fixed and move the waterline past it." / Picture + source: Lower water to −60 m or below, beneath both markers. Point a fall arrow from the ceiling stub toward the recovery terrace; show the ≥60 m card when the waterline stops. / Text: ~30 m · WHERE IT HUNG / ~50 m · WHERE IT WAS FOUND; SEA LEVEL ≥60 m LOWER WHEN THIS STALACTITE GREW · DILL ET AL. 1998 / Label: SCHEMATIC · RELATIVE SEA LEVEL / Exit on: "As climate warmed and ice sheets lost mass, sea level rose." / Fallback: Animate the waterline and separate fall arrow on a simple section.
+- On "As climate warmed and ice sheets lost mass, sea level rose." / Picture + source: Clear the low-stand card and raise the waterline; keep the rock fixed and readable. / Text: — / Label: SCHEMATIC / Exit on: "There's another archive" / Fallback: Use two water levels on the same outlined section.
+- On "There's another archive" / Picture + source: Animate the core transitions with the ~5,700-year card confined to the marine unit; Schmitt et al. 2025. / Text: TERRESTRIAL → SWAMP → MARINE; FULLY MARINE BY ~5,700 YEARS AGO · SCHMITT ET AL. 2025 / Label: Source credit for cleared imagery / Exit on: "Imagine holding the core" / Fallback: Use a textured, labelled core SCHEMATIC.
+- On "Imagine holding the core" / Picture + source: Place core and specimen side by side on a neutral gray background. / Text: — / Label: SCHEMATIC / Exit on: "That's the time story." / Fallback: Use two labelled authored sections.
+- On "That's the time story." / Picture + source: Bridge to a readable launch or surface shot. / Text: — / Label: Source credit / Exit on: next chapter or end screen / Fallback: Use a labelled submersible RECONSTRUCTION.
 
-- During visual hold: 3 s: hold the readable launch or surface image before descent.
+- During visual hold: 3 s on the readable launch shot before descent.
 
 **ARCHIVIST**
 
@@ -124,12 +138,14 @@ That's the time story. The next problem faced by the team going down in 2018 was
 
 **Picture and sound**
 
-- On “The 2018 expedition took submersibles into the hole and collected both imagery and measurements.” Use cleared 2018 expedition imagery or a labelled RECONSTRUCTION with a lit hull, beam and rock edge on blue-gray water. Exit sequence on “Pilot Erika Bergman described visibility changing with the reach of the lights and the murkiness of the water.”.
-- On “Pilot Erika Bergman described visibility changing with the reach of the lights and the murkiness of the water.” When the wall disappears, cut to a readable SCHEMATIC showing the vessel, depth scale and ~300 FT · SULFIDE-BEARING WATER. Hold that composition for 2 seconds before the ridge cue. Exit sequence on “The bottom, when they approached it on an initial descent, arrived sooner on the altimeter than they expected.”.
-- On “The bottom, when they approached it on an initial descent, arrived sooner on the altimeter than they expected.” Show the sand ridge and deeper floor together. Draw the altimeter line to the ridge first; label SCHEMATIC. Exit sequence on “The expedition had a way to supplement the descriptions.”.
-- On “The expedition had a way to supplement the descriptions.” Bridge from the lit craft into the pulse diagram. Keep the hull legible with a rim light. Exit sequence on the next chapter or end screen.
+- On "The 2018 expedition" / Picture + source: Show cleared expedition imagery or a lit hull and wall in blue-gray water. / Text: — / Label: Source credit / Exit on: "Pilot Erika Bergman" / Fallback: Use a labelled submersible RECONSTRUCTION.
+- On "Pilot Erika Bergman" / Picture + source: Keep the vessel and local beam readable; use the Bergman log as visual reference. / Text: — / Label: RECONSTRUCTION / Exit on: "Around three hundred feet down" / Fallback: Use the outlined vessel and a lit rock edge.
+- On "Around three hundred feet down" / Picture + source: Switch to a readable mid-tone section with vessel, scale and layer; Bergman log. / Text: ~300 FT · SULFIDE-BEARING WATER / Label: SCHEMATIC / Exit on: "Their oxygen measurements indicated anoxic conditions below it." / Fallback: Draw the section with the craft and depth scale remaining visible.
+- On "Their oxygen measurements indicated anoxic conditions below it." / Picture + source: Add the oxygen label below the marked layer on the same section. / Text: NO OXYGEN BELOW / Label: SCHEMATIC / Exit on: "The bottom, when they approached" / Fallback: Use an annotated layer strip with the craft still in view.
+- On "The bottom, when they approached" / Picture + source: Show the sand berm, then draw the altimeter line to the ridge and reveal the deeper floor; Bergman log, sand berm photo courtesy Gaelin Rosenwaks if cleared. / Text: — / Label: SCHEMATIC / Exit on: "The expedition had a way" / Fallback: Use an authored section with both depths visible.
+- On "The expedition had a way" / Picture + source: Bridge from the readable hull to the pulse illustration. / Text: — / Label: RECONSTRUCTION / Exit on: next chapter or end screen / Fallback: Use a rim-lit outlined vessel.
 
-- During visual hold: 2 s: hold the vehicle and layer scale before the ridge cue.
+- During visual hold: 2 s with the vessel and depth scale visible before the ridge cue.
 
 **ARCHIVIST**
 
@@ -145,13 +161,16 @@ The expedition had a way to supplement the descriptions. Instead of relying on w
 
 **Picture and sound**
 
-- On “A sonar sends a sound pulse into the water.” Show cleared equipment imagery or a labelled vessel reconstruction. Overlay one outbound and returning pulse in a mid-tone SCHEMATIC; reveal range on the return. Exit sequence on “Hold your arm straight ahead and imagine a wall three meters from your fingertips.”.
-- On “Hold your arm straight ahead and imagine a wall three meters from your fingertips.” Show a lit arm and matte wall, then match its rotation to the survey vehicle. Use an authored diagram if needed. Exit sequence on “The survey used equipment at the surface and on the submersibles.”.
-- On “The survey used equipment at the surface and on the submersibles.” Alternate surface and submersible positions and show the two paths around the overhang. SBG Systems is the equipment reference. Exit sequence on “Even then, some parts can be hidden.”.
-- On “Even then, some parts can be hidden.” Keep craft and point markers visible. Leave only the unmeasured patch empty. If real data are unavailable, use SCHEMATIC with ILLUSTRATIVE RETURNS. Exit sequence on “That is the trick of the Great Blue Hole.”.
-- On “That is the trick of the Great Blue Hole.” Match-cut from a credited overhead image of the rim to a lit or reconstructed ledge. Exit sequence on the next chapter or end screen.
+- On "A sonar sends" / Picture + source: Show cleared gear or a labelled vessel reconstruction; animate a bright outbound and return pulse against a mid-tone section. / Text: — / Label: SCHEMATIC / Exit on: "Hold your arm straight" / Fallback: Use a simplified pulse-and-range diagram.
+- On "Hold your arm straight" / Picture + source: Show a lit arm against a matte wall and rotate it so the aim moves. / Text: — / Label: ILLUSTRATIVE FOOTAGE / Exit on: "A sonar mounted on a moving boat" / Fallback: Use an authored arm-and-wall diagram.
+- On "A sonar mounted on a moving boat" / Picture + source: Match the arm's rotation to the vessel's changing attitude. / Text: — / Label: SCHEMATIC / Exit on: "Get the orientation wrong" / Fallback: Rotate an outlined craft and its beam in the diagram.
+- On "Get the orientation wrong" / Picture + source: Show the displaced return, then align corrected passes on the ledge. / Text: — / Label: SCHEMATIC / Exit on: "The survey used equipment" / Fallback: Use two contrasting footprints on the same schematic.
+- On "The survey used equipment" / Picture + source: Show surface and submersible positions and compare paths around the overhang; use the SBG Systems case study for equipment. / Text: — / Label: SCHEMATIC / Exit on: "Even then, some parts can be hidden." / Fallback: Use a two-angle authored cutaway.
+- On "Even then, some parts can be hidden." / Picture + source: Place the Aquatica Submarines sonar image on a neutral gray background if cleared; keep the unmeasured patch distinct from measured returns. / Text: — / Label: AQUATICA SUBMARINES · if cleared / Exit on: "This is also why a close-up image remains valuable" / Fallback: Use an authored SCHEMATIC with ILLUSTRATIVE RETURNS and hold it for 3 s just before the next cue.
+- On "This is also why a close-up image remains valuable" / Picture + source: Cut to a cleared close-up of the ledge or a labelled, lit reconstruction. Use edge light to show the surface texture. / Text: — / Label: Source credit or RECONSTRUCTION / Exit on: "That is the trick" / Fallback: Reuse the lit ledge reconstruction.
+- On "That is the trick" / Picture + source: Match the overhead rim in NASA ISS062-E-81945 to the lit ledge. / Text: — / Label: NASA credit or RECONSTRUCTION / Exit on: next chapter or end screen / Fallback: Use the authored locator and opening reconstruction.
 
-- During visual hold: 3 s: keep measured and unmeasured regions readable before the return to the ledge.
+- During visual hold: 3 s at the end of the “Even then, some parts can be hidden.” cue; hold the cleared sonar image or the labelled schematic.
 
 **ARCHIVIST**
 
@@ -169,12 +188,13 @@ That is the trick of the Great Blue Hole. It gives you one clean circle at the s
 
 **Picture and sound**
 
-- On “Go back to the ledge where we began.” Use the opening framing and readable lit tip. Pair UNDERWATER TODAY with AIR-FILLED DURING GROWTH using the same rock profile. Use RECONSTRUCTION if cleared footage is unavailable. Exit sequence on “Bring the sea back into the frame.”.
-- On “Bring the sea back into the frame.” Keep the ceiling edge visible as sea returns. Show SEA LEVEL ≥60 m LOWER in the prior low-water state and clear as water rises. Exit sequence on “So why are there stalactites under the sea?”.
-- On “So why are there stalactites under the sea?” Recap with the matched rock framing and labelled sample section; keep the younger coating distinguishable. Exit sequence on “The next time you see the Blue Hole from the air, look at the circle's edge.”.
-- On “The next time you see the Blue Hole from the air, look at the circle's edge.” Move from the overhead rim to a readable ledge. Keep the lit edge and tip visible through the final 2-second hold. Exit sequence on the next chapter or end screen.
+- On "Go back to the ledge" / Picture + source: Reuse the opening framing and keep both tip and ledge readable. Hold the card approximately 4 s. / Text: UNDERWATER TODAY / Label: RECONSTRUCTION / Exit on: "Imagine the thin film running down the last few centimeters" / Fallback: Use a cleared matching frame if available, or the opening reconstruction.
+- On "Imagine the thin film running down the last few centimeters" / Picture + source: Match-cut to the dry cave, with warm static lighting and a visible drip path. Use a fixed light without a sweeping beam. / Text: AIR-FILLED DURING GROWTH / Label: RECONSTRUCTION / Exit on: "Bring the sea back into the frame." / Fallback: Use a warm-lit rock profile and one authored drip.
+- On "Bring the sea back into the frame." / Picture + source: Show the ≥60 m card on entry while the past low waterline is visible; then clear the card as the sea rises. Keep the ceiling edge visible. / Text: SEA LEVEL ≥60 m LOWER / Label: SCHEMATIC · RELATIVE SEA LEVEL / Exit on: "So why are there stalactites" / Fallback: Use a fixed cutaway with two waterlines and an animated rise.
+- On "So why are there stalactites" / Picture + source: Recap with the matched rock profile and labelled sample section. / Text: — / Label: SCHEMATIC / Exit on: "The next time you see" / Fallback: Use the authored slab and reconstruction.
+- On "The next time you see" / Picture + source: Move from the credited overhead rim to the lit tip; retain the tip and ledge edge during the last 2 s. / Text: — / Label: NASA credit or RECONSTRUCTION / Exit on: next chapter or end screen / Fallback: Use the opening reconstruction.
 
-- During visual hold: 2 s at the end: hold the lit tip and ledge edge.
+- During visual hold: 2 s on the lit tip and ledge edge at the end.
 
 **ARCHIVIST**
 
@@ -188,8 +208,8 @@ The next time you see the Blue Hole from the air, look at the circle's edge. Som
 
 ## Visual sources
 
-- [NASA astronaut image](https://science.nasa.gov/earth/earth-observatory/lighthouse-reef-and-the-great-blue-hole-147158/) for the locator and rim; retain credit.
-- [Dill et al. 1998, figs. 1–2](https://scientific-papers.s3.amazonaws.com/Dill_etal1998.pdf#page=2) for the redrawn cutaway. Check reuse rights before using the published image itself.
+- NASA/JSC · ISS Crew Earth Observations Facility and Earth Science and Remote Sensing Unit · Expedition 62, ISS062-E-81945 (`iss062e081945_lrg.jpg`): [NASA astronaut image](https://science.nasa.gov/earth/earth-observatory/lighthouse-reef-and-the-great-blue-hole-147158/) for the locator and rim; retain credit.
+- [Dill et al. 1998, Figs. 1–5](https://scientific-papers.s3.amazonaws.com/Dill_etal1998.pdf#page=2) for the redrawn cutaway. Check reuse rights before using the published image itself.
 - Expedition, specimen, core and sonar imagery require separate clearance. Use the authored fallback in each cue when cleared media are unavailable.
 
 ## Nguồn và ghi chú dựng

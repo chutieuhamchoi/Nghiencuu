@@ -2,23 +2,39 @@
 
 **Why Are There Stalactites Under the Sea?**
 
-V2.1 đã chốt bàn giao. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2.1](./kich-ban.md).
+V2.2 đã chốt bàn giao. Một video tiếng Anh, **2.588 từ**, **8 đoạn**, khoảng **19:57** ở 132 từ/phút và 21 giây giữ hình. [Kịch bản V2.2](./kich-ban.md).
 
 **Thumbnail** · Cận nhũ đá dưới mái hang, đèn chiếu ngang, nền nước xanh, chữ **A CAVE UNDERWATER?**
 
-Gói hiện hành là `Masked-Archivist-Tap08-V2.1-Handoff.zip`. Gói V2 được giữ để đối chiếu. V2.1 làm rõ gốc nhũ ~30 m và bậc thu mẫu ~50 m, đồng bộ cue và phương án thay thế.
+Gói hiện hành là `Masked-Archivist-Tap08-V2.2-Handoff.zip`. V2.2 thay thế V2.1. Hai ZIP V2.1 và V2 được giữ để đối chiếu. V2.2 đồng bộ cue theo lời dẫn, thẻ chữ, nhãn, điểm thoát và phương án thay thế.
 
 ## Nguồn hình và thời lượng
 
-Mục tiêu hình chân thực hoặc tái hiện sát thực tế khoảng 13:00/19:57. Đây là phân bổ dự kiến theo tám chương (00:48 / 01:35 / 01:50 / 02:00 / 01:55 / 01:40 / 01:25 / 01:45). Cue và điểm chuyển nằm trong kịch bản và CSV.
+Phương án mở chính: **RECONSTRUCTION modeled on Dill et al. 1998, Fig. 3**, góc ngước lên từ khoảng 30 m ở trần phía nam. Nếu dùng clip đúng Great Blue Hole đã mua quyền, ghi tên tệp và quyền sử dụng vào hồ sơ sản xuất trước khi thay. Fig. 4–5 dùng cho mẫu đá sau khi xin quyền từ Carbonates & Evaporites; phương án sẵn có là `SCHEMATIC` slab nền xám.
 
-- [Ảnh NASA Lighthouse Reef](https://science.nasa.gov/earth/earth-observatory/lighthouse-reef-and-the-great-blue-hole-147158/) dùng cho cảnh định vị và mép hố. Giữ credit.
-- [Dill et al. 1998, Fig. 1–2](https://scientific-papers.s3.amazonaws.com/Dill_etal1998.pdf#page=2) là căn cứ vẽ lại mặt cắt. Kiểm tra quyền nếu dùng nguyên hình.
-- Kiểm tra quyền trước khi dùng hình đoàn khảo sát, mẫu/lõi hoặc dữ liệu sonar; dùng phương án có nhãn trong cue khi thiếu tư liệu. Video tham khảo dùng để đối chiếu cách mở.
+- [Ảnh NASA ISS062-E-81945](https://science.nasa.gov/earth/earth-observatory/lighthouse-reef-and-the-great-blue-hole-147158/), tệp `iss062e081945_lrg.jpg`. Credit: NASA/JSC · ISS Crew Earth Observations Facility and Earth Science and Remote Sensing Unit · Expedition 62.
+- [Dill et al. 1998, Figs. 1–5](https://scientific-papers.s3.amazonaws.com/Dill_etal1998.pdf#page=2) dùng làm tài liệu tham chiếu cho mặt cắt, cảnh mở và mẫu đá.
+- [Nhật ký Erika Bergman](https://www.southernfriedscience.com/logs-from-a-majestic-pit-of-acid-diving-belizes-blue-hole-with-erika-bergman/) có ảnh lớp H₂S, bậc đá (terraces) và sonar ghi credit **Aquatica Submarines**, cùng ảnh gờ cát (sand berm) ghi credit **Gaelin Rosenwaks**. Xin quyền trước khi dùng. Ảnh sonar đã cấp quyền đặt trên nền xám.
+
+Ước tính theo giây, với A là ảnh thật có nguồn cụ thể, B là tái hiện sát thực tế sẵn phương án, C là phần có thể thay bằng hình thật hoặc ảnh tư liệu nếu có đủ quyền, D là đồ họa và các hình còn lại. Khi C chưa được cấp quyền, dùng phương án sơ đồ hoặc minh họa tương ứng. Các cột phân bổ theo thời lượng dự kiến của từng chương và tránh tính trùng.
+
+| Chương | A | B | C | D | Tổng |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | 8 | 36 | 9 | 10 | 63 |
+| 2 | 35 | 23 | 12 | 63 | 133 |
+| 3 | 0 | 70 | 0 | 97 | 167 |
+| 4 | 0 | 37 | 30 | 117 | 184 |
+| 5 | 0 | 37 | 22 | 144 | 203 |
+| 6 | 0 | 47 | 35 | 48 | 130 |
+| 7 | 5 | 30 | 45 | 116 | 196 |
+| 8 | 12 | 43 | 15 | 51 | 121 |
+| **Tổng** | **60** | **323** | **168** | **646** | **1.197** |
+
+**Hiện có: A + B = 383 giây (~32%)**. **Nếu có đủ quyền: A + B + C = 551 giây (~46%)**. Đây là ước tính dựng theo cue và tình trạng tư liệu, chưa đo trên timeline thực tế.
 
 ## Giao việc cho đội sản xuất
 
-1. Thu theo `Tap08-loi-dan.txt`. Dựng thử đoạn mở 00:00–01:03 trước để duyệt. Khung đầu tiên đã có đèn rọi lên nhũ, nhũ chiếm ít nhất nửa khung, không mở từ khung tối. Thẻ `NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR` phải hiện trước giây 30. Ảnh chuẩn Archivist chỉ đặt ở câu “I'm the Masked Archivist”.
+1. Thu theo `Tap08-loi-dan.txt`. Dựng thử đoạn mở 00:00–01:03 trước để duyệt. Khung đầu tiên đã có đèn rọi lên nhũ, nhũ chiếm ít nhất nửa khung, không mở từ khung tối. Thẻ `NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR` phải hiện chậm nhất ở 0:17, neo vào câu “But today, water surrounds this one on every side.”. Ảnh chuẩn Archivist chỉ đặt ở câu “I'm the Masked Archivist”.
 2. Đặt mốc theo CSV. Căn lại chapter và phụ đề theo bản thu cuối.
 3. Bàn giao bản duyệt, MP4 16:9, SRT tiếng Anh, thumbnail, tệp dựng chỉnh sửa được và danh sách tư liệu kèm nguồn, quyền sử dụng.
 
@@ -26,11 +42,11 @@ Mục tiêu hình chân thực hoặc tái hiện sát thực tế khoảng 13:0
 
 | Cảnh | Yêu cầu |
 | --- | --- |
-| Mở đầu | Gắn `RECONSTRUCTION` nếu không phải cảnh đã xác minh đúng Great Blue Hole. Hiện `NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR`. |
+| Mở đầu | Ưu tiên `RECONSTRUCTION` theo Dill et al. 1998, Fig. 3. Hiện `NOW · UNDER THE SEA / THEN · DRIPS FELL THROUGH AIR`. |
 | Mẫu nhũ đá | `EARLIER CAVE DEPOSIT / LATER MARINE CEMENTS`. Mẫu ở bậc khoảng 50 m, không gộp với độ sâu đáy hay lớp sulfua. |
 | Mực nước biển | `SCHEMATIC · RELATIVE SEA LEVEL`. Hiện `SEA LEVEL ≥60 m LOWER WHEN THIS STALACTITE GREW · DILL ET AL. 1998`. Nhắc lại thẻ `SEA LEVEL ≥60 m LOWER` một lần ở đoạn kết. |
 | Lõi trầm tích | `TERRESTRIAL → SWAMP → MARINE`. Hiện `FULLY MARINE BY ~5,700 YEARS AGO · SCHMITT ET AL. 2025`. |
-| Tàu lặn | `~300 FT · SULFIDE-BEARING WATER`. |
+| Tàu lặn | `~300 FT · SULFIDE-BEARING WATER`, sau đó thêm `NO OXYGEN BELOW` theo lời dẫn. |
 | Sonar | Gắn `SCHEMATIC` và để trống vùng khuất. Bản quét gốc chỉ dùng khi có quyền. |
 | Đoạn kết | `UNDERWATER TODAY / AIR-FILLED DURING GROWTH`. |
 
@@ -46,7 +62,7 @@ Mục tiêu hình chân thực hoặc tái hiện sát thực tế khoảng 13:0
 
 ## Tệp trong ZIP
 
-- `kich-ban.md` · Kịch bản V2.1 đã chốt, ghi chú dựng và nguồn.
+- `kich-ban.md` · Kịch bản V2.2 đã chốt, ghi chú dựng và nguồn.
 - `README.md` · Hướng dẫn bàn giao, nhãn và tư liệu.
 - `Tap08-loi-dan.txt` · Lời dẫn ARCHIVIST theo 8 đoạn.
 - `Tap08-moc-dung.csv` · Mốc vào, ra, tên đoạn và ghi chú dựng.
