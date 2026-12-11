@@ -641,7 +641,7 @@ const initialTopics = [
   },
   {
     "id": "archive-11",
-    "title": "Tàu Baychimo",
+    "title": "How Did Baychimo Keep Reappearing After Its Crew Left?",
     "stage": "Viết kịch bản",
     "source": "https://www.manitoba.ca/chc/archives/_assets/docs/hbca/ships_histories/baychimo.pdf",
     "due": "",
@@ -1058,6 +1058,7 @@ try {
     if (item.id === 'archive-11' && savedItem) {
       const legacyNotes = ['Vì sao các ghi nhận về một con tàu bị bỏ lại trong băng có thể kéo dài qua nhiều năm?',
         ...['Đề xuất kịch bản tiếng Anh, 8–10 phút.', 'Bản nháp kịch bản tiếng Anh V0.1, khoảng 18:14.', 'Bản nháp kịch bản tiếng Anh V0.2, khoảng 18:18.', 'Bản nháp kịch bản tiếng Anh V0.3, khoảng 17:39.'].map(note => item.notes.replace('Bản nháp kịch bản tiếng Anh V0.4, khoảng 17:38.', note))];
+      if (savedItem.title === 'Tàu Baychimo') savedItem.title = item.title;
       if (legacyNotes.includes(savedItem.notes)) return {...savedItem, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, source: savedItem.source || item.source, notes: item.notes};
     }
     if (item.id === 'blue-hole-08' && savedItem) return {...savedItem, title: savedItem.title === 'Why Are There Stalactites Deep Inside the Great Blue Hole?' ? item.title : savedItem.title, stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage, notes: savedItem.notes === 'Bản nháp V2 · 19:57 dự kiến. Kịch bản tiếng Anh về nhũ đá ở Great Blue Hole, chuyến khảo sát Belize năm 2018 và bằng chứng hang từng có không khí.' || ['V2', 'V2.1', 'V2.2', 'V2.3'].some(version => savedItem.notes === item.notes.replace('V2.3.1.', version + '.').replace('ZIP V2.3.1 ', 'ZIP ' + version + ' ')) || savedItem.notes.startsWith('Why Are There Stalactites Deep Inside the Great Blue Hole?') ? item.notes : savedItem.notes};

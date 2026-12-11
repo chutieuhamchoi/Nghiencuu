@@ -1,4 +1,4 @@
-# The Crew Left. The Ship Kept Turning Up.
+# How Did Baychimo Keep Reappearing After Its Crew Left?
 
 **The Masked Archivist · Episode 09 · V0.4 production draft**  
 **Estimated runtime:** 17:38 at 120 words per minute. **Narration:** 2,024 words, plus 46 seconds of visual holds.  

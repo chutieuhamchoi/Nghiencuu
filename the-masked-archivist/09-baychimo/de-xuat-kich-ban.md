@@ -2,7 +2,7 @@
 
 **Story proposal · 8–10 minutes · English narration**
 
-**Working title** · The Crew Left. The Ship Kept Turning Up.
+**Working title** · How Did Baychimo Keep Reappearing After Its Crew Left?
 **Thumbnail** · ABANDONED IN 1931
 **Central question** · How much of the Baychimo's story can we reconstruct from the people who found it again and the things they brought ashore?
 
