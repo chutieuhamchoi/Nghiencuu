@@ -383,6 +383,56 @@
       "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, restrained tension, low bowed strings, bowed metal, suspensions, D minor, 72 bpm, loopable",
       "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+    },
+    {
+      "code": "BGM-RES-002",
+      "title": "The Alien Trail · Verdict",
+      "mood": "RES",
+      "file": "mp3/BGM-RES-002_tat-verdict.mp3",
+      "duration": 128.0,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Bed kết luận của kênh The Alien Trail (mã mùa 1: B04). Hợp âm piano nỉ, pad ấm, dây trầm nhẹ; mở đầu lắng, nâng dần ở giữa, kết bằng đoạn coda yên rồi tắt. Suy tư, trung thực, không ăn mừng. Dùng cho chương Verdict và câu trả lời cuối tập.",
+      "use_for": [
+        "Chương Verdict, câu trả lời cuối tập",
+        "Kết luận có giới hạn",
+        "Lùi thời gian để nhạc tắt đúng câu cuối"
+      ],
+      "tags": [
+        "felt piano",
+        "warm pad",
+        "low strings",
+        "reflective",
+        "open ending",
+        "D minor",
+        "72 bpm",
+        "no drums"
+      ],
+      "loopable": false,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-B04",
+      "analysis": "Đo ngày 12/12/2026: dài 2:08; nhịp khoảng 72 BPM; tâm điệu D minor (D, C, F, A#, G), cùng màu M01. Thành phần gõ khoảng 2%, năng lượng trên 6 kHz 0,9%. Cấu trúc: 0:00–0:26 lắng (khoảng −20 đến −28 dB); 0:26–1:46 dày dần, đoạn 0:54–1:44 to nhất (khoảng −15 đến −17 dB); 1:46–2:08 coda lắng (khoảng −21 đến −26 dB) rồi tắt dần. Đoạn dày giữa bài to hơn bed B01 vài dB, nên khi đặt dưới lời cần kéo xuống thêm hoặc dùng ducking. Chuẩn hóa từ −15,7 về −18 LUFS, đỉnh −5,4 dBFS.",
+      "variants": [
+        {
+          "label": "1:00 · lùi thời gian",
+          "file": "mp3/BGM-RES-002_tat-verdict_60s.mp3",
+          "duration": 60.0,
+          "cut": "1:08–2:08 của bản gốc, fade vào 2 s",
+          "desc": "Dùng cho chương Verdict dài khoảng 1 phút (100–120 từ): đặt sao cho điểm kết của tệp trùng câu cuối chương, nhạc sẽ tự lắng vào coda và tắt đúng lúc. Gồm phần nâng cuối và coda."
+        },
+        {
+          "label": "0:24 · coda",
+          "file": "mp3/BGM-RES-002_tat-verdict_coda24s.mp3",
+          "duration": 24.0,
+          "cut": "1:44–2:08 của bản gốc, fade vào 1,5 s",
+          "desc": "Chỉ đoạn kết lắng: dùng dưới 2–3 câu trả lời cuối tập hoặc trước end card, khi cần nhạc khép lại mà không có đoạn nâng."
+        }
+      ],
+      "used_in": [],
+      "source": "Suno · Instrumental",
+      "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, felt piano chords, warm pad, reflective, open ending, F major to D minor, 72 bpm",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }
