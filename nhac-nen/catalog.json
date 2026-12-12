@@ -214,6 +214,49 @@
       "style_prompt": "instrumental, documentary underscore, analog pad, felt piano, soft muted pulse, minimal, D dorian, 72 bpm, loopable",
       "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
       "analysis": "Đo ngày 12/12/2026: dài 2:22; nhịp khoảng 72 BPM; thành phần gõ khoảng 1% (không trống); năng lượng trên 6 kHz 0,7% (không có âm kiểu bíp). Tâm điệu D, màu sáng hơn M01 (có F#, B). Mức âm đều trong 0:00–1:45; thưa dần từ 1:45; nốt nhấn ở 2:15 (cao hơn nền 8–10 dB) rồi tắt; cuối bài hơi đột ngột, đã thêm fade 0,5 s. Chuẩn hóa từ −17,3 về −18 LUFS, đỉnh −3,8 dBFS."
+    },
+    {
+      "code": "BGM-WON-002",
+      "title": "The Alien Trail · Hypothetical",
+      "mood": "WON",
+      "file": "mp3/BGM-WON-002_tat-hypothetical.mp3",
+      "duration": 154.0,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Màu nhạc riêng cho cảnh giả định của kênh The Alien Trail (mã mùa 1: B05). Celesta, chuông thủy tinh, pad lọc mỏng, sáng và hơi 'không thật'. Chỉ dùng cho cảnh có nhãn HYPOTHETICAL hoặc MOCK DATA.",
+      "use_for": [
+        "Cảnh HYPOTHETICAL",
+        "Cảnh MOCK DATA, dữ liệu giả lập",
+        "Thí nghiệm tư duy (T15, T20)"
+      ],
+      "tags": [
+        "celesta",
+        "glass mallets",
+        "filtered pad",
+        "light",
+        "A minor",
+        "72 bpm",
+        "no drums",
+        "loopable"
+      ],
+      "loopable": true,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-B05",
+      "analysis": "Đo ngày 12/12/2026: dài 2:34; nhịp khoảng 72 BPM; tâm điệu A minor / C (các nốt C, F, G, A, E nổi bật), đúng brief. Thành phần gõ khoảng 3%, năng lượng trên 6 kHz 0,4% (không có âm kiểu bíp). Sáng hơn B01 ở mức vừa (trọng tâm phổ khoảng 480 Hz so với 380 Hz của B01). Bài có nhịp thở rõ: nhạc lắng xuống rồi vào lại mạnh ở 0:27, 0:30, 0:57 và 2:26 (cao hơn đoạn lắng 12–18 dB); khi đặt dưới lời cần ducking hoặc tránh để các điểm vào lại trùng câu quan trọng. Cuối bài tắt dần nhưng chưa hết hẳn, đã thêm fade 0,5 s. Chuẩn hóa từ −17,0 về −18 LUFS, đỉnh −4,3 dBFS.",
+      "variants": [
+        {
+          "label": "lặp 1:59 · cảnh giả định dài",
+          "file": "mp3/BGM-WON-002_tat-hypothetical_loop.mp3",
+          "duration": 119.14,
+          "cut": "0,14–119,28 s, điểm nối chọn theo phách và hòa âm (độ giống 0,97), crossfade 1,5 s nhập sẵn vào đầu tệp",
+          "desc": "Dùng khi cảnh giả định kéo dài hơn 2 phút (T15 ch2–3, T20 gần như cả tập): đặt nối tiếp nhiều lần trên timeline. Bản này bỏ điểm vào lại mạnh ở 2:26 của bản gốc."
+        }
+      ],
+      "used_in": [],
+      "source": "Suno · Instrumental",
+      "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, celesta, glass mallets, filtered pad, light, unreal, A minor, 72 bpm, loopable",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }
