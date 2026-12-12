@@ -297,6 +297,49 @@
       "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, celesta, glass mallets, filtered pad, light, unreal, A minor, 72 bpm, loopable",
       "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+    },
+    {
+      "code": "BGM-INV-003",
+      "title": "The Alien Trail · Measure",
+      "mood": "INV",
+      "file": "mp3/BGM-INV-003_tat-measure.mp3",
+      "duration": 88.0,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Bed đo đạc của kênh The Alien Trail (mã mùa 1: B02). Nhịp móc đơn đều và mềm, pluck tắt tiếng, pad mỏng, không giai điệu nổi. Dùng cho cảnh dựng sơ đồ, đọc số liệu, so sánh hai bản ghi.",
+      "use_for": [
+        "Dựng sơ đồ, đọc số liệu",
+        "So sánh hai bản ghi",
+        "Chặng 2 (dấu vết công nghệ)"
+      ],
+      "tags": [
+        "analytical",
+        "soft pulse",
+        "muted pluck",
+        "thin pad",
+        "D minor",
+        "72 bpm",
+        "no drums",
+        "loopable"
+      ],
+      "loopable": true,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-B02",
+      "analysis": "Đo ngày 12/12/2026: dài 1:28 (ngắn hơn brief 2:00, đã bù bằng bản lặp); nhịp 72 BPM (phần nhịp chạy móc đơn, máy đo đọc 144); tâm điệu D minor/Dorian (D, G, C, A, F), cùng màu với M01. Thành phần gõ khoảng 4% (tiếng pluck), năng lượng trên 6 kHz 1%. Các lớp vào thêm ở 0:13, 0:27, 0:54 và 1:07 (to hơn 9–12 dB so với đoạn trước); cuối bài tắt dần sạch. Chuẩn hóa từ −16,7 về −18 LUFS, đỉnh −4,1 dBFS.",
+      "variants": [
+        {
+          "label": "lặp 1:19 · bed dưới phép đo",
+          "file": "mp3/BGM-INV-003_tat-measure_loop.mp3",
+          "duration": 79.46,
+          "cut": "0,16–79,62 s, điểm nối chọn theo phách và hòa âm (độ giống 0,96), crossfade 1,5 s nhập sẵn vào đầu tệp",
+          "desc": "Đặt nối tiếp nhiều lần để phủ một chương đo đạc dài (ví dụ T05 ch3, T07 ch5, T17 ch4). Bỏ phần đuôi tắt của bản gốc."
+        }
+      ],
+      "used_in": [],
+      "source": "Suno · Instrumental",
+      "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, analytical underscore, soft eighth-note pulse, muted pluck, thin pad, D minor, 72 bpm, loopable",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }
