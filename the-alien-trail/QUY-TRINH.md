@@ -1,6 +1,6 @@
 # The Alien Trail — Quy trình sản xuất và bàn giao
 
-Phiên bản 1.0 · 10/12/2026
+Phiên bản 1.1 · 12/12/2026 (bổ sung mục 1.1 Nhạc nền; bản 1.0 ngày 10/12/2026)
 
 Đọc tài liệu này trước khi viết kịch bản, chuẩn bị sản xuất hoặc đóng gói bàn giao. Áp dụng cho kênh documentary tiếng Anh The Alien Trail. Trao đổi nội bộ bằng tiếng Việt. Lời dẫn, chữ trên hình và chỉ dẫn sản xuất dùng tiếng Anh.
 
@@ -13,8 +13,46 @@ Phiên bản 1.0 · 10/12/2026
 1. **Chốt đề bài.** Ghi mã tập, tiêu đề làm việc, hiện vật hoặc dữ liệu mở màn, câu hỏi tập này cần giải quyết và câu hỏi chuyển sang tập sau.
 2. **Lập hồ sơ nguồn.** Ưu tiên dữ liệu gốc, bài báo, tài liệu của cơ quan nghiên cứu và hồ sơ công khai. Ghi từng phát biểu chính cùng đường dẫn, trang hoặc hình nếu có. Phân biệt điều quan sát được, suy luận, giả thuyết và dữ liệu còn thiếu. Kiểm tra quyền sử dụng, credit và phương án thay thế cho hình hoặc âm thanh.
 3. **Viết đề cương và lời dẫn.** Mỗi chương làm rõ một bước điều tra. Cài bối cảnh đủ cho người xem mới. Dùng mốc mở đầu 3–15–30 giây theo cách áp dụng cho kênh này: đến giây 3 đưa dấu vết lên hình hoặc âm thanh, đến giây 15 cho thấy điều bất thường, đến giây 30 đặt câu hỏi điều tra. Kết tập bằng kết luận có giới hạn và câu hỏi dẫn sang tập tiếp theo.
-4. **Viết chỉ dẫn dựng.** Ghi riêng Narration, Visual, On-screen text, Audio và nguồn ở từng mốc cần thiết. Gắn nhãn minh họa, mô phỏng hoặc tái dựng trên hình khi cần. Với dữ liệu được chuyển thành âm thanh, ghi rõ cách thể hiện. Ghi mốc tạm theo bản đọc và cập nhật sau khi có voice chính thức.
+4. **Viết chỉ dẫn dựng.** Ghi riêng Narration, Visual, On-screen text, Audio và nguồn ở từng mốc cần thiết. Cue âm thanh ghi nhạc theo bộ nhạc nền của kênh (mục 1.1). Gắn nhãn minh họa, mô phỏng hoặc tái dựng trên hình khi cần. Với dữ liệu được chuyển thành âm thanh, ghi rõ cách thể hiện. Ghi mốc tạm theo bản đọc và cập nhật sau khi có voice chính thức.
 5. **Duyệt bản thu và bản dựng.** Rà phát biểu theo nguồn, đọc thử thời lượng, kiểm tra mạch chương, cách đọc thuật ngữ, credit và phương án thay tư liệu. Sau khi ông chủ chốt, khóa lời dẫn theo phiên bản. Mọi thay đổi sau duyệt có phiên bản và ghi chú thay đổi.
+
+### 1.1 Nhạc nền (bổ sung 12/12/2026)
+
+Mọi video nghiên cứu của mùa 1 (T01–T20) dùng chung **bộ nhạc nền riêng của kênh**, gồm 11 phần, cùng tông D minor và nhịp 72 BPM. Không dùng nhạc ngoài bộ này nếu chưa được ông chủ duyệt.
+
+- Brief, quy tắc, bản đồ dùng nhạc theo tập và prompt Suno: [`music/TAT-Music-Brief-S1.md`](music/TAT-Music-Brief-S1.md).
+- Nghe thử, mô tả từng bài và bản cắt: [trang kênh · Nhạc nền của kênh](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#nhac-nen).
+- Tệp nhạc lưu trong [kho nhạc nền dùng chung](../nhac-nen/README.md), mã `BGM-…`. Dữ liệu trang đọc từ `music/music-plan.json` và `nhac-nen/catalog.json` (lọc `channel: the-alien-trail`).
+
+| Mã mùa 1 | Vai trò | Mã kho | Bản dùng khi dựng |
+|---|---|---|---|
+| M01 | Motif nhận diện | BGM-THM-001 | 12 s (mở/kết) · 6 s (sau câu hỏi mở) · 3 s (sting) |
+| B01 | Bed điều tra (bed chính) | BGM-INV-002 | Lặp 2:05 |
+| B02 | Đo đạc, so sánh | BGM-INV-003 | Lặp 1:19 |
+| B03 | Phản biện | BGM-TEN-002 | Lặp 0:35 |
+| B04 | Kết luận (Verdict) | BGM-RES-002 | 1:00 lùi thời gian · coda 0:24 |
+| B05 | Cảnh giả định | BGM-WON-002 | Lặp 1:59 |
+| B06 | Hồ sơ lịch sử | BGM-MYS-002 | Lặp 1:19 |
+| B07 | Các thế giới (chặng 3) | BGM-WON-003 | Lặp 1:58 |
+| T01 | Chuyển chương | Cắt từ BGM-THM-001 | 1,5 s · 3 s |
+| T02 | Rút nhạc trước vật chứng | Cắt từ BGM-INV-002 | 1,2 s |
+| E01 | End card | Ghép B01 → M01 | 15 s · 25 s (dựng thử, chờ ông chủ duyệt) |
+
+**Bed chính theo chặng:** 01–05 B01 + B06 · 06–10 B01 + B02 · 11–15 B07 · 16–20 B01 + B03. Chi tiết từng tập (mở, bed, điểm căng, cảnh giả định, Verdict, lưu ý riêng) theo mục 4 của brief.
+
+**Quy tắc bắt buộc khi viết cue âm thanh**
+
+1. Vật chứng lên hình lần đầu, hoặc lời dẫn bảo người xem nhìn: đặt T02 rồi tắt nhạc ít nhất 4 s.
+2. Không đặt nhạc dưới âm thanh gốc hoặc dưới câu trích văn bản.
+3. B05 chỉ dùng cho cảnh HYPOTHETICAL hoặc MOCK DATA; cảnh giả định không dùng bed khác.
+4. Khoảng giữ 3 s cuối chương: giữ đuôi bed hoặc đặt T01; không cắt giữa phách.
+5. Khoảng 50–60% thời lượng tập có nhạc. Đoạn mở trước câu hỏi giữ khô hoặc chỉ có M01.
+6. Lời dẫn khoảng −16 LUFS, bed thấp hơn lời 18–22 dB, có ducking. Bản trộn cuối khoảng −14 LUFS, true peak ≤ −1 dBTP.
+7. Cấm mọi âm giống tín hiệu (bíp, sweep tần số, nhiễu vô tuyến, sonar, morse, theremin), để người xem không nhầm với dữ liệu thật.
+
+**Mẫu ghi cue:** `Audio: B01 (BGM-INV-002, loop 2:05) · in on "…" · −20 dB under voice · out on "…" (2 s fade)`. Ghi đủ mã mùa 1, mã kho, bản tệp, câu neo vào/ra, mức âm và cách vào/ra. Đọc lưu ý dựng trong mô tả từng bài trước khi đặt (ví dụ nốt nhấn của B01 ở 2:15, đoạn nâng của B04).
+
+**Thêm hoặc thay bài nhạc:** tạo trên Suno theo prompt trong brief (Instrumental, Style of Music, Exclude Styles). Tèo xử lý theo quy ước kho: chuẩn hóa −18 LUFS, MP3 320 kbps, cắt bản lặp hoặc bản ngắn, ghi mô tả, phân tích kỹ thuật và cách cắt, rồi đồng bộ lên trang. Ghi gói Suno hoặc giấy phép vào `license_note` trước khi dùng cho video bật kiếm tiền.
 
 ## 2. Short AI · 20–35 giây
 
@@ -30,7 +68,7 @@ Phiên bản 1.0 · 10/12/2026
 |---|---|---|
 | Brief | Mã tập, tiêu đề, mục tiêu, thời lượng, hạn giao, đầu ra cần nhận | Mã Short, tập liên quan, ý tưởng, thời lượng, khung hình, hạn giao |
 | Kịch bản | Bản chốt có lời dẫn và chỉ dẫn dựng, kèm bản lời dẫn sạch để thu | Kịch bản phân cảnh, lời thoại hoặc chữ trên hình nếu có |
-| Tài liệu dựng | Bảng mốc dựng, nguồn và credit theo cảnh, link tệp tham chiếu, nhãn mô phỏng, cue âm thanh | Prompt theo cảnh, ảnh tham chiếu và yêu cầu nhất quán, vị trí nhãn AI FICTION, cue âm thanh |
+| Tài liệu dựng | Bảng mốc dựng, nguồn và credit theo cảnh, link tệp tham chiếu, nhãn mô phỏng, cue âm thanh ghi theo mã bộ nhạc nền (mục 1.1) kèm link tệp nhạc | Prompt theo cảnh, ảnh tham chiếu và yêu cầu nhất quán, vị trí nhãn AI FICTION, cue âm thanh |
 | Đăng tải | Chapter YouTube, tiêu đề, mô tả và thumbnail hoặc brief thumbnail theo phạm vi giao | Tiêu đề, mô tả và khung hình bìa hoặc brief bìa theo phạm vi giao |
 | Nghiệm thu | Đúng phiên bản, khớp lời dẫn và mốc, hiển thị nguồn và nhãn, đúng đầu ra đã đặt | Đúng thời lượng và tỷ lệ, nhãn dễ đọc, hình và âm thanh đạt brief |
 | Bàn giao | README gói, danh mục tệp, hướng dẫn mở, mục còn chờ và lịch sử thay đổi | README gói, danh mục tệp, hướng dẫn mở, mục còn chờ và lịch sử thay đổi |
