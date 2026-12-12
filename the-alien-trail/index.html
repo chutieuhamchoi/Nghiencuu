@@ -24,9 +24,37 @@
 .research-script article{overflow-wrap:anywhere;line-height:1.6}
 .research-script h5,.research-script h6{margin:1rem 0 .45rem}
 .research-script p{margin:.4rem 0}
+.project-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid #102f33;margin-bottom:20px}
+.project-tabs button{border:0;border-radius:8px 8px 0 0;background:#d8e6e2;color:#123637;padding:10px 16px;font:inherit;font-weight:700}
+.project-tabs button[aria-selected=true]{background:#102f33;color:#fff}
+#project-plan[hidden],#nhac-nen[hidden]{display:none}
 </style></head>
 <body><header><div class="wrap"><h1>The Alien Trail</h1><p lang="en">Following the evidence for extraterrestrial intelligence.</p><nav aria-label="Điều hướng dự án"><a href="../">Nghiên cứu</a><a href="../youtube-ai-giai-doan-4/bao-cao-tong-hop.html">Báo cáo tổng hợp YouTube AI</a><a href="../kenh-youtube-ky-thuat-1/thu-nghiem.html">Thử nghiệm</a><a href="../the-masked-archivist/">The Masked Archivist</a><a href="./" aria-current="page">The Alien Trail</a></nav></div></header>
 <main class="wrap">
+<div class="project-tabs" id="project-tabs" role="tablist" aria-label="Nội dung The Alien Trail">
+  <button type="button" id="project-tab-plan" role="tab" aria-selected="true" aria-controls="project-plan">Kế hoạch 20 tập đầu</button>
+  <button type="button" id="project-tab-music" role="tab" aria-selected="false" aria-controls="nhac-nen" tabindex="-1">Nhạc nền của kênh</button>
+</div>
+<section id="project-plan" role="tabpanel" aria-labelledby="project-tab-plan">
+<h2 id="ke-hoach-20-tap">Kế hoạch 20 tập đầu</h2>
+<p>Mùa 1, <em lang="en">The Search for a Signal</em>, đi qua bốn chặng: tín hiệu vô tuyến, dấu vết công nghệ, tìm sự sống, và kiểm tra hồ sơ để xác minh. Tập 01 mở hồ sơ Wow! Signal. Tập 20 trở lại câu hỏi xác minh nếu một tín hiệu tương tự xuất hiện lần nữa.</p><p id="storage-note" aria-live="polite">Trạng thái, kịch bản và liên kết được lưu trong trình duyệt này. Dùng nút Xuất dữ liệu để sao lưu hoặc chuyển sang máy khác.</p>
+
+<section class="card" aria-labelledby="filter-title"><h3 id="filter-title">Bộ lọc và tổng quan</h3>
+<div class="toolbar">
+<label>Trạng thái<select id="f-status"><option value="">Tất cả trạng thái</option></select></label>
+<label>Áp dụng cho<select id="f-scope"><option value="any">Video hoặc Short</option><option value="video">Video nghiên cứu</option><option value="short">Short AI</option><option value="both">Cả hai tuyến</option></select></label>
+<button type="button" class="btn" id="f-reset">Bỏ lọc</button>
+<span style="flex:1"></span>
+<button type="button" class="btn" id="export">Xuất dữ liệu (JSON)</button>
+<label class="btn" style="font-weight:600">Nhập dữ liệu<input type="file" id="import" accept="application/json,.json" class="sr"></label>
+</div>
+<p id="result" aria-live="polite"></p>
+<div class="summary" id="summary" role="table" aria-label="Số tập theo trạng thái"></div>
+<p class="saved" style="margin:10px 0 0">Hai chấm cạnh tên tập: chấm trái là video nghiên cứu, chấm phải là Short AI. <span class="dot s0" style="margin:0"></span> Lên kế hoạch · <span class="dot s1" style="margin:0"></span> Đang thực hiện · <span class="dot s2" style="margin:0"></span> Đã hoàn thành · <span class="dot s3" style="margin:0"></span> Đã đăng.</p>
+</section>
+
+<div class="stages" role="tablist" aria-label="Các chặng" id="stages"></div>
+<div id="panels"></div>
 <section class="card" id="tong-quan-kenh" aria-labelledby="channel-overview-title">
   <h2 id="channel-overview-title">Tổng quan kênh</h2>
   <p><strong>The Alien Trail</strong> là kênh documentary độc lập bằng tiếng Anh. Câu hỏi xuyên suốt của kênh là: Nếu có trí tuệ ngoài Trái Đất, ta sẽ nhận ra nó qua dấu vết nào?</p>
@@ -43,7 +71,8 @@
   </ul>
   <p><a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/QUY-TRINH.md">Quy trình sản xuất và bàn giao</a> · <a href="#ke-hoach-20-tap">Xem kế hoạch 20 tập</a> · <a href="#nhac-nen">Nhạc nền của kênh</a></p>
 </section>
-<section class="card" id="nhac-nen" aria-labelledby="music-title">
+</section>
+<section class="card" id="nhac-nen" role="tabpanel" aria-labelledby="project-tab-music" hidden>
 <style>
 #nhac-nen .mus-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;border-bottom:2px solid #102f33}
 #nhac-nen .mus-tabs button{border:0;border-radius:8px 8px 0 0;background:#d8e6e2;color:#123637;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
@@ -78,25 +107,6 @@
 <div class="mus-panel" role="tabpanel" id="mus-p-rules" aria-labelledby="mus-tab-rules" hidden><ol id="mus-rules"></ol><h4>Màu nhạc theo chặng</h4><div class="mus-scroll"><table id="mus-stages"></table></div></div>
 <div class="mus-panel" role="tabpanel" id="mus-p-map" aria-labelledby="mus-tab-map" hidden><div class="mus-scroll"><table id="mus-map"></table></div></div>
 </section>
-<h2 id="ke-hoach-20-tap">Kế hoạch 20 tập đầu</h2>
-<p>Mùa 1, <em lang="en">The Search for a Signal</em>, đi qua bốn chặng: tín hiệu vô tuyến, dấu vết công nghệ, tìm sự sống, và kiểm tra hồ sơ để xác minh. Tập 01 mở hồ sơ Wow! Signal. Tập 20 trở lại câu hỏi xác minh nếu một tín hiệu tương tự xuất hiện lần nữa.</p><p id="storage-note" aria-live="polite">Trạng thái, kịch bản và liên kết được lưu trong trình duyệt này. Dùng nút Xuất dữ liệu để sao lưu hoặc chuyển sang máy khác.</p>
-
-<section class="card" aria-labelledby="filter-title"><h3 id="filter-title">Bộ lọc và tổng quan</h3>
-<div class="toolbar">
-<label>Trạng thái<select id="f-status"><option value="">Tất cả trạng thái</option></select></label>
-<label>Áp dụng cho<select id="f-scope"><option value="any">Video hoặc Short</option><option value="video">Video nghiên cứu</option><option value="short">Short AI</option><option value="both">Cả hai tuyến</option></select></label>
-<button type="button" class="btn" id="f-reset">Bỏ lọc</button>
-<span style="flex:1"></span>
-<button type="button" class="btn" id="export">Xuất dữ liệu (JSON)</button>
-<label class="btn" style="font-weight:600">Nhập dữ liệu<input type="file" id="import" accept="application/json,.json" class="sr"></label>
-</div>
-<p id="result" aria-live="polite"></p>
-<div class="summary" id="summary" role="table" aria-label="Số tập theo trạng thái"></div>
-<p class="saved" style="margin:10px 0 0">Hai chấm cạnh tên tập: chấm trái là video nghiên cứu, chấm phải là Short AI. <span class="dot s0" style="margin:0"></span> Lên kế hoạch · <span class="dot s1" style="margin:0"></span> Đang thực hiện · <span class="dot s2" style="margin:0"></span> Đã hoàn thành · <span class="dot s3" style="margin:0"></span> Đã đăng.</p>
-</section>
-
-<div class="stages" role="tablist" aria-label="Các chặng" id="stages"></div>
-<div id="panels"></div>
 </main>
 <footer><div class="wrap"><a href="../">Về trang Nghiên cứu</a></div></footer>
 <script>
@@ -1515,9 +1525,42 @@ function selectEp(si, n, updateHash){
 }
 function setHash(){
   const n = state.ep[state.stage];
-  history.replaceState(null,'', n ? `#tap-${pad(n)}` : `#chang-${state.stage+1}`);
+  lastPlanHash = n ? `#tap-${pad(n)}` : `#chang-${state.stage+1}`;
+  history.replaceState(null,'', lastPlanHash);
 }
+const projectTabs = [...document.querySelectorAll('#project-tabs > [role="tab"]')];
+const musicHash = /^#nhac-nen(?:-(tracks|parts|rules|map))?$/;
+let lastPlanHash = '';
+function selectProjectTab(music){
+  projectTabs.forEach((tab,i)=>{
+    const on = i === (music ? 1 : 0);
+    tab.setAttribute('aria-selected', on);
+    tab.tabIndex = on ? 0 : -1;
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = !on;
+  });
+}
+function openProjectTab(index){
+  const hash = index === 1 ? '#nhac-nen' : (lastPlanHash || '#ke-hoach-20-tap');
+  if (location.hash !== hash) history.pushState(null, '', hash);
+  fromHash();
+  window.dispatchEvent(new Event('tat-section-change'));
+}
+projectTabs.forEach((tab,i)=>{
+  tab.addEventListener('click',()=>openProjectTab(i));
+  tab.addEventListener('keydown',e=>{
+    const target = {ArrowLeft:1-i, ArrowRight:1-i, Home:0, End:1}[e.key];
+    if (target === undefined) return;
+    e.preventDefault();
+    openProjectTab(target);
+    projectTabs[target].focus();
+  });
+});
 function fromHash(){
+  const hash = location.hash;
+  if (musicHash.test(hash)) { selectProjectTab(true); return; }
+  selectProjectTab(false);
+  if (hash) lastPlanHash = hash;
+  if (hash === '#ke-hoach-20-tap' || hash === '#tong-quan-kenh') return;
   const script = location.hash.match(/^#kich-ban-(\d+)$/);
   const m = script || location.hash.match(/^#tap-(\d+)$/), c = location.hash.match(/^#chang-(\d)$/);
   if (m) { const n = +m[1]; const si = STAGES.findIndex(s=>s.episodes.some(e=>e.n===n)); if (si>=0) { if (!matches(n)) { fStatus.value=''; refresh(); } selectStage(si); selectEp(si,n); if (script) { const reader = document.getElementById(`kich-ban-${pad(n)}`); if (reader) { reader.open = true; reader.scrollIntoView({block:'start'}); } } return; } }
@@ -1571,6 +1614,13 @@ if (!storageOk) note.textContent = 'Trình duyệt hiện không cho phép lưu 
     tab.onclick = () => select(tab);
     tab.onkeydown = e => { const n = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1}[e.key]; if (n === undefined) return; e.preventDefault(); select(tabs[(n + tabs.length) % tabs.length], true); };
   });
+  const syncMusicHash = () => {
+    const h = location.hash.match(/^#nhac-nen(?:-(tracks|parts|rules|map))?$/);
+    if (h && h[1]) select($('mus-tab-' + h[1]));
+  };
+  window.addEventListener('hashchange', syncMusicHash);
+  window.addEventListener('tat-section-change', syncMusicHash);
+  syncMusicHash();
   const table = (el, head, rows) => el.replaceChildren(mk('thead', {}, mk('tr', {}, ...head.map(h => mk('th', {textContent: h})))), mk('tbody', {}, ...rows.map(r => mk('tr', {}, ...r.map(c => mk('td', {textContent: c}))))));
   (async () => {
     const [planR, catR] = await Promise.all([getJSON('music/music-plan.json', 'the-alien-trail/music/music-plan.json'), getJSON('../nhac-nen/catalog.json', 'nhac-nen/catalog.json')]);
@@ -1604,8 +1654,7 @@ if (!storageOk) note.textContent = 'Trình duyệt hiện không cho phép lưu 
     $('mus-rules').replaceChildren(...plan.rules.map(r => mk('li', {textContent: r})));
     table($('mus-stages'), ['Chặng', 'Tập', 'Bed chính', 'Màu'], plan.stages.map(s => [s.stage, s.eps, s.bed, s.color]));
     table($('mus-map'), ['Tập', 'Mở', 'Bed chính', 'Điểm căng (B03)', 'Giả định (B05)', 'Verdict', 'Lưu ý'], plan.map.map(m => ['T' + m.ep + ' ' + m.title, m.open, m.bed, m.tension, m.hypothetical, m.verdict, m.note]));
-    const h = location.hash.match(/^#nhac-nen(?:-(tracks|parts|rules|map))?$/);
-    if (h) { if (h[1]) select($('mus-tab-' + h[1])); $('nhac-nen').scrollIntoView(); }
+
   })();
 })();
 </script></body></html>
