@@ -30,7 +30,7 @@ Nhạc nền không lời cho mọi kênh và loại video trong dự án Nghiê
 | BGM-INV-001 | Evidence Board | 1:53 | Bằng chứng, số liệu (lặp được) | [MP3](mp3/BGM-INV-001_evidence-board.mp3) |
 | BGM-WON-001 | Hadal Life | 3:33 | Sinh vật, cơ chế khoa học | [MP3](mp3/BGM-WON-001_hadal-life.mp3) |
 | BGM-RES-001 | Return to the Window | 3:02 | Đoạn kết, outro | [MP3](mp3/BGM-RES-001_return-to-the-window.mp3) |
-| BGM-THM-001 | The Alien Trail · Signature Motif | 0:17 | Nhận diện kênh The Alien Trail (M01): mở, kết tập, end card, Short AI | [MP3](mp3/BGM-THM-001_the-alien-trail-signature.mp3) |
+| BGM-THM-001 | The Alien Trail · Signature Motif | 0:17 | Nhận diện kênh The Alien Trail (M01): mở, kết tập, end card, Short AI | [MP3](mp3/BGM-THM-001_the-alien-trail-signature.mp3) · bản cắt [12 s](mp3/BGM-THM-001_the-alien-trail-signature_12s.mp3) · [6 s](mp3/BGM-THM-001_the-alien-trail-signature_6s.mp3) · [3 s](mp3/BGM-THM-001_the-alien-trail-signature_3s.mp3) |
 
 Link tải trực tiếp có dạng `https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/<tên tệp>`.
 
@@ -39,6 +39,10 @@ Link tải trực tiếp có dạng `https://chutieuhamchoi.github.io/Nghiencuu/
 Mọi bài đã được cắt khoảng lặng đầu và cuối, fade 0,05 giây đầu và 0,5 giây cuối, rồi chuẩn hóa về -18 LUFS (true peak dưới -1,5 dBTP, tăng giảm tuyến tính, không nén). Xuất MP3 320 kbps, 48 kHz, stereo. Khi dựng, kéo nhạc xuống khoảng -20 đến -24 dB dưới giọng đọc.
 
 Bản WAV gốc không lưu trong repo để kho không phình to. Lưu WAV trên Drive nếu cần.
+
+## Bản cắt
+
+Một bài có thể kèm các bản cắt ngắn trong trường `variants` của `catalog.json`, cùng mã bài và hậu tố thời lượng trong tên tệp (ví dụ `_6s`). Bản cắt giữ nguyên mức xử lý của bài gốc, chỉ thêm fade ở điểm cắt.
 
 ## Thêm bài mới
 

@@ -132,7 +132,7 @@ Dùng làm brief cho người soạn nhạc, hoặc prompt cho công cụ AI. N�
 
 | Mã | Tình trạng | Tệp |
 |---|---|---|
-| M01 | **Đã có** (12/12/2026). Bản giao dài 17,2 s, kết về nốt D, chưa có bản 6 s và 3 s. Đã chuẩn hóa −18 LUFS, MP3 320 kbps theo quy ước kho chung | [BGM-THM-001](../../nhac-nen/mp3/BGM-THM-001_the-alien-trail-signature.mp3) |
+| M01 | **Đã có** (12/12/2026). Bản giao dài 17,2 s, kết về nốt D. Đã cắt thêm bản 12 s (11,35 s), 6 s và 3 s. Đã chuẩn hóa −18 LUFS, MP3 320 kbps theo quy ước kho chung | [BGM-THM-001](../../nhac-nen/mp3/BGM-THM-001_the-alien-trail-signature.mp3) |
 | 10 phần còn lại | Chờ tạo | — |
 
 Trang theo dõi: [The Alien Trail · Nhạc nền của kênh](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#nhac-nen). Dữ liệu trang đọc từ `music/music-plan.json` và `nhac-nen/catalog.json` (lọc `channel: the-alien-trail`).

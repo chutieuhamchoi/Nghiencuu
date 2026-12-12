@@ -143,6 +143,11 @@
       "loopable": false,
       "channel": "the-alien-trail",
       "series_code": "TAT-S1-M01",
+      "variants": [
+        {"label": "12 s · mở hoặc kết tập", "file": "mp3/BGM-THM-001_the-alien-trail-signature_12s.mp3", "duration": 11.35, "cut": "5,85–17,2 s của bản gốc: vào từ chỗ ngắt câu nhạc, giữ trọn giai điệu và đuôi tắt"},
+        {"label": "6 s · sau câu hỏi mở", "file": "mp3/BGM-THM-001_the-alien-trail-signature_6s.mp3", "duration": 6.0, "cut": "7,95–13,95 s: bốn nốt cuối A#–C–C–D, fade ra 1,6 s"},
+        {"label": "3 s · sting, chuyển đoạn", "file": "mp3/BGM-THM-001_the-alien-trail-signature_3s.mp3", "duration": 3.0, "cut": "8,4–11,4 s: ba nốt C–C–D, fade ra 0,8 s"}
+      ],
       "used_in": [],
       "source": "Ông chủ tạo · Instrumental",
       "license_note": "Ghi công cụ và gói/giấy phép lúc tạo trước khi dùng cho video bật kiếm tiền.",
