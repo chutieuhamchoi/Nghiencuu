@@ -330,6 +330,12 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
       <p>Nhũ đá từng lớn lên trong hang có không khí. Mẫu đá, lõi trầm tích và bản đồ sonar cho thấy hang đã thay đổi ra sao.</p>
       <div class="actions"><a class="btn" href="08-blue-hole/Masked-Archivist-Tap08-V2.3.1-Handoff.zip" download>Tải hồ sơ bàn giao V2.3.1 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/08-blue-hole/kich-ban.md">Đọc kịch bản V2.3.1</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/08-blue-hole/README.md" target="_blank" rel="noopener">Đọc ghi chú bàn giao ↗</a></div>
     </article>
+    <article class="case" data-episode="archive-31" id="ho-so-archive-31">
+      <div class="case-top"><span class="ep">Tập 10</span><span class="chip" data-g="done">Đã bàn giao</span></div>
+      <h3>Why Do Bare Circles Keep Appearing in the Namib Desert?</h3>
+      <dl class="meta"><dt>Loại chủ đề</dt><dd>Hiện tượng tự nhiên và dấu vết khoa học</dd><dt>Kịch bản</dt><dd>V1.0 · đã bàn giao để thu và dựng · khoảng 15:11</dd></dl>
+      <div class="actions"><a class="btn" href="10-namibia/Masked-Archivist-Tap10-V1.0-Handoff.zip" download>Tải hồ sơ bàn giao V1.0 (ZIP)</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/10-namibia/kich-ban.md">Đọc kịch bản V1.0</a><a class="btn" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/10-namibia/README.md">Đọc ghi chú bàn giao</a></div>
+    </article>
   </div>
 </section>
 
@@ -539,6 +545,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'archive-31': {href:'10-namibia/Masked-Archivist-Tap10-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'archive-11': {href:'09-baychimo/Masked-Archivist-Tap09-V1.2-Handoff.zip', label:'Hồ sơ bàn giao V1.2 · ZIP'},
   'blue-hole-08': {href:'08-blue-hole/Masked-Archivist-Tap08-V2.3.1-Handoff.zip', label:'Hồ sơ bàn giao V2.3.1 · ZIP'},
   'ocean-06': {href:'06-ocean/Masked-Archivist-Tap06-V3.1-Handoff.zip', label:'Hồ sơ bàn giao V3.1 · ZIP'},
@@ -550,6 +557,7 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+  'archive-31': {path:'10-namibia/kich-ban.md'},
   'archive-11': {path:'09-baychimo/kich-ban.md'},
   'blue-hole-08': {path:'08-blue-hole/kich-ban.md'},
   'ocean-06': {path:'ocean-beneath-the-seafloor-script-draft.md'},
@@ -647,6 +655,14 @@ const initialTopics = [
     "source": "https://www.manitoba.ca/chc/archives/_assets/docs/hbca/ships_histories/baychimo.pdf",
     "due": "",
     "notes": "Vì sao con tàu bị bỏ trong băng vẫn được báo nhìn thấy nhiều thập kỷ sau, và lần nào để lại vật chứng?\n\nTập 09 · Hồ sơ bàn giao V1.2, khoảng 16:37. Dựng quanh ba mốc: bỏ tàu năm 1931, lên tàu và thu hồi hiện vật năm 1933, lần nhìn thấy muộn nhất ghi trong hồ sơ HBC năm 1969."
+  },
+  {
+    "id": "archive-31",
+    "title": "Why Do Bare Circles Keep Appearing in the Namib Desert?",
+    "stage": "Đã bàn giao",
+    "source": "https://doi.org/10.1007/s10980-024-01924-x",
+    "due": "",
+    "notes": "Tập 10 · Hồ sơ bàn giao V1.0, khoảng 15:11. Từ ảnh trên cao đến bộ rễ sau mưa, tập đối chiếu bằng chứng về thiếu nước và mối cát tại Namib."
   },
   {
     "id": "archive-4",
@@ -857,14 +873,6 @@ const initialTopics = [
     "notes": "Từ các lần ghi nhận sinh vật đầu tiên, làm sao lần ra những con đường sự sống tới một đảo mới?"
   },
   {
-    "id": "archive-31",
-    "title": "Vòng tròn tiên ở Namibia",
-    "stage": "Chờ nghiên cứu",
-    "source": "",
-    "due": "",
-    "notes": "Nếu nước và mối đều được đề xuất để giải thích hoa văn, mỗi giả thuyết dự đoán điều gì khác nhau trên mặt đất?"
-  },
-  {
     "id": "archive-32",
     "title": "Những cánh đồng tuyết đỏ",
     "stage": "Chờ nghiên cứu",
@@ -1056,6 +1064,13 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
+    if (item.id === 'archive-31' && savedItem) {
+      return {...savedItem,
+        title: savedItem.title === "Vòng tròn tiên ở Namibia" ? item.title : savedItem.title,
+        stage: stages.indexOf(savedItem.stage) < stages.indexOf(item.stage) ? item.stage : savedItem.stage,
+        source: savedItem.source || item.source,
+        notes: savedItem.notes && savedItem.notes !== "Nếu nước và mối đều được đề xuất để giải thích hoa văn, mỗi giả thuyết dự đoán điều gì khác nhau trên mặt đất?" ? savedItem.notes : item.notes};
+    }
     if (item.id === 'archive-11' && savedItem) {
       const legacyNotes = ['Vì sao các ghi nhận về một con tàu bị bỏ lại trong băng có thể kéo dài qua nhiều năm?',
         ...['Đề xuất kịch bản tiếng Anh, 8–10 phút.', 'Bản nháp kịch bản tiếng Anh V0.1, khoảng 18:14.', 'Bản nháp kịch bản tiếng Anh V0.2, khoảng 18:18.', 'Bản nháp kịch bản tiếng Anh V0.3, khoảng 17:39.', 'Bản nháp kịch bản tiếng Anh V0.4, khoảng 17:38.', 'Hồ sơ bàn giao V1.0, khoảng 17:38.', 'Hồ sơ bàn giao V1.1, khoảng 17:05.'].map(note => item.notes.replace('Hồ sơ bàn giao V1.2, khoảng 16:37.', note))];
