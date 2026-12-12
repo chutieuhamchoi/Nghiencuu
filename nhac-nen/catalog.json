@@ -433,6 +433,49 @@
       "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, felt piano chords, warm pad, reflective, open ending, F major to D minor, 72 bpm",
       "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+    },
+    {
+      "code": "BGM-MYS-002",
+      "title": "The Alien Trail · Archive",
+      "mood": "MYS",
+      "file": "mp3/BGM-MYS-002_tat-archive.mp3",
+      "duration": 134.52,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Bed hồ sơ lịch sử của kênh The Alien Trail (mã mùa 1: B06). Piano nỉ, dây ấm, độ ấm kiểu băng từ; kiên nhẫn, gợi giấy tờ cũ và công việc lưu trữ. Dùng cho bản in Big Ear 1977, Project Phoenix, video Navy 2004 và phiên điều trần.",
+      "use_for": [
+        "Hồ sơ lịch sử, tư liệu lưu trữ",
+        "Chặng 1 (tín hiệu vô tuyến)",
+        "T16 phần lời khai và bối cảnh"
+      ],
+      "tags": [
+        "archival",
+        "felt piano",
+        "warm strings",
+        "tape warmth",
+        "D minor",
+        "72 bpm",
+        "no drums",
+        "loopable"
+      ],
+      "loopable": true,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-B06",
+      "analysis": "Đo ngày 12/12/2026: dài 2:15; nhịp 72 BPM (máy đo đọc 144 vì phần piano chạy móc đơn); tâm điệu D minor (D, G, A, C, A#, F), cùng màu M01. Thành phần gõ khoảng 3%, năng lượng trên 6 kHz khoảng 1%: không trống, không thấy nhiễu cao tần nổi bật (tiếng lách tách nhẹ, nếu có, cần nghe để xác nhận). Sáng hơn B01 và B03 (trọng tâm phổ khoảng 560 Hz). Mở đầu 0:00–0:16 thưa; đoạn 0:52–1:12 dày nhất; nhạc vào lại mạnh ở 1:55; cuối bài tắt sạch về im lặng. Chuẩn hóa từ −16,1 về −18 LUFS, đỉnh −4,4 dBFS.",
+      "variants": [
+        {
+          "label": "lặp 1:19 · bed hồ sơ",
+          "file": "mp3/BGM-MYS-002_tat-archive_loop.mp3",
+          "duration": 78.99,
+          "cut": "13,28–92,28 s, điểm nối chọn theo phách và hòa âm (độ giống 0,95), crossfade 1,5 s nhập sẵn vào đầu tệp",
+          "desc": "Thân bài đều, bỏ phần mở thưa và đoạn vào lại mạnh ở 1:55. Đặt nối tiếp để phủ chương hồ sơ dài (T01 ch2, T04 ch4, T16 ch2–3)."
+        }
+      ],
+      "used_in": [],
+      "source": "Suno · Instrumental",
+      "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, felt piano, soft strings, tape saturation, warm, archival, D minor, 72 bpm, loopable",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }

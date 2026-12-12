@@ -36,6 +36,7 @@ Nhạc nền không lời cho mọi kênh và loại video trong dự án Nghiê
 | BGM-INV-003 | The Alien Trail · Measure | 1:28 | Bed đo đạc, so sánh hai bản ghi (B02) | [MP3](mp3/BGM-INV-003_tat-measure.mp3) · bản lặp 1:19 [lặp 1:19](mp3/BGM-INV-003_tat-measure_loop.mp3) |
 | BGM-TEN-002 | The Alien Trail · Counter-evidence | 1:40 | Bed phản biện, giả thuyết bị thử (B03) | [MP3](mp3/BGM-TEN-002_tat-counter-evidence.mp3) · bản lặp 0:35 [lặp 0:35](mp3/BGM-TEN-002_tat-counter-evidence_loop.mp3) |
 | BGM-RES-002 | The Alien Trail · Verdict | 2:08 | Bed kết luận, chương Verdict (B04) | [MP3](mp3/BGM-RES-002_tat-verdict.mp3) · bản 1:00 [1:00](mp3/BGM-RES-002_tat-verdict_60s.mp3) · bản 0:24 [0:24](mp3/BGM-RES-002_tat-verdict_coda24s.mp3) |
+| BGM-MYS-002 | The Alien Trail · Archive | 2:15 | Bed hồ sơ lịch sử, tư liệu lưu trữ (B06) | [MP3](mp3/BGM-MYS-002_tat-archive.mp3) · bản lặp 1:19 [lặp 1:19](mp3/BGM-MYS-002_tat-archive_loop.mp3) |
 
 Link tải trực tiếp có dạng `https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/<tên tệp>`.
 
