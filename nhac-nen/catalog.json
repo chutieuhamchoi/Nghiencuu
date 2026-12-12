@@ -340,6 +340,49 @@
       "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, analytical underscore, soft eighth-note pulse, muted pluck, thin pad, D minor, 72 bpm, loopable",
       "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+    },
+    {
+      "code": "BGM-TEN-002",
+      "title": "The Alien Trail · Counter-evidence",
+      "mood": "TEN",
+      "file": "mp3/BGM-TEN-002_tat-counter-evidence.mp3",
+      "duration": 99.96,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Bed phản biện của kênh The Alien Trail (mã mùa 1: B03). Dây trầm và kim loại kéo, hòa âm treo rồi trở về chủ âm, nhịp rất nhẹ. Nghiêm, căng vừa phải, không dọa. Dùng khi đặt hai cách đọc cạnh nhau, khi một giả thuyết bị thử hoặc khi trình bày phản biện.",
+      "use_for": [
+        "Phản biện, hai cách đọc trái ngược",
+        "Giả thuyết bị thử",
+        "Chặng 4 (kiểm tra hồ sơ)"
+      ],
+      "tags": [
+        "restrained tension",
+        "low bowed strings",
+        "bowed metal",
+        "suspensions",
+        "D minor",
+        "72 bpm",
+        "no drums",
+        "loopable"
+      ],
+      "loopable": true,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-B03",
+      "analysis": "Đo ngày 12/12/2026: dài 1:40; nhịp khoảng 70–72 BPM; tâm điệu D minor (D, C, A#, F, A, G), cùng màu với M01 và B02. Thành phần gõ khoảng 2%, năng lượng trên 6 kHz 0,6%: không trống, không âm kiểu bíp. Nhạc 'thở' theo từng đợt kéo dây khoảng 6–7 s một lần (mỗi đợt dâng lên rồi lắng, chênh khoảng 10 dB); 20 s đầu thưa và lắng sâu hơn (xuống khoảng −33 dB ở 0:12 và 0:19). Từ 0:26 dày và đều hơn, hợp đặt dưới lời. Cuối bài tắt dần. Chuẩn hóa từ −17,2 về −18 LUFS, đỉnh −5,4 dBFS.",
+      "variants": [
+        {
+          "label": "lặp 0:35 · bed phản biện",
+          "file": "mp3/BGM-TEN-002_tat-counter-evidence_loop.mp3",
+          "duration": 35.43,
+          "cut": "19,88–55,31 s, điểm nối chọn theo phách, hòa âm và mức âm (độ giống 0,94, chênh mức 0,1 dB), crossfade 1,5 s nhập sẵn vào đầu tệp",
+          "desc": "Đoạn thân bài đều nhất, bỏ 20 s mở đầu thưa và phần đuôi. Đặt nối tiếp để phủ một chương phản biện (ví dụ T16 ch4–5, T18 ch3–4, T19 ch4)."
+        }
+      ],
+      "used_in": [],
+      "source": "Suno · Instrumental",
+      "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, restrained tension, low bowed strings, bowed metal, suspensions, D minor, 72 bpm, loopable",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }

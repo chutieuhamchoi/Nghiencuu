@@ -139,7 +139,8 @@ Dùng làm brief cho người soạn nhạc, hoặc prompt cho công cụ AI. N�
 | T01 | **Đã có**, Tèo cắt từ nốt D cuối của M01 (1,5 s và 3 s). Không cần Suno | bản cắt của BGM-THM-001 |
 | E01 | **Dựng thử**, Tèo ghép bed B01 vào M01 12 s (15 s và 25 s). Cần ông chủ nghe chỗ nối | bản ghép, lưu cùng BGM-THM-001 |
 | B02 | **Đã có** (12/12/2026). 1:28, D minor, 72 BPM (nhịp móc đơn), cùng màu M01; lớp vào thêm ở 0:13, 0:27, 0:54, 1:07. Đã làm bản lặp 1:19 | [BGM-INV-003](../../nhac-nen/mp3/BGM-INV-003_tat-measure.mp3) |
-| B03, B04, B06, B07 | Chờ tạo trên Suno | — |
+| B03 | **Đã có** (12/12/2026). 1:40, D minor, khoảng 72 BPM; nhạc thở theo đợt kéo dây 6–7 s; 20 s đầu thưa. Đã làm bản lặp 0:35 từ thân bài | [BGM-TEN-002](../../nhac-nen/mp3/BGM-TEN-002_tat-counter-evidence.mp3) |
+| B04, B06, B07 | Chờ tạo trên Suno | — |
 
 Trang theo dõi: [The Alien Trail · Nhạc nền của kênh](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#nhac-nen). Dữ liệu trang đọc từ `music/music-plan.json` và `nhac-nen/catalog.json` (lọc `channel: the-alien-trail`).
 
