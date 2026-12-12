@@ -135,7 +135,10 @@ Dùng làm brief cho người soạn nhạc, hoặc prompt cho công cụ AI. N�
 | M01 | **Đã có** (12/12/2026). Bản giao dài 17,2 s, kết về nốt D. Đã cắt thêm bản 12 s (11,35 s), 6 s và 3 s. Đã chuẩn hóa −18 LUFS, MP3 320 kbps theo quy ước kho chung | [BGM-THM-001](../../nhac-nen/mp3/BGM-THM-001_the-alien-trail-signature.mp3) |
 | B01 | **Đã có** (12/12/2026). 2:22, nhịp 72 BPM, không trống, tâm điệu D nhưng màu sáng hơn M01 (có F#, B). Có nốt nhấn ở 2:15. Đã làm thêm bản lặp 2:05 | [BGM-INV-002](../../nhac-nen/mp3/BGM-INV-002_tat-investigate.mp3) |
 | B05 | **Đã có** (12/12/2026). 2:34, A minor / C, 72 BPM, sáng hơn B01 ở mức vừa; nhạc lắng rồi vào lại mạnh ở 0:27, 0:57, 2:26. Đã làm bản lặp 1:59. Mã BGM-WON-002 (nhóm Kỳ thú) | [BGM-WON-002](../../nhac-nen/mp3/BGM-WON-002_tat-hypothetical.mp3) |
-| 8 phần còn lại | Chờ tạo | — |
+| T02 | **Đã có**, Tèo làm từ B01 (1,2 s, quét lọc thông thấp về im lặng). Không cần Suno | bản cắt của BGM-INV-002 |
+| T01 | **Đã có**, Tèo cắt từ nốt D cuối của M01 (1,5 s và 3 s). Không cần Suno | bản cắt của BGM-THM-001 |
+| E01 | **Dựng thử**, Tèo ghép bed B01 vào M01 12 s (15 s và 25 s). Cần ông chủ nghe chỗ nối | bản ghép, lưu cùng BGM-THM-001 |
+| B02, B03, B04, B06, B07 | Chờ tạo trên Suno | — |
 
 Trang theo dõi: [The Alien Trail · Nhạc nền của kênh](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#nhac-nen). Dữ liệu trang đọc từ `music/music-plan.json` và `nhac-nen/catalog.json` (lọc `channel: the-alien-trail`).
 

@@ -164,6 +164,38 @@
           "duration": 3.0,
           "cut": "8,4–11,4 s: ba nốt C–C–D, fade ra 0,8 s",
           "desc": "Sting ngắn để chuyển đoạn hoặc chốt một ý: ba nốt C–C–D, fade ra 0,8 s."
+        },
+        {
+          "label": "T01 · chuyển chương 1,5 s",
+          "series_code": "TAT-S1-T01",
+          "file": "mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-1s5.mp3",
+          "duration": 1.5,
+          "cut": "Nốt D cuối của motif (10,30 s bản gốc), fade ra 0,8 s",
+          "desc": "Âm chuyển chương ngắn, đặt trong khoảng giữ 3 s cuối chương. Một nốt piano D trên pad, gợi lại motif mà không phát cả câu."
+        },
+        {
+          "label": "T01 · chuyển chương 3 s",
+          "series_code": "TAT-S1-T01",
+          "file": "mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-3s.mp3",
+          "duration": 3.0,
+          "cut": "Nốt D cuối của motif (10,30 s bản gốc), fade ra 1,6 s",
+          "desc": "Bản dài hơn của T01, phủ trọn khoảng giữ 3 s cuối chương."
+        },
+        {
+          "label": "E01 · end card 15 s (dựng thử)",
+          "series_code": "TAT-S1-E01",
+          "file": "mp3/BGM-THM-001_the-alien-trail-signature_e01-endcard-15s.mp3",
+          "duration": 14.95,
+          "cut": "4,6 s bed B01 (từ 0:08, fade vào 0,5 s) nối crossfade 1 s vào bản M01 12 s",
+          "desc": "Nhạc end card và câu chuyển sang tập sau: bed B01 dẫn vào motif M01 để khép tập. Bản ghép tự động, cần ông chủ nghe kiểm chỗ nối vì B01 và M01 khác màu hòa âm."
+        },
+        {
+          "label": "E01 · end card 25 s (dựng thử)",
+          "series_code": "TAT-S1-E01",
+          "file": "mp3/BGM-THM-001_the-alien-trail-signature_e01-endcard-25s.mp3",
+          "duration": 24.95,
+          "cut": "14,6 s bed B01 (từ 0:08, fade vào 0,5 s) nối crossfade 1 s vào bản M01 12 s",
+          "desc": "Bản dài của E01 cho end card có màn hình gợi ý video. Cùng lưu ý như bản 15 s."
         }
       ],
       "used_in": [],
@@ -206,6 +238,14 @@
           "duration": 125.55,
           "cut": "0,16–125,71 s, điểm nối chọn theo phách và hòa âm, crossfade 1,5 s đã nhập sẵn vào đầu tệp; đặt nối tiếp nhiều lần trên timeline để kéo dài",
           "desc": "Bản lặp dưới lời dẫn: điểm nối chọn ở 2:05,7 theo phách và hòa âm, crossfade 1,5 s nhập sẵn vào đầu tệp. Đặt nối tiếp nhiều lần trên timeline để kéo dài; không dùng đoạn nốt nhấn 2:15."
+        },
+        {
+          "label": "T02 · rút nhạc 1,2 s",
+          "series_code": "TAT-S1-T02",
+          "file": "mp3/BGM-INV-002_tat-investigate_t02-drop.mp3",
+          "duration": 1.2,
+          "cut": "Lấy 1,2 s từ đoạn ổn định 0:30 của B01; lọc thông thấp quét từ 12 kHz xuống 250 Hz kết hợp giảm âm lượng về im lặng",
+          "desc": "Đặt ngay trước khoảnh khắc vật chứng lên hình lần đầu (quy tắc 1): nhạc tối lại rồi tắt, để câu 'look at…' vang trong im lặng. Sau đó giữ im ít nhất 4 s. Làm từ B01, không cần tạo trên Suno."
         }
       ],
       "used_in": [],
