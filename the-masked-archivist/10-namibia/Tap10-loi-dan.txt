@@ -1,59 +1,59 @@
 Why Do Bare Circles Keep Appearing in the Namib Desert?
-V0.1 · Episode 10 · 16:54
+V0.2 · Episode 10 · 16:11
 
 00:00 The holes in the grass
 
 [PAUSE 3 s]
 
-Across this grassland, the same thing is missing over and over. Grass grows around each opening. Inside, there's bare sand. Seen from above, the openings repeat across the Namib. Why do bare circles keep appearing in the Namib Desert? Whatever clears the middle also leaves grass close enough to mark the edge.
+At the edge of the Namib Desert, millions of bare circles break up the grass, each one a few meters across. After a good rain, grass can sprout inside them. Within about three weeks, it's dead, while the grass at the rim stays green. Why do bare circles keep appearing in the Namib Desert?
 [PAUSE 1 s]
 
-This is The Masked Archivist. We'll follow a rain shower to the roots of a single seedling, then come back up to see what changed across the landscape. Along the way, two teams will ask a surprisingly different question of the same patch of sand: what happened first, damage to the roots or the loss of the water they needed?
+This is The Masked Archivist. Scientists call these fairy circles. We'll follow a rain shower to the roots of a single seedling, then come back up to see what changed across the landscape. Along the way, two teams will ask a surprisingly different question of the same patch of sand: what happened first, damage to the roots or the loss of the water they needed?
 
 Start at the edge. If this were just a patch of desert with too little rain for grass, the grass right beside it would be hard to explain. And from above there is another puzzle. The openings can be spaced quite regularly. Why would whatever happens beneath one patch have anything to do with the next one? That is a second question. Keep it separate from what kills a seedling.
-[PAUSE 2000 s]
+[PAUSE 2 s]
 
-01:40 What rain reveals
+01:44 What rain reveals
 
 Put one circle on a map of Namibia. The Namib follows the Atlantic side of southern Africa. Now leave the map and come down to the grass. From standing height, the edge is the useful landmark. It gives you places to compare: bare sand inside, established grass at the rim, and the ground beyond it. They can share a rain shower and still give a young plant very different conditions.
 
 Rain provides a test that a dry photograph cannot. In observations reported by Stephan Getzin and colleagues, grass could germinate inside circles after rain. Some of those seedlings then died while nearby grasses survived. A seed can reach the middle and start growing there. So a bare patch in the dry season doesn't tell us whether the ground stopped growth from beginning or whether something happened to the seedlings once they were already there.
 
-Take two young plants and follow them through that first stretch after rain. One grows in the center. The other grows outside. Compare their roots before the plant above ground has collapsed. Compare how damp the upper sand is while those roots are still alive. If you wait until only dry stalks remain, the order of events becomes much harder to recover. That is why the rain shower matters so much: it starts the clock.
-[PAUSE 2000 s]
+Getzin's team timed it. About ten days after rain, seedlings inside the circles were already wilting. By day twenty, they were yellow and dead, while the same grasses outside stayed green. Whatever kills them works fast, so the evidence has to be collected fast. Wait until only dry stalks remain, and the order of events is much harder to recover.
+[PAUSE 2 s]
 
-03:35 The termite case
+03:31 The termite case
 
 Norbert Jürgens looked for the answer beneath the sand. His termite hypothesis starts with an animal adapted to that ground. A sand termite colony has workers that can forage underground. In this account, the workers feed on plants in the patch, removing new growth and keeping the center open. The colony gains something from that clearing. Without as much grass taking up water there, more moisture can remain in the sand.
 
-Finding termites near a ring makes that idea worth testing. The important step is to show their work at the right moment. If feeding kills the seedlings, you would look for workers at live roots, or for fresh damage before those plants die. Finding termites under an old ring tells you they use the site. It leaves open whether they made the gap, helped keep it bare, or arrived after it was already there.
+Jürgens and Gröngröft report finding sand termites at more than seventeen hundred fairy circles. The important step is to show their work at the right moment. If feeding kills the seedlings, you would look for workers at live roots, or for fresh damage before those plants die. Finding termites under an old ring tells you they use the site. It leaves open whether they made the gap, helped keep it bare, or arrived after it was already there.
 
 Jürgens and Alexander Gröngröft argue that root herbivory explains the dying grass. Their account also makes sense of something that sounds backward: bare sand can conserve water underground. A moisture reading in the center is therefore useful, but the reading alone can't tell you why the grass went missing. Bring back the young root. The termite explanation puts the injury before the plant's decline. What if the root is still intact as the plant starts to die?
-[PAUSE 2000 s]
+[PAUSE 2 s]
 
-05:32 The roots and the water
+05:30 The roots and the water
 
-Getzin's team examined dying grasses from inside the circles and reported roots that were largely intact in their samples. The group also measured water in the soil. Their explanation begins with the plant's reach. A newly germinated grass lives on the water its short roots can reach. The same patch may hold more water deeper down. A probe down there can read moist while the layer the seedling depends on is drying out.
+When Getzin's team dug up those dead seedlings, the roots in their samples showed no sign of being eaten. They were as long as the roots of living grass outside, sometimes longer. Visible root damage turned up only fifty to sixty days after the rain, long after the plants had died. The group also measured water in the soil. Their explanation begins with the plant's reach. A newly germinated grass lives on the water its short roots can reach. The same patch may hold more water deeper down. A probe down there can read moist while the layer the seedling depends on is drying out.
 
 Here is how the grasses at the rim enter the story. Established plants have a larger root system. When wet sand can transmit water, uptake around the edge can help draw down moisture available to plants nearby. Meanwhile the surface itself is drying. The proposal is that a seedling in the gap loses access to water before it can establish. Which layer you measure, and when you measure it, can change what you think happened.
 
-The dispute gets quite specific here. Jürgens and Gröngröft questioned whether water could move through the sand effectively at the moisture levels they considered. Getzin and colleagues replied that relevant layers were wetter during the critical period after rain, and argued that the uppermost soil is where the young roots ran out of accessible water. So when you see an arrow moving through sand in this film, read it as a proposed process. The measurements are about moisture at particular depths and times.
+The dispute gets quite specific here. Jürgens and Gröngröft questioned whether water could move through the sand effectively at the moisture levels they considered. Getzin and colleagues replied that relevant layers were wetter during the critical period after rain, and argued that the uppermost soil is where the young roots ran out of accessible water. The measurements are about moisture at particular depths and times.
 
 Now put a ruler beside the roots. In the interpretation published by Getzin's group, a young plant could have roots around ten centimeters long. Established grasses at the rim had much of their root mass deeper, around twenty to thirty centimeters. Those depths help explain why the two plants respond differently to the same rain. A weather station records what fell on the ground. The root tells you which part of that water a plant could actually reach.
-[PAUSE 3000 s]
+[PAUSE 3 s]
 
-08:15 When circles close
+08:20 When circles close
 
 Pull back up above the grass. A single root can tell you how one plant was doing when it was collected. To see whether the pattern changes with rain, you need to find the same patches again. Getzin and colleagues mapped ten plots from drones. At three plots, they returned over successive rainy seasons. The comparison is a before and after view of actual patches, with the same locations registered in each image.
 
-After ample rain, the team counted one thousand and ninety-two established circles filling in with grass, compared with fifteen newly forming circles in the reported comparison. Think of the before and after as a ledger of gaps. In that comparison, many more gaps moved toward closing than appeared. The numbers describe what the team recorded in those plots. They are not a census of the Namib.
+In three plots near Mount Jagkop, the first good rains after a long drought, in 2021, left one thousand and ninety-two established circles filling in with grass. Only fifteen new circles formed. Think of the before and after as a ledger of gaps. In that comparison, many more gaps moved toward closing than appeared. The numbers describe what the team recorded in those plots. They are not a census of the Namib.
 
-At Mount Jagkop, this comparison followed a long dry period. Look for a circle that gains grass rather than one that opens. A frame taken when the gap is bare gives you a reliable location. The next frame can show you new plants at that same location. Keep the surrounding terrain fixed as the two frames alternate. There is a difference between circles disappearing from a map because the camera moved and circles filling in because grass actually returned.
+In later seasons, some of those closing circles opened up again. Look for a circle that gains grass rather than one that opens. A frame taken when the gap is bare gives you a reliable location. The next frame can show you new plants at that same location. Keep the surrounding terrain fixed as the two frames alternate. There is a difference between circles disappearing from a map because the camera moved and circles filling in because grass actually returned.
 
 Watch what a closing circle does to the question. A gap can persist through dry conditions and then grow grass again. That makes rain part of any account of how the landscape changes. It does not show what was happening to termites in every patch, and the drone cannot see the fate of a root. For that you still need evidence from below. Keep the before and after in view while we pull those two levels apart.
-[PAUSE 4000 s]
+[PAUSE 4 s]
 
-10:52 From one gap to a pattern
+11:00 From one gap to a pattern
 
 Return to the image from the opening. The space between the circles is a separate piece of evidence. If you point to a ring and explain how its seedlings die, you still haven't explained why another ring is likely to be some distance away. Any account of the larger pattern needs something that links one patch to the next. A photograph gives you the spacing to test. Under the sand, more than one process might create spacing.
 
@@ -62,20 +62,18 @@ In the water account, grasses affect their neighbors by changing the water avail
 In the termite account, the distribution of colonies offers another way of thinking about the gaps. But regular distance on a photograph doesn't identify what is underground. Test the local prediction at a root, then test the landscape prediction over many circles. One part of a theory can fit a photograph while another part struggles against a measurement. That is why these studies can agree on how striking the pattern is and disagree about what built it.
 
 There is room to test a combination too. Corina Tarnita and colleagues modeled interactions between neighboring colonies and plants at different scales. The model shows how two mechanisms could contribute to a pattern. It is a reason to take measurements at both scales, rather than a shortcut around them. To establish what actually happens in a particular circle, you would still want to know what happened first in the field.
-[PAUSE 2000 s]
+[PAUSE 2 s]
 
-13:27 What would settle it?
+13:36 What would settle it?
 
-Put the two predictions beside the same live seedling. In one, root damage should appear before the plant declines. In the other, the plant should lose access to moisture while its roots are still largely intact. Collect samples after the same rain at several circles, at the rim as well as the center. Log water close to the tips of the young roots, along with readings farther down. Those readings answer different questions.
+Put the two predictions beside the same live seedling. If termites are responsible, root damage should appear before the plant declines. If water is, the plant should lose access to moisture while its roots are still intact.
 
-Then change one thing at a time. Compare patches where termites can reach the seedlings with otherwise matched patches where access is reduced. Check that any barrier did not also change the way water gets into the soil. In another comparison, vary the water available to young roots while checking for termite activity. Run both comparisons in more than one place. If the outcome changes at different sites, that difference is part of the answer.
+Then change one thing at a time. Keep termites away from some seedlings without changing how water enters the soil, and vary the water reaching others. Run both tests at more than one site. If seedlings with intact roots keep dying as the top ten centimeters dry, even where termites are kept out, the water case gets stronger. If chewed roots come first, the termite case does.
+[PAUSE 2 s]
 
-Notice what would count as a surprise. If seedlings with badly damaged roots die while nearby plants with similar moisture and intact roots live, that strengthens the case for feeding there. If seedlings with intact roots repeatedly die when the shallow sand dries, even where termite access is reduced, that strengthens the case for water stress there. Both outcomes are possible tests. Watching one ring in one season would still leave the question of how widely that result applies.
-[PAUSE 2000 s]
+14:31 The answer in the sand
 
-15:26 The answer in the sand
+So why do bare circles keep appearing? Rain can start grass growing inside a circle. In the sites watched by Getzin's team, some seedlings then died with largely intact roots. Their moisture measurements give shallow drying a strong case for those deaths. The repeat drone maps show the pattern responds to rain, which any explanation has to account for. That evidence favors water stress at the sites tested, while Jürgens and colleagues argue that termite feeding produces and maintains gaps.
 
-So why do bare circles keep appearing? Rain can start grass growing inside a circle. In the sites watched by Getzin's team, some seedlings then died with largely intact roots. Their moisture measurements give shallow drying a strong case for those deaths. The repeat drone maps show that water and rainfall matter at the landscape scale too. That evidence favors water stress at the sites tested, while Jürgens and colleagues argue that termite feeding produces and maintains gaps.
-
-Look at the edge one last time. Two plants can be close together and still have very different access to water. Across a plain, that small difference can show up as a pattern you can see from the air. The harder question is which process starts a particular ring and which keeps it open. If you had one rainy season to make the case, which observation would you collect first: the earliest root damage, or the first loss of moisture at the root tips?
-[PAUSE 4000 s]
+Look at the edge one last time. Two plants can be close together and still have very different access to water. Across a plain, that small difference can show up as a pattern you can see from the air. The harder question is which process starts a particular ring and which keeps it open. At Jagkop, fifteen new circles opened in the same wet year that more than a thousand began to close. If you could dig beneath one of those new circles in the first three weeks after rain, which would you expect to find: chewed roots, or intact roots in drying sand?
+[PAUSE 4 s]
