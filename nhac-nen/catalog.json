@@ -144,15 +144,34 @@
       "channel": "the-alien-trail",
       "series_code": "TAT-S1-M01",
       "variants": [
-        {"label": "12 s · mở hoặc kết tập", "file": "mp3/BGM-THM-001_the-alien-trail-signature_12s.mp3", "duration": 11.35, "cut": "5,85–17,2 s của bản gốc: vào từ chỗ ngắt câu nhạc, giữ trọn giai điệu và đuôi tắt"},
-        {"label": "6 s · sau câu hỏi mở", "file": "mp3/BGM-THM-001_the-alien-trail-signature_6s.mp3", "duration": 6.0, "cut": "7,95–13,95 s: bốn nốt cuối A#–C–C–D, fade ra 1,6 s"},
-        {"label": "3 s · sting, chuyển đoạn", "file": "mp3/BGM-THM-001_the-alien-trail-signature_3s.mp3", "duration": 3.0, "cut": "8,4–11,4 s: ba nốt C–C–D, fade ra 0,8 s"}
+        {
+          "label": "12 s · mở hoặc kết tập",
+          "file": "mp3/BGM-THM-001_the-alien-trail-signature_12s.mp3",
+          "duration": 11.35,
+          "cut": "5,85–17,2 s của bản gốc: vào từ chỗ ngắt câu nhạc, giữ trọn giai điệu và đuôi tắt",
+          "desc": "Bản mở hoặc kết tập: vào từ chỗ ngắt câu nhạc, giữ trọn giai điệu và đuôi tắt tự nhiên."
+        },
+        {
+          "label": "6 s · sau câu hỏi mở",
+          "file": "mp3/BGM-THM-001_the-alien-trail-signature_6s.mp3",
+          "duration": 6.0,
+          "cut": "7,95–13,95 s: bốn nốt cuối A#–C–C–D, fade ra 1,6 s",
+          "desc": "Đặt ngay sau câu hỏi mở: bốn nốt cuối của motif, fade ra 1,6 s."
+        },
+        {
+          "label": "3 s · sting, chuyển đoạn",
+          "file": "mp3/BGM-THM-001_the-alien-trail-signature_3s.mp3",
+          "duration": 3.0,
+          "cut": "8,4–11,4 s: ba nốt C–C–D, fade ra 0,8 s",
+          "desc": "Sting ngắn để chuyển đoạn hoặc chốt một ý: ba nốt C–C–D, fade ra 0,8 s."
+        }
       ],
       "used_in": [],
       "source": "Ông chủ tạo · Instrumental",
       "license_note": "Ghi công cụ và gói/giấy phép lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, felt piano, analog pad, minimal, documentary, calm, precise, D minor, 72 bpm, no drums, no vocals",
-      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+      "analysis": "Đo ngày 12/12/2026: dài 17,2 s; tâm điệu D; nhịp khoảng 72 BPM. Cấu trúc: 0–5,9 s dạo đầu với nốt D lặp nhanh; chỗ ngắt ở 5,9 s; 6,6–10,4 s giai điệu A#–A#–C–C–D; nốt D ngân đến khoảng 13 s rồi tắt sạch. Kết chốt về D (brief dự kiến kết lơ lửng ở A). Gốc 16-bit 48 kHz; chuẩn hóa từ −16,7 về −18 LUFS, đỉnh −6,2 dBFS."
     },
     {
       "code": "BGM-INV-002",
@@ -185,14 +204,16 @@
           "label": "lặp 2:05 · bed dưới lời",
           "file": "mp3/BGM-INV-002_tat-investigate_loop.mp3",
           "duration": 125.55,
-          "cut": "0,16–125,71 s, điểm nối chọn theo phách và hòa âm, crossfade 1,5 s đã nhập sẵn vào đầu tệp; đặt nối tiếp nhiều lần trên timeline để kéo dài"
+          "cut": "0,16–125,71 s, điểm nối chọn theo phách và hòa âm, crossfade 1,5 s đã nhập sẵn vào đầu tệp; đặt nối tiếp nhiều lần trên timeline để kéo dài",
+          "desc": "Bản lặp dưới lời dẫn: điểm nối chọn ở 2:05,7 theo phách và hòa âm, crossfade 1,5 s nhập sẵn vào đầu tệp. Đặt nối tiếp nhiều lần trên timeline để kéo dài; không dùng đoạn nốt nhấn 2:15."
         }
       ],
       "used_in": [],
       "source": "Suno · Instrumental",
       "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, documentary underscore, analog pad, felt piano, soft muted pulse, minimal, D dorian, 72 bpm, loopable",
-      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+      "analysis": "Đo ngày 12/12/2026: dài 2:22; nhịp khoảng 72 BPM; thành phần gõ khoảng 1% (không trống); năng lượng trên 6 kHz 0,7% (không có âm kiểu bíp). Tâm điệu D, màu sáng hơn M01 (có F#, B). Mức âm đều trong 0:00–1:45; thưa dần từ 1:45; nốt nhấn ở 2:15 (cao hơn nền 8–10 dB) rồi tắt; cuối bài hơi đột ngột, đã thêm fade 0,5 s. Chuẩn hóa từ −17,3 về −18 LUFS, đỉnh −3,8 dBFS."
     }
   ]
 }

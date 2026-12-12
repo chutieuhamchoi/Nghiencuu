@@ -1580,9 +1580,10 @@ if (!storageOk) note.textContent = 'Trình duyệt hiện không cho phép lưu 
       mk('h4', {}, mk('code', {textContent: t.code}), ' ', t.title),
       mk('p', {className: 'mus-meta', textContent: [t.series_code, mmss(t.duration), t.bpm_target + ' BPM', t.loudness_lufs + ' LUFS', t.source].filter(Boolean).join(' · ')}),
       mk('p', {textContent: t.description}),
+      t.analysis ? mk('details', {}, mk('summary', {textContent: 'Phân tích kỹ thuật'}), mk('p', {className: 'mus-meta', textContent: t.analysis})) : null,
       mk('audio', {controls: true, preload: 'none', src: fileBase + t.file}),
       mk('div', {className: 'mus-actions'}, mk('a', {className: 'btn', href: fileBase + t.file, download: t.file.split('/').pop(), textContent: 'Tải bản đầy đủ'}), copyBtn('Chép mã', t.code), copyBtn('Chép prompt', 'Style:\n' + t.style_prompt + '\n\nExclude:\n' + t.exclude)),
-      ...(t.variants || []).map(v => mk('div', {className: 'mus-var'}, mk('p', {className: 'mus-meta', textContent: 'Bản cắt ' + v.label + (v.cut ? ' · ' + v.cut : '')}), mk('audio', {controls: true, preload: 'none', src: fileBase + v.file}), mk('a', {className: 'btn', href: fileBase + v.file, download: v.file.split('/').pop(), textContent: 'Tải bản ' + v.label.split(' · ')[0]}))),
+      ...(t.variants || []).map(v => mk('div', {className: 'mus-var'}, mk('p', {}, mk('strong', {textContent: 'Bản cắt ' + v.label}), v.desc ? ' · ' + v.desc : ''), v.cut ? mk('p', {className: 'mus-meta', textContent: 'Cách cắt: ' + v.cut}) : null, mk('audio', {controls: true, preload: 'none', src: fileBase + v.file}), mk('a', {className: 'btn', href: fileBase + v.file, download: v.file.split('/').pop(), textContent: 'Tải bản ' + v.label.split(' · ')[0]}))),
       mk('p', {className: 'mus-meta', textContent: t.license_note || ''})))
       : [mk('p', {className: 'empty', textContent: catR ? 'Chưa có bài nào của kênh trong kho.' : 'Không tải được kho nhạc. Mở thư mục nhac-nen trên GitHub để xem.'})]));
     if (!planR) { $('mus-progress').textContent = 'không tải được kế hoạch'; return; }
@@ -1596,6 +1597,7 @@ if (!storageOk) note.textContent = 'Trình duyệt hiện không cho phép lưu 
     $('mus-parts').replaceChildren(...plan.parts.map(p => { const tr = byBgm[p.code]; const ok = !!tr || p.status === 'done';
       return mk('article', {className: 'mus-item', id: 'nhac-' + p.code},
         mk('h4', {}, mk('code', {textContent: p.code}), ' ', p.name, mk('span', {className: 'mus-st ' + (ok ? 'done' : 'todo'), textContent: ok ? 'Đã có · ' + (tr ? tr.code : p.bgm) : 'Chờ tạo'})),
+        p.desc ? mk('p', {textContent: p.desc}) : null,
         mk('p', {className: 'mus-meta', textContent: 'Dùng khi: ' + p.use + ' · Giao: ' + p.deliver}),
         mk('details', {}, mk('summary', {textContent: 'Prompt và style'}), mk('pre', {lang: 'en', textContent: p.prompt + '\n\nStyle: ' + p.style + '\nExclude: ' + p.exclude}),
           mk('div', {className: 'mus-actions'}, copyBtn('Chép prompt', p.prompt), copyBtn('Chép style', p.style), copyBtn('Chép exclude', p.exclude)))); }));

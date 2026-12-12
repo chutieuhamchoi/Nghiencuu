@@ -15,7 +15,8 @@
    "bgm": "BGM-THM-001",
    "prompt": "Instrumental signature motif for a science documentary channel, 12 seconds, D minor, 72 BPM. A felt piano plays a simple, memorable 5-note figure that rises, then falls, over a soft warm analog pad. The last note lands on the fifth (A) and stays unresolved, with a natural decay tail. Mood: calm, precise, curious, quietly serious. No drums, no percussion, no vocals, no synth beeps, no radio static, no theremin, no whooshes, no sci-fi sound effects.",
    "style": "instrumental, felt piano, analog pad, minimal, documentary, calm, precise, D minor, 72 bpm, no drums, no vocals",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Motif nhận diện 4–5 nốt piano nỉ trên pad analog. Ngắn, dễ nhớ, chỉ cần piano cũng nhận ra. Là chữ ký âm thanh của kênh, nối mở và kết mọi tập."
   },
   {
    "code": "B01",
@@ -26,7 +27,8 @@
    "bgm": "BGM-INV-002",
    "prompt": "Documentary underscore for narration, 2 minutes 30, loopable, D Dorian, 72 BPM. Warm analog pad, sparse low felt piano notes, very soft muted pulse like a clock. Minimal melody, slow harmonic movement, lots of space for a voice. Neutral and attentive, not mysterious. No beeps, static, radar pings, theremin or whooshes.",
    "style": "instrumental, documentary underscore, analog pad, felt piano, soft muted pulse, minimal, D dorian, 72 bpm, loopable",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed trung tính dưới lời dẫn: pad ấm, vài nốt piano thưa, nhịp rất nhẹ như đồng hồ. Không giai điệu nổi, không cao trào, nhường hoàn toàn chỗ cho giọng đọc."
   },
   {
    "code": "B05",
@@ -37,7 +39,8 @@
    "bgm": "",
    "prompt": "Underscore for a clearly hypothetical scenario, 2 minutes, loopable, A minor, 72 BPM. Celesta or glass-like mallets with a filtered thin pad, light and slightly unreal, clearly different in color from the main documentary beds. No beeps, no signal-like tones.",
    "style": "instrumental, celesta, glass mallets, filtered pad, light, unreal, A minor, 72 bpm, loopable",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Màu nhạc riêng cho cảnh giả định: celesta, chuông thủy tinh, pad lọc mỏng. Sáng và hơi 'không thật', để tai người xem phân biệt giả lập với dữ liệu thật."
   },
   {
    "code": "T02",
@@ -48,7 +51,8 @@
    "bgm": "",
    "prompt": "One-second musical dropout: the pad and pulse pull back to silence with a short natural tail, so a voice can say \"look at this\" in silence.",
    "style": "instrumental, pad, decay to silence, 1 second",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Khoảnh khắc nhạc rút về im trong khoảng 1 giây ngay trước khi vật chứng lên hình, để câu 'look at…' vang trong im lặng."
   },
   {
    "code": "B02",
@@ -59,7 +63,8 @@
    "bgm": "",
    "prompt": "Analytical underscore, 2 minutes, loopable, D minor, 72 BPM. Steady soft pulse in eighth notes, muted plucked synth, thin pad. Feels like careful measurement and comparison. No melody, no risers, no data-like sounds.",
    "style": "instrumental, analytical underscore, soft eighth-note pulse, muted pluck, thin pad, D minor, 72 bpm, loopable",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed phân tích: nhịp mềm đều, pluck tắt tiếng, pad mỏng. Cảm giác đo đạc và so sánh cẩn thận; không giai điệu."
   },
   {
    "code": "B03",
@@ -70,7 +75,8 @@
    "bgm": "",
    "prompt": "Restrained tension underscore, 1 minute 30, loopable, D minor, 72 BPM. Low bowed strings or bowed metal sustain, slow dissonant suspensions that resolve back to the root, quiet pulse. Serious, not scary. No hits, no horror stingers, no sci-fi effects.",
    "style": "instrumental, restrained tension, low bowed strings, bowed metal, suspensions, D minor, 72 bpm, loopable",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed phản biện: dây trầm kéo dài, hòa âm treo rồi trở về chủ âm. Nghiêm, căng vừa phải, không dọa."
   },
   {
    "code": "B04",
@@ -81,7 +87,8 @@
    "bgm": "",
    "prompt": "Concluding underscore, 1 minute 30, F major moving to D minor, 72 BPM. Felt piano chords and warm pad, gentle lift in the middle, ends open and slightly unresolved. Honest and thoughtful, not triumphant.",
    "style": "instrumental, felt piano chords, warm pad, reflective, open ending, F major to D minor, 72 bpm",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed kết luận: hợp âm piano nỉ và pad ấm, nâng nhẹ ở giữa, kết mở. Suy tư, trung thực, không ăn mừng."
   },
   {
    "code": "B06",
@@ -92,7 +99,8 @@
    "bgm": "",
    "prompt": "Archival underscore, 2 minutes, loopable, D minor, 72 BPM. Felt piano and soft strings with gentle tape saturation and warmth, a sense of old paper records and patient work. No retro sci-fi synths, no radio static.",
    "style": "instrumental, felt piano, soft strings, tape saturation, warm, archival, D minor, 72 bpm, loopable",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed hồ sơ lịch sử: piano nỉ, dây nhẹ, độ ấm của băng từ. Gợi giấy tờ cũ và công việc kiên nhẫn; không màu sci-fi hoài cổ."
   },
   {
    "code": "B07",
@@ -103,7 +111,8 @@
    "bgm": "",
    "prompt": "Planetary underscore, 2 minutes 30, loopable, D Dorian, 72 BPM. Analog pad with bowed strings and soft wooden percussion, slow and spacious, a sense of distant icy and rocky worlds without sci-fi clichés. No beeps or whooshes.",
    "style": "instrumental, analog pad, bowed strings, soft wooden percussion, spacious, D dorian, 72 bpm, loopable",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed các thế giới (chặng 3): pad analog, dây kéo, gõ gỗ nhẹ. Rộng và chậm, gợi Europa, Enceladus, Sao Hỏa mà không sáo rỗng."
   },
   {
    "code": "T01",
@@ -114,7 +123,8 @@
    "bgm": "",
    "prompt": "Two transition cues, 1.5 and 3 seconds, D minor: a soft piano note with pad swell that decays naturally. No whoosh.",
    "style": "instrumental, single piano note, pad swell, natural decay, D minor",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Âm chuyển chương: một nốt piano với pad phồng nhẹ rồi tắt tự nhiên. Có bản 1,5 s và 3 s, đặt vừa khoảng giữ 3 s cuối chương."
   },
   {
    "code": "E01",
@@ -125,7 +135,8 @@
    "bgm": "",
    "prompt": "End-card cue, 15 and 25 second versions, D minor, 72 BPM. Builds gently from the B01 texture and ends on the signature motif.",
    "style": "instrumental, analog pad, felt piano, gentle build, ends on signature motif, D minor, 72 bpm",
-   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Nhạc end card: dựng nhẹ từ chất liệu B01 và kết bằng motif M01. Có bản 15 s và 25 s."
   }
  ],
  "rules": [
