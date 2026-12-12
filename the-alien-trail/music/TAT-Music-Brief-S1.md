@@ -149,7 +149,21 @@ Trang theo dõi: [The Alien Trail · Nhạc nền của kênh](https://chutieuha
 
 ## 8. Việc tiếp theo
 
-1. Ông chủ duyệt ý tưởng âm thanh, danh mục 11 phần và quy tắc ở mục 3.
-2. Ông chủ làm trước M01, B01, B05 và T02. Bốn phần này đủ cho T02 (tập mẫu cue) và T20.
-3. Trong T02 mẫu, Tí ghi cue âm thanh bằng mã: `B01 · MUSIC PENDING · owner track`. Tèo rà theo tiêu chí (f).
-4. Khi có tệp, cập nhật danh mục này thành v1.0 kèm link tệp và dòng quyền.
+1. Ông chủ nghe kiểm các điểm Tèo đánh dấu: chỗ nối E01; B05 đã đủ khác B01 chưa; tiếng lách tách của B06 (nếu có); bốn nốt D lặp nhanh ở đầu M01.
+2. Cue âm thanh trong kịch bản ghi theo mã mùa 1 và mã kho: `Audio: B01 (BGM-INV-002, loop) · in on "…" · −20 dB under voice · out on "…" (2 s fade)`.
+
+| Mã mùa 1 | Mã kho | Tệp nên dùng khi dựng |
+|---|---|---|
+| M01 | BGM-THM-001 | bản 12 s (mở/kết), 6 s (sau câu hỏi), 3 s (sting) |
+| B01 | BGM-INV-002 | bản lặp 2:05 dưới lời; bản đầy đủ khi cần nốt chốt ở 2:15 |
+| B02 | BGM-INV-003 | bản lặp 1:19 |
+| B03 | BGM-TEN-002 | bản lặp 0:35 |
+| B04 | BGM-RES-002 | bản 1:00 lùi thời gian; bản coda 0:24 |
+| B05 | BGM-WON-002 | bản lặp 1:59 |
+| B06 | BGM-MYS-002 | bản lặp 1:19 |
+| B07 | BGM-WON-003 | bản lặp 1:58 |
+| T01 | BGM-THM-001 (bản cắt) | 1,5 s hoặc 3 s trong khoảng giữ cuối chương |
+| T02 | BGM-INV-002 (bản cắt) | 1,2 s trước khi vật chứng lên hình |
+| E01 | BGM-THM-001 (bản ghép) | 15 s hoặc 25 s cho end card (dựng thử) |
+
+3. Ghi gói Suno hoặc giấy phép vào `license_note` trước khi dùng cho video bật kiếm tiền.
