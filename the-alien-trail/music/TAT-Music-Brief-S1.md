@@ -1,6 +1,6 @@
 # The Alien Trail · Bộ nhạc nền mùa 1 (20 tập)
 
-- Phiên bản: v0.1 · 12/12/2026 · Tèo (Claude) soạn, chờ ông chủ duyệt.
+- Phiên bản: v1.0 · 12/12/2026 · đủ 11/11 phần (E01 là bản dựng thử, chờ ông chủ nghe chỗ nối). Tèo (Claude) soạn.
 - Phạm vi: video nghiên cứu T01–T20. Motif M01 có thể dùng chung cho Short AI.
 - Người làm nhạc: ông chủ. Brief và prompt viết tiếng Anh; ghi chú nội bộ tiếng Việt.
 - Áp dụng cùng [QUY-TRINH](../QUY-TRINH.md) và chuẩn cue đã thống nhất ở [V0.6](../review/TAT-Review-V0.6-daa9615-20-tap.md).
@@ -142,7 +142,8 @@ Dùng làm brief cho người soạn nhạc, hoặc prompt cho công cụ AI. N�
 | B03 | **Đã có** (12/12/2026). 1:40, D minor, khoảng 72 BPM; nhạc thở theo đợt kéo dây 6–7 s; 20 s đầu thưa. Đã làm bản lặp 0:35 từ thân bài | [BGM-TEN-002](../../nhac-nen/mp3/BGM-TEN-002_tat-counter-evidence.mp3) |
 | B04 | **Đã có** (12/12/2026). 2:08, D minor, 72 BPM; mở lắng, nâng ở 0:54–1:44, coda từ 1:46. Đã cắt bản 1:00 lùi thời gian và bản coda 0:24 | [BGM-RES-002](../../nhac-nen/mp3/BGM-RES-002_tat-verdict.mp3) |
 | B06 | **Đã có** (12/12/2026). 2:15, D minor, 72 BPM; ấm và sáng hơn B01; vào lại mạnh ở 1:55; tắt sạch. Đã làm bản lặp 1:19 | [BGM-MYS-002](../../nhac-nen/mp3/BGM-MYS-002_tat-archive.mp3) |
-| B07 | Chờ tạo trên Suno | — |
+| B07 | **Đã có** (12/12/2026). 3:08, D minor, 72 BPM; mức âm rất đều, gõ gỗ nhẹ. Đã làm bản lặp 1:58 | [BGM-WON-003](../../nhac-nen/mp3/BGM-WON-003_tat-worlds.mp3) |
+| — | Đã đủ 11 phần | — |
 
 Trang theo dõi: [The Alien Trail · Nhạc nền của kênh](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#nhac-nen). Dữ liệu trang đọc từ `music/music-plan.json` và `nhac-nen/catalog.json` (lọc `channel: the-alien-trail`).
 

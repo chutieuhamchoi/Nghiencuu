@@ -1,5 +1,5 @@
 {
- "version": "0.1",
+ "version": "1.0",
  "updated": "2026-12-12",
  "season": "Season 1 · The Search for a Signal",
  "brief": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/music/TAT-Music-Brief-S1.md",
@@ -107,8 +107,8 @@
    "name": "Worlds",
    "use": "Chặng 3: Europa, Enceladus, Sao Hỏa, nguồn gốc sự sống",
    "deliver": "2:30, lặp được, stems",
-   "status": "todo",
-   "bgm": "",
+   "status": "done",
+   "bgm": "BGM-WON-003",
    "prompt": "Planetary underscore, 2 minutes 30, loopable, D Dorian, 72 BPM. Analog pad with bowed strings and soft wooden percussion, slow and spacious, a sense of distant icy and rocky worlds without sci-fi clichés. No beeps or whooshes.",
    "style": "instrumental, analog pad, bowed strings, soft wooden percussion, spacious, D dorian, 72 bpm, loopable",
    "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",

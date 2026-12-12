@@ -476,6 +476,49 @@
       "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, felt piano, soft strings, tape saturation, warm, archival, D minor, 72 bpm, loopable",
       "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+    },
+    {
+      "code": "BGM-WON-003",
+      "title": "The Alien Trail · Worlds",
+      "mood": "WON",
+      "file": "mp3/BGM-WON-003_tat-worlds.mp3",
+      "duration": 187.6,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Bed các thế giới của kênh The Alien Trail (mã mùa 1: B07). Pad analog ấm, dây kéo chậm, gõ gỗ rất nhẹ; rộng, chậm, gợi Europa, Enceladus, Sao Hỏa mà không thành nhạc phim không gian. Bed chính của chặng 3 (tập 11–15).",
+      "use_for": [
+        "Chặng 3: tìm sự sống (T11–T15)",
+        "Cảnh hành tinh, vệ tinh băng, Sao Hỏa",
+        "Đoạn kết T15"
+      ],
+      "tags": [
+        "planetary",
+        "analog pad",
+        "bowed strings",
+        "soft wooden percussion",
+        "spacious",
+        "D minor",
+        "72 bpm",
+        "loopable"
+      ],
+      "loopable": true,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-B07",
+      "analysis": "Đo ngày 12/12/2026: dài 3:08; nhịp 72 BPM (máy đo đọc 144 do lớp gõ chạy móc đơn); tâm điệu D minor (D, G, A, F, C, A#), cùng màu M01 (brief dự kiến D Dorian, khác biệt nhỏ). Thành phần gõ khoảng 3% (gỗ nhẹ, không thành bộ trống), năng lượng trên 6 kHz 0,9%. Mức âm rất đều trong suốt bài (khoảng −16 đến −21 dB theo đoạn 5 s), hợp đặt dưới lời; dày nhất quanh 2:05–2:20. Mở đầu dâng vào trong khoảng 4 s; cuối bài lắng nhưng chưa tắt hẳn, đã thêm fade 0,5 s. Chuẩn hóa từ −16,2 về −18 LUFS, đỉnh −5,3 dBFS.",
+      "variants": [
+        {
+          "label": "lặp 1:58 · bed chặng 3",
+          "file": "mp3/BGM-WON-003_tat-worlds_loop.mp3",
+          "duration": 118.12,
+          "cut": "4,39–122,51 s, điểm nối chọn theo phách và hòa âm (độ giống 0,97), crossfade 1,5 s nhập sẵn vào đầu tệp",
+          "desc": "Thân bài đều nhất, bỏ phần dâng vào ở đầu và đuôi. Đặt nối tiếp để phủ các chương dài của T11–T15."
+        }
+      ],
+      "used_in": [],
+      "source": "Suno · Instrumental",
+      "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, analog pad, bowed strings, soft wooden percussion, spacious, D dorian, 72 bpm, loopable",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }
