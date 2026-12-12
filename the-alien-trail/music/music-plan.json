@@ -22,8 +22,8 @@
    "name": "Investigate",
    "use": "Giải thích, đặt câu hỏi, dựng phép đo (bed chính)",
    "deliver": "2:30, lặp được, stems",
-   "status": "todo",
-   "bgm": "",
+   "status": "done",
+   "bgm": "BGM-INV-002",
    "prompt": "Documentary underscore for narration, 2 minutes 30, loopable, D Dorian, 72 BPM. Warm analog pad, sparse low felt piano notes, very soft muted pulse like a clock. Minimal melody, slow harmonic movement, lots of space for a voice. Neutral and attentive, not mysterious. No beeps, static, radar pings, theremin or whooshes.",
    "style": "instrumental, documentary underscore, analog pad, felt piano, soft muted pulse, minimal, D dorian, 72 bpm, loopable",
    "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"

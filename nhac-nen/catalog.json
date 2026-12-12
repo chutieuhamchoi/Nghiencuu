@@ -153,6 +153,46 @@
       "license_note": "Ghi công cụ và gói/giấy phép lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "instrumental, felt piano, analog pad, minimal, documentary, calm, precise, D minor, 72 bpm, no drums, no vocals",
       "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
+    },
+    {
+      "code": "BGM-INV-002",
+      "title": "The Alien Trail · Investigate",
+      "mood": "INV",
+      "file": "mp3/BGM-INV-002_tat-investigate.mp3",
+      "duration": 142.4,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Bed chính của kênh The Alien Trail (mã mùa 1: B01). Pad analog, piano nỉ thưa, nhịp rất nhẹ, không trống. Tâm điệu D, màu sáng hơn motif M01. Có một nốt nhấn ở 2:15 rồi tắt dần: dùng làm câu chốt chương, tránh đặt dưới lời.",
+      "use_for": [
+        "Giải thích, đặt câu hỏi",
+        "Dựng phép đo",
+        "Bed chính dưới lời dẫn"
+      ],
+      "tags": [
+        "documentary underscore",
+        "analog pad",
+        "felt piano",
+        "soft pulse",
+        "72 bpm",
+        "no drums",
+        "loopable"
+      ],
+      "loopable": true,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-B01",
+      "variants": [
+        {
+          "label": "lặp 2:05 · bed dưới lời",
+          "file": "mp3/BGM-INV-002_tat-investigate_loop.mp3",
+          "duration": 125.55,
+          "cut": "0,16–125,71 s, điểm nối chọn theo phách và hòa âm, crossfade 1,5 s đã nhập sẵn vào đầu tệp; đặt nối tiếp nhiều lần trên timeline để kéo dài"
+        }
+      ],
+      "used_in": [],
+      "source": "Suno · Instrumental",
+      "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, documentary underscore, analog pad, felt piano, soft muted pulse, minimal, D dorian, 72 bpm, loopable",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }
