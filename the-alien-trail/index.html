@@ -41,7 +41,41 @@
     <li><strong>Video nghiên cứu · 12–18 phút</strong> — Điều tra một câu hỏi qua quan sát, tài liệu nguồn và các cách giải thích có thể kiểm tra.</li>
     <li><strong>Short AI · 20–35 giây</strong> — Cảnh giả tưởng độc lập lấy cảm hứng từ câu hỏi của tập dài, khung dọc 9:16, có nhãn <span lang="en">AI FICTION</span>.</li>
   </ul>
-  <p><a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/QUY-TRINH.md">Quy trình sản xuất và bàn giao</a> · <a href="#ke-hoach-20-tap">Xem kế hoạch 20 tập</a></p>
+  <p><a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/QUY-TRINH.md">Quy trình sản xuất và bàn giao</a> · <a href="#ke-hoach-20-tap">Xem kế hoạch 20 tập</a> · <a href="#nhac-nen">Nhạc nền của kênh</a></p>
+</section>
+<section class="card" id="nhac-nen" aria-labelledby="music-title">
+<style>
+#nhac-nen .mus-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;border-bottom:2px solid #102f33}
+#nhac-nen .mus-tabs button{border:0;border-radius:8px 8px 0 0;background:#d8e6e2;color:#123637;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+#nhac-nen .mus-tabs button[aria-selected=true]{background:#102f33;color:white}
+#nhac-nen .mus-panel{border:1px solid #cddeda;border-top:0;border-radius:0 0 12px 12px;padding:14px 16px}
+#nhac-nen .mus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+#nhac-nen .mus-item{border:1px solid #cddeda;border-radius:10px;padding:12px 14px;background:#fbfdfc}
+#nhac-nen .mus-item h4{margin:0 0 4px;font-size:1rem}
+#nhac-nen .mus-item code{background:#eef4f2;padding:1px 6px;border-radius:5px}
+#nhac-nen .mus-st{display:inline-block;padding:1px 9px;border-radius:999px;font-size:.78rem;font-weight:700;margin-left:6px}
+#nhac-nen .mus-st.done{background:#1f9d5b;color:white}#nhac-nen .mus-st.todo{background:#e8a33a;color:#172d32}
+#nhac-nen .mus-meta{color:#405e59;font-size:.9rem;margin:4px 0}
+#nhac-nen audio{width:100%;margin:8px 0}
+#nhac-nen pre{white-space:pre-wrap;background:#f4f7f6;border:1px solid #cddeda;border-radius:8px;padding:8px 10px;font-size:.85rem}
+#nhac-nen .mus-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#nhac-nen table{border-collapse:collapse;width:100%;font-size:.88rem}
+#nhac-nen th,#nhac-nen td{border:1px solid #cddeda;padding:5px 7px;text-align:left;vertical-align:top}
+#nhac-nen th{background:#eef4f2}
+#nhac-nen .mus-scroll{overflow-x:auto}
+</style>
+<h2 id="music-title">Nhạc nền của kênh</h2>
+<p>Bộ nhạc riêng mùa 1 · <span id="mus-keytempo">D minor / D Dorian · 72 BPM</span> · <span id="mus-progress">đang tải…</span>. Tệp nhạc lưu trong <a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/nhac-nen">kho nhạc nền dùng chung</a>, mã <code>BGM-…</code>. Kế hoạch đầy đủ: <a id="mus-brief" href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/music/TAT-Music-Brief-S1.md">brief nhạc nền mùa 1</a>.</p>
+<div class="mus-tabs" role="tablist" aria-label="Thông tin nhạc nền">
+<button type="button" role="tab" id="mus-tab-tracks" aria-controls="mus-p-tracks" aria-selected="true">Bài đã có</button>
+<button type="button" role="tab" id="mus-tab-parts" aria-controls="mus-p-parts" aria-selected="false" tabindex="-1">Danh mục mùa 1</button>
+<button type="button" role="tab" id="mus-tab-rules" aria-controls="mus-p-rules" aria-selected="false" tabindex="-1">Quy tắc dùng nhạc</button>
+<button type="button" role="tab" id="mus-tab-map" aria-controls="mus-p-map" aria-selected="false" tabindex="-1">Bản đồ 20 tập</button>
+</div>
+<div class="mus-panel" role="tabpanel" id="mus-p-tracks" aria-labelledby="mus-tab-tracks"><div class="mus-grid" id="mus-tracks"><p class="empty">Đang tải danh mục nhạc…</p></div></div>
+<div class="mus-panel" role="tabpanel" id="mus-p-parts" aria-labelledby="mus-tab-parts" hidden><p id="mus-identity" lang="en" class="mus-meta"></p><div class="mus-grid" id="mus-parts"></div></div>
+<div class="mus-panel" role="tabpanel" id="mus-p-rules" aria-labelledby="mus-tab-rules" hidden><ol id="mus-rules"></ol><h4>Màu nhạc theo chặng</h4><div class="mus-scroll"><table id="mus-stages"></table></div></div>
+<div class="mus-panel" role="tabpanel" id="mus-p-map" aria-labelledby="mus-tab-map" hidden><div class="mus-scroll"><table id="mus-map"></table></div></div>
 </section>
 <h2 id="ke-hoach-20-tap">Kế hoạch 20 tập đầu</h2>
 <p>Mùa 1, <em lang="en">The Search for a Signal</em>, đi qua bốn chặng: tín hiệu vô tuyến, dấu vết công nghệ, tìm sự sống, và kiểm tra hồ sơ để xác minh. Tập 01 mở hồ sơ Wow! Signal. Tập 20 trở lại câu hỏi xác minh nếu một tín hiệu tương tự xuất hiện lần nữa.</p><p id="storage-note" aria-live="polite">Trạng thái, kịch bản và liên kết được lưu trong trình duyệt này. Dùng nút Xuất dữ liệu để sao lưu hoặc chuyển sang máy khác.</p>
@@ -1514,4 +1548,60 @@ refresh();
 fromHash();
 window.addEventListener('hashchange', fromHash);
 if (!storageOk) note.textContent = 'Trình duyệt hiện không cho phép lưu trạng thái.';
+</script><script>
+'use strict';
+// Nhạc nền của kênh: đọc the-alien-trail/music/music-plan.json và nhac-nen/catalog.json (lọc channel = the-alien-trail).
+(() => {
+  const $ = id => document.getElementById(id);
+  const mk = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter(k => k != null)); return n; };
+  const RAW = 'https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/';
+  const PAGES = 'https://chutieuhamchoi.github.io/Nghiencuu/';
+  const getJSON = async (rel, raw) => {
+    for (const src of [new URL(rel, location.href).href, RAW + raw]) {
+      try { const r = await fetch(src, {cache: 'no-cache'}); if (r.ok) return {data: await r.json(), src}; } catch {}
+    }
+    return null;
+  };
+  const mmss = s => Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0');
+  const copyBtn = (label, text) => { const b = mk('button', {type: 'button', className: 'btn', textContent: label}); b.onclick = async () => { try { await navigator.clipboard.writeText(text); b.textContent = 'Đã chép'; } catch { b.textContent = 'Không chép được'; } setTimeout(() => b.textContent = label, 1500); }; return b; };
+  const tabs = [...document.querySelectorAll('#nhac-nen [role=tab]')];
+  const select = (tab, focus) => { for (const t of tabs) { const on = t === tab; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; $(t.getAttribute('aria-controls')).hidden = !on; } if (focus) tab.focus(); };
+  tabs.forEach((tab, i) => {
+    tab.onclick = () => select(tab);
+    tab.onkeydown = e => { const n = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1}[e.key]; if (n === undefined) return; e.preventDefault(); select(tabs[(n + tabs.length) % tabs.length], true); };
+  });
+  const table = (el, head, rows) => el.replaceChildren(mk('thead', {}, mk('tr', {}, ...head.map(h => mk('th', {textContent: h})))), mk('tbody', {}, ...rows.map(r => mk('tr', {}, ...r.map(c => mk('td', {textContent: c}))))));
+  (async () => {
+    const [planR, catR] = await Promise.all([getJSON('music/music-plan.json', 'the-alien-trail/music/music-plan.json'), getJSON('../nhac-nen/catalog.json', 'nhac-nen/catalog.json')]);
+    const tracks = catR ? catR.data.tracks.filter(t => t.channel === 'the-alien-trail') : [];
+    const fileBase = catR && catR.src.startsWith(RAW) ? PAGES + 'nhac-nen/' : (catR ? new URL('.', catR.src).href : PAGES + 'nhac-nen/');
+    $('mus-tracks').replaceChildren(...(tracks.length ? tracks.map(t => mk('article', {className: 'mus-item', id: 'nhac-' + t.code},
+      mk('h4', {}, mk('code', {textContent: t.code}), ' ', t.title),
+      mk('p', {className: 'mus-meta', textContent: [t.series_code, mmss(t.duration), t.bpm_target + ' BPM', t.loudness_lufs + ' LUFS', t.source].filter(Boolean).join(' · ')}),
+      mk('p', {textContent: t.description}),
+      mk('audio', {controls: true, preload: 'none', src: fileBase + t.file}),
+      mk('div', {className: 'mus-actions'}, mk('a', {className: 'btn', href: fileBase + t.file, download: t.file.split('/').pop(), textContent: 'Tải MP3'}), copyBtn('Chép mã', t.code), copyBtn('Chép prompt', 'Style:\n' + t.style_prompt + '\n\nExclude:\n' + t.exclude)),
+      mk('p', {className: 'mus-meta', textContent: t.license_note || ''})))
+      : [mk('p', {className: 'empty', textContent: catR ? 'Chưa có bài nào của kênh trong kho.' : 'Không tải được kho nhạc. Mở thư mục nhac-nen trên GitHub để xem.'})]));
+    if (!planR) { $('mus-progress').textContent = 'không tải được kế hoạch'; return; }
+    const plan = planR.data;
+    if (plan.brief) $('mus-brief').href = plan.brief;
+    $('mus-keytempo').textContent = plan.key_tempo;
+    const byBgm = Object.fromEntries(tracks.filter(t => t.series_code).map(t => [t.series_code.split('-').pop(), t]));
+    const done = plan.parts.filter(p => byBgm[p.code] || p.status === 'done').length;
+    $('mus-progress').textContent = 'đã có ' + done + '/' + plan.parts.length + ' phần';
+    $('mus-identity').textContent = plan.identity;
+    $('mus-parts').replaceChildren(...plan.parts.map(p => { const tr = byBgm[p.code]; const ok = !!tr || p.status === 'done';
+      return mk('article', {className: 'mus-item', id: 'nhac-' + p.code},
+        mk('h4', {}, mk('code', {textContent: p.code}), ' ', p.name, mk('span', {className: 'mus-st ' + (ok ? 'done' : 'todo'), textContent: ok ? 'Đã có · ' + (tr ? tr.code : p.bgm) : 'Chờ tạo'})),
+        mk('p', {className: 'mus-meta', textContent: 'Dùng khi: ' + p.use + ' · Giao: ' + p.deliver}),
+        mk('details', {}, mk('summary', {textContent: 'Prompt và style'}), mk('pre', {lang: 'en', textContent: p.prompt + '\n\nStyle: ' + p.style + '\nExclude: ' + p.exclude}),
+          mk('div', {className: 'mus-actions'}, copyBtn('Chép prompt', p.prompt), copyBtn('Chép style', p.style), copyBtn('Chép exclude', p.exclude)))); }));
+    $('mus-rules').replaceChildren(...plan.rules.map(r => mk('li', {textContent: r})));
+    table($('mus-stages'), ['Chặng', 'Tập', 'Bed chính', 'Màu'], plan.stages.map(s => [s.stage, s.eps, s.bed, s.color]));
+    table($('mus-map'), ['Tập', 'Mở', 'Bed chính', 'Điểm căng (B03)', 'Giả định (B05)', 'Verdict', 'Lưu ý'], plan.map.map(m => ['T' + m.ep + ' ' + m.title, m.open, m.bed, m.tension, m.hypothetical, m.verdict, m.note]));
+    const h = location.hash.match(/^#nhac-nen(?:-(tracks|parts|rules|map))?$/);
+    if (h) { if (h[1]) select($('mus-tab-' + h[1])); $('nhac-nen').scrollIntoView(); }
+  })();
+})();
 </script></body></html>

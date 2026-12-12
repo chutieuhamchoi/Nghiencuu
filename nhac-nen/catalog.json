@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "about": "Kho nhạc nền dùng chung cho các kênh và loại video trong dự án Nghiên cứu. Mã bài: BGM-<NHÓM>-<SỐ>.",
   "processing": "Đã cắt khoảng lặng đầu/cuối, fade 0,05 giây đầu và 0,5 giây cuối, chuẩn hóa -18 LUFS (true peak dưới -1,5 dBTP, tăng giảm tuyến tính, không nén). Xuất MP3 320 kbps, 48 kHz, stereo.",
   "moods": [
@@ -9,7 +9,7 @@
     {"id": "INV", "name": "Điều tra, phân tích", "desc": "Lật bằng chứng, đọc số liệu, so sánh nguồn, bản đồ và sơ đồ. Trung tính, đều, dễ lặp."},
     {"id": "WON", "name": "Kỳ thú, khám phá", "desc": "Sinh vật, thiên nhiên, cơ chế khoa học đẹp hoặc lạ. Sáng, mềm, có chút ấm."},
     {"id": "RES", "name": "Khép hồ sơ, lắng đọng", "desc": "Đoạn kết, tổng kết, lời nhắn cuối video. Chậm, có cảm giác khép lại."},
-    {"id": "THM", "name": "Nhạc chủ đề kênh", "desc": "Intro, outro, nhận diện kênh. Chưa có bài.", "reserved": true},
+    {"id": "THM", "name": "Nhạc chủ đề kênh", "desc": "Intro, outro, nhận diện kênh."},
     {"id": "EMO", "name": "Cảm xúc, bi kịch", "desc": "Mất mát, thảm họa, câu chuyện con người. Chưa có bài.", "reserved": true},
     {"id": "URG", "name": "Khẩn cấp, hành động", "desc": "Sự cố đang diễn ra, cứu hộ, chạy đua thời gian. Chưa có bài.", "reserved": true},
     {"id": "TEC", "name": "Công nghệ, hiện đại", "desc": "Video kỹ thuật, AI, thiết bị, hướng dẫn. Chưa có bài.", "reserved": true}
@@ -117,6 +117,37 @@
       "license_note": "Ghi gói Suno lúc tạo trước khi dùng cho video bật kiếm tiền.",
       "style_prompt": "reflective cinematic ambient, 60 bpm, solo felt piano with long reverb, warm low strings, faint distant sonar ping, slow resolving chords, quiet closure, contemplative and hopeful, documentary ending theme, minimal, fades out gently",
       "exclude": "vocals, choir, drums, triumphant brass, EDM, sad violin solo"
+    },
+    {
+      "code": "BGM-THM-001",
+      "title": "The Alien Trail · Signature Motif",
+      "mood": "THM",
+      "file": "mp3/BGM-THM-001_the-alien-trail-signature.mp3",
+      "duration": 17.2,
+      "bpm_target": 72,
+      "loudness_lufs": -18,
+      "description": "Motif nhận diện kênh The Alien Trail (mã mùa 1: M01). Piano nỉ trên pad analog, tông D. Dùng ở mở tập, kết tập, end card và Short AI của kênh.",
+      "use_for": [
+        "Mở tập (0–3 s hoặc sau câu hỏi mở)",
+        "Kết tập, end card",
+        "Short AI của kênh"
+      ],
+      "tags": [
+        "signature",
+        "felt piano",
+        "analog pad",
+        "D minor",
+        "72 bpm",
+        "no drums"
+      ],
+      "loopable": false,
+      "channel": "the-alien-trail",
+      "series_code": "TAT-S1-M01",
+      "used_in": [],
+      "source": "Ông chủ tạo · Instrumental",
+      "license_note": "Ghi công cụ và gói/giấy phép lúc tạo trước khi dùng cho video bật kiếm tiền.",
+      "style_prompt": "instrumental, felt piano, analog pad, minimal, documentary, calm, precise, D minor, 72 bpm, no drums, no vocals",
+      "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects"
     }
   ]
 }

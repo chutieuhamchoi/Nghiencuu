@@ -16,7 +16,7 @@ Nhạc nền không lời cho mọi kênh và loại video trong dự án Nghiê
 | INV | Điều tra, phân tích | Bằng chứng, số liệu, so sánh nguồn |
 | WON | Kỳ thú, khám phá | Sinh vật, thiên nhiên, cơ chế khoa học |
 | RES | Khép hồ sơ, lắng đọng | Đoạn kết, outro |
-| THM | Nhạc chủ đề kênh | Intro, outro nhận diện (chưa có bài) |
+| THM | Nhạc chủ đề kênh | Intro, outro nhận diện |
 | EMO | Cảm xúc, bi kịch | Mất mát, thảm họa (chưa có bài) |
 | URG | Khẩn cấp, hành động | Sự cố, chạy đua thời gian (chưa có bài) |
 | TEC | Công nghệ, hiện đại | Video kỹ thuật, AI (chưa có bài) |
@@ -30,6 +30,7 @@ Nhạc nền không lời cho mọi kênh và loại video trong dự án Nghiê
 | BGM-INV-001 | Evidence Board | 1:53 | Bằng chứng, số liệu (lặp được) | [MP3](mp3/BGM-INV-001_evidence-board.mp3) |
 | BGM-WON-001 | Hadal Life | 3:33 | Sinh vật, cơ chế khoa học | [MP3](mp3/BGM-WON-001_hadal-life.mp3) |
 | BGM-RES-001 | Return to the Window | 3:02 | Đoạn kết, outro | [MP3](mp3/BGM-RES-001_return-to-the-window.mp3) |
+| BGM-THM-001 | The Alien Trail · Signature Motif | 0:17 | Nhận diện kênh The Alien Trail (M01): mở, kết tập, end card, Short AI | [MP3](mp3/BGM-THM-001_the-alien-trail-signature.mp3) |
 
 Link tải trực tiếp có dạng `https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/<tên tệp>`.
 
