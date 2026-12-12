@@ -1,710 +1,680 @@
 1
-00:00:03,000 --> 00:00:10,424
-Ở rìa sa mạc Namib, cỏ vắng mặt trong
+00:00:03,000 --> 00:00:10,017
+Ở rìa vùng Namib, cỏ vắng mặt trong
 hàng triệu khoảng đất hình tròn,
 
 2
-00:00:10,424 --> 00:00:17,383
+00:00:10,017 --> 00:00:16,763
 mỗi vòng rộng vài mét. Sau một
 trận mưa đủ lớn, cỏ có thể mọc bên
 
 3
-00:00:17,383 --> 00:00:24,807
+00:00:16,763 --> 00:00:23,960
 trong. Khoảng ba tuần sau, cỏ ở giữa
 chết, còn cỏ ngoài viền vẫn xanh.
 
 4
-00:00:24,807 --> 00:00:30,931
+00:00:23,960 --> 00:00:29,897
 Vì sao những vòng đất trống
 cứ xuất hiện ở sa mạc Namib?
 
 5
-00:00:31,931 --> 00:00:39,256
+00:00:30,897 --> 00:00:38,222
 Đây là The Masked Archivist. Các
 nhà khoa học gọi chúng là vòng tròn
 
 6
-00:00:39,256 --> 00:00:46,675
+00:00:38,222 --> 00:00:45,641
 tiên. Ta sẽ theo một trận mưa xuống
 bộ rễ của một cây cỏ non, rồi trở
 
 7
-00:00:46,675 --> 00:00:51,371
+00:00:45,641 --> 00:00:50,336
 lên xem cả vùng đất đã thay đổi thế nào.
 
 8
-00:00:51,371 --> 00:00:58,415
+00:00:50,336 --> 00:00:57,380
 Hai nhóm nghiên cứu đặt cùng một
 mảng cát trước hai trình tự trái
 
 9
-00:00:58,415 --> 00:01:05,552
+00:00:57,380 --> 00:01:04,517
 ngược: rễ bị tổn thương trước, hay
 nguồn nước chúng cần cạn trước?
 
 10
-00:01:05,552 --> 00:01:12,891
+00:01:04,517 --> 00:01:11,856
 Bắt đầu từ rìa vòng. Nếu chỉ vì
 mưa quá ít để cỏ mọc, ta khó giải
 
 11
-00:01:12,891 --> 00:01:20,524
+00:01:11,856 --> 00:01:19,489
 thích vì sao ngay sát bên lại có
 cỏ. Nhìn từ trên cao còn một câu đố
 
 12
-00:01:20,524 --> 00:01:26,200
+00:01:19,489 --> 00:01:25,165
 khác: các khoảng trống có
 thể cách nhau khá đều.
 
 13
-00:01:26,200 --> 00:01:33,735
+00:01:25,165 --> 00:01:32,700
 Tại sao chuyện dưới một khoảnh cát
 lại liên quan đến khoảnh kế bên?
 
 14
-00:01:33,735 --> 00:01:41,759
+00:01:32,700 --> 00:01:40,724
 Đó là câu hỏi thứ hai. Hãy tách nó
 khỏi câu hỏi điều gì giết cây cỏ non.
 
 15
-00:01:43,759 --> 00:01:51,000
+00:01:42,724 --> 00:01:47,087
 Đặt một vòng tròn lên bản đồ Namibia.
-Sa mạc Namib chạy dọc phía Đại
 
 16
-00:01:51,000 --> 00:01:58,335
-Tây Dương của miền nam châu Phi. Rời
-bản đồ và hạ xuống ngang tầm cỏ.
+00:01:47,087 --> 00:01:53,865
+Sa mạc Namib chạy dọc phía Đại
+Tây Dương của miền nam châu Phi.
 
 17
-00:01:58,335 --> 00:02:02,884
-Từ tầm đứng, đường viền là mốc hữu ích.
+00:01:53,865 --> 00:02:01,013
+Rời bản đồ và hạ xuống ngang tầm
+cỏ. Từ tầm đứng, đường viền là mốc
 
 18
-00:02:02,884 --> 00:02:10,311
-Ta có ba nơi để so sánh: cát trơ bên
-trong, cỏ đã bén rễ ở viền và đất
+00:02:01,013 --> 00:02:08,162
+hữu ích. Ta có ba nơi để so sánh:
+cát trơ bên trong, cỏ đã bén rễ ở
 
 19
-00:02:10,311 --> 00:02:17,459
-phía ngoài. Cùng một trận mưa vẫn
-có thể tạo điều kiện rất khác cho
+00:02:08,162 --> 00:02:15,589
+viền và đất phía ngoài. Cùng một trận
+mưa vẫn có thể tạo điều kiện rất
 
 20
-00:02:17,459 --> 00:02:19,966
-cây non ở ba nơi.
+00:02:15,589 --> 00:02:18,931
+khác cho cây non ở ba nơi.
 
 21
-00:02:19,966 --> 00:02:25,277
+00:02:18,931 --> 00:02:24,242
 Mưa cho ta một phép thử
 mà ảnh mùa khô không có.
 
 22
-00:02:25,277 --> 00:02:32,602
+00:02:24,242 --> 00:02:31,568
 Trong các quan sát do Stephan Getzin
 và cộng sự công bố, cỏ có thể nảy
 
 23
-00:02:32,602 --> 00:02:39,653
+00:02:31,568 --> 00:02:38,618
 mầm bên trong vòng sau mưa. Một số
 cây non sau đó chết trong khi cỏ
 
 24
-00:02:39,653 --> 00:02:46,154
+00:02:38,618 --> 00:02:45,120
 gần đó sống sót. Hạt có thể vào
 tới giữa vòng và bắt đầu mọc.
 
 25
-00:02:46,154 --> 00:02:53,480
+00:02:45,120 --> 00:02:52,445
 Vì thế, một khoảnh trống vào mùa khô
 không cho biết cây chưa từng mọc,
 
 26
-00:02:53,480 --> 00:02:58,241
+00:02:52,445 --> 00:02:57,207
 hay chuyện gì đó xảy ra sau khi nó đã mọc.
 
 27
-00:02:58,241 --> 00:03:04,954
+00:02:57,207 --> 00:03:03,919
 Nhóm Getzin ghi lại thời gian.
 Khoảng mười ngày sau mưa, cỏ non bên
 
 28
-00:03:04,954 --> 00:03:11,666
+00:03:03,919 --> 00:03:10,632
 trong vòng đã héo. Đến ngày thứ hai
 mươi, chúng đã vàng úa và chết,
 
 29
-00:03:11,666 --> 00:03:16,025
+00:03:10,632 --> 00:03:14,991
 trong khi cỏ cùng loại ở ngoài vẫn xanh.
 
 30
-00:03:16,025 --> 00:03:22,738
+00:03:14,991 --> 00:03:21,703
 Thứ gì giết chúng cũng tác động
 nhanh, nên phải lấy bằng chứng sớm.
 
 31
-00:03:22,738 --> 00:03:29,276
+00:03:21,703 --> 00:03:28,241
 Chờ tới lúc chỉ còn thân khô thì
 rất khó dựng lại thứ tự sự kiện.
 
 32
-00:03:31,276 --> 00:03:36,018
+00:03:30,241 --> 00:03:34,983
 Norbert Jürgens tìm câu trả lời dưới cát.
 
 33
-00:03:36,018 --> 00:03:43,362
+00:03:34,983 --> 00:03:42,328
 Giả thuyết của ông bắt đầu với một
 loài vật thích nghi với môi trường
 
 34
-00:03:43,362 --> 00:03:49,406
+00:03:42,328 --> 00:03:48,371
 này. Mối thợ trong đàn mối
 cát có thể kiếm ăn dưới đất.
 
 35
-00:03:49,406 --> 00:03:56,843
+00:03:48,371 --> 00:03:55,809
 Theo cách giải thích này, chúng ăn
 cây trong khoảnh, loại bỏ cỏ non và
 
 36
-00:03:56,843 --> 00:04:01,399
+00:03:55,809 --> 00:04:00,365
 giữ phần giữa trống. Đàn mối hưởng lợi:
 
 37
-00:04:01,399 --> 00:04:08,000
+00:04:00,365 --> 00:04:06,966
 ít cỏ hút nước hơn thì nhiều ẩm
 hơn có thể còn lại trong cát.
 
 38
-00:04:08,000 --> 00:04:14,950
-Jürgens và Gröngröft báo cáo tìm
-thấy mối cát tại hơn một nghìn bảy
+00:04:06,966 --> 00:04:13,732
+Jürgens và nhà khoa học đất Alexander
+Gröngröft báo cáo tìm thấy mối
 
 39
-00:04:14,950 --> 00:04:22,080
-trăm vòng tròn tiên. Bước quan trọng
-là thấy chúng tác động đúng lúc.
+00:04:13,732 --> 00:04:18,589
+cát tại hơn một nghìn
+bảy trăm vòng tròn tiên.
 
 40
-00:04:22,080 --> 00:04:29,030
+00:04:18,589 --> 00:04:23,620
+Bước quan trọng là thấy
+chúng tác động đúng lúc.
+
+41
+00:04:23,620 --> 00:04:30,299
 Nếu bị ăn khiến cây non chết, ta
 sẽ tìm mối thợ quanh rễ sống, hoặc
 
-41
-00:04:29,030 --> 00:04:36,070
+42
+00:04:30,299 --> 00:04:37,065
 dấu hư hại mới trước khi cây chết.
 Tìm thấy mối dưới một vòng cũ cho
 
-42
-00:04:36,070 --> 00:04:43,200
+43
+00:04:37,065 --> 00:04:43,918
 biết chúng có mặt ở đó. Vẫn còn khả
 năng chúng tạo khoảng trống, giúp
 
-43
-00:04:43,200 --> 00:04:48,345
+44
+00:04:43,918 --> 00:04:48,862
 giữ nó trống hoặc tới sau
 khi nó đã hình thành.
 
-44
-00:04:48,345 --> 00:04:55,949
-Jürgens và Alexander Gröngröft cho
-rằng mối ăn rễ giải thích vì sao cỏ
-
 45
-00:04:55,949 --> 00:05:02,223
-chết. Cách hiểu đó còn lý giải
-một điều tưởng ngược đời:
+00:04:48,862 --> 00:04:54,540
+Họ cho rằng mối ăn rễ giải
+thích vì sao cỏ chết.
 
 46
-00:05:02,223 --> 00:05:09,732
+00:04:54,540 --> 00:05:00,413
+Cách hiểu đó còn lý giải
+một điều tưởng ngược đời:
+
+47
+00:05:00,413 --> 00:05:08,147
 cát trơ có thể giữ ẩm bên dưới. Số
 đo độ ẩm ở giữa vòng có ích, nhưng
 
-47
-00:05:09,732 --> 00:05:15,055
+48
+00:05:08,147 --> 00:05:13,629
 một mình nó không cho
 biết vì sao cỏ biến mất.
 
-48
-00:05:15,055 --> 00:05:22,279
+49
+00:05:13,629 --> 00:05:21,069
 Trở lại bộ rễ non. Giả thuyết mối
 đặt tổn thương trước lúc cây suy
 
-49
-00:05:22,279 --> 00:05:28,172
+50
+00:05:21,069 --> 00:05:27,138
 yếu. Nếu rễ vẫn nguyên khi
 cây bắt đầu chết thì sao?
 
-50
-00:05:30,172 --> 00:05:37,501
+51
+00:05:29,138 --> 00:05:36,467
 Khi nhóm Getzin đào những cây non
 đã chết lên, rễ trong mẫu không có
 
-51
-00:05:37,501 --> 00:05:44,736
+52
+00:05:36,467 --> 00:05:43,702
 dấu bị ăn. Chúng dài bằng, đôi khi
 dài hơn, rễ cỏ còn sống ở ngoài.
 
-52
-00:05:44,736 --> 00:05:51,972
+53
+00:05:43,702 --> 00:05:50,937
 Tổn thương nhìn thấy được trên rễ
 chỉ xuất hiện sau mưa từ năm mươi
 
-53
-00:05:51,972 --> 00:05:57,328
+54
+00:05:50,937 --> 00:05:56,293
 đến sáu mươi ngày, rất
 lâu sau khi cây đã chết.
 
-54
-00:05:57,328 --> 00:06:04,657
+55
+00:05:56,293 --> 00:06:03,622
 Họ cũng đo nước trong đất. Cách giải
 thích của họ bắt đầu từ tầm với
 
-55
-00:06:04,657 --> 00:06:11,704
+56
+00:06:03,622 --> 00:06:10,669
 của cây. Cỏ mới nảy mầm sống nhờ
 nước mà bộ rễ ngắn với tới được.
 
-56
-00:06:11,704 --> 00:06:17,624
+57
+00:06:10,669 --> 00:06:16,589
 Cùng chỗ ấy có thể còn nhiều
 nước hơn ở sâu bên dưới.
 
-57
-00:06:17,624 --> 00:06:24,483
+58
+00:06:16,589 --> 00:06:23,448
 Đầu dò sâu có thể báo ẩm trong
 khi lớp cây non cần đang khô đi.
 
-58
-00:06:24,483 --> 00:06:29,466
+59
+00:06:23,448 --> 00:06:28,431
 Đây là lúc cỏ ở viền bước vào câu chuyện.
 
-59
-00:06:29,466 --> 00:06:36,991
+60
+00:06:28,431 --> 00:06:35,956
 Cây đã bén rễ có bộ rễ lớn hơn. Khi
 cát ẩm dẫn được nước, rễ ở viền
 
-60
-00:06:36,991 --> 00:06:43,244
+61
+00:06:35,956 --> 00:06:42,209
 hút nước và có thể làm giảm
 lượng nước cho cây gần đó.
 
-61
-00:06:43,244 --> 00:06:50,573
+62
+00:06:42,209 --> 00:06:49,538
 Mặt đất đồng thời cũng khô đi.
 Theo giả thuyết này, cây non trong
 
-62
-00:06:50,573 --> 00:06:56,338
+63
+00:06:49,538 --> 00:06:55,303
 khoảng trống mất nguồn
 nước trước khi kịp bén rễ.
 
-63
-00:06:56,338 --> 00:07:03,276
+64
+00:06:55,303 --> 00:07:02,241
 Lớp đất được đo và thời điểm đo
 có thể làm thay đổi kết luận.
 
-64
-00:07:03,276 --> 00:07:07,894
+65
+00:07:02,241 --> 00:07:06,859
 Đến đây, tranh luận đi
 vào một điểm rất cụ thể.
 
-65
-00:07:07,894 --> 00:07:14,213
+66
+00:07:06,859 --> 00:07:13,178
 Jürgens và Gröngröft đặt câu hỏi
 liệu nước có di chuyển hiệu quả qua
 
-66
-00:07:14,213 --> 00:07:20,694
+67
+00:07:13,178 --> 00:07:19,659
 cát ở mức ẩm họ xét hay không. Getzin
 và cộng sự đáp rằng các lớp liên
 
-67
-00:07:20,694 --> 00:07:26,932
+68
+00:07:19,659 --> 00:07:25,897
 quan ẩm hơn trong giai đoạn quyết
 định sau mưa, và cho rằng cây non
 
-68
-00:07:26,932 --> 00:07:31,388
+69
+00:07:25,897 --> 00:07:30,353
 hết nước có thể tiếp cận
 ở lớp đất trên cùng.
 
-69
-00:07:31,388 --> 00:07:36,897
+70
+00:07:30,353 --> 00:07:35,862
 Phép đo ghi nhận độ ẩm ở những
 độ sâu và thời điểm cụ thể.
 
-70
-00:07:36,897 --> 00:07:44,545
+71
+00:07:35,862 --> 00:07:43,510
 Giờ đặt thước cạnh rễ. Theo cách diễn
 giải nhóm Getzin công bố, rễ cây
 
-71
-00:07:44,545 --> 00:07:52,002
+72
+00:07:43,510 --> 00:07:50,967
 non có thể dài khoảng mười centimét.
 Cỏ đã bén rễ ở viền có phần lớn
 
-72
-00:07:52,002 --> 00:07:58,121
+73
+00:07:50,967 --> 00:07:57,086
 khối rễ sâu hơn, khoảng hai
 mươi đến ba mươi centimét.
 
-73
-00:07:58,121 --> 00:08:05,578
+74
+00:07:57,086 --> 00:08:04,543
 Các độ sâu này giúp giải thích vì
 sao hai cây phản ứng khác nhau với
 
-74
-00:08:05,578 --> 00:08:11,696
+75
+00:08:04,543 --> 00:08:10,662
 cùng trận mưa. Trạm thời tiết
 ghi lượng mưa rơi xuống.
 
-75
-00:08:11,696 --> 00:08:17,241
+76
+00:08:10,662 --> 00:08:16,207
 Bộ rễ cho biết cây có thể
 với tới phần nước nào.
 
-76
-00:08:20,241 --> 00:08:28,288
+77
+00:08:19,207 --> 00:08:27,254
 Bay lên khỏi ngọn cỏ. Một bộ rễ cho
 biết tình trạng một cây lúc được
 
-77
-00:08:28,288 --> 00:08:36,335
+78
+00:08:27,254 --> 00:08:35,301
 lấy mẫu. Để xem hoa văn có đổi theo
 mưa không, phải tìm lại đúng các
 
-78
-00:08:36,335 --> 00:08:43,763
+79
+00:08:35,301 --> 00:08:42,729
 khoảnh đất ấy. Getzin và cộng sự
 lập bản đồ mười ô bằng drone.
 
-79
-00:08:43,763 --> 00:08:49,747
+80
+00:08:42,729 --> 00:08:48,713
 Tại ba ô, họ quay lại qua
 các mùa mưa liên tiếp.
 
-80
-00:08:49,747 --> 00:08:58,000
+81
+00:08:48,713 --> 00:08:56,966
 Họ so sánh ảnh trước và sau của các
 khoảnh thực, căn đúng cùng vị trí.
 
-81
-00:08:58,000 --> 00:09:05,629
-Sau mưa dồi dào, nhóm đếm được
-1.092 vòng đã hình thành mọc cỏ lấp
-
 82
-00:09:05,629 --> 00:09:13,258
-dần, so với 15 vòng mới hình thành
-trong đợt so sánh được báo cáo.
+00:08:56,966 --> 00:09:03,758
+Tại ba ô gần núi Jagkop, những trận
+mưa lớn đầu tiên sau đợt hạn kéo
 
 83
-00:09:13,258 --> 00:09:19,582
-Hãy hình dung hai ảnh là một
-cuốn sổ kê khoảng trống.
+00:09:03,758 --> 00:09:09,418
+dài vào năm 2021 khiến cỏ mọc
+lấp dần 1.092 vòng đã có.
 
 84
-00:09:19,582 --> 00:09:26,508
-Đợt đó có nhiều khoảng trống
-khép lại hơn số mới xuất hiện.
+00:09:09,418 --> 00:09:16,210
+Chỉ có 15 vòng mới hình thành. Các
+con số ghi lại những gì nhóm quan
 
 85
-00:09:26,508 --> 00:09:35,241
-Đây là số liệu tại các ô nhóm theo dõi,
-không phải kiểm kê toàn sa mạc Namib.
+00:09:16,210 --> 00:09:22,828
+sát trong ba ô đó. Đây không phải
+số liệu kiểm kê toàn vùng Namib.
 
 86
-00:09:35,241 --> 00:09:42,028
-Trong các mùa sau, một số vòng
-đang khép lại đã mở ra trở lại.
+00:09:22,828 --> 00:09:28,402
+Muốn tin con số đó, phải căn
+các khung hình cho khớp.
 
 87
-00:09:42,028 --> 00:09:47,872
-Hãy tìm một vòng mọc thêm
-cỏ thay vì một vòng mở ra.
+00:09:28,402 --> 00:09:35,391
+Chọn một vòng trong năm đất còn trơ,
+tìm đúng vị trí đó trong năm mưa
 
 88
-00:09:47,872 --> 00:09:54,564
-Khung hình lúc khoảng trống còn
-trơ cho một vị trí chắc chắn.
+00:09:35,391 --> 00:09:42,469
+và giữ địa hình cố định. Như vậy, cỏ
+mọc trở lại là thay đổi thật, chứ
 
 89
-00:09:54,564 --> 00:10:00,220
-Khung tiếp theo có thể cho
-thấy cây mới đúng ở đó.
+00:09:42,469 --> 00:09:49,193
+không phải máy ảnh đã dịch chuyển.
+Theo dõi tiếp những vòng đó, ta
 
 90
-00:10:00,220 --> 00:10:06,441
-Giữ địa hình xung quanh đứng
-yên khi luân phiên hai ảnh.
+00:09:49,193 --> 00:09:56,448
+thấy nhiều vòng đã mọc lấp lại mở ra
+vào năm 2022 và năm khô hạn sau đó.
 
 91
-00:10:06,441 --> 00:10:13,982
-Vòng biến mất khỏi bản đồ vì máy ảnh
-dịch chuyển khác với vòng lấp lại
-
-92
-00:10:13,982 --> 00:10:16,621
-vì cỏ thật sự mọc.
-
-93
-00:10:16,621 --> 00:10:22,698
+00:09:56,448 --> 00:10:02,525
 Hãy xem một vòng đang khép
 lại thay đổi câu hỏi ra sao.
 
-94
-00:10:22,698 --> 00:10:28,868
+92
+00:10:02,525 --> 00:10:08,696
 Khoảng trống có thể tồn tại
 qua thời khô rồi lại mọc cỏ.
 
-95
-00:10:28,868 --> 00:10:36,161
+93
+00:10:08,696 --> 00:10:15,988
 Vì vậy, mọi cách giải thích biến
 đổi của cảnh quan đều phải tính tới
 
-96
-00:10:36,161 --> 00:10:43,172
+94
+00:10:15,988 --> 00:10:23,000
 mưa. Ảnh không cho biết chuyện gì
 xảy ra với mối ở mọi khoảnh, và
 
-97
-00:10:43,172 --> 00:10:50,652
+95
+00:10:23,000 --> 00:10:30,479
 drone không thấy số phận của bộ rễ.
 Muốn biết cần bằng chứng dưới đất.
 
-98
-00:10:50,652 --> 00:10:56,448
+96
+00:10:30,479 --> 00:10:36,276
 Hãy giữ ảnh trước và sau
 khi ta tách hai cấp độ này.
 
-99
-00:11:00,448 --> 00:11:07,928
+97
+00:10:40,276 --> 00:10:47,756
 Trở lại hình mở đầu. Khoảng cách
 giữa các vòng là một bằng chứng
 
-100
-00:11:07,928 --> 00:11:16,015
+98
+00:10:47,756 --> 00:10:55,843
 riêng. Giải thích vì sao cây non chết
 trong một vòng vẫn chưa cho biết
 
-101
-00:11:16,015 --> 00:11:21,070
+99
+00:10:55,843 --> 00:11:00,897
 vì sao vòng kế thường cách nó một quãng.
 
-102
-00:11:21,070 --> 00:11:28,853
+100
+00:11:00,897 --> 00:11:08,681
 Giải thích hoa văn lớn phải có điều
 gì đó nối khoảnh này với khoảnh
 
+101
+00:11:08,681 --> 00:11:13,431
+kia. Ảnh cho khoảng cách để kiểm tra.
+
+102
+00:11:13,431 --> 00:11:20,103
+Dưới cát có thể có hơn một
+quá trình tạo khoảng cách ấy.
+
 103
-00:11:28,853 --> 00:11:36,738
-kia. Ảnh cho khoảng cách để kiểm
-tra. Dưới cát có thể có hơn một quá
-
-104
-00:11:36,738 --> 00:11:40,276
-trình tạo khoảng cách ấy.
-
-105
-00:11:40,276 --> 00:11:47,248
+00:11:20,103 --> 00:11:27,075
 Theo cách giải thích bằng nước, cỏ
 tác động lên cây lân cận qua lượng
 
-106
-00:11:47,248 --> 00:11:52,984
+104
+00:11:27,075 --> 00:11:32,811
 nước xung quanh. Cây đã bén
 rễ ở viền có thể sống tiếp.
 
-107
-00:11:52,984 --> 00:11:59,338
+105
+00:11:32,811 --> 00:11:39,165
 Sâu hơn vào khoảng trống, cây
 nhỏ có thể thiếu nước để bén rễ.
 
-108
-00:11:59,338 --> 00:12:06,133
+106
+00:11:39,165 --> 00:11:45,961
 Trên một dải cát phẳng, tương tác
 lặp lại như vậy có thể tạo khoảng
 
-109
-00:12:06,133 --> 00:12:10,457
+107
+00:11:45,961 --> 00:11:50,285
 cách khá đều dù không có lưới định sẵn.
 
-110
-00:12:10,457 --> 00:12:17,517
+108
+00:11:50,285 --> 00:11:57,345
 Đó là giải thích ở cấp cảnh quan từ
 tương tác cục bộ giữa cây và nước.
 
+109
+00:11:57,345 --> 00:12:02,750
+Theo giả thuyết mối, khoảng cách
+giữa các vòng có thể do các đàn mối
+
+110
+00:12:02,750 --> 00:12:08,086
+cạnh tranh với nhau. Corina Tarnita
+và cộng sự mô hình hóa tác động
+
 111
-00:12:17,517 --> 00:12:24,424
-Theo cách giải thích bằng mối, sự
-phân bố các đàn cho một cách nghĩ
+00:12:08,086 --> 00:12:13,560
+kết hợp của mối và tương tác giữa
+thực vật với nước ở các quy mô khác
 
 112
-00:12:24,424 --> 00:12:31,242
-khác về các khoảng trống. Nhưng
-khoảng cách đều trên ảnh không cho
+00:12:13,560 --> 00:12:19,103
+nhau. Cùng một hoa văn đều trên ảnh
+có thể phù hợp với nhiều cách giải
 
 113
-00:12:31,242 --> 00:12:38,328
-biết dưới đất có gì. Kiểm tra dự
-đoán cục bộ ở bộ rễ, rồi kiểm tra dự
+00:12:19,103 --> 00:12:23,330
+thích. Vì vậy phải kiểm tra
+từng cách ở hai quy mô:
 
 114
-00:12:38,328 --> 00:12:45,235
-đoán cảnh quan trên nhiều vòng. Một
-phần giả thuyết có thể khớp ảnh
+00:12:23,330 --> 00:12:26,310
+trên một bộ rễ và qua nhiều vòng.
 
 115
-00:12:45,235 --> 00:12:52,411
-trong khi phần khác khó khớp phép
-đo. Vì thế các nhóm có thể cùng công
-
-116
-00:12:52,411 --> 00:12:57,345
-nhận hoa văn rõ mà bất
-đồng về thứ tạo ra nó.
-
-117
-00:12:57,345 --> 00:13:05,131
-Cũng có thể kiểm tra sự kết hợp.
-Corina Tarnita và cộng sự mô hình hóa
-
-118
-00:13:05,131 --> 00:13:12,042
-tương tác giữa các đàn lân cận
-và cây ở các cấp độ khác nhau.
-
-119
-00:13:12,042 --> 00:13:18,952
-Mô hình cho thấy hai cơ chế có
-thể cùng đóng góp vào hoa văn.
-
-120
-00:13:18,952 --> 00:13:26,642
-Vì thế càng cần đo ở cả hai cấp độ.
-Để xác định chuyện thực sự xảy ra
-
-121
-00:13:26,642 --> 00:13:33,552
-ở một vòng, vẫn cần biết điều
-gì xảy ra trước ngoài thực địa.
-
-122
-00:13:35,552 --> 00:13:40,488
+00:12:28,310 --> 00:12:33,246
 Đặt hai dự đoán cạnh cùng
 một cây non còn sống.
 
-123
-00:13:40,488 --> 00:13:46,983
+116
+00:12:33,246 --> 00:12:39,741
 Nếu mối là nguyên nhân, rễ phải
 tổn thương trước khi cây suy yếu.
 
-124
-00:13:46,983 --> 00:13:54,690
+117
+00:12:39,741 --> 00:12:47,448
 Nếu do thiếu nước, cây sẽ mất nguồn nước
 có thể tiếp cận khi rễ vẫn còn nguyên.
 
-125
-00:13:54,690 --> 00:14:01,065
+118
+00:12:47,448 --> 00:12:53,823
 Rồi thay đổi mỗi lần một yếu tố.
 Chặn mối tiếp cận một số cây non mà
 
-126
-00:14:01,065 --> 00:14:07,359
+119
+00:12:53,823 --> 00:13:00,117
 vẫn giữ nguyên cách nước thấm vào
 đất, và thay lượng nước tới những
 
-127
-00:14:07,359 --> 00:14:11,609
+120
+00:13:00,117 --> 00:13:04,367
 cây khác. Làm cả hai phép thử ở nhiều nơi.
 
-128
-00:14:11,609 --> 00:14:18,148
+121
+00:13:04,367 --> 00:13:10,906
 Nếu cây còn nguyên rễ vẫn chết khi
 mười centimét đất trên cùng khô đi,
 
-129
-00:14:18,148 --> 00:14:23,542
+122
+00:13:10,906 --> 00:13:16,300
 kể cả ở chỗ đã ngăn mối, bằng
 chứng thiếu nước mạnh hơn.
 
-130
-00:14:23,542 --> 00:14:29,345
+123
+00:13:16,300 --> 00:13:22,103
 Nếu dấu rễ bị ăn xuất hiện trước,
 bằng chứng về mối mạnh hơn.
 
-131
-00:14:31,345 --> 00:14:35,018
+124
+00:13:24,103 --> 00:13:28,020
 Vậy vì sao các vòng trống cứ xuất hiện?
 
-132
-00:14:35,018 --> 00:14:40,865
+125
+00:13:28,020 --> 00:13:34,255
 Mưa có thể khiến cỏ mọc trong vòng.
 Ở các điểm nhóm Getzin theo dõi,
 
-133
-00:14:40,865 --> 00:14:45,438
-một số cây non rồi chết với
-rễ phần lớn còn nguyên.
+126
+00:13:34,255 --> 00:13:38,972
+một số cây non rồi chết
+dù rễ không có dấu bị ăn.
 
-134
-00:14:45,438 --> 00:14:51,135
+127
+00:13:38,972 --> 00:13:45,047
 Số đo độ ẩm củng cố cách giải thích
 rằng lớp nông khô đi khiến cây
 
-135
-00:14:51,135 --> 00:14:56,982
+128
+00:13:45,047 --> 00:13:51,282
 chết. Bản đồ chụp lặp bằng drone
 cho thấy hoa văn biến đổi theo mưa,
 
-136
-00:14:56,982 --> 00:15:01,180
+129
+00:13:51,282 --> 00:13:55,759
 điều mà mọi cách giải
 thích đều phải tính tới.
 
-137
-00:15:01,180 --> 00:15:06,952
+130
+00:13:55,759 --> 00:14:01,914
 Bằng chứng ấy nghiêng về thiếu nước
 tại các nơi được thử, trong khi
 
-138
-00:15:06,952 --> 00:15:12,724
+131
+00:14:01,914 --> 00:14:08,069
 Jürgens và cộng sự cho rằng mối ăn
 cây tạo và duy trì khoảng trống.
 
-139
-00:15:12,724 --> 00:15:20,523
+132
+00:14:08,069 --> 00:14:15,511
 Hãy nhìn rìa lần cuối. Hai cây có
 thể rất gần mà nguồn nước tiếp cận
 
-140
-00:15:20,523 --> 00:15:28,122
+133
+00:14:15,511 --> 00:14:22,763
 được vẫn rất khác nhau. Trên cả
 đồng bằng, khác biệt nhỏ đó có thể
 
-141
-00:15:28,122 --> 00:15:36,121
+134
+00:14:22,763 --> 00:14:30,396
 thành hoa văn nhìn được từ trên cao.
 Câu khó hơn là quá trình nào khởi
 
-142
-00:15:36,121 --> 00:15:42,120
+135
+00:14:30,396 --> 00:14:36,120
 tạo một vòng cụ thể và quá
 trình nào giữ nó trống.
 
-143
-00:15:42,120 --> 00:15:50,019
-Ở Jagkop, mười lăm vòng mới mở ra
+136
+00:14:36,120 --> 00:14:43,753
+Ở Jagkop, mười lăm vòng chưa từng
+xuất hiện trong các ảnh trước đó, kể
+
+137
+00:14:43,753 --> 00:14:51,291
+cả ảnh vệ tinh năm 2012, đã mở ra
 trong cùng năm mưa mà hơn một nghìn
 
-144
-00:15:50,019 --> 00:15:57,918
+138
+00:14:51,291 --> 00:14:58,829
 vòng bắt đầu khép lại. Nếu có thể
 đào dưới một vòng mới trong ba tuần
 
-145
-00:15:57,918 --> 00:16:06,517
+139
+00:14:58,829 --> 00:15:07,034
 đầu sau mưa, bạn chờ thấy gì: rễ bị ăn
 hay rễ còn nguyên trong cát đang khô?
