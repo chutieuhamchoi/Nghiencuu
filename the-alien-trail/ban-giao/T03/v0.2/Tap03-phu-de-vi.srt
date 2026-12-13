@@ -1,0 +1,450 @@
+1
+00:00:00,000 --> 00:00:06,316
+Kính Parkes đang hướng về Proxima Centauri
+thì một vạch vô tuyến hẹp gần 982
+
+2
+00:00:06,356 --> 00:00:13,519
+megahertz trôi qua các phép đo này. Vạch
+xuất hiện trong các lượt quét mục tiêu và
+
+3
+00:00:13,559 --> 00:00:21,570
+ban đầu vắng mặt ở các lượt đối chứng.
+Bằng chứng nào sẽ cho biết tín hiệu đến từ
+
+4
+00:00:21,610 --> 00:00:24,960
+ngôi sao hay từ thiết bị điện tử?
+
+5
+00:00:28,000 --> 00:00:36,237
+Cuối tháng tư và đầu tháng năm năm 2019,
+một chiến dịch quan sát theo dõi các đợt
+
+6
+00:00:36,277 --> 00:00:43,135
+bùng sáng của Proxima Centauri. Proxima đủ
+gần để giới thiên văn nghiên cứu bằng
+
+7
+00:00:43,175 --> 00:00:51,412
+nhiều thiết bị, và Parkes có thể lưu dữ
+liệu trên một dải tần rộng trong khi nhóm
+
+8
+00:00:51,452 --> 00:00:59,689
+tiến hành chiến dịch. Các bản ghi đó cho
+Shane Smith và cộng sự chạy một thí nghiệm
+
+9
+00:00:59,729 --> 00:01:07,966
+thứ hai. Họ tìm tín hiệu có năng lượng tập
+trung trong một khoảng tần số rất nhỏ.
+
+10
+00:01:08,006 --> 00:01:16,243
+Chảo vô tuyến nhạy nhất theo hướng nó đang
+ngắm. Năng lượng từ một máy phát mạnh cũng
+
+11
+00:01:16,283 --> 00:01:24,520
+có thể tới từ hướng khác. Những người quan
+sát biết điều đó trước khi tìm trong dữ
+
+12
+00:01:24,560 --> 00:01:33,716
+liệu. Một vệt hẹp gần một ngôi sao xác
+định là lý do để xem kỹ hơn các lượt quét.
+
+13
+00:01:33,756 --> 00:01:43,373
+Phép đo cần cho thấy khi ấy chảo đang làm
+gì và điều gì xảy ra khi nó hướng sang nơi
+
+14
+00:01:43,413 --> 00:01:52,569
+khác. Hãy nhìn hai trục để hiểu vì sao vệt
+thu hút sự chú ý. Tần số chạy ngang đồ
+
+15
+00:01:52,609 --> 00:02:00,846
+thị. Thời gian chạy theo trục kia. Tại mỗi
+thời điểm, công suất bất thường bị dồn vào
+
+16
+00:02:00,886 --> 00:02:09,123
+một phần rất hẹp của dải. Qua các thời
+điểm liên tiếp, tần số dịch chuyển, để lại
+
+17
+00:02:09,163 --> 00:02:18,320
+một đường chéo mảnh. Một đợt bùng sáng dải
+rộng sẽ để lại dấu khác. Độ hẹp và độ trôi
+
+18
+00:02:18,360 --> 00:02:26,597
+khiến vệt phù hợp với dạng tín hiệu mà
+cuộc tìm kiếm được thiết kế để bắt. Nhóm
+
+19
+00:02:26,637 --> 00:02:35,794
+Smith tìm thấy sự kiện trong các quan sát
+ngày 29 tháng tư. Họ gọi nó là ứng viên số
+
+20
+00:02:35,834 --> 00:02:43,151
+một của Breakthrough Listen, hay BLC1. Cái
+tên giúp theo dấu một đặc điểm trong tập
+
+21
+00:02:43,191 --> 00:02:51,888
+dữ liệu lớn. Nó chưa nói có ai phát tín
+hiệu từ Proxima hay không. Dữ liệu đã qua
+
+22
+00:02:51,928 --> 00:03:01,085
+tìm kiếm tự động. Vì sao hệ thống giữ lại
+vệt này? Câu trả lời phụ thuộc vào gần như
+
+23
+00:03:01,125 --> 00:03:09,362
+mọi thứ quanh đường vạch: lịch quan sát,
+tần số lân cận và các tín hiệu khác trong
+
+24
+00:03:09,402 --> 00:03:13,960
+bản ghi chưa bao giờ được chọn làm ứng
+viên.
+
+25
+00:03:17,000 --> 00:03:24,858
+Kết quả đầu tiên trông mạnh hơn khi xếp
+các quan sát cạnh nhau. Có lượt ngắm
+
+26
+00:03:24,898 --> 00:03:32,291
+Proxima và có lượt ngắm các hướng đối
+chứng. Trong một số ô Proxima, một đường
+
+27
+00:03:32,331 --> 00:03:41,119
+chéo hẹp vẫn hiện rõ. Ở các lượt đối chứng
+dùng cho kiểm tra ban đầu, vệt đặc trưng
+
+28
+00:03:41,159 --> 00:03:49,481
+ấy không xuất hiện. Lịch quan sát cho phép
+thử xem vệt có bám theo mục tiêu trong
+
+29
+00:03:49,521 --> 00:03:58,773
+điều kiện của các lượt quét đó hay không.
+Có vài chi tiết dễ bỏ qua trên đồ thị. Màu
+
+30
+00:03:58,813 --> 00:04:06,671
+biểu thị công suất thu được, còn phép
+chuẩn hóa giúp nhìn ra dạng vệt trong từng
+
+31
+00:04:06,711 --> 00:04:15,498
+ô. Mức nền có thể đổi giữa các lượt quét.
+Vệt cũng vắng trong một số quan sát hướng
+
+32
+00:04:15,538 --> 00:04:23,861
+về Proxima. Nguồn có thể yếu đi và tín
+hiệu nhiễu cũng vậy. Ràng buộc hữu ích là
+
+33
+00:04:23,901 --> 00:04:33,153
+thứ tự chính xác của các lần có và không
+thấy, cùng tần số và độ trôi khi vệt xuất
+
+34
+00:04:33,193 --> 00:04:41,051
+hiện. Tín hiệu ở gần 982,002 megahertz.
+Bài báo đi kèm ghi lần phát hiện đầu tiên
+
+35
+00:04:41,091 --> 00:04:48,484
+ở 982,0024 megahertz. Giữ thêm các chữ số
+giúp người khác tìm lại trong cùng bản
+
+36
+00:04:48,524 --> 00:04:57,776
+ghi. Họ có một dấu cụ thể để tái hiện,
+thay vì chỉ biết một vị trí gần đúng trong
+
+37
+00:04:57,816 --> 00:05:06,603
+dải. Nhóm có thể so hình dạng với các tín
+hiệu tìm được trong một cuộc tìm kiếm rộng
+
+38
+00:05:06,643 --> 00:05:15,895
+hơn. Họ cũng có thể hỏi đặc tính ấy có phù
+hợp với thiết bị hoặc máy phát đã biết
+
+39
+00:05:15,935 --> 00:05:24,722
+không. Kiểm tra ban đầu rút số lượng tín
+hiệu xuống còn một ứng viên có thể xem kỹ.
+
+40
+00:05:24,762 --> 00:05:33,549
+Kết quả sẽ mạnh hơn nhiều nếu thiết bị độc
+lập đo được cùng tín hiệu từ cùng hướng.
+
+41
+00:05:33,589 --> 00:05:41,912
+Lúc này dữ liệu Parkes vẫn chịu sự bất
+định của một thiết bị và một tập các
+
+42
+00:05:41,952 --> 00:05:50,274
+khoảng quan sát. Điều đó dẫn tới câu hỏi
+khác. Liệu bản ghi rộng hơn của chính máy
+
+43
+00:05:50,314 --> 00:05:59,566
+thu có manh mối về thứ tạo ra vệt, dù
+quanh tần số ban đầu chưa thấy tín hiệu đi
+
+44
+00:05:59,606 --> 00:06:00,960
+kèm rõ ràng?
+
+45
+00:06:04,000 --> 00:06:12,449
+Sofia Sheikh và cộng sự tìm các vệt liên
+quan. Họ nhìn ra ngoài tần số BLC1 và so
+
+46
+00:06:12,489 --> 00:06:21,386
+các vệt có hình dạng và độ trôi tương tự.
+Họ tìm thấy một nhóm vệt giống nó, kể cả
+
+47
+00:06:21,426 --> 00:06:29,875
+trong các quan sát hướng khỏi Proxima. Từ
+các ví dụ đó, nhóm có thể xem vị trí trên
+
+48
+00:06:29,915 --> 00:06:37,917
+cả dải vô tuyến và thử xem khoảng cách
+giữa chúng có theo quy luật không. Đây là
+
+49
+00:06:37,957 --> 00:06:46,407
+lý do cách đó hiệu quả. Nếu các tín hiệu
+đơn tần gặp nhau trong một hệ thống trộn
+
+50
+00:06:46,447 --> 00:06:54,896
+tín hiệu, tín hiệu mới có thể xuất hiện ở
+những tổ hợp của tần số ban đầu. Khoảng
+
+51
+00:06:54,936 --> 00:07:03,386
+cách giữa chúng có thể lưu thông tin về
+mạch điện tử đã tạo ra chúng. Trong một số
+
+52
+00:07:03,426 --> 00:07:11,875
+tổ hợp, tín hiệu đang trôi có thể để lại
+vệt liên quan với chiều trôi ngược lại. Sự
+
+53
+00:07:11,915 --> 00:07:19,917
+kiện gốc có thể trông khác thường khi đồ
+thị chỉ cắt quanh nó. Trên phạm vi rộng
+
+54
+00:07:19,957 --> 00:07:28,854
+hơn, các vệt khác cho thấy dạng ấy đã xuất
+hiện nhiều lần. Các con số làm rõ kết quả.
+
+55
+00:07:28,894 --> 00:07:36,896
+Trong 111 kết quả tự động có cùng kiểu
+trôi, 36 vệt giống BLC1. Một cuộc tìm kiếm
+
+56
+00:07:36,936 --> 00:07:44,492
+riêng còn thấy 27 vệt giống theo chiều
+trôi ngược, trong 310 kết quả có độ trôi
+
+57
+00:07:44,532 --> 00:07:52,088
+âm. Vị trí của chúng có quy luật. Một nhóm
+cách nhau theo bội số của 133,33
+
+58
+00:07:52,128 --> 00:07:59,237
+megahertz. Hai chuỗi khớp với một bộ dao
+động đồng hồ chạy gần đúng hai megahertz,
+
+59
+00:07:59,277 --> 00:08:07,279
+một linh kiện rất phổ biến trong thiết bị
+điện tử. Một số vệt liên quan xuất hiện
+
+60
+00:08:07,319 --> 00:08:13,981
+trong lượt quét hướng khỏi Proxima. Giả
+thuyết nguồn tại ngôi sao phải giải thích
+
+61
+00:08:14,021 --> 00:08:22,024
+vì sao các đặc điểm gắn với nó giống một
+nhóm vệt xuất hiện ở hướng khác. Hiện
+
+62
+00:08:22,064 --> 00:08:30,513
+tượng trộn trong môi trường thiết bị đã
+cho một lý do cho các mối liên hệ đó. Hãy
+
+63
+00:08:30,553 --> 00:08:38,556
+so vệt gốc với các cửa sổ quanh các vệt
+liên quan. Trong một cửa sổ, vạch nghiêng
+
+64
+00:08:38,596 --> 00:08:47,045
+cùng chiều. Ở cửa sổ khác, tần số đi theo
+chiều ngược lại. Điều nối chúng là quan hệ
+
+65
+00:08:47,085 --> 00:08:55,534
+giữa các tần số đo được trên dải máy thu.
+Trong phân tích công bố, kết quả dựa vào
+
+66
+00:08:55,574 --> 00:09:03,130
+việc nhìn đồng thời hai dạng bằng chứng:
+hình dạng các đường giống nhau và vị trí
+
+67
+00:09:03,170 --> 00:09:11,173
+chúng xuất hiện có quy luật. Mỗi dạng giúp
+dạng kia đáng được xem xét hơn. Nhóm cũng
+
+68
+00:09:11,213 --> 00:09:18,769
+quay lại quan sát bầu trời. Parkes lại
+quan sát Proxima vào tháng 11 năm 2020 và
+
+69
+00:09:18,809 --> 00:09:26,811
+tháng 4, tháng 5 năm 2021. BLC1 không trở
+lại. Riêng sự im lặng đó chứng minh được
+
+70
+00:09:26,851 --> 00:09:33,960
+rất ít. Đặt cạnh nhóm vệt tương tự, nó phù
+hợp với cùng cách giải thích.
+
+71
+00:09:37,000 --> 00:09:45,554
+Kết quả này chưa cần chỉ ra chính xác
+thiết bị nào gây nhiễu. Muốn quy cho một
+
+72
+00:09:45,594 --> 00:09:54,148
+thiết bị cụ thể, cần thêm bằng chứng. Nhóm
+phải tái tạo được tổ hợp tín hiệu liên
+
+73
+00:09:54,188 --> 00:10:03,697
+quan hoặc nhận diện thiết bị có nhật ký và
+tần số khớp sự kiện. Bản ghi Parkes đã đủ
+
+74
+00:10:03,737 --> 00:10:12,768
+để nhận ra loại nguồn gốc. Bằng chứng yếu
+hơn khi hỏi thiết bị nằm ở đâu hay nhiễu
+
+75
+00:10:12,808 --> 00:10:22,317
+đi đường nào vào máy thu. Đó là điểm khác
+nhau giữa một lần quan sát lại thất bại và
+
+76
+00:10:22,357 --> 00:10:30,434
+một lời giải thành công. Nhóm vệt trong
+kho gốc đem lại một loại bằng chứng khác.
+
+77
+00:10:30,474 --> 00:10:39,505
+Nó cung cấp những ví dụ mà nhóm phát hiện
+chưa dùng để chọn BLC1. Nó cũng giải thích
+
+78
+00:10:39,545 --> 00:10:48,577
+vì sao sự kiện bắt chước tín hiệu xa đủ
+giống để được đưa lên xem xét. Hãy nghĩ
+
+79
+00:10:48,617 --> 00:10:57,171
+đến người quan sát khi phần mềm đánh dấu
+một vệt nghiêng khác. Xem kỹ đồ thị gốc
+
+80
+00:10:57,211 --> 00:11:06,242
+vẫn quan trọng. Giữ một cửa sổ tần số rộng
+hơn và các quan sát nằm ngoài lượt chọn
+
+81
+00:11:06,282 --> 00:11:14,836
+đầu tiên cũng có ích. Những tệp ấy có thể
+chứa một phép kiểm xác nhận nguyên nhân
+
+82
+00:11:14,876 --> 00:11:22,475
+thông thường. BLC1 trông hứa hẹn vì góc
+nhìn hẹp khiến khó thấy một số nguyên
+
+83
+00:11:22,515 --> 00:11:31,069
+nhân. Góc nhìn rộng đã biến vệt nổi bật
+thành một thành viên của nhóm có thể nhận
+
+84
+00:11:31,109 --> 00:11:40,140
+diện. Đó là điều nhóm xác minh tìm kiếm:
+cách giải thích sự kiện có thể dự đoán một
+
+85
+00:11:40,180 --> 00:11:43,960
+dấu hiệu ở nơi khác trong bản ghi.
+
+86
+00:11:47,000 --> 00:11:54,917
+Giờ hãy hình dung trong các lượt quét ban
+đầu, một kính khác ngắm cùng hướng bằng
+
+87
+00:11:54,957 --> 00:12:03,811
+máy thu riêng. Giả sử nó cũng để lại một
+vệt, hoặc bản ghi vẫn trống. Hai kết quả
+
+88
+00:12:03,851 --> 00:12:12,705
+cho ta thông tin khác nhau, tùy vào những
+gì thiết bị kia có khả năng thấy. Nếu cả
+
+89
+00:12:12,745 --> 00:12:21,130
+hai cùng thấy tín hiệu, thời gian và tần
+số phải khớp sau khi hiệu chỉnh theo phép
+
+90
+00:12:21,170 --> 00:12:30,024
+đo của mỗi máy thu. Vậy một kính thứ hai
+thực sự cần tái hiện những phần nào của
+
+91
+00:12:30,064 --> 00:12:30,960
+ứng viên?
