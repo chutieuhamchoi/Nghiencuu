@@ -11,7 +11,7 @@
 .stagepanel{background:white;border:1px solid #cddeda;border-top:0;border-radius:0 0 12px 12px;padding:18px 20px}
 .eps{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}.eps button{border:1px solid #b9cfca;background:#f4f7f6;color:#172d32;border-radius:999px;padding:6px 12px;font-size:.9rem;text-align:left}.eps button[aria-selected=true]{background:#075f50;border-color:#075f50;color:white}.eps button[hidden]{display:none}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-left:6px;vertical-align:middle;border:1px solid rgba(0,0,0,.25)}
-.s0{background:#c3cfcc}.s1{background:#e8a33a}.s2{background:#3d7fd1}.s3{background:#1f9d5b}
+.s0{background:#c3cfcc}.s1{background:#e8a33a}.s2{background:#3d7fd1}.s3{background:#1f9d5b}.s4{background:#11694f;color:white}
 .badge{display:inline-block;padding:1px 9px;border-radius:999px;font-size:.8rem;font-weight:700;color:#172d32}.badge.s2,.badge.s3{color:white}
 .empty{color:#405e59;font-style:italic}
 .tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}.track{border:1px solid #cddeda;border-radius:10px;padding:14px 16px;background:#fbfdfc}.track h4{margin:0 0 4px;font-size:1.05rem}.plan{color:#405e59;margin:0 0 12px}
@@ -2638,7 +2638,8 @@ const RESEARCH_SCRIPTS = {
     "**Cue 6.1-s3 · ~12:06** — On: “Beside it, leave the places for the pointing log, the raw samples and the independent record.” | Picture + source: Continue the same comparison from cue 6.1. At “Beside it, leave the places for the pointing log, the raw samples and the independent record.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Use the authored panel for this step; cite Ehman original 6EQUJ5 printout [1]. | Text: OBSERVATION · CONTEXT · INDEPENDENT RECORD | Label: ILLUSTRATION · based on Ehman original 6EQUJ5 printout [1] | Exit on: Episode cut | Fallback: Use an authored static panel for “OBSERVATION · CONTEXT · INDEPENDENT RECORD”. Show only the comparison or operation named here: Beside it, leave the places for the pointing log, the raw samples and the independent record. Label it ILLUSTRATION; cite Ehman original 6EQUJ5 printout [1]. | A 0 s · B 0 s · C 22 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending"
   ]
 };
-const STATUSES = ['Lên kế hoạch','Đang thực hiện','Đã hoàn thành','Đã đăng'];
+const HANDOFF_READY = 'Sẵn sàng bàn giao sản xuất';
+const STATUSES = ['Lên kế hoạch','Đang thực hiện','Đã hoàn thành','Đã đăng',HANDOFF_READY];
 const TRACKS = {
   video: {label:'Video nghiên cứu', duration:'12–18 phút'},
   short: {label:'Short AI · Giả tưởng', duration:'20–35 giây'}
@@ -2660,7 +2661,7 @@ function save(k,v){ try { localStorage.setItem(PREFIX+k,v); } catch { storageOk=
 const pad = n => String(n).padStart(2,'0');
 const statusKey = (n,t) => `${n}-${t}`;              // giữ khóa cũ của bản trước
 const fieldKey = (n,t,f) => `${n}-${t}-${f}`;
-function getStatus(n,t){ const v = load(statusKey(n,t)); return STATUSES.includes(v) ? v : (t === 'video' && RESEARCH_SCRIPTS[n] ? 'Đang thực hiện' : 'Lên kế hoạch'); }
+function getStatus(n,t){ const v = load(statusKey(n,t)); return STATUSES.includes(v) ? v : (t === 'video' && RESEARCH_SCRIPTS[n] ? HANDOFF_READY : 'Lên kế hoạch'); }
 function getField(n,t,f){ const v = load(fieldKey(n,t,f)); if (v !== null) return v; return f==='duration' ? TRACKS[t].duration : ''; }
 const isUrl = s => /^https?:\/\/\S+$/i.test(s.trim());
 const el = (tag, attrs={}, ...kids) => { const e=document.createElement(tag); for (const [k,v] of Object.entries(attrs)) { if (k==='text') e.textContent=v; else if (k==='html') e.innerHTML=v; else e.setAttribute(k,v); } for (const c of kids) if (c) e.append(c); return e; };
@@ -2729,13 +2730,15 @@ function buildEpisode(ep){
   for (const t of ['video','short']) {
     const box = el('section',{class:'track','aria-label':`${TRACKS[t].label} – tập ${pad(n)}`});
     const badge = el('span',{class:'badge'});
-    box.append(el('h4',{},TRACKS[t].label,' ',badge), el('p',{class:'plan',html:t==='video'?ep.video:ep.short}));
+    const handoffReady = t === 'video' && RESEARCH_SCRIPTS[n];
+    const headingBadge = handoffReady ? el('span',{class:'badge s4',text:HANDOFF_READY}) : badge;
+    box.append(el('h4',{},TRACKS[t].label,' ',headingBadge), el('p',{class:'plan',html:t==='video'?ep.video:ep.short}));
     if (t === 'video' && RESEARCH_SCRIPTS[n]) {
       const episodeCode = pad(n);
       const packagePath = `ban-giao/T${episodeCode}`;
       const details = n === 4 ? ' · E01 chờ duyệt' : '';
       box.append(
-        el('p',{class:'plan'},el('strong',{text:'Sẵn sàng bàn giao sản xuất'+details}),' · Hồ sơ v0.2'),
+        el('p',{class:'plan',text:'Hồ sơ v0.2'+details}),
         el('p',{class:'plan'},
           el('a',{class:'btn',href:`${packagePath}/TAT-${episodeCode}-Video-v0.2.zip`,download:'',text:`Tải hồ sơ bàn giao T${episodeCode} (ZIP)`}),
           ' · ',
@@ -2744,12 +2747,12 @@ function buildEpisode(ep){
       );
     }
     const sel = el('select',{'data-key':statusKey(n,t),id:`st-${n}-${t}`});
-    STATUSES.forEach(s => sel.append(el('option',{text:s})));
+    STATUSES.filter(s => t === 'video' || s !== HANDOFF_READY).forEach(s => sel.append(el('option',{text:s})));
     sel.value = getStatus(n,t);
     const paint = () => { badge.className = 'badge s'+STATUSES.indexOf(sel.value); badge.textContent = sel.value; };
     paint();
     sel.addEventListener('change',()=>{ save(statusKey(n,t),sel.value); paint(); refresh(); });
-    box.append(el('div',{class:'field'}, el('label',{for:sel.id,text:'Trạng thái'}), sel));
+    box.append(el('div',{class:'field'}, el('label',{for:sel.id,text:handoffReady ? 'Trạng thái theo dõi trên máy này' : 'Trạng thái'}), sel));
     let row = null;
     for (const f of FIELDS) {
       if (f.only && f.only!==t) continue;
