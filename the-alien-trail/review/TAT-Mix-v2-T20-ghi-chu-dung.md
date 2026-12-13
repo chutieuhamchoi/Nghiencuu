@@ -1,7 +1,7 @@
 # TAT · T20 pilot mix v2 · Ghi chú dựng
 
-- **Trạng thái:** V2 đã chốt làm bản mix pilot T20 sau vòng đo A/B V0.9f.
-- **File pilot chốt:** `the-alien-trail/pilot/T20/T20-pilot-mix-v2.mp3`
+- **Trạng thái:** V2 là bản đối chiếu sau vòng đo A/B V0.9f. [V3 là bản mix pilot T20 đã chốt](TAT-Mix-v3-T20-chot.md).
+- **File đối chiếu v2:** `the-alien-trail/pilot/T20/T20-pilot-mix-v2.mp3`
   - SHA-256 `5bfc08ab02795d33be5933dff14a766a9a1678a4703bd1619af3410640f89018`
   - MP3 320 kbps, 48 kHz stereo, dài 748,032 s
 - **Bản cũ giữ nguyên:** `the-alien-trail/pilot/T20/` (audio-00…11.bin), SHA-256 `76d5e51a…c785a937`.
