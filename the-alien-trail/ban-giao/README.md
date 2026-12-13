@@ -1,5 +1,7 @@
 # The Alien Trail · Hồ sơ bàn giao mùa 1 · v0.3
 
+[Bảng căn cue theo câu neo T01–T20](can-cue-v0.3/README.md) · Mốc làm việc dự kiến theo lời v0.3.
+
 20 ZIP theo thứ tự T01 → T20. Mỗi ZIP có kịch bản, lời thu, CSV, chapters, SRT tiếng Việt và README. Mốc được ước tính theo bản lời sửa ở 113 từ/phút, giữ các khoảng nghỉ cuối chương. Căn lại theo bản thu, khóa asset/credit trước khi xuất và đo master ở vòng dựng. Trạng thái “Sẵn sàng bàn giao sản xuất” là trạng thái bộ hồ sơ, chưa ghi nhận đã giao cho đối tác. 
 
 T04 giữ end card khô. T14 thêm phép thử khoáng–hữu cơ. T05, T08, T11, T15, T19 giữ định dạng tập ngắn. Với T16/T17, kiểm bản nguồn và quyền tái sử dụng, hoặc dùng phương án thay thế trong cue. [Quy trình](../QUY-TRINH.md) · [Review V1.0](../review/TAT-Review-V1.0-cham-diem-20-tap.md) · [Bản v0.2 đối chiếu](https://github.com/chutieuhamchoi/Nghiencuu/blob/820d7a4552373e85a12416ab6e83606106a38436/the-alien-trail/ban-giao/README.md)
