@@ -1,0 +1,414 @@
+1
+00:00:00,000 --> 00:00:06,815
+Vệt vô tuyến mảnh này đến từ Voyager 1.
+Đài Green Bank biết nguồn phát. Vệt trông
+
+2
+00:00:06,855 --> 00:00:14,476
+rõ và trôi tần số, như một tín hiệu từ
+không gian có thể biểu hiện. Máy phát của
+
+3
+00:00:14,516 --> 00:00:22,137
+con người cũng có thể để lại những đặc
+điểm đó. Làm sao phân biệt tín hiệu từ bầu
+
+4
+00:00:22,177 --> 00:00:24,960
+trời với nhiễu gần Trái Đất hơn?
+
+5
+00:00:25,000 --> 00:00:33,080
+Phổ vô tuyến cho biết công suất phân bố
+theo tần số ra sao. Xếp nhiều phổ liên
+
+6
+00:00:33,120 --> 00:00:41,650
+tiếp lên nhau, một tín hiệu đơn tần kéo
+dài sẽ vẽ thành đường. Máy phát có thể tập
+
+7
+00:00:41,690 --> 00:00:50,221
+trung công suất vào dải hẹp, giúp đường đó
+dễ nhận ra. Bộ dao động trong thiết bị tại
+
+8
+00:00:50,261 --> 00:00:59,243
+chỗ cũng làm được vậy. Biểu đồ cho ta một
+phép đo để so sánh. Chỉ nhìn hình dạng thì
+
+9
+00:00:59,283 --> 00:01:07,813
+nguồn vẫn chưa rõ. Hãy nhìn dọc cạnh dưới
+của một hàng. Trục đó cho biết tần số thu
+
+10
+00:01:07,853 --> 00:01:16,835
+được. Nhìn lên các hàng liên tiếp, ta thấy
+đặc điểm tồn tại bao lâu và tần số có đổi
+
+11
+00:01:16,875 --> 00:01:25,857
+không. Vệt Voyager có máy phát đã biết. Ta
+có thể dự đoán vị trí tàu và so đường đo
+
+12
+00:01:25,897 --> 00:01:33,525
+được với chuyển động của nó. Một vệt chưa
+giải thích cho cùng loại phép đo, nhưng
+
+13
+00:01:33,565 --> 00:01:41,194
+thiếu vị trí và máy phát đã biết. Tại
+Parkes, cả một nhóm xung trông giống thứ
+
+14
+00:01:41,234 --> 00:01:47,960
+có thể đến từ bầu trời. Hình dạng của
+chúng chưa giúp xác định nguồn.
+
+15
+00:01:51,000 --> 00:01:59,355
+Chuyển động tương đối thay đổi có thể làm
+dịch tần số thu được. Điều đó bao gồm cả
+
+16
+00:01:59,395 --> 00:02:07,309
+chuyển động của máy thu. Phần mềm tìm kiếm
+cộng công suất dọc theo vệt nghiêng để làm
+
+17
+00:02:07,349 --> 00:02:16,146
+nổi tín hiệu yếu. Bộ dao động cũng có thể
+trôi khi điều kiện thay đổi. Qua bộ lọc độ
+
+18
+00:02:16,186 --> 00:02:24,983
+dốc giúp ứng viên đáng xem kỹ hơn. Câu hỏi
+tiếp theo là độ trôi có đi cùng hướng quan
+
+19
+00:02:25,023 --> 00:02:32,495
+sát trên trời trong một phép đo riêng
+không. Hãy hình dung phần mềm làm rõ vệt
+
+20
+00:02:32,535 --> 00:02:40,890
+bằng cách bám theo độ dốc. Nó đã tìm được
+một mẫu hữu ích trong bản ghi. Giờ hãy
+
+21
+00:02:40,930 --> 00:02:49,286
+dùng thời gian và hướng quan sát để đưa ra
+dự đoán độc lập. Trái Đất tự quay và
+
+22
+00:02:49,326 --> 00:02:57,239
+chuyển động theo quỹ đạo làm thay đổi vận
+tốc máy thu theo đường ngắm. Máy phát giả
+
+23
+00:02:57,279 --> 00:03:05,193
+định cũng có thể chuyển động. Khi so sánh,
+hãy gắn nhãn riêng cho các hiệu ứng đó.
+
+24
+00:03:05,233 --> 00:03:14,030
+Một độ dốc chưa giải thích là lý do để
+kiểm tra kính hướng về đâu và còn tín hiệu
+
+25
+00:03:14,070 --> 00:03:22,425
+nào trong dải. Độ dốc khớp nghĩa là một dự
+đoán đúng. Thiết bị hoặc nhiễu tình cờ tạo
+
+26
+00:03:22,465 --> 00:03:25,960
+độ trôi tương tự vẫn là khả năng.
+
+27
+00:03:29,000 --> 00:03:38,926
+Khi quay kính đi, một nguồn nhỏ trên trời
+lẽ ra yếu đi. Nhiễu có thể vẫn hiện ở cả
+
+28
+00:03:38,966 --> 00:03:47,397
+hai hướng. Hãy hình dung một thiết bị tại
+chỗ tắt đúng lúc quét đối chứng. Thí
+
+29
+00:03:47,437 --> 00:03:56,865
+nghiệm đó sẽ khiến hoạt động của nó có vẻ
+đi theo hướng ngắm. So sánh đồng thời thay
+
+30
+00:03:56,905 --> 00:04:06,333
+một phần mơ hồ về thời điểm bằng phép đo
+hướng mới. Thí nghiệm có thể sai theo một
+
+31
+00:04:06,373 --> 00:04:15,801
+cách đơn giản. Lượt đầu thấy một vệt, rồi
+kính quay đi và vệt biến mất. Nếu máy phát
+
+32
+00:04:15,841 --> 00:04:25,268
+địa phương vừa tắt, hai khung ấy sẽ có vẻ
+đáng khích lệ. Quay lại mục tiêu để xem
+
+33
+00:04:25,308 --> 00:04:35,235
+vệt có trở lại và tiếp tục bám hướng ngắm
+không. Nếu có thể, so các máy thu độc lập
+
+34
+00:04:35,275 --> 00:04:43,706
+trong cùng khoảng thời gian. Hãy thiết kế
+phép đo tiếp theo để hai cách giải thích
+
+35
+00:04:43,746 --> 00:04:52,177
+cho kết quả dự đoán khác nhau. Chương
+trình lưu lịch quan sát chính xác cho phép
+
+36
+00:04:52,217 --> 00:05:00,648
+làm việc đó. Một bộ ảnh chỉ chọn khung
+dương tính có thể che mất khoảng trống.
+
+37
+00:05:00,688 --> 00:05:09,119
+Chuỗi có và không còn phụ thuộc trường
+nhìn của thiết bị. Nguồn trên trời có thể
+
+38
+00:05:09,159 --> 00:05:19,085
+vẫn hiện sau khi quay nhẹ vì còn ở vùng
+nhạy của búp sóng. Máy phát mạnh ở gần có
+
+39
+00:05:19,125 --> 00:05:28,553
+thể đi vào qua phần đáp ứng yếu với nguồn
+thiên văn nhưng đủ mạnh với nhiễu. Vì vậy
+
+40
+00:05:28,593 --> 00:05:39,018
+đừng tìm một góc tách kỳ diệu trên sơ đồ.
+Hãy ghi độ lệch góc thực tế và so tác động
+
+41
+00:05:39,058 --> 00:05:47,987
+với một tín hiệu đã biết nguồn. Thay đổi
+hướng thiết bị, thay vì chỉ phân loại tín
+
+42
+00:05:48,027 --> 00:05:55,960
+hiệu theo vẻ ngoài, giúp nhóm thử tín hiệu
+đi vào máy thu bằng cách nào.
+
+43
+00:05:59,000 --> 00:06:08,418
+Vậy thứ gì tạo ra những xung giống tín
+hiệu từ trời? Ở Parkes, câu đố là một xung
+
+44
+00:06:08,458 --> 00:06:17,378
+ngắn trải trên nhiều tần số. Các thành
+phần tần số thấp đến muộn hơn, tạo một vệt
+
+45
+00:06:17,418 --> 00:06:26,338
+quét giống dạng mà giới thiên văn chờ thấy
+ở một số xung ngoài không gian. Những sự
+
+46
+00:06:26,378 --> 00:06:35,298
+kiện này được gọi là peryton. Vệt quét là
+quan sát cần giải thích. Bản thân nó chưa
+
+47
+00:06:35,338 --> 00:06:44,258
+phải lời giải. Emily Petroff và cộng sự
+tìm một phép đo thứ hai ở ngoài dải thu
+
+48
+00:06:44,298 --> 00:06:52,720
+thông thường của kính. Một máy giám sát
+nhiễu có thể theo dõi dải khác. Khi sự
+
+49
+00:06:52,760 --> 00:07:02,178
+kiện hiện trên kính, nhóm hỏi còn điều gì
+diễn ra cùng lúc. Một số sự kiện đi kèm
+
+50
+00:07:02,218 --> 00:07:10,142
+phát xạ trong dải 2,3 đến 2,5 gigahertz.
+Bản thân peryton được phát hiện quanh 1,4
+
+51
+00:07:10,182 --> 00:07:18,107
+gigahertz. Thiết bị riêng cho một manh mối
+bên ngoài hình ảnh ban đầu. Cách giải
+
+52
+00:07:18,147 --> 00:07:27,067
+thích thiên văn vẫn phải tính đến phát xạ
+đi kèm gần đài, trong khi nguồn từ thiết
+
+53
+00:07:27,107 --> 00:07:37,520
+bị có thể đem ra thử tại chỗ. Hãy đặt hai
+phép đo trên cùng đồng hồ và giữ riêng các
+
+54
+00:07:37,560 --> 00:07:47,476
+trục tần số. Nếu sự kiện đồng thời, có lý
+do để điều tra mối liên hệ. Chỉ riêng đồng
+
+55
+00:07:47,516 --> 00:07:50,960
+hồ chưa chỉ ra thiết bị nào.
+
+56
+00:07:54,000 --> 00:08:04,112
+Nhóm thử các lò vi sóng tại đài. Trong một
+số điều kiện, mở cửa trước khi lò chạy hết
+
+57
+00:08:04,152 --> 00:08:13,249
+chu kỳ tạo ra xung mà kính có thể ghi
+thành peryton. Hướng quan sát có ý nghĩa:
+
+58
+00:08:13,289 --> 00:08:22,893
+kính phải nhìn theo hướng cho phát xạ đến
+được máy thu. Phép thử gắn một thao tác có
+
+59
+00:08:22,933 --> 00:08:32,538
+kiểm soát với mẫu đã thấy trên thiết bị.
+Mối liên hệ đó mạnh hơn việc tìm thấy một
+
+60
+00:08:32,578 --> 00:08:42,182
+thiết bị đáng ngờ trong tòa nhà. Nó cũng
+giải thích vì sao thử ở hướng khác có thể
+
+61
+00:08:42,222 --> 00:08:52,334
+thất bại dù lời giải đúng. Hãy so lời giải
+được đề xuất với điều nhóm đã thay đổi. Họ
+
+62
+00:08:52,374 --> 00:09:01,978
+chọn thời điểm sự kiện lẽ ra xảy ra rồi
+kiểm phản ứng của kính và máy giám sát.
+
+63
+00:09:02,018 --> 00:09:10,607
+Nếu nguồn không tạo được hình dạng đó
+trong thiết bị dưới điều kiện đang xét, nó
+
+64
+00:09:10,647 --> 00:09:19,744
+đã trượt một phép thử. Nếu tái tạo được
+hình dạng đúng lúc dự đoán, mối liên hệ
+
+65
+00:09:19,784 --> 00:09:28,881
+mạnh hơn nhiều. Chuỗi bằng chứng đi từ
+manh mối trên thiết bị độc lập đến sự kiện
+
+66
+00:09:28,921 --> 00:09:38,018
+tái tạo theo yêu cầu. Các tín hiệu thoáng
+qua khác vẫn cần phép thử riêng. Bài học
+
+67
+00:09:38,058 --> 00:09:48,170
+vẫn áp dụng khi phần cứng và loại vệt thay
+đổi. Hãy trở lại một đêm có vệt mới mà
+
+68
+00:09:48,210 --> 00:09:56,799
+chưa biết cách giải thích tại chỗ. Ta
+không thể lấy thí nghiệm lò để quy mọi
+
+69
+00:09:56,839 --> 00:10:06,443
+xung quét về cùng nguồn. Điều có thể dùng
+lại là cách lập luận. Hãy lưu đủ quan sát
+
+70
+00:10:06,483 --> 00:10:15,580
+để xem ngoài dải phát hiện ban đầu. Đối
+chiếu đồng hồ với bản ghi thiết bị độc
+
+71
+00:10:15,620 --> 00:10:26,240
+lập. Khi có cơ chế thay thế cụ thể, hãy
+hỏi thay đổi có chủ ý nào sẽ tạo lại mẫu
+
+72
+00:10:26,280 --> 00:10:36,392
+đó. Nếu chưa tái tạo được ứng viên, giữ
+tệp và liệt kê điều kiện đã thử để đội sau
+
+73
+00:10:36,432 --> 00:10:40,960
+thiết kế được một phép thử thực sự mới.
+
+74
+00:10:44,000 --> 00:10:51,986
+Hãy bắt đầu lại với vệt đã biết nguồn. Ta
+có thể kiểm xem vệt có yếu khi quay kính
+
+75
+00:10:52,026 --> 00:11:00,013
+đi, độ trôi có phù hợp chuyển động dự đoán
+và tín hiệu từ các máy phát liên quan có
+
+76
+00:11:00,053 --> 00:11:07,638
+tiếp tục xuất hiện trong dải đó không. Ta
+có thể hỏi thiết bị khác có thấy tín hiệu
+
+77
+00:11:07,678 --> 00:11:15,263
+đi kèm không và nguồn nghi ở gần có tái
+tạo được đặc điểm đó không. Các phép kiểm
+
+78
+00:11:15,303 --> 00:11:23,289
+trả lời những câu hỏi khác nhau. Máy giám
+sát im lặng có thể bỏ sót dải cần xem. Lần
+
+79
+00:11:23,329 --> 00:11:30,513
+thử thất bại chỉ kiểm những điều kiện đã
+dùng. Không phép thử đơn lẻ nào giải quyết
+
+80
+00:11:30,553 --> 00:11:38,138
+cả hồ sơ. Mỗi phép loại bớt một số cách
+giải thích và chỉ ra việc cần thử tiếp.
+
+81
+00:11:38,178 --> 00:11:44,960
+Kết quả hữu ích là một vệt kèm lịch sử
+quan sát để người khác kiểm tra.
+
+82
+00:11:48,000 --> 00:11:54,658
+Năm 2019, một cuộc tìm kiếm hướng về ngôi
+sao gần chúng ta nhất phát hiện một vệt
+
+83
+00:11:54,698 --> 00:12:01,727
+hẹp đang trôi tần số. Nó vượt qua vòng
+sàng lọc đầu tiên. Tiếp theo, ta mở hồ sơ
+
+84
+00:12:01,767 --> 00:12:03,960
+quan sát về hướng Proxima Centauri.
