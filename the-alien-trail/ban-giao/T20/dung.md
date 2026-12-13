@@ -100,9 +100,9 @@ Suppose instead that the second screen is empty. Go back to the observing window
 
 The third decision comes before the two plots are aligned: each team saves its original result so a shared assumption cannot disappear into the combined plot. An observatory that hears the claimed frequency in advance still has to report what it measured and how it decided there was a line. If both groups run the same software, note that common dependency. If both can see the same satellite, note that too. Independence is a property of a specific test. Two files with different station names are useful because they give us a new way to test an explanation, provided we know which errors the files could share. If the two receivers use separate reference systems, preserve those references with their data so the reconciliation can be repeated. If both stations hear tonight's line, does it fall inside either of the two regions Big Ear could have seen?
 
-**Audio:** NO MUSIC · in on “The buffer is still filling. While one person saves” · music −∞ dB · out on “though they were independent measurements. If the second site” +1.5 s (provisional) (voice stays; source audio only if verified and intended) · ~02:11.0–02:44.3.
+**Audio:** NO MUSIC · in on “The buffer is still filling. While one person saves” · music −∞ dB · out on “what it actually measured. If the second site” +1.5 s (provisional) (voice stays; source audio only if verified and intended) · ~02:11.0–02:44.3.
 
-**Audio:** NO MUSIC · in on “independent measurements. If the second site sees a line,” +1.2 s (provisional) · music −∞ dB · out on “empty. Go back to the observing window. Perhaps the” +1.7 s (provisional) (voice stays; source audio only if verified and intended) · ~02:44.5–03:44.0.
+**Audio:** NO MUSIC · in on “actually measured. If the second site sees a line,” +1.2 s (provisional) · music −∞ dB · out on “empty. Go back to the observing window. Perhaps the” +1.7 s (provisional) (voice stays; source audio only if verified and intended) · ~02:44.5–03:44.0.
 
 **Audio:** B05 (BGM-WON-002, loop 1:59) · in on “empty. Go back to the observing window. Perhaps the” +1.7 s (provisional) · −20 dB under voice · out on “note that common dependency. If both can see the” +0.9 s (provisional) (1 s fade in after the full dry recall) · ~03:44.0–05:02.8 · file: mp3/BGM-WON-002_tat-hypothetical_loop.mp3.
 
@@ -156,7 +156,7 @@ The two modern files have to agree on what happened tonight before the teams can
 
 **Audio:** B01 (BGM-INV-002, loop 2:05) · in on “it. A subtraction only means something once” · −20 dB under voice · out on “to look. The two modern files have” (1 s fade in; 1 s fade out) · ~07:28.9–08:19.7 · file: mp3/BGM-INV-002_tat-investigate_loop.mp3.
 
-**Audio:** NO MUSIC · in on “to look. Look again at the two modern files” +1.3 s (provisional) · music −∞ dB · out on “modern files have to agree on what happened tonight” +1.6 s (provisional) (voice stays; source audio only if verified and intended) · ~08:20.3–08:27.3.
+**Audio:** NO MUSIC · in on “a good place to look. The two modern files” +1.3 s (provisional) · music −∞ dB · out on “modern files have to agree on what happened tonight” +1.6 s (provisional) (voice stays; source audio only if verified and intended) · ~08:20.3–08:27.3.
 
 **Audio:** B01 (BGM-INV-002, loop 2:05) · in on “the teams can make a historical claim.” · −20 dB under voice · out on “available measurements could be consistent with it,” (1 s fade in; 1 s fade out) · ~08:27.3–09:02.1 · file: mp3/BGM-INV-002_tat-investigate_loop.mp3.
 

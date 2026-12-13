@@ -51,9 +51,11 @@
 
 - `Tap04-moc-dung.csv` gồm 30 dòng hình và 24 dòng âm thanh. Các dòng chưa có mốc giữ hướng dẫn gốc để căn theo lời.
 - `Tap04-chapters.txt` dùng chung mốc đầu chương với kịch bản và lời thu.
-- `Tap04-phu-de-vi.srt` còn chờ dịch và kiểm, chưa đóng ZIP.
+- `Tap04-phu-de-vi.srt` dịch toàn bộ lời dẫn. Các mốc dự kiến dựa trên thời lượng từng chương và khoảng nghỉ. Căn lại từng khối theo giọng thu.
 - Lấy nhạc/SFX theo [kho nhạc](https://github.com/chutieuhamchoi/Nghiencuu/tree/main/nhac-nen). Theo [quy trình của kênh](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/QUY-TRINH.md), giữ riêng tư liệu gốc, minh họa và mô phỏng. Nếu quyền còn chờ, ưu tiên phương án thay thế trong cue và giữ nhãn nguồn.
+
+- **Trạng thái:** Sẵn sàng bàn giao sản xuất, còn E01 chờ chủ kênh duyệt (xem mục dưới). Lời chưa thu, nên mốc trong CSV, chapters và SRT là dự kiến; căn lại sau khi thu giọng.
 
 ## Điểm cần kiểm trước khi khóa timeline
 
-- Audio without timecode: E01 (BGM-THM-001, 15 s trial cut) · MUSIC PENDING · in on “A blank second record counts only if that telescope” +5
+- Audio without timecode: E01 (BGM-THM-001, 15 s trial cut) · MUSIC PENDING · in on “A blank second record counts only if that telescope” +5.0 s (provisional) · −20 dB under voice · out on episode cut. Cue này chỉ ảnh hưởng bước dựng hình và nhạc end card cuối tập (sau câu neo trên). Không chặn thu giọng, khóa lời hay dựng các chương. Nếu chưa duyệt khi tới bước end card, để im lặng phần nhạc và giữ hình end card.

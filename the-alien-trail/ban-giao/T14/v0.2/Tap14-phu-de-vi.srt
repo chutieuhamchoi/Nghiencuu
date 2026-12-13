@@ -1,0 +1,476 @@
+1
+00:00:00,000 --> 00:00:05,377
+Perseverance chụp được những đốm hình da
+báo trên một tảng đá Sao Hỏa tên là
+
+2
+00:00:05,417 --> 00:00:10,936
+Cheyava Falls. Các thiết bị của nó tìm
+thấy những khoáng vật có thể hình thành
+
+3
+00:00:10,976 --> 00:00:16,568
+qua nhiều quá trình khác nhau. Xe tự hành
+đã niêm phong một lõi khoan để có thể
+
+4
+00:00:16,608 --> 00:00:22,486
+nghiên cứu trong phòng thí nghiệm. Những
+đốm này có thể do sự sống tạo ra không, và
+
+5
+00:00:22,526 --> 00:00:23,960
+cần gì để biết chắc?
+
+6
+00:00:27,000 --> 00:00:34,897
+Perseverance hạ cánh xuống Sao Hỏa ngày 18
+tháng 2 năm 2021. Nhiệm vụ của nó là tìm
+
+7
+00:00:34,937 --> 00:00:43,027
+dấu hiệu của sự sống vi sinh cổ xưa và thu
+thập mẫu đá mà một ngày nào đó có thể được
+
+8
+00:00:43,067 --> 00:00:50,387
+nghiên cứu trên Trái Đất. Tháng 7 năm
+2024, xe đang khảo sát một khu vực nhóm
+
+9
+00:00:50,427 --> 00:00:57,650
+gọi là Bright Angel, một lòng sông cổ
+trong miệng hố Jezero. Ở đó nó gặp một
+
+10
+00:00:57,690 --> 00:01:04,816
+tảng đá mà nhóm đặt biệt danh Cheyava
+Falls, theo tên một thác nước ở Grand
+
+11
+00:01:04,856 --> 00:01:11,694
+Canyon. Tảng đá có hình đầu mũi tên, dài
+khoảng một mét và rộng sáu mươi
+
+12
+00:01:11,734 --> 00:01:19,631
+xăng-ti-mét. Ngày 18 tháng 7, xe hướng một
+máy ảnh cận cảnh tên WATSON vào tảng đá.
+
+13
+00:01:19,671 --> 00:01:27,087
+WATSON là một phần của cụm thiết bị
+SHERLOC, được thiết kế để tìm vật chất hữu
+
+14
+00:01:27,127 --> 00:01:34,736
+cơ và hóa học xung quanh nó. Ảnh cho thấy
+những vân trắng, một dải đỏ và rải rác
+
+15
+00:01:34,776 --> 00:01:42,673
+những đốm nhỏ có viền. Ta sẽ xem kỹ từng
+thứ. Nhưng trước hết là câu hỏi mà các nhà
+
+16
+00:01:42,713 --> 00:01:50,225
+địa chất đặt ra trước mọi câu hỏi khác:
+mỗi cấu tạo này hình thành khi nào? Câu
+
+17
+00:01:50,265 --> 00:01:58,066
+hỏi đó quan trọng vì một tảng đá là hồ sơ
+của nhiều sự kiện, không phải một khoảnh
+
+18
+00:01:58,106 --> 00:02:05,714
+khắc. Bùn có thể lắng trong nước rồi cứng
+lại thành đá. Sau đó, chất lỏng có thể
+
+19
+00:02:05,754 --> 00:02:13,651
+thấm qua các khe nứt và để lại khoáng vật
+mới. Sau nữa, các phản ứng hóa học có thể
+
+20
+00:02:13,691 --> 00:02:21,781
+làm thay đổi những gì đã có. Một khuôn mẫu
+lớn lên trong bùn khi bùn đang lắng kể một
+
+21
+00:02:21,821 --> 00:02:29,718
+câu chuyện khác với khuôn mẫu hình thành
+hàng triệu năm sau đó. Để đọc một dấu hiệu
+
+22
+00:02:29,758 --> 00:02:37,656
+sự sống khả dĩ, các nhà khoa học trước hết
+phải đặt nó vào trình tự ấy. Ba ngày sau
+
+23
+00:02:37,696 --> 00:02:45,015
+khi chụp ảnh cận cảnh, ngày 21 tháng 7,
+Perseverance khoan một lõi từ Cheyava
+
+24
+00:02:45,055 --> 00:02:52,760
+Falls. Đó là mẫu đá thứ hai mươi hai của
+xe. Lõi được niêm phong trong một ống và
+
+25
+00:02:52,800 --> 00:03:00,408
+được đặt tên Sapphire Canyon. Vậy bằng
+chứng giờ tồn tại ở hai dạng: những gì xe
+
+26
+00:03:00,448 --> 00:03:07,960
+đo tại vỉa đá, và một mẩu của chính tảng
+đá. Chuyện gì đã xảy ra với mẩu đá đó?
+
+27
+00:03:11,000 --> 00:03:18,118
+Mọi thứ trong phần còn lại của câu chuyện
+này đến từ các thiết bị trên xe, làm việc
+
+28
+00:03:18,158 --> 00:03:24,842
+cách tảng đá vài xăng-ti-mét và được các
+nhà khoa học trên Trái Đất diễn giải.
+
+29
+00:03:24,882 --> 00:03:32,087
+Những phép đo đó là thật, và đã được công
+bố. Nhưng chúng là hồ sơ tại vỉa đá, không
+
+30
+00:03:32,127 --> 00:03:39,158
+phải phân tích lõi khoan trong phòng thí
+nghiệm. Giữ hai nhãn đó tách riêng là một
+
+31
+00:03:39,198 --> 00:03:46,403
+phần của việc tường thuật vụ này một cách
+trung thực. Vậy chính xác xe đã đo được gì
+
+32
+00:03:46,443 --> 00:03:48,960
+— và có thể loại trừ được gì?
+
+33
+00:03:52,000 --> 00:03:59,340
+Quay lại các ảnh cận cảnh. Những vân trắng
+canxi sunfat chạy dọc tảng đá. Giữa chúng
+
+34
+00:03:59,380 --> 00:04:06,101
+là một dải đỏ, nhuộm màu bởi ôxít sắt
+hematit. Và trên dải đó là những đốm da
+
+35
+00:04:06,141 --> 00:04:12,773
+báo: những mảng sáng rộng khoảng một
+milimét, mỗi mảng có một viền tối mảnh.
+
+36
+00:04:12,813 --> 00:04:19,534
+Các thiết bị của xe sau đó đo thành phần
+tảng đá. Các phép đo phù hợp với hai
+
+37
+00:04:19,574 --> 00:04:26,471
+khoáng vật gắn với các đốm. Vivianit là
+một phosphat sắt. Greigit là một sunfua
+
+38
+00:04:26,511 --> 00:04:33,586
+sắt. Đá xung quanh giàu cacbon hữu cơ, lưu
+huỳnh, sắt bị ôxi hóa và phốtpho. Trên
+
+39
+00:04:33,626 --> 00:04:40,612
+Trái Đất, những đốm như thế đánh dấu các
+mặt phản ứng, nơi hóa học chuyển sắt và
+
+40
+00:04:40,652 --> 00:04:47,815
+phosphat từ dạng này sang dạng khác. Những
+phản ứng kiểu đó có thể giải phóng năng
+
+41
+00:04:47,855 --> 00:04:54,929
+lượng, và vi khuẩn rất giỏi sống nhờ đúng
+loại năng lượng đó. Vì vậy các nhà khoa
+
+42
+00:04:54,969 --> 00:05:02,132
+học xem khuôn mẫu này một cách nghiêm túc.
+Nhưng một phản ứng không phải là một vi
+
+43
+00:05:02,172 --> 00:05:09,246
+khuẩn. Cùng những khoáng vật đó cũng có
+thể hình thành mà không cần sự sống. Nhóm
+
+44
+00:05:09,286 --> 00:05:16,449
+của NASA nêu ba con đường: nhiệt độ cao
+kéo dài, điều kiện axit, hoặc các hợp chất
+
+45
+00:05:16,489 --> 00:05:23,122
+hữu cơ liên kết các thành phần lại với
+nhau. Đá ở Bright Angel không có bằng
+
+46
+00:05:23,162 --> 00:05:30,059
+chứng bị nung nóng hay bị axit tác động.
+Con đường thứ ba là con đường khó. Các
+
+47
+00:05:30,099 --> 00:05:37,085
+phép đo của xe để ngỏ việc liệu các hợp
+chất hữu cơ có mặt ở Bright Angel có thể
+
+48
+00:05:37,125 --> 00:05:44,200
+thúc đẩy các phản ứng này ở nhiệt độ thấp
+mà không cần sự sống không. Đó là lý do
+
+49
+00:05:44,240 --> 00:05:51,314
+nhận định dừng ở đúng chỗ của nó. Tháng 9
+năm 2025, nhóm công bố kết quả trên tạp
+
+50
+00:05:51,354 --> 00:05:58,429
+chí Nature, và NASA gọi đó là một dấu hiệu
+sinh học tiềm năng. Nhà khoa học dự án
+
+51
+00:05:58,469 --> 00:06:05,720
+Katie Stack Morgan nói các cách giải thích
+phi sinh học ít khả năng hơn, nhưng chưa
+
+52
+00:06:05,760 --> 00:06:06,960
+thể loại trừ.
+
+53
+00:06:10,000 --> 00:06:17,040
+Vậy bằng chứng đi được bao xa? Từ NASA
+dùng rất chính xác: một dấu hiệu sinh học
+
+54
+00:06:17,080 --> 00:06:24,477
+tiềm năng. Nghĩa là một đặc điểm có thể có
+nguồn gốc sinh học và cần nghiên cứu thêm
+
+55
+00:06:24,517 --> 00:06:31,913
+trước khi ai đó quyết định được. Nó không
+phải là phát hiện sự sống. Có mấy điều đẩy
+
+56
+00:06:31,953 --> 00:06:39,172
+nó lên cao trong danh sách. Các khoáng vật
+nằm trong đá trầm tích từ một lòng sông
+
+57
+00:06:39,212 --> 00:06:46,608
+cổ. Các đốm tạo thành mặt phản ứng, không
+phải hạt rải rác ngẫu nhiên. Đá xung quanh
+
+58
+00:06:46,648 --> 00:06:53,867
+giàu cacbon hữu cơ, lưu huỳnh, sắt bị ôxi
+hóa và phốtpho, những thành phần của các
+
+59
+00:06:53,907 --> 00:07:01,214
+phản ứng hóa học giải phóng năng lượng mà
+vi khuẩn trên Trái Đất có thể sử dụng. Và
+
+60
+00:07:01,254 --> 00:07:08,651
+hai con đường phi sinh học phổ biến, nhiệt
+và axit, không được đá ở Bright Angel ủng
+
+61
+00:07:08,691 --> 00:07:15,909
+hộ. Những điều khác thì kìm nó lại. Con
+đường thứ ba, hợp chất hữu cơ thúc đẩy các
+
+62
+00:07:15,949 --> 00:07:23,079
+phản ứng này ở nhiệt độ thấp mà không có
+sự sống, chưa được kiểm tra. Và mọi phép
+
+63
+00:07:23,119 --> 00:07:29,981
+đo đến nay đều do thiết bị của xe thực
+hiện tại vỉa đá, không phải trong phòng
+
+64
+00:07:30,021 --> 00:07:37,239
+thí nghiệm. Điều gì sẽ làm thay đổi kết
+luận? Một số phép thử có thể làm trên Trái
+
+65
+00:07:37,279 --> 00:07:44,676
+Đất mà không cần tảng đá. Các nhà hóa học
+có thể thử tái tạo những mặt phản ứng kiểu
+
+66
+00:07:44,716 --> 00:07:51,934
+da báo với cùng khoáng vật và hợp chất hữu
+cơ, ở nhiệt độ như trên Sao Hỏa cổ xưa,
+
+67
+00:07:51,974 --> 00:07:59,192
+khi không có sự sống. Nếu họ làm được dễ
+dàng, lập luận sinh học yếu đi. Nếu không
+
+68
+00:07:59,232 --> 00:08:06,273
+làm được, nó mạnh lên. Những phép thử khác
+cần chính tảng đá: chụp ảnh các đốm ở
+
+69
+00:08:06,313 --> 00:08:13,620
+thang chi tiết hơn rất nhiều, và kiểm tra
+xem vật chất hữu cơ và khoáng vật có được
+
+70
+00:08:13,660 --> 00:08:20,344
+sắp xếp theo những cách mà riêng hóa học
+hiếm khi tạo ra không. Lõi khoan từ
+
+71
+00:08:20,384 --> 00:08:27,513
+Cheyava Falls gia nhập một bộ sưu tập ngày
+càng lớn. Khi kết quả được công bố năm
+
+72
+00:08:27,553 --> 00:08:34,771
+2025, Perseverance đã thu được hai mươi
+bảy lõi đá. Kế hoạch ban đầu là NASA và Cơ
+
+73
+00:08:34,811 --> 00:08:41,852
+quan Vũ trụ châu Âu mang những ống được
+chọn về Trái Đất. Mười ống ở Three Forks
+
+74
+00:08:41,892 --> 00:08:48,932
+được để lại làm dự phòng. Tháng 1 năm
+2026, thỏa thuận chi tiêu của Quốc hội ghi
+
+75
+00:08:48,972 --> 00:08:55,834
+rằng nó “không ủng hộ chương trình Mars
+Sample Return hiện có”. Thỏa thuận cấp
+
+76
+00:08:55,874 --> 00:09:02,646
+khoảng 110 triệu đô la cho Mars Future
+Missions, gồm radar, quang phổ và công
+
+77
+00:09:02,686 --> 00:09:09,638
+nghệ hạ cánh cho các sứ mệnh trong thập
+niên tới. Hiện chưa có sứ mệnh nào được
+
+78
+00:09:09,678 --> 00:09:16,718
+cấp kinh phí để mang lõi khoan này về.
+Nhóm còn làm thêm một bước quan trọng. Họ
+
+79
+00:09:16,758 --> 00:09:23,976
+công bố dữ liệu để các nhà khoa học khác
+có thể thử xác nhận hoặc bác bỏ cách diễn
+
+80
+00:09:24,016 --> 00:09:31,056
+giải. Đó là cách một dấu hiệu sinh học
+tiềm năng cần được xử lý: công bố, mở, và
+
+81
+00:09:31,096 --> 00:09:38,226
+đặt trước những người đang cố bác bỏ nó.
+Hiện tại, các nhà khoa học của NASA đánh
+
+82
+00:09:38,266 --> 00:09:45,573
+giá một lời giải thích phi sinh học ít khả
+năng hơn, nhưng chưa thể loại trừ. Đó là
+
+83
+00:09:45,613 --> 00:09:50,960
+lý do mạnh để tiếp tục điều tra. Đó chưa
+phải là câu trả lời.
+
+84
+00:09:54,000 --> 00:09:59,597
+Đây là hiện trạng của vụ việc.
+Perseverance tìm thấy những đốm da báo
+
+85
+00:09:59,637 --> 00:10:05,976
+trong một tảng đá trầm tích từ một lòng
+sông cổ trên Sao Hỏa. Gắn với chúng là
+
+86
+00:10:06,016 --> 00:10:12,683
+những khoáng vật mà trên Trái Đất có thể
+hình thành khi vi khuẩn lấy năng lượng từ
+
+87
+00:10:12,723 --> 00:10:19,555
+hóa học. Nhiệt và axit, hai con đường phi
+sinh học phổ biến, không khớp với các tảng
+
+88
+00:10:19,595 --> 00:10:26,263
+đá này. Con đường thứ ba, hóa học hữu cơ ở
+nhiệt độ thấp, chưa được kiểm tra. NASA
+
+89
+00:10:26,303 --> 00:10:33,053
+gọi đó là một dấu hiệu sinh học tiềm năng,
+và chính các nhà khoa học của họ nói một
+
+90
+00:10:33,093 --> 00:10:39,596
+lời giải thích phi sinh học ít khả năng
+hơn nhưng chưa thể loại trừ. Với một câu
+
+91
+00:10:39,636 --> 00:10:46,056
+hỏi lớn như vậy, đó chính là chỗ bằng
+chứng nên dừng lại. Những gì còn thiếu đã
+
+92
+00:10:46,096 --> 00:10:52,682
+rõ: thí nghiệm trong phòng lab cho con
+đường thứ ba, các phép đo chi tiết hơn, và
+
+93
+00:10:52,722 --> 00:10:59,389
+lý tưởng nhất là chính tảng đá, đang niêm
+phong trong một ống mà hiện chưa sứ mệnh
+
+94
+00:10:59,429 --> 00:11:06,261
+nào được cấp kinh phí để mang về. Hãy hình
+dung các phép thử đó cuối cùng chứng minh
+
+95
+00:11:06,301 --> 00:11:13,133
+được sự sống. Ta sẽ có thêm một nơi trong
+Hệ Mặt Trời từng có sinh học. Điều đó thật
+
+96
+00:11:13,173 --> 00:11:16,960
+sự cho ta biết gì về khả năng tìm thấy trí
+tuệ?

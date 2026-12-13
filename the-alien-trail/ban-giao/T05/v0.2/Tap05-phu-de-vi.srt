@@ -1,0 +1,366 @@
+1
+00:00:00,000 --> 00:00:05,765
+Hãy hình dung một bồn nước nóng lớn đặt
+cạnh các đại dương của Trái Đất. Đó là
+
+2
+00:00:05,805 --> 00:00:11,794
+phần của cuộc tìm kiếm vô tuyến mà một
+nhóm ước tính ta đã quét qua, theo các giả
+
+3
+00:00:11,834 --> 00:00:17,899
+định của họ. Điều gì thật sự đã được tìm
+kiếm, và những máy phát khả dĩ nào có thể
+
+4
+00:00:17,939 --> 00:00:19,960
+đã lọt qua các quan sát đó?
+
+5
+00:00:20,000 --> 00:00:27,246
+Một bản đồ bầu trời có thể trông dày đặc
+mà vẫn bỏ trống phần lớn cuộc tìm kiếm.
+
+6
+00:00:27,286 --> 00:00:34,623
+Hãy đặt một chấm mục tiêu lên hình. Chấm
+đó cho ta biết thiết bị đã nhìn vào đâu.
+
+7
+00:00:34,663 --> 00:00:42,184
+Nó không cho biết máy thu đã ghi những tần
+số phát nào, ngắm trong bao lâu, hay tín
+
+8
+00:00:42,224 --> 00:00:49,286
+hiệu mạnh cỡ nào mới đủ để thu lại được.
+Câu chuyện Project Phoenix nói về một
+
+9
+00:00:49,326 --> 00:00:57,030
+thiết bị thứ hai kiểm tra một sự kiện. Lần
+này hãy đếm những tổ hợp mà rất nhiều quan
+
+10
+00:00:57,070 --> 00:01:04,682
+sát đã kiểm tra. Phép đếm đó cần một định
+nghĩa về những gì một máy phát khả dĩ được
+
+11
+00:01:04,722 --> 00:01:12,060
+phép làm, và một hồ sơ cho biết các khảo
+sát đã phủ những phần nào của không gian
+
+12
+00:01:12,100 --> 00:01:19,621
+ấy. Năm 2018, Jason Wright và cộng sự đã
+lượng hóa một phiên bản của đống cỏ khô vũ
+
+13
+00:01:19,661 --> 00:01:26,998
+trụ. Mô hình xét tám chiều. Một số chiều
+mô tả vị trí và khoảng cách. Những chiều
+
+14
+00:01:27,038 --> 00:01:34,467
+khác mô tả tín hiệu và cách người quan sát
+thu nhận nó, gồm tần số, băng thông, độ
+
+15
+00:01:34,507 --> 00:01:41,844
+nhạy, phân cực và tính lặp lại. Ranh giới
+chính xác rất quan trọng. Giả sử ta chỉ
+
+16
+00:01:41,884 --> 00:01:48,946
+xét một dải tần được chọn và một khoảng
+cường độ tín hiệu có giới hạn. Đổi một
+
+17
+00:01:48,986 --> 00:01:56,415
+trong hai giới hạn đó, tổng thể tích sẽ
+thay đổi, dù không kính thiên văn nào thực
+
+18
+00:01:56,455 --> 00:02:04,068
+hiện quan sát mới. Vì thế bài báo công bố
+kết quả kèm định nghĩa về đống cỏ khô. Bồn
+
+19
+00:02:04,108 --> 00:02:07,960
+nước nóng mô tả một tỷ lệ trong mô hình
+đó.
+
+20
+00:02:11,000 --> 00:02:19,056
+Wright và cộng sự ước tính một tỷ lệ cỡ 6
+× 10⁻¹⁸ cho các cuộc tìm kiếm vô tuyến họ
+
+21
+00:02:19,096 --> 00:02:27,151
+mô hình hóa. Phép so sánh là một bồn nước
+nóng lớn cạnh các đại dương của Trái Đất.
+
+22
+00:02:27,191 --> 00:02:35,051
+Con số là một ước tính, và độ lớn của nó
+khiến phép so sánh dễ nhớ hơn công thức.
+
+23
+00:02:35,091 --> 00:02:42,852
+Để diễn giải, hãy quay lại bảng nguồn và
+chọn hai cuộc tìm kiếm có đặc điểm khác
+
+24
+00:02:42,892 --> 00:02:50,849
+nhau. Một thí nghiệm có thể phủ khoảng tần
+số rộng hơn, thí nghiệm khác có thể bắt
+
+25
+00:02:50,889 --> 00:02:58,454
+được tín hiệu yếu hơn quanh các mục tiêu
+chọn lọc. Cộng hai danh sách mục tiêu
+
+26
+00:02:58,494 --> 00:03:05,960
+không thể tách được những đóng góp đó.
+Cộng hai lần những phần chồng lấn cũng
+
+27
+00:03:06,000 --> 00:03:14,154
+khiến độ phủ trông lớn hơn thực tế. Đây là
+một cách tín hiệu có thể lọt qua. Đặt máy
+
+28
+00:03:14,194 --> 00:03:21,660
+phát tại vị trí một ngôi sao trong danh
+sách và đặt tần số của nó hơi lệch ra
+
+29
+00:03:21,700 --> 00:03:29,363
+ngoài mép dải. Hướng ngắm hoàn hảo. Máy
+thu vẫn không có phép đo hữu ích nào về
+
+30
+00:03:29,403 --> 00:03:37,164
+nó. Đặt một máy phát khác vào trong dải,
+nhưng cho tín hiệu yếu hơn mức cuộc tìm
+
+31
+00:03:37,204 --> 00:03:45,260
+kiếm có thể thu được ở khoảng cách đó. Dữ
+liệu phủ vị trí và tần số ấy trong khi bỏ
+
+32
+00:03:45,300 --> 00:03:53,355
+trống một phần khác của mô hình. Kết quả
+là một giới hạn cho những máy phát cụ thể.
+
+33
+00:03:53,395 --> 00:04:01,451
+Nó càng có ý nghĩa khi ta biết rõ khoảng
+cách và công suất mà thiết bị thật sự nhạy
+
+34
+00:04:01,491 --> 00:04:09,743
+tới. Hãy dùng một hình ảnh khác cho khoảng
+cách. Một máy phát mạnh ở một ngôi sao gần
+
+35
+00:04:09,783 --> 00:04:18,036
+có thể đến máy thu với đủ công suất để nổi
+bật. Đưa chính máy phát ấy ra xa hơn, công
+
+36
+00:04:18,076 --> 00:04:26,033
+suất thu được giảm xuống. Vì vậy một khảo
+sát có thể cho giới hạn chặt hơn với mục
+
+37
+00:04:26,073 --> 00:04:34,031
+tiêu này so với mục tiêu khác, dù cả hai
+được quan sát trong cùng một dải tần. Một
+
+38
+00:04:34,071 --> 00:04:41,635
+số khảo sát trải công sức ra vùng rộng
+hơn, số khác dành thời gian lâu hơn cho
+
+39
+00:04:41,675 --> 00:04:49,436
+một nhóm nhỏ mục tiêu để nhìn sâu hơn.
+Đống cỏ khô tính đến sự đánh đổi này bằng
+
+40
+00:04:49,476 --> 00:04:57,335
+cách hỏi mỗi quan sát có thể thấy loại
+nguồn nào, theo các giả định độ nhạy riêng
+
+41
+00:04:57,375 --> 00:05:04,842
+của nó. Bảng nguồn cho thấy vì sao phép
+tính đầy đủ quan trọng. Trong cùng mô
+
+42
+00:05:04,882 --> 00:05:12,643
+hình, dòng của cuộc tìm kiếm bằng Allen
+Telescope Array nhắm các ngoại hành tinh
+
+43
+00:05:12,683 --> 00:05:20,345
+trong vùng ở được đóng góp khoảng 2,5 ×
+10⁻²¹. Dòng của các mục tiêu ngoại hành
+
+44
+00:05:20,385 --> 00:05:27,950
+tinh khác của mạng kính đóng góp khoảng
+1,9 × 10⁻²⁰. Các con số mô tả thể tích
+
+45
+00:05:27,990 --> 00:05:35,947
+trong mô hình, không phải số thế giới đã
+được tìm kiếm. Chúng so sánh được vì cùng
+
+46
+00:05:35,987 --> 00:05:44,141
+một bài báo đưa ra định nghĩa cho cả hai.
+Hãy đọc danh sách mục tiêu và các thông số
+
+47
+00:05:44,181 --> 00:05:50,960
+độ phủ trước khi coi giá trị lớn hơn là
+phán xét khảo sát nào tốt hơn.
+
+48
+00:05:54,000 --> 00:06:00,316
+Nếu một máy phát hoạt động trong một
+khoảng ngắn và im lặng trong một khoảng
+
+49
+00:06:00,356 --> 00:06:07,093
+dài hơn thì sao? Một số lần lặp lại của
+khảo sát có thể rơi đúng vào cùng phần im
+
+50
+00:06:07,133 --> 00:06:13,954
+lặng trong chu kỳ của nó. Một lịch quan
+sát khác có thể phủ những pha khác. Vì vậy
+
+51
+00:06:13,994 --> 00:06:20,395
+cùng tổng thời gian, trải ra các cửa sổ
+khác nhau, có thể trả lời một câu hỏi
+
+52
+00:06:20,435 --> 00:06:27,256
+khác. Nhật ký quan sát được công bố của
+nhóm tìm kiếm là một phần của kết quả khoa
+
+53
+00:06:27,296 --> 00:06:33,949
+học, vì chúng cho phép các nhà nghiên cứu
+khác tính được điều gì thật sự đã được
+
+54
+00:06:33,989 --> 00:06:40,473
+kiểm tra. Ở chỗ nhật ký để lại khoảng
+trống thời gian, hãy đánh dấu chúng. Một
+
+55
+00:06:40,513 --> 00:06:47,251
+kết quả trông như âm tính vẫn có thể tồn
+tại song song với rất nhiều kiểu phát mà
+
+56
+00:06:47,291 --> 00:06:54,112
+không thiết bị nào quan sát đúng lúc. Giờ
+hãy gộp tất cả ví dụ lại. Đánh dấu những
+
+57
+00:06:54,152 --> 00:07:00,636
+hướng, khoảng cách và kiểu phát mà một
+khảo sát có thể phát hiện. Làm tương tự
+
+58
+00:07:00,676 --> 00:07:07,077
+cho khảo sát tiếp theo. Ở chỗ các dấu
+chồng lên nhau, khảo sát thứ hai vẫn có
+
+59
+00:07:07,117 --> 00:07:14,106
+thể là một phép kiểm độc lập hữu ích hoặc
+lấy mẫu một thời điểm mới, nhưng các chiều
+
+60
+00:07:14,146 --> 00:07:20,968
+chồng lấn không được nhân đôi. Ở chỗ khảo
+sát thứ hai nhìn xa hơn hoặc ghi một dải
+
+61
+00:07:21,008 --> 00:07:27,661
+tần khác, một phần cuộc tìm kiếm thật sự
+được mở rộng. Một thiết bị tương lai có
+
+62
+00:07:27,701 --> 00:07:34,690
+thể dùng sự phân biệt đó để chọn giữa làm
+một kết quả có sẵn vững hơn và làm cho một
+
+63
+00:07:34,730 --> 00:07:41,720
+phần mới của đống cỏ khô quan sát được. Cả
+hai đều là lý do để quan sát, và nên được
+
+64
+00:07:41,760 --> 00:07:42,960
+mô tả riêng.
+
+65
+00:07:46,000 --> 00:07:52,677
+Theo các giả định của mô hình đó, cuộc tìm
+kiếm vô tuyến đến nay mới là một bồn nước
+
+66
+00:07:52,717 --> 00:07:59,152
+nóng so với các đại dương của Trái Đất.
+Một máy phát yếu, một máy phát lúc có lúc
+
+67
+00:07:59,192 --> 00:08:05,627
+không, hay một máy phát nằm ngoài các dải
+đã khảo sát đều có thể đã lọt qua. Cách
+
+68
+00:08:05,667 --> 00:08:12,183
+dùng con số hiệu quả nhất là hỏi một cuộc
+tìm kiếm cụ thể thật sự đã loại trừ được
+
+69
+00:08:12,223 --> 00:08:18,819
+gì theo định nghĩa của nó. Một khảo sát đã
+hoàn tất có thể cho ta biết rất nhiều về
+
+70
+00:08:18,859 --> 00:08:25,455
+loại tín hiệu nó được thiết kế để thấy. Nó
+cũng có thể cho ta biết nên nhìn vào đâu
+
+71
+00:08:25,495 --> 00:08:31,850
+tiếp theo. Manh mối tiếp theo đến từ một
+kính thiên văn được chế tạo để tìm hành
+
+72
+00:08:31,890 --> 00:08:38,325
+tinh. Kepler đo sự thay đổi của ánh sáng
+sao, và một ngôi sao đã phá vỡ khuôn mẫu
+
+73
+00:08:38,365 --> 00:08:44,720
+thường gặp. Liệu những lần sụt sáng của nó
+có chỉ ra điều gì khác ngoài một hành
+
+74
+00:08:44,760 --> 00:08:45,960
+tinh?

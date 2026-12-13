@@ -1,0 +1,476 @@
+1
+00:00:00,000 --> 00:00:07,964
+Những tia sáng này phun lên từ các khe nứt
+gần cực nam của Enceladus. Cassini chụp
+
+2
+00:00:08,004 --> 00:00:15,770
+được chúng, rồi lấy mẫu vật chất từ cột
+phun. Một phần thứ con tàu thu được mang
+
+3
+00:00:15,810 --> 00:00:23,774
+manh mối về nước và hóa học bên dưới lớp
+băng. Những hạt này cho ta biết gì về đại
+
+4
+00:00:23,814 --> 00:00:26,960
+dương, và điều gì vẫn còn thiếu?
+
+5
+00:00:27,000 --> 00:00:34,960
+Cassini không phải khoan xuyên bề mặt để
+gặp vật chất từ mặt trăng. Nó có thể bay
+
+6
+00:00:35,000 --> 00:00:43,159
+xuyên cột phun hoặc gặp những hạt đã tản
+ra rộng hơn. Cơ hội đó đi kèm một rắc rối:
+
+7
+00:00:43,199 --> 00:00:51,457
+hành trình từ nước dưới lớp băng đến thiết
+bị trên tàu tự nó đã là một quá trình vật
+
+8
+00:00:51,497 --> 00:00:59,457
+lý. Một số hợp chất hóa hơi. Số khác ở lại
+với những giọt nước đóng băng hoặc với
+
+9
+00:00:59,497 --> 00:01:07,458
+những hạt bốc lên khỏi chất lỏng. Khi vật
+chất thoát ra, môi trường lại thay đổi.
+
+10
+00:01:07,498 --> 00:01:15,557
+Hãy bắt đầu bằng cách vẽ hai con đường, vì
+gán cho phép đo hơi ý nghĩa của phép đo
+
+11
+00:01:15,597 --> 00:01:23,458
+hạt sẽ khiến hai thiết bị có vẻ trả lời
+cùng một câu hỏi. Thiết bị không cầm một
+
+12
+00:01:23,498 --> 00:01:31,458
+mẩu đưa lên trước máy ảnh rồi đọc nhãn của
+nó. Trong máy phân tích bụi, một cú va
+
+13
+00:01:31,498 --> 00:01:39,557
+chạm tạo ra vật chất tích điện và thiết bị
+ghi một phổ khối. Các đỉnh giúp các nhà
+
+14
+00:01:39,597 --> 00:01:47,657
+nghiên cứu xác định thành phần của hạt ban
+đầu. Để biến các đỉnh đó thành một nhận
+
+15
+00:01:47,697 --> 00:01:55,358
+định hóa học, họ so các kiểu đo được với
+kỳ vọng và với các mẫu tương tự trong
+
+16
+00:01:55,398 --> 00:02:03,259
+phòng thí nghiệm. Cú va chạm là một phần
+của quá trình đo và có thể làm thay đổi
+
+17
+00:02:03,299 --> 00:02:11,159
+thứ được thấy. Bản ghi lưu lại phản ứng
+của thiết bị với hạt. Diễn giải phản ứng
+
+18
+00:02:11,199 --> 00:02:18,960
+đó là bước đầu để biết những gì đã hòa tan
+trong nước trước khi hạt hình thành.
+
+19
+00:02:22,000 --> 00:02:30,215
+Với phosphat, phép so sánh then chốt bắt
+đầu từ những hạt giàu muối, đặc biệt nhiều
+
+20
+00:02:30,255 --> 00:02:37,869
+thông tin về vật chất từ nước lỏng.
+Postberg và cộng sự báo cáo một nhóm mang
+
+21
+00:02:37,909 --> 00:02:46,225
+phosphat trong quần thể đó. Chín trong số
+345 hạt muối trong bộ mẫu họ phân tích cho
+
+22
+00:02:46,265 --> 00:02:54,480
+thấy các kiểu liên quan. Đây là các phép
+đo trên hạt, được chọn và đo theo một cách
+
+23
+00:02:54,520 --> 00:03:02,535
+cụ thể. Không thể đọc tỷ lệ đó đơn giản
+như phần đại dương có phosphat. Mẫu số mô
+
+24
+00:03:02,575 --> 00:03:10,690
+tả những gì các nhà nghiên cứu đã xét, còn
+nhóm nhỏ hơn cho ta biết việc nhận diện
+
+25
+00:03:10,730 --> 00:03:18,946
+hóa học đến từ đâu. Các mẫu tương tự trong
+phòng thí nghiệm giúp trả lời vì sao các
+
+26
+00:03:18,986 --> 00:03:26,900
+đỉnh được gán cho hợp chất phosphat. Các
+mô hình hóa học đại dương khi đó có thể
+
+27
+00:03:26,940 --> 00:03:35,055
+hỏi điều kiện nào khiến phát hiện đó hợp
+lý. Phốtpho cần thiết cho các sinh vật ta
+
+28
+00:03:35,095 --> 00:03:43,411
+biết, nên tìm thấy dạng này của nó bổ sung
+một mảnh vào đánh giá khả năng ở được. Nó
+
+29
+00:03:43,451 --> 00:03:51,566
+vẫn là một phép đo về các hóa chất sẵn có,
+cần thêm giả định để ước tính lượng hòa
+
+30
+00:03:51,606 --> 00:03:59,320
+tan trong nước. Một nơi có thể có một
+thành phần sinh học dù các phản ứng dùng
+
+31
+00:03:59,360 --> 00:04:07,576
+đến nó chưa bao giờ xuất hiện. Mẫu cho ta
+biết điều gì đó về môi trường mà một cuộc
+
+32
+00:04:07,616 --> 00:04:15,631
+tìm kiếm sự sống phải xét đến. Một cách
+thực tế để diễn giải kết quả là so hai bộ
+
+33
+00:04:15,671 --> 00:04:23,184
+sưu tập. Ở bộ thứ nhất, các hạt đến từ
+điều kiện thuận lợi cho việc bắt giọt
+
+34
+00:04:23,224 --> 00:04:31,440
+muối. Ở bộ thứ hai, thiết bị gặp một hỗn
+hợp hạt hơi khác. Hai phổ có thể khác nhau
+
+35
+00:04:31,480 --> 00:04:39,294
+dù đại dương bên dưới vẫn như cũ. Một
+chương trình lấy mẫu tương lai sẽ ghi tốc
+
+36
+00:04:39,334 --> 00:04:47,650
+độ va chạm, vị trí tàu cắt qua cột phun và
+loại hạt nào tạo ra mỗi phổ. Đây là thông
+
+37
+00:04:47,690 --> 00:04:56,005
+tin cần để hỏi liệu thay đổi trong phép đo
+phản ánh thay đổi ở nguồn, hay chỉ là một
+
+38
+00:04:56,045 --> 00:05:03,960
+loại mẫu khác đến thiết bị. Các hạt mang
+muối và phosphat. Còn khí mang theo gì?
+
+39
+00:05:07,000 --> 00:05:14,183
+Giờ hãy chuyển sang làn kia. Trong một
+lượt bay qua cột phun, Phổ kế khối Ion và
+
+40
+00:05:14,223 --> 00:05:21,588
+Trung hòa có thể đo các chất khí. Waite và
+cộng sự báo cáo hydro phân tử trong cột
+
+41
+00:05:21,628 --> 00:05:29,084
+phun. Nhóm đã xét những đóng góp khả dĩ từ
+thiết bị và lập luận rằng hydro có nguồn
+
+42
+00:05:29,124 --> 00:05:36,398
+gốc từ Enceladus. Một nguồn hợp lý là phản
+ứng giữa nước và đá, với hóa học ở đáy
+
+43
+00:05:36,438 --> 00:05:43,803
+biển tạo ra hydro. Điều này hữu ích vì nó
+cho biết về những loại phản ứng cung cấp
+
+44
+00:05:43,843 --> 00:05:51,481
+năng lượng. Con tàu không thấy phản ứng đó
+diễn ra ở đáy biển. Cách diễn giải nối một
+
+45
+00:05:51,521 --> 00:05:58,704
+phép đo khí với mô hình về các quá trình
+có thể tiếp tục cung cấp nó. Vì sao một
+
+46
+00:05:58,744 --> 00:06:05,654
+nguồn năng lượng lại có mặt trong câu
+chuyện về sự sống? Một số sinh vật trên
+
+47
+00:06:05,694 --> 00:06:12,968
+Trái Đất có thể dùng hydro trong các phản
+ứng hóa học. Một thế giới có nguồn cung
+
+48
+00:06:13,008 --> 00:06:20,282
+khí đó và các chất phản ứng liên quan khác
+tạo ra một lập luận về khả năng ở được
+
+49
+00:06:20,322 --> 00:06:27,687
+khác với một thế giới không có cách nào đã
+biết để duy trì kiểu hóa học ấy. Khí đó
+
+50
+00:06:27,727 --> 00:06:35,001
+vẫn có những quá trình hợp lý không liên
+quan đến sinh vật. Nếu các phép đo tương
+
+51
+00:06:35,041 --> 00:06:42,406
+lai thấy nhiều chất phản ứng hoặc sản phẩm
+đi cùng nhau, các khuôn mẫu cần được so
+
+52
+00:06:42,446 --> 00:06:49,811
+với những quá trình phi sinh học đó. Khi
+ấy câu hỏi trở thành hệ nào có thể tạo ra
+
+53
+00:06:49,851 --> 00:06:57,398
+toàn bộ khuôn mẫu, thay vì riêng hydro có
+vẻ đáng mừng không. Cách diễn giải hóa học
+
+54
+00:06:57,438 --> 00:07:04,894
+cũng cần một cảm nhận về thang thời gian.
+Một chất khí có thể được tạo ra bên trong
+
+55
+00:07:04,934 --> 00:07:12,390
+mặt trăng, di chuyển qua chất lỏng hay khe
+nứt, rồi thoát ra không gian. Nồng độ đo
+
+56
+00:07:12,430 --> 00:07:19,886
+được tại tàu phản ánh những gì đã được vận
+chuyển và những gì khác lẫn vào mẫu trên
+
+57
+00:07:19,926 --> 00:07:27,291
+đường. Nó có thể ràng buộc lượng mà một
+quá trình bên trong phải cung cấp, nhất là
+
+58
+00:07:27,331 --> 00:07:34,514
+khi hình học lượt bay được biết rõ. Để
+kiểm tra một phản ứng đề xuất có cung cấp
+
+59
+00:07:34,554 --> 00:07:42,101
+đủ hydro không, các nhà nghiên cứu cần cả
+lượng đo được lẫn mô hình về cách nó thoát
+
+60
+00:07:42,141 --> 00:07:46,960
+ra. Phép đo và phép tính vận chuyển là hai
+bước riêng.
+
+61
+00:07:50,000 --> 00:07:56,907
+Quay lại làn hạt. Một phân tích khác báo
+cáo các mảnh phù hợp với phân tử hữu cơ
+
+62
+00:07:56,947 --> 00:08:03,942
+lớn trong một nhóm phổ hạt băng. Các kiểu
+đỉnh ủng hộ một hóa học cacbon phức tạp
+
+63
+00:08:03,982 --> 00:08:11,151
+hơn so với một danh sách khí nhỏ đơn giản.
+Chúng không dựng lại được mọi phân tử mẹ
+
+64
+00:08:11,191 --> 00:08:18,098
+nguyên vẹn từ một cú va chạm. Đây là điểm
+phân biệt: bộ dò đo các mảnh, còn cách
+
+65
+00:08:18,138 --> 00:08:25,133
+diễn giải hóa học hỏi những chất ban đầu
+nào sẽ tạo ra chúng. Cả nước ban đầu lẫn
+
+66
+00:08:25,173 --> 00:08:32,168
+sự cô đặc vật chất trong lúc phun đều có
+thể định hình thứ con tàu cuối cùng gặp.
+
+67
+00:08:32,208 --> 00:08:39,290
+Quan sát tiếp theo hữu ích nhất có thể là
+lấy mẫu nhiều hạt riêng lẻ đồng thời ghi
+
+68
+00:08:39,330 --> 00:08:46,237
+lại mỗi hạt đi qua thiết bị ở đâu và lúc
+nào. So các hạt từ những lượt bay xuyên
+
+69
+00:08:46,277 --> 00:08:53,446
+khác nhau. Tìm mối liên hệ giữa muối, chất
+hữu cơ và tính chất vật lý của hạt. Điều
+
+70
+00:08:53,486 --> 00:09:00,394
+đó có thể giúp phân biệt một đặc điểm
+thường xuyên của cột phun với một hạt hiếm
+
+71
+00:09:00,434 --> 00:09:07,428
+đặc biệt dễ được chọn. Một thiết bị tương
+lai cũng có thể dùng một phương pháp đo
+
+72
+00:09:07,468 --> 00:09:14,375
+khác để kiểm tra các nhận diện ban đầu.
+Nếu muốn khẳng định có sự sống, phép thử
+
+73
+00:09:14,415 --> 00:09:21,235
+phải phân biệt được sinh học với những
+phản ứng phi sinh học cũng có thể tạo ra
+
+74
+00:09:21,275 --> 00:09:28,445
+một mẫu phức tạp. Còn một phép thử nữa cho
+một sứ mệnh tương lai. Hãy hỏi trước khi
+
+75
+00:09:28,485 --> 00:09:35,567
+phóng tín hiệu nào sẽ khiến bạn ưu tiên
+lời giải thích sinh học hơn lời giải thích
+
+76
+00:09:35,607 --> 00:09:42,514
+hóa học. Một thiết bị bổ trợ có thể xét
+những chi tiết cấu trúc mà phổ phân mảnh
+
+77
+00:09:42,554 --> 00:09:49,636
+không giữ được. Những lượt bay xuyên lặp
+lại có thể kiểm tra sự gắn kết có còn khi
+
+78
+00:09:49,676 --> 00:09:56,933
+điều kiện quan sát thay đổi không. Các mẫu
+đối chứng mang theo trên tàu sẽ giúp phân
+
+79
+00:09:56,973 --> 00:10:03,792
+biệt ô nhiễm với tính chất của mẫu. Một
+cách diễn giải phi thường mạnh nhất khi
+
+80
+00:10:03,832 --> 00:10:10,914
+nhiều phép đo cùng tiếp cận nó từ những
+hướng khác nhau. Các phát hiện của Cassini
+
+81
+00:10:10,954 --> 00:10:17,687
+cho ta biết những làn nào đáng giữ mở.
+Chúng cũng cho biết vì sao các thiết bị
+
+82
+00:10:17,727 --> 00:10:24,984
+tương lai cần giữ lại lịch sử của từng mẫu
+để so sánh. Đó là ưu thế của một cột phun
+
+83
+00:10:25,024 --> 00:10:32,281
+và cái giá của nó. Tàu có thể tiếp cận vật
+chất mà không cần hạ cánh, nhưng phải lưu
+
+84
+00:10:32,321 --> 00:10:39,140
+giữ đủ thông tin về mỗi lần gặp để dựng
+lại hành trình của mẫu. Nếu các phép đo
+
+85
+00:10:39,180 --> 00:10:46,000
+không nhất quán, lịch sử của từng hạt cho
+ta biết phép so sánh nào cần lặp lại.
+
+86
+00:10:46,040 --> 00:10:52,860
+Không có những lịch sử đó, một giá trị
+trung bình nổi bật có thể che giấu chính
+
+87
+00:10:52,900 --> 00:10:55,960
+bằng chứng giải thích sự khác biệt.
+
+88
+00:10:59,000 --> 00:11:06,337
+Hạt và khí có thể cho ta biết gì về đại
+dương? Phosphat cho thấy một số hạt muối
+
+89
+00:11:06,377 --> 00:11:13,807
+mang một thành phần hóa học quan trọng.
+Hydro trong khí ủng hộ một môi trường nơi
+
+90
+00:11:13,847 --> 00:11:21,091
+nước và đá có thể phản ứng và cung cấp
+năng lượng hóa học. Chất hữu cơ phức tạp
+
+91
+00:11:21,131 --> 00:11:28,190
+cho thấy hóa học cacbon vượt ra ngoài
+những phân tử đơn giản nhất. Hành trình
+
+92
+00:11:28,230 --> 00:11:35,938
+qua cột phun có nghĩa là các tỷ lệ ta thấy
+trên thiết bị không phải số đọc trực tiếp
+
+93
+00:11:35,978 --> 00:11:43,687
+của đại dương. Một phép thử sự sống sẽ cần
+một khuôn mẫu mà hóa học cạnh tranh không
+
+94
+00:11:43,727 --> 00:11:51,343
+giải thích được. Enceladus cho vật chất từ
+một hệ đang hoạt động. Sao Hỏa cho hồ sơ
+
+95
+00:11:51,383 --> 00:11:58,720
+của một hệ cổ xưa. Làm sao quyết định một
+dấu vết trong đá có đến từ sự sống hay
+
+96
+00:11:58,760 --> 00:11:59,960
+không?

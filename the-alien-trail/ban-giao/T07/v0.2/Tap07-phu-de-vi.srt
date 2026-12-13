@@ -1,0 +1,496 @@
+1
+00:00:00,000 --> 00:00:06,809
+Các phép đo hồng ngoại này phủ hàng nghìn
+thiên hà. Nhóm của Roger Griffith hỏi liệu
+
+2
+00:00:06,849 --> 00:00:13,411
+có thiên hà nào đang biến ánh sáng sao
+thành nhiệt thải. Một số thiên hà quả thật
+
+3
+00:00:13,451 --> 00:00:20,096
+sáng mạnh trong hồng ngoại, nhưng bụi được
+các ngôi sao nung ấm cũng có thể tạo ra
+
+4
+00:00:20,136 --> 00:00:25,960
+thứ ánh sáng đó. Ta có thể thấy nhiệt ấy,
+và phân biệt nó với bụi không?
+
+5
+00:00:26,000 --> 00:00:33,491
+Một cỗ máy đang chạy truyền và biến đổi
+năng lượng. Một phần năng lượng có thể
+
+6
+00:00:33,531 --> 00:00:41,605
+được tích trữ hoặc chuyển đi nơi khác. Một
+phần cuối cùng tỏa ra thành nhiệt. Bề mặt
+
+7
+00:00:41,645 --> 00:00:49,622
+ấm phát bức xạ, và nhiệt độ góp phần quyết
+định bức xạ đó rơi vào đâu trên phổ. Một
+
+8
+00:00:49,662 --> 00:00:57,347
+bề mặt mát hơn có thể phát phần lớn năng
+lượng ở bước sóng dài hơn so với bề mặt
+
+9
+00:00:57,387 --> 00:01:05,073
+nóng. Để tìm nhiệt thải, người quan sát
+cần một bộ thu phủ được các bước sóng đó
+
+10
+00:01:05,113 --> 00:01:12,603
+và đo được sự khác biệt so với mọi thứ
+khác trong trường nhìn. Mục tiêu là một
+
+11
+00:01:12,643 --> 00:01:20,426
+kiểu phân bố năng lượng trong quan sát.
+Một câu chuyện công nghiệp hợp lý chỉ cho
+
+12
+00:01:20,466 --> 00:01:28,054
+ta biết nên yêu cầu phép đo ở đâu. Hãy
+hình dung ta gom một phần năng lượng ánh
+
+13
+00:01:28,094 --> 00:01:36,071
+sáng nhìn thấy vốn sẽ rời khỏi một hệ sao.
+Nếu ta phát lại một phần ở nhiệt độ thấp
+
+14
+00:01:36,111 --> 00:01:44,088
+hơn, phổ có thể dịch chuyển. Ít năng lượng
+hơn có thể xuất hiện ở phần này của phổ,
+
+15
+00:01:44,128 --> 00:01:51,716
+và nhiều hơn ở phần khác. Đây là ý tưởng
+chung khiến các khảo sát hồng ngoại có
+
+16
+00:01:51,756 --> 00:01:59,636
+ích. Nó không cho ta biết hình dạng thiết
+bị hay cách chụp ảnh nó. Để biến ý tưởng
+
+17
+00:01:59,676 --> 00:02:07,848
+thành một cuộc tìm kiếm, hãy nêu tỷ lệ ánh
+sáng sao bị chặn, nêu một khoảng nhiệt độ,
+
+18
+00:02:07,888 --> 00:02:15,768
+và tính một máy thu nhìn vào các dải cụ
+thể sẽ phản ứng ra sao. Có hai cách bỏ sót
+
+19
+00:02:15,808 --> 00:02:23,298
+một công nghệ ngay cả trước khi nghĩ đến
+bụi. Nó có thể dùng tương đối ít năng
+
+20
+00:02:23,338 --> 00:02:31,218
+lượng của hệ sao chủ. Hoặc nó có thể phát
+ở nhiệt độ khiến phần lớn nhiệt thải nằm
+
+21
+00:02:31,258 --> 00:02:39,138
+ngoài các dải của khảo sát. Một thiết bị
+chỉ loại trừ được những nguồn mà nó lẽ ra
+
+22
+00:02:39,178 --> 00:02:47,155
+đã ghi nhận. Hãy nghĩ đến việc trượt phổ
+nhiệt mô hình sang trái và sang phải trong
+
+23
+00:02:47,195 --> 00:02:55,075
+khi giữ nguyên ngân sách năng lượng. Cảm
+biến vẫn ở cùng một dải. Phần nó thu được
+
+24
+00:02:55,115 --> 00:03:03,189
+thì thay đổi. Vì vậy với mỗi giới hạn được
+báo cáo, hãy luôn gắn kèm khoảng nhiệt độ
+
+25
+00:03:03,229 --> 00:03:10,720
+đã giả định. Điều đó cho khảo sát tiếp
+theo một lý do cụ thể để chọn bước sóng
+
+26
+00:03:10,760 --> 00:03:11,960
+khác.
+
+27
+00:03:15,000 --> 00:03:22,421
+Hãy bắt đầu với một thành phố trên ảnh
+hồng ngoại của Trái Đất. Nó chiếm một mảng
+
+28
+00:03:22,461 --> 00:03:29,697
+phân giải được. Thu nhỏ cho đến khi cả
+hành tinh chỉ còn một điểm. Ánh sáng của
+
+29
+00:03:29,737 --> 00:03:37,344
+thành phố giờ lẫn vào nhiệt từ đại dương,
+mây và đất liền. Lùi xa hơn nữa, ánh sáng
+
+30
+00:03:37,384 --> 00:03:44,712
+của hành tinh phải được tách khỏi ánh sáng
+của ngôi sao. Một khối sáng tách biệt
+
+31
+00:03:44,752 --> 00:03:51,803
+trong ảnh ban đầu có thể trở thành một
+đóng góp quá nhỏ để phân biệt ở khoảng
+
+32
+00:03:51,843 --> 00:03:59,171
+cách cuối cùng. Đó là bài toán tương phản.
+Khả năng phát hiện phụ thuộc vào việc
+
+33
+00:03:59,211 --> 00:04:06,447
+nguồn làm thay đổi phép đo bạn thật sự
+thực hiện được bao nhiêu, chứ không phải
+
+34
+00:04:06,487 --> 00:04:13,723
+nó trông phi thường thế nào trong ảnh cận
+cảnh. Giờ hãy đặt cả một thiên hà vào
+
+35
+00:04:13,763 --> 00:04:21,091
+trong một chùm thu. Thiết bị gom ánh sáng
+từ vô số ngôi sao, từ khí và bụi. Phần
+
+36
+00:04:21,131 --> 00:04:28,460
+năng lượng mà một công nghệ cần thay đổi
+để nổi bật có thể rất lớn. Một cuộc tìm
+
+37
+00:04:28,500 --> 00:04:36,014
+kiếm mạnh hơn có thể kiểm tra những quy mô
+khác, nhưng khảo sát trong tập này dùng
+
+38
+00:04:36,054 --> 00:04:43,382
+ánh sáng của toàn thiên hà. Câu hỏi của nó
+là liệu tổng lượng hồng ngoại của một
+
+39
+00:04:43,422 --> 00:04:50,843
+thiên hà có thể phù hợp với việc chuyển
+một phần lớn ánh sáng do các ngôi sao tạo
+
+40
+00:04:50,883 --> 00:04:58,397
+ra thành nhiệt thải không. Đó là một giả
+thuyết đo được vì nó đề xuất một thay đổi
+
+41
+00:04:58,437 --> 00:05:06,137
+lớn trong ánh sáng tổng hợp. Một cận cảnh
+hấp dẫn về một thành phố tưởng tượng không
+
+42
+00:05:06,177 --> 00:05:08,960
+thể thay cho phép so sánh này.
+
+43
+00:05:12,000 --> 00:05:19,328
+Vậy làm sao phân biệt nhiệt đó với bụi ấm?
+Bụi tạo ra một cách tự nhiên để chuyển
+
+44
+00:05:19,368 --> 00:05:26,513
+năng lượng giữa các dải đó. Một hạt bụi
+hấp thụ ánh sáng bước sóng ngắn và phát
+
+45
+00:05:26,553 --> 00:05:34,065
+lại một phần năng lượng trong hồng ngoại.
+Hãy đưa một thiên hà đang tạo sao lên màn
+
+46
+00:05:34,105 --> 00:05:41,158
+hình và hỏi điều gì có thể nung ấm bụi.
+Các ngôi sao trẻ, sáng có thể cấp năng
+
+47
+00:05:41,198 --> 00:05:48,802
+lượng, và bức xạ hồng ngoại có thể đủ mạnh
+để thiên hà thành ứng viên trong một phép
+
+48
+00:05:48,842 --> 00:05:56,078
+tìm theo màu đơn giản. Arp 220 minh họa
+vấn đề này. Lượng hồng ngoại sáng của nó
+
+49
+00:05:56,118 --> 00:06:03,355
+vốn đã gắn với quá trình tạo sao dữ dội và
+vật chất che khuất. Trước khi gán một
+
+50
+00:06:03,395 --> 00:06:10,632
+lượng dư cho công nghệ, hãy hỏi những quá
+trình tự nhiên nào sẽ tạo ra cùng kiểu
+
+51
+00:06:10,672 --> 00:06:18,092
+phân bố năng lượng tổng quát đó. Để làm
+vậy, hãy thu thập thông tin mà một màu đơn
+
+52
+00:06:18,132 --> 00:06:25,460
+lẻ che giấu. Phổ có thể cho ta biết hình
+dạng bức xạ hồng ngoại có giống các quần
+
+53
+00:06:25,500 --> 00:06:32,920
+thể bụi ở nhiều nhiệt độ không. Ảnh ở các
+bước sóng khác có thể cho thấy vùng sáng
+
+54
+00:06:32,960 --> 00:06:40,105
+có trùng với vùng tạo sao đã biết không.
+Các đặc trưng phổ có thể giúp kiểm tra
+
+55
+00:06:40,145 --> 00:06:47,473
+liệu cùng một loại vật chất có giải thích
+ánh sáng ở nhiều dải không. Nếu một lời
+
+56
+00:06:47,513 --> 00:06:54,933
+giải thích tự nhiên khớp các chi tiết, màu
+sắc đã làm tốt việc của nó: chọn ra một
+
+57
+00:06:54,973 --> 00:07:02,393
+nguồn để theo dõi tiếp. Quan sát đầu tiên
+không thất bại chỉ vì nguyên nhân hóa ra
+
+58
+00:07:02,433 --> 00:07:09,762
+bình thường. Nó đã cho thấy những nguồn
+nào sẽ đánh lừa một phép thử chỉ dùng một
+
+59
+00:07:09,802 --> 00:07:17,038
+con số. Bài toán ngược có thể đi theo
+chiều kia. Giả sử một thiên hà có tín hiệu
+
+60
+00:07:17,078 --> 00:07:24,407
+hồng ngoại trung mạnh bên cạnh ánh sáng
+nhìn thấy tương đối yếu. Nghe có vẻ giống
+
+61
+00:07:24,447 --> 00:07:32,050
+điều mô hình công nghệ dự đoán, nhưng một
+lượng lớn bụi cũng có thể hấp thụ ánh sáng
+
+62
+00:07:32,090 --> 00:07:39,235
+nhìn thấy trước khi nó rời thiên hà. Ta
+cần một phép thử hỏi về cùng nguồn năng
+
+63
+00:07:39,275 --> 00:07:46,603
+lượng ấy bằng một thiết bị khác. Hãy so
+sánh nơi phát ra hồng ngoại với nơi lẽ ra
+
+64
+00:07:46,643 --> 00:07:53,971
+có tạo sao. Hãy tìm bằng chứng phổ về các
+loại vật chất mà một thiên hà nhiều bụi
+
+65
+00:07:54,011 --> 00:08:01,523
+chứa đựng. Hai cách giải thích được phép
+bắt đầu từ cùng một phép đo dải rộng. Cuối
+
+66
+00:08:01,563 --> 00:08:05,960
+cùng chúng phải dự đoán những chi tiết
+khác nhau.
+
+67
+00:08:09,000 --> 00:08:16,264
+Nhóm G-HAT dùng dữ liệu toàn bầu trời của
+WISE để tìm trong khoảng một trăm nghìn
+
+68
+00:08:16,304 --> 00:08:23,478
+thiên hà. Nhóm lập một danh mục các hệ có
+màu hồng ngoại trung đỏ. Công trình đã
+
+69
+00:08:23,518 --> 00:08:30,782
+công bố mô tả 563 nguồn mở rộng được chọn
+là đỏ sau sàng lọc, với từng trường hợp
+
+70
+00:08:30,822 --> 00:08:38,449
+vẫn cần được giải thích. Danh mục đó không
+phải số đếm các công nghệ. Đó là danh sách
+
+71
+00:08:38,489 --> 00:08:45,663
+sinh ra sau một quyết định sàng lọc, và
+các nguồn thiên văn thông thường góp mặt
+
+72
+00:08:45,703 --> 00:08:53,149
+trong đó. Để hiểu kết quả âm tính, hãy so
+các hệ thực tế với mô hình ngân sách năng
+
+73
+00:08:53,189 --> 00:08:59,999
+lượng đã giả định, thay vì đếm có bao
+nhiêu ứng viên trông bất thường ở vòng
+
+74
+00:09:00,039 --> 00:09:07,394
+đầu. Theo mô hình dùng trong khảo sát đó,
+nhóm không tìm thấy thiên hà nào đòi hỏi
+
+75
+00:09:07,434 --> 00:09:14,880
+hơn khoảng 85 phần trăm ánh sáng sao của
+nó phải được phát lại thành nhiệt thải của
+
+76
+00:09:14,920 --> 00:09:22,184
+một nền văn minh. Ngưỡng đó phụ thuộc vào
+giả định nhiệt dư sẽ nằm ở phần nào của
+
+77
+00:09:22,224 --> 00:09:29,579
+phổ và làm thay đổi diện mạo thông thường
+của thiên hà ra sao. Dưới mức đó, nền tự
+
+78
+00:09:29,619 --> 00:09:36,793
+nhiên để lại nhiều chỗ hơn cho các cách
+giải thích cạnh tranh. Việc theo dõi phù
+
+79
+00:09:36,833 --> 00:09:44,188
+hợp là xét từng trường hợp còn lại và hỏi
+liệu các tính chất nhìn thấy, hồng ngoại
+
+80
+00:09:44,228 --> 00:09:51,583
+và các tính chất khác của chúng có giải
+thích được cùng nhau không. Không nên mang
+
+81
+00:09:51,623 --> 00:09:58,978
+cùng ngưỡng đó sang một khoảng nhiệt độ
+khác khi chưa kiểm tra độ nhạy của máy thu
+
+82
+00:09:59,018 --> 00:10:06,373
+ở đó. Một danh mục hữu ích cũng cần tách
+phép đo khỏi vật thể mà ta nghĩ đã tạo ra
+
+83
+00:10:06,413 --> 00:10:13,677
+nó. Trong ảnh toàn bầu trời, một nguồn
+sáng ở tiền cảnh hoặc một nguồn lân cận bị
+
+84
+00:10:13,717 --> 00:10:20,981
+chồng lẫn có thể làm vùng đo trông đỏ hơn.
+Các nhà nghiên cứu có thể xem xét hình
+
+85
+00:10:21,021 --> 00:10:28,376
+thái và so ảnh hồng ngoại với các quan sát
+khác trước khi coi thông lượng là thuộc
+
+86
+00:10:28,416 --> 00:10:35,862
+tính của một thiên hà. Công việc đó diễn
+ra giữa lần chọn đầu tiên và kết luận khoa
+
+87
+00:10:35,902 --> 00:10:42,894
+học. Vì thế danh mục có những mục đáng
+nghiên cứu ngay cả khi mô hình cực đoan
+
+88
+00:10:42,934 --> 00:10:50,471
+nhất không được ủng hộ. Cuộc tìm kiếm càng
+nhiều thông tin hơn khi mỗi lượng dư đáng
+
+89
+00:10:50,511 --> 00:10:54,960
+ngờ được gán cho một nguyên nhân có hồ sơ
+tốt hơn.
+
+90
+00:10:58,000 --> 00:11:05,704
+Ta có thể thấy nhiệt đó và phân biệt nó
+với bụi không? Một thành phố có thể biến
+
+91
+00:11:05,744 --> 00:11:13,350
+mất vào ánh sáng không phân giải của cả
+hệ. Một ngân sách năng lượng rất lớn có
+
+92
+00:11:13,390 --> 00:11:21,094
+thể thay đổi lượng hồng ngoại đủ để một
+khảo sát gắn cờ. Lá cờ đó sẽ cho ta biết
+
+93
+00:11:21,134 --> 00:11:28,740
+thiên hà cần một lời giải thích tốt hơn.
+Nó không chọn được giữa bụi ấm và công
+
+94
+00:11:28,780 --> 00:11:36,679
+nghệ nếu không có thêm phép đo. Khảo sát
+loại trừ một lớp tín hiệu mô hình rất lớn
+
+95
+00:11:36,719 --> 00:11:44,813
+cụ thể trong các thiên hà nó đã xét. Danh
+mục của nó cũng cho các nhà quan sát tương
+
+96
+00:11:44,853 --> 00:11:53,044
+lai những nguồn thật để kiểm tra kiểu phân
+biệt đó. Một bài học từ bài tập này là hãy
+
+97
+00:11:53,084 --> 00:11:57,960
+đưa quy mô của tín hiệu khả dĩ thẳng vào
+nhận định.
+
+98
+00:12:01,000 --> 00:12:07,797
+Ta có thể tìm nhiệt mà việc dùng năng
+lượng để lại. Một khả năng khác là tìm các
+
+99
+00:12:07,837 --> 00:12:14,720
+phân tử do một quá trình công nghiệp tạo
+ra. Liệu chúng có thể được nhận ra trong
+
+100
+00:12:14,760 --> 00:12:15,960
+ánh sáng sao?

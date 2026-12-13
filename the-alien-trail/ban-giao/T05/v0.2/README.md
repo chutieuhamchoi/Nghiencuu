@@ -49,5 +49,6 @@
 
 - `Tap05-moc-dung.csv` gồm 19 dòng hình và 20 dòng âm thanh. Các dòng chưa có mốc giữ hướng dẫn gốc để căn theo lời.
 - `Tap05-chapters.txt` dùng chung mốc đầu chương với kịch bản và lời thu.
-- `Tap05-phu-de-vi.srt` còn chờ dịch và kiểm, chưa đóng ZIP.
+- `Tap05-phu-de-vi.srt` dịch toàn bộ lời dẫn. Các mốc dự kiến dựa trên thời lượng từng chương và khoảng nghỉ. Căn lại từng khối theo giọng thu.
 - Lấy nhạc/SFX theo [kho nhạc](https://github.com/chutieuhamchoi/Nghiencuu/tree/main/nhac-nen). Theo [quy trình của kênh](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/QUY-TRINH.md), giữ riêng tư liệu gốc, minh họa và mô phỏng. Nếu quyền còn chờ, ưu tiên phương án thay thế trong cue và giữ nhãn nguồn.
+- **Trạng thái:** Sẵn sàng bàn giao sản xuất. Lời chưa thu, nên mốc trong CSV, chapters và SRT là dự kiến; căn lại sau khi thu giọng. Tư liệu chờ quyền dùng fallback ghi trong cue và giữ nhãn nguồn.
