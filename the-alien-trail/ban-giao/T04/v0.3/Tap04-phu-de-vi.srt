@@ -1,0 +1,491 @@
+1
+00:00:00,000 --> 00:00:05,525
+Một đêm tháng Chín, Project Phoenix ghi
+nhận một tín hiệu hẹp theo hướng EQ
+
+2
+00:00:05,565 --> 00:00:12,202
+Pegasi. Một chảo thứ hai ở Anh cũng bắt
+được nó. Hai kính thiên văn, một ứng viên.
+
+3
+00:00:12,242 --> 00:00:18,879
+Rồi đến phép thử đổi hướng ngắm. Kính
+thiên văn thứ hai cho ta biết điều gì, và
+
+4
+00:00:18,919 --> 00:00:22,960
+khi nào sự im lặng của nó mới có ý nghĩa?
+
+5
+00:00:23,000 --> 00:00:30,420
+Hãy bắt đầu từ máy thu ở Puerto Rico.
+Nhiệm vụ của nó là tìm một đặc điểm bất
+
+6
+00:00:30,460 --> 00:00:37,094
+thường giữa dòng tín hiệu thông thường.
+Ứng viên là một phép đo đã vượt qua vòng
+
+7
+00:00:37,134 --> 00:00:44,947
+chọn lọc đầu tiên. Nó vẫn có tần số, thời
+điểm và hướng trên bầu trời mà ai đó phải
+
+8
+00:00:44,987 --> 00:00:52,406
+giải thích. Ba thông tin ấy cho đài quan
+sát thứ hai biết nên bắt đầu từ đâu. Nếu
+
+9
+00:00:52,446 --> 00:01:00,651
+một kỹ sư ở Anh phải dò cả dải tần để tìm
+cùng thời điểm đó, cuộc so sánh có thể
+
+10
+00:01:00,691 --> 00:01:07,718
+không kịp diễn ra trước khi tín hiệu biến
+mất. Gói cuộc gọi lại trong đúng phép đo
+
+11
+00:01:07,758 --> 00:01:15,571
+ban đầu, nó trở thành một câu hỏi mà một
+kính thiên văn khác thật sự có thể thử trả
+
+12
+00:01:15,611 --> 00:01:21,853
+lời. Project Phoenix dùng một kính thiên
+văn ở Jodrell Bank cho một phần cuộc tìm
+
+13
+00:01:21,893 --> 00:01:28,920
+kiếm ở Arecibo. Hãy đặt lại hai địa điểm
+đó trên bản đồ. Chúng có máy thu khác
+
+14
+00:01:28,960 --> 00:01:35,202
+nhau, môi trường xung quanh khác nhau và
+chuyển động khác nhau khi Trái Đất quay.
+
+15
+00:01:35,242 --> 00:01:43,447
+Một lỗi ở một máy thu có thể tạo ra một
+vạch hấp dẫn mà không để lại vạch nào ở
+
+16
+00:01:43,487 --> 00:01:50,906
+máy thu kia. Một máy phát gần một trạm có
+thể hoàn toàn không thấy được từ trạm còn
+
+17
+00:01:50,946 --> 00:01:58,759
+lại. Vì vậy bản ghi thứ hai có thể loại bỏ
+một số cách giải thích, điều mà người phân
+
+18
+00:01:58,799 --> 00:02:06,218
+tích thứ hai xem cùng một tệp không làm
+được. Người xem lại tệp đó với con mắt mới
+
+19
+00:02:06,258 --> 00:02:13,678
+vẫn có thể bắt được lỗi xử lý. Các phép
+kiểm này trả lời những câu hỏi khác nhau,
+
+20
+00:02:13,718 --> 00:02:19,960
+và sự khác biệt đó quan trọng khi ta nói
+điều gì đã được xác nhận.
+
+21
+00:02:23,000 --> 00:02:30,364
+Hãy hình dung một máy phát nằm theo hướng
+ngôi sao của chúng ta. Ta biết chảo thứ
+
+22
+00:02:30,404 --> 00:02:38,180
+nhất ghi ứng viên lúc nào và Trái Đất đang
+chuyển động ra sao khi ấy. Góc giữa chuyển
+
+23
+00:02:38,220 --> 00:02:45,584
+động đó và đường ngắm khác nhau ở hai địa
+điểm. Điều đó quan trọng vì chuyển động
+
+24
+00:02:45,624 --> 00:02:53,811
+hướng về máy phát làm tần số đo được thay
+đổi chút ít, còn chuyển động ra xa làm nó
+
+25
+00:02:53,851 --> 00:03:01,627
+đổi theo chiều ngược lại. Một vệt hẹp cho
+các nhóm thứ gì đó chính xác để so sánh.
+
+26
+00:03:01,667 --> 00:03:09,854
+Dự đoán không đơn giản là cả hai máy thu
+phải hiện cùng một con số. Mà là các phép
+
+27
+00:03:09,894 --> 00:03:16,847
+đo của chúng phải khớp nhau sau khi đã
+tính đến chuyển động của từng địa điểm.
+
+28
+00:03:16,887 --> 00:03:25,485
+Giả sử ta có hai phép đo đó. Trước hết căn
+thẳng các mốc thời gian. Rồi đưa tần số về
+
+29
+00:03:25,525 --> 00:03:33,300
+cùng một hệ quy chiếu, dùng độ dịch dự
+kiến cho tín hiệu đến từ hướng đó. So sánh
+
+30
+00:03:33,340 --> 00:03:41,116
+các vệt đã hiệu chỉnh và độ bất định của
+chúng. Nếu hai vạch cách nhau xa hơn mức
+
+31
+00:03:41,156 --> 00:03:48,109
+máy thu và phép hiệu chỉnh có thể giải
+thích, cách giải thích được đề xuất gặp
+
+32
+00:03:48,149 --> 00:03:55,925
+vấn đề. Nếu chúng trùng nhau, hãy hỏi còn
+gì khác có thể tạo ra sự trùng khớp. Một
+
+33
+00:03:55,965 --> 00:04:04,151
+tín hiệu lọt vào cả hai thiết bị có thể
+đánh lừa phép thử chỉ hỏi liệu cả hai có
+
+34
+00:04:04,191 --> 00:04:11,556
+thấy gì không. Khoảng cách địa lý giúp ích
+vì có những nguyên nhân chỉ mang tính cục
+
+35
+00:04:11,596 --> 00:04:19,783
+bộ ở một nơi. Vẫn có những nguyên nhân nằm
+ngoài cả hai đài quan sát và gần hơn ngôi
+
+36
+00:04:19,823 --> 00:04:27,187
+sao rất nhiều. Bảo kính thiên văn bám theo
+một ngôi sao khác với bảo máy tính bám
+
+37
+00:04:27,227 --> 00:04:34,591
+theo một vạch. Chảo bám theo một hướng.
+Phần mềm có thể bám theo một tần số trượt
+
+38
+00:04:34,631 --> 00:04:42,407
+dần theo thời gian. Khi phần mềm tìm thấy
+một chỗ khớp, nó vẫn phải cho ta biết chảo
+
+39
+00:04:42,447 --> 00:04:50,222
+đang hướng về đâu, chỗ khớp kéo dài bao
+lâu và lượt quét đối chứng cho thấy gì. Đó
+
+40
+00:04:50,262 --> 00:04:58,038
+là hai quyết định riêng. Phép kiểm tần số
+trả lời liệu các phép đo có thể liên quan
+
+41
+00:04:58,078 --> 00:05:05,442
+đến nhau không. Phép kiểm hướng ngắm trả
+lời liệu các phép đo liên quan ấy có hành
+
+42
+00:05:05,482 --> 00:05:12,435
+xử như năng lượng đến từ hướng được đề
+xuất không. Nếu thiếu một trong hai, hãy
+
+43
+00:05:12,475 --> 00:05:16,960
+ghi lại phần nào của câu chuyện vẫn còn bỏ
+ngỏ.
+
+44
+00:05:20,000 --> 00:05:26,834
+Seth Shostak từng kể về một đêm tháng
+Chín, khi Project Phoenix ghi nhận một tín
+
+45
+00:05:26,874 --> 00:05:34,138
+hiệu hẹp theo hướng ngôi sao EQ Pegasi tại
+Arecibo, và chảo thứ hai ở Jodrell Bank
+
+46
+00:05:34,178 --> 00:05:41,871
+cũng bắt được nó. Trong khoảng mười phút,
+nhóm thấy tín hiệu vẫn còn đó khi kính đã
+
+47
+00:05:41,911 --> 00:05:50,034
+hướng ra khỏi ngôi sao. Nhiều khả năng đó
+là một vệ tinh. Lần quan sát thứ hai cho
+
+48
+00:05:50,074 --> 00:05:58,627
+nhóm lý do để xem xét ứng viên một cách
+nghiêm túc. Nó cũng để lại cho họ một câu
+
+49
+00:05:58,667 --> 00:06:07,219
+hỏi tốt hơn. Khi kính rời khỏi mục tiêu,
+phép đo có thay đổi như một nguồn ở vị trí
+
+50
+00:06:07,259 --> 00:06:14,953
+đó lẽ ra phải thay đổi không? Đây là điều
+mà việc đổi hướng ngắm kiểm tra. Kính
+
+51
+00:06:14,993 --> 00:06:23,116
+thiên văn nhạy hơn theo hướng nó được đặt
+để quan sát. Đưa phần nhạy của chùm thu ra
+
+52
+00:06:23,156 --> 00:06:30,849
+khỏi một nguồn nhỏ gọn, tín hiệu thu được
+phải thay đổi theo cách phụ thuộc vào chùm
+
+53
+00:06:30,889 --> 00:06:39,871
+thu và độ lệch. Ta có thể minh họa ý này
+bằng một ngôi sao cố định và một chùm thu
+
+54
+00:06:39,911 --> 00:06:48,464
+quét ra xa. Rồi ta có thể minh họa trường
+hợp thứ hai, khi năng lượng đi vào từ một
+
+55
+00:06:48,504 --> 00:06:56,197
+hướng mà lượt quét mục tiêu chưa từng tách
+riêng. Trường hợp thứ hai có thể vẫn tạo
+
+56
+00:06:56,237 --> 00:07:03,930
+ra vạch sau lệnh dịch chuyển. Sự dai dẳng
+đó cho bạn biết tên ngôi sao trong lịch
+
+57
+00:07:03,970 --> 00:07:12,523
+quan sát và nguồn gốc của vạch đã tách rời
+nhau. Vệ tinh là một cách để tín hiệu đến
+
+58
+00:07:12,563 --> 00:07:20,256
+được những trạm cách xa nhau. Khả năng
+nhìn thấy và tần số biểu kiến của nó phụ
+
+59
+00:07:20,296 --> 00:07:28,849
+thuộc vào quỹ đạo và vào máy thu. Vì vậy
+hai trạm có thể cùng đồng ý rằng có một
+
+60
+00:07:28,889 --> 00:07:37,012
+vạch mà không đồng ý rằng nó đến từ ngôi
+sao mục tiêu. Khi tín hiệu vẫn xuất hiện
+
+61
+00:07:37,052 --> 00:07:44,745
+dù kính đã rời mục tiêu, muốn xác định
+nguồn cụ thể cần một phép thử riêng, chẳng
+
+62
+00:07:44,785 --> 00:07:52,908
+hạn đối chiếu đường đi của vệ tinh hoặc
+máy phát phù hợp. Lời kể của Shostak mô tả
+
+63
+00:07:52,948 --> 00:08:01,071
+một nguyên nhân có khả năng. Kết quả cốt
+lõi đối với cuộc tìm kiếm đã đến sớm hơn:
+
+64
+00:08:01,111 --> 00:08:08,804
+quan sát không vượt qua phép thử gắn với
+hướng mục tiêu như nhóm kỳ vọng. Vậy cuộc
+
+65
+00:08:08,844 --> 00:08:13,960
+gọi tới nhóm thứ hai lẽ ra phải mang theo
+những gì?
+
+66
+00:08:17,000 --> 00:08:25,087
+Trạm thứ hai đã bắt được tín hiệu. Họ cần
+gửi gì để nhóm thứ ba kiểm tra sự trùng
+
+67
+00:08:25,127 --> 00:08:31,995
+khớp? Một thông điệp hữu ích cần nhiều hơn
+ảnh chụp màn hình. Hãy kèm hướng, chuẩn
+
+68
+00:08:32,035 --> 00:08:39,716
+thời gian, dải tìm kiếm và các thiết lập
+máy thu cần để hiểu những gì đã được lưu.
+
+69
+00:08:39,756 --> 00:08:47,843
+Một ứng viên hẹp có thể trôi ra khỏi một ô
+tần số cố định trong lúc người vận hành
+
+70
+00:08:47,883 --> 00:08:55,971
+đang chuyển chế độ. Hãy cho nhóm nhận một
+cửa sổ đủ rộng để chứa vệt dự đoán và một
+
+71
+00:08:56,011 --> 00:09:03,691
+mốc thời gian giúp họ đối chiếu dữ liệu
+của mình với dữ liệu của bạn. Đề nghị họ
+
+72
+00:09:03,731 --> 00:09:11,819
+lưu giữ đúng những phần đó ở phía họ. Một
+sự trùng khớp được ghi lại sau đó dễ kiểm
+
+73
+00:09:11,859 --> 00:09:19,540
+hơn rất nhiều khi bản ghi gốc vẫn còn. Các
+quan sát độc lập mạnh hơn khi những con
+
+74
+00:09:19,580 --> 00:09:26,448
+đường dẫn đến thất bại của chúng khác
+nhau. Các đài quan sát có thể dùng chung
+
+75
+00:09:26,488 --> 00:09:33,356
+phần mềm, chung giả định tham chiếu, hoặc
+cùng nhìn thấy một máy phát trên Trái Đất.
+
+76
+00:09:33,396 --> 00:09:40,670
+Phần chồng lấn đó cần được ghi vào hồ sơ.
+IAA khuyến nghị rằng việc kiểm chứng lý
+
+77
+00:09:40,710 --> 00:09:48,391
+tưởng nhất nên gồm các quan sát độc lập
+hoặc các phép kiểm khác của nhiều cơ sở và
+
+78
+00:09:48,431 --> 00:09:55,299
+nhiều tổ chức, dùng thiết bị và phương
+pháp khác nhau. Mục đích là đặt ứng viên
+
+79
+00:09:55,339 --> 00:10:01,801
+trước những cách thất bại mới. Ở EQ
+Pegasi, sự đồng thuận giữa hai chảo khiến
+
+80
+00:10:01,841 --> 00:10:08,709
+ứng viên đáng được kiểm tra. Chính phép
+thử đổi hướng ngắm mới thu hẹp được cách
+
+81
+00:10:08,749 --> 00:10:16,836
+diễn giải. Cả hai đều thuộc về câu chuyện
+nhóm đã đi từ một vạch thú vị đến một kết
+
+82
+00:10:16,876 --> 00:10:25,370
+quả có thể báo cáo như thế nào. Hãy nghĩ
+xem ai có thể kiểm tra hồ sơ sau khi ca
+
+83
+00:10:25,410 --> 00:10:32,684
+quan sát kết thúc. Một đồng nghiệp phải
+tìm được chính xác những mẫu nào đã tạo ra
+
+84
+00:10:32,724 --> 00:10:39,999
+vạch và những mẫu nào được dùng để đối
+chứng. Bản ghi đầy đủ cũng cho phép đồng
+
+85
+00:10:40,039 --> 00:10:47,313
+nghiệp đó tìm các tín hiệu lân cận mà bộ
+lọc ban đầu bỏ qua. Trong vụ Proxima,
+
+86
+00:10:47,353 --> 00:10:55,441
+chính góc nhìn rộng hơn đó đã nối một vệt
+trông như ngoại lệ với cả một họ vạch liên
+
+87
+00:10:55,481 --> 00:11:03,568
+quan. Chia sẻ ứng viên là để những câu hỏi
+mới kiểu đó trở nên khả thi. Nếu thứ duy
+
+88
+00:11:03,608 --> 00:11:11,289
+nhất ai cũng mở lại được là đồ thị đã cắt,
+mọi phép kiểm sau đều thừa hưởng những
+
+89
+00:11:11,329 --> 00:11:19,009
+quyết định nằm sẵn trong lần cắt ấy. Các
+nhóm cũng cần báo cáo những gì họ chưa thử
+
+90
+00:11:19,049 --> 00:11:26,730
+được. Có thể một trạm không có dữ liệu hữu
+ích vào thời điểm quyết định. Có thể phép
+
+91
+00:11:26,770 --> 00:11:34,045
+so sánh tần số thành công trong khi phép
+so sánh hướng ngắm không bao giờ lặp lại
+
+92
+00:11:34,085 --> 00:11:41,359
+được. Hãy đặt những giới hạn đó cạnh kết
+quả để người quan sát tiếp theo biết quan
+
+93
+00:11:41,399 --> 00:11:49,487
+sát mới nào sẽ làm thay đổi kết luận. Một
+vạch bất thường vẫn có thể đáng chú ý dù
+
+94
+00:11:49,527 --> 00:11:57,207
+hồ sơ chưa đầy đủ. Nói chính xác về phép
+thử còn thiếu cho nhóm tiếp theo thứ hữu
+
+95
+00:11:57,247 --> 00:12:05,741
+ích hơn một nhãn như đã xác nhận hay đã
+bác bỏ. Nó cho họ một quan sát họ có thể
+
+96
+00:12:05,781 --> 00:12:06,960
+lên kế hoạch.
+
+97
+00:12:10,000 --> 00:12:18,301
+Bản ghi thứ hai trống chỉ có giá trị nếu
+kính thiên văn đó đang nghe đúng lúc, đúng
+
+98
+00:12:18,341 --> 00:12:27,082
+dải tần, với đủ độ nhạy. Bao nhiêu phần
+của cuộc tìm kiếm đủ nhạy để sự im lặng có
+
+99
+00:12:27,122 --> 00:12:27,960
+ý nghĩa?

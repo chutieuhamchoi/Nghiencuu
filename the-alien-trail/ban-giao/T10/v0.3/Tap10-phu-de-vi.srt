@@ -1,0 +1,512 @@
+1
+00:00:00,000 --> 00:00:06,303
+Khi Galileo bay ngang Trái Đất trên đường
+tới Sao Mộc, các nhà khoa học xem hành
+
+2
+00:00:06,343 --> 00:00:13,393
+tinh của chúng ta như một thế giới xa lạ.
+Con tàu thu được các manh mối trong khí
+
+3
+00:00:13,433 --> 00:00:20,109
+quyển và phát hiện sóng vô tuyến từ công
+nghệ của chúng ta. Từ một ngôi sao khác,
+
+4
+00:00:20,149 --> 00:00:24,960
+dấu hiệu nào của Trái Đất sẽ để lộ chúng
+ta trước tiên?
+
+5
+00:00:25,000 --> 00:00:33,028
+Khi một sứ mệnh bay ngang Trái Đất để lấy
+đà tới một đích xa hơn, nó cũng có thể
+
+6
+00:00:33,068 --> 00:00:40,289
+quay thiết bị về phía ta. Carl Sagan và
+cộng sự dùng các quan sát của Galileo như
+
+7
+00:00:40,329 --> 00:00:47,953
+một thí nghiệm tìm sự sống trên một hành
+tinh mà ta đã biết sẵn đáp án. Hãy suy
+
+8
+00:00:47,993 --> 00:00:55,618
+ngược từ các quan sát. Ánh sáng đến từ
+đâu? Những khí nào có thể làm thay đổi phổ
+
+9
+00:00:55,658 --> 00:01:03,282
+của nó? Bề mặt có cho manh mối thứ hai
+không? Có tín hiệu vô tuyến nào được cấu
+
+10
+00:01:03,322 --> 00:01:10,140
+trúc theo cách mà bức xạ thông thường của
+một hành tinh khó giải thích không? Cái
+
+11
+00:01:10,180 --> 00:01:18,207
+hay của việc nhìn Trái Đất như thể chưa
+từng thấy nó là ta có thể so suy luận với
+
+12
+00:01:18,247 --> 00:01:25,872
+một thế giới ta có thể khảo sát trực tiếp.
+Các quan sát gồm oxy và mêtan trong khí
+
+13
+00:01:25,912 --> 00:01:33,940
+quyển, một thay đổi về hệ số phản xạ phù
+hợp với sắc tố phân bố rộng, và sóng vô
+
+14
+00:01:33,980 --> 00:01:41,604
+tuyến ủng hộ một cách diễn giải công nghệ.
+Những kết luận đó dựa vào các khuôn mẫu và
+
+15
+00:01:41,644 --> 00:01:49,268
+bối cảnh chứ không phải tên một phân tử
+đơn lẻ. Giờ hãy đưa người quan sát ra xa
+
+16
+00:01:49,308 --> 00:01:56,933
+hơn nhiều. Con tàu bay đủ gần để thấy
+những thứ mà một kính thiên văn ở xa có
+
+17
+00:01:56,973 --> 00:02:03,791
+thể không phân giải được. Một người quan
+sát quanh một ngôi sao khác có thấy phổ
+
+18
+00:02:03,831 --> 00:02:11,858
+của một mảng nhỏ trên bề mặt không? Có thể
+hành tinh chỉ hiện ra như một điểm. Khi đó
+
+19
+00:02:11,898 --> 00:02:19,926
+lục địa, mây và đại dương của nó có thể bị
+trộn vào một phép đo duy nhất, nếu thiết
+
+20
+00:02:19,966 --> 00:02:23,960
+bị tách được hành tinh khỏi ngôi sao của
+nó.
+
+21
+00:02:27,000 --> 00:02:33,950
+Nghiên cứu mang tên Earth Detecting Earth
+đặt ra một phiên bản cụ thể của bài toán
+
+22
+00:02:33,990 --> 00:02:42,173
+đó. Hãy lấy những dấu hiệu Trái Đất tạo ra
+hoặc đã từng tạo ra. Hình dung một máy thu
+
+23
+00:02:42,213 --> 00:02:50,397
+có khả năng tương tự những gì ta thật sự
+có. Theo các giả định của phép so sánh đó,
+
+24
+00:02:50,437 --> 00:02:58,209
+mỗi ví dụ có thể được phát hiện ở khoảng
+cách lớn nhất là bao nhiêu? Đó là một
+
+25
+00:02:58,249 --> 00:03:06,432
+thước đo hữu ích vì nó đặt những tín hiệu
+có nguồn gốc vật lý rất khác nhau lên cùng
+
+26
+00:03:06,472 --> 00:03:13,833
+một trục ngang. Nó có giới hạn: đổi thiết
+bị, thời gian quan sát hay hình học, các
+
+27
+00:03:13,873 --> 00:03:21,645
+điểm có thể dịch chuyển. Đồ thị so sánh
+những ví dụ cụ thể. Nó không dự đoán manh
+
+28
+00:03:21,685 --> 00:03:29,046
+mối đầu tiên mà một người quan sát cụ thể
+sẽ phát hiện. Hãy nhìn khoảng cách giữa
+
+29
+00:03:29,086 --> 00:03:35,214
+các dấu. Trên thang logarit, dịch sang
+phải một bước bằng nhau nghĩa là nhân
+
+30
+00:03:35,254 --> 00:03:43,026
+khoảng cách với cùng một hệ số. Cách nhau
+ba bậc lũy thừa mười nghĩa là xa hơn một
+
+31
+00:03:43,066 --> 00:03:50,016
+nghìn lần. Hãy giữ khoảng cách phát hiện
+trên trục. Rất dễ nhầm nó với công suất
+
+32
+00:03:50,056 --> 00:03:57,417
+nguồn phát ra, hay với tần suất một khảo
+sát bắt được nó. Không thước đo nào trong
+
+33
+00:03:57,457 --> 00:04:04,818
+số đó đọc trực tiếp được từ khoảng cách
+giữa các dấu. Phép so sánh gộp cả nguồn,
+
+34
+00:04:04,858 --> 00:04:12,219
+bộ thu và các giả định quan sát. Nó cho
+người thiết kế khảo sát biết những phương
+
+35
+00:04:12,259 --> 00:04:20,031
+án nào cần kế hoạch quan sát riêng. Hãy
+đưa một người quan sát mô phỏng ra xa từng
+
+36
+00:04:20,071 --> 00:04:27,843
+bước khoảng cách. Ở gần, nhiều ví dụ nằm
+trong tầm của một thiết bị hợp lý. Ra xa
+
+37
+00:04:27,883 --> 00:04:36,067
+hơn, các ví dụ mờ hơn rơi khỏi tầm theo
+các giả định của phép so sánh. Khi một dấu
+
+38
+00:04:36,107 --> 00:04:43,468
+vượt qua ngưỡng, hiện tượng đó có là phần
+quan trọng của sự sống trên Trái Đất cũng
+
+39
+00:04:43,508 --> 00:04:51,691
+không còn ý nghĩa. Tín hiệu cụ thể ấy có
+quá ít thông tin để thiết bị này phân biệt
+
+40
+00:04:51,731 --> 00:04:59,503
+nó với nền. Các khảo sát khác nhau có thể
+xếp hạng cùng một hành tinh khác nhau vì
+
+41
+00:04:59,543 --> 00:05:07,315
+chúng dùng thiết bị khác nhau. Đây là một
+lý do để báo cáo ngưỡng phát hiện giả định
+
+42
+00:05:07,355 --> 00:05:08,960
+cùng với tầm xa.
+
+43
+00:05:12,000 --> 00:05:20,053
+Radar hành tinh phát một chùm hẹp, mạnh về
+phía một mục tiêu trong Hệ Mặt Trời. Phần
+
+44
+00:05:20,093 --> 00:05:28,146
+lớn năng lượng đi theo một số hướng hạn
+chế. Để thấy vì sao điều này quan trọng,
+
+45
+00:05:28,186 --> 00:05:36,239
+hãy hình dung hai máy thu cách Trái Đất
+bằng nhau, một nằm theo hướng chùm phát và
+
+46
+00:05:36,279 --> 00:05:44,782
+một lệch sang bên. Máy thứ nhất có thể bắt
+được tín hiệu phát trong khi máy thứ hai
+
+47
+00:05:44,822 --> 00:05:52,875
+không thấy gì. Một tín hiệu radar có thể
+đi xa hơn khoảng cách tới mục tiêu dự
+
+48
+00:05:52,915 --> 00:06:01,417
+định. Trường hợp hữu ích cho người nghe ở
+xa là khi máy thu, chùm phát và thời điểm
+
+49
+00:06:01,457 --> 00:06:09,510
+phát trùng nhau. Vì vậy một khoảng cách
+phát hiện đỉnh cao mô tả một cơ hội gắn
+
+50
+00:06:09,550 --> 00:06:18,053
+với một hình học và một lịch phát. Giờ hãy
+đặt lịch khảo sát bên dưới hình học đó.
+
+51
+00:06:18,093 --> 00:06:26,146
+Trong một lượt quét, máy thu đang nhìn về
+phía Trái Đất, nhưng chùm phát chĩa đi nơi
+
+52
+00:06:26,186 --> 00:06:33,340
+khác. Trong lượt khác, nó hướng vào đúng
+vùng trời, nhưng máy phát đang tắt. Lượt
+
+53
+00:06:33,380 --> 00:06:41,882
+thứ ba trùng cả hai. Chỉ lượt thứ ba có
+những điều kiện mà ví dụ radar mạnh nhất
+
+54
+00:06:41,922 --> 00:06:50,875
+ngầm định. Đây chính là sự phân biệt ta đã
+dùng cho kính thiên văn thứ hai và đống cỏ
+
+55
+00:06:50,915 --> 00:06:59,417
+khô vũ trụ: máy thu phải nghe đúng lúc,
+đúng dải, với đủ độ nhạy. Tầm xa trên đồ
+
+56
+00:06:59,457 --> 00:07:07,510
+thị khoảng cách không cho bạn biết tỷ lệ
+thời gian mà các điều kiện đó được đáp
+
+57
+00:07:07,550 --> 00:07:07,960
+ứng.
+
+58
+00:07:11,000 --> 00:07:17,299
+Hãy so sánh điều này với một thành phần
+khí quyển như nitơ điôxít. Trong mô hình
+
+59
+00:07:17,339 --> 00:07:23,639
+của nghiên cứu, một kính thiên văn không
+gian 6 mét trong tương lai có thể phát
+
+60
+00:07:23,679 --> 00:07:30,351
+hiện nitơ điôxít ở mức đỉnh năm 1980 của
+Trái Đất từ khoảng cách khoảng 5,7 năm ánh
+
+61
+00:07:30,391 --> 00:07:37,064
+sáng, với ba trăm giờ quan sát và một khí
+quyển không mây. Giờ hãy đặt người quan
+
+62
+00:07:37,104 --> 00:07:44,522
+sát ấy ra ngoài cửa sổ quá cảnh. Họ vẫn đo
+được dấu hiệu nào của Trái Đất? Một tín
+
+63
+00:07:44,562 --> 00:07:51,607
+hiệu khả dĩ là sự thay đổi trong ánh sáng
+nhận được từ hành tinh. Người quan sát cần
+
+64
+00:07:51,647 --> 00:07:58,692
+một thiết bị phân biệt được thay đổi đó
+với phần còn lại của khí quyển và với ngôi
+
+65
+00:07:58,732 --> 00:08:05,777
+sao sáng hơn rất nhiều. Một khí quyển có
+thể giữ dấu hiệu hóa học sau khi một nguồn
+
+66
+00:08:05,817 --> 00:08:12,863
+cụ thể đã tắt, tùy chất khí và môi trường.
+Đó là kiểu phụ thuộc thời gian khác với
+
+67
+00:08:12,903 --> 00:08:19,202
+một lần phát radar riêng lẻ. Đó cũng là
+một bài toán tương phản khác. Lượng ánh
+
+68
+00:08:19,242 --> 00:08:26,287
+sáng bị hấp thụ, các khí khác góp phần ra
+sao, và những phần nào của hành tinh được
+
+69
+00:08:26,327 --> 00:08:33,372
+chiếu sáng đều ảnh hưởng đến phép đo mà
+một thiết bị ở xa có thể thực hiện. Ánh
+
+70
+00:08:33,412 --> 00:08:40,458
+đèn thành phố đặt ra một bài toán khác.
+Một ảnh chụp gần có thể làm chúng rực rỡ.
+
+71
+00:08:40,498 --> 00:08:47,170
+Ở khoảng cách liên sao, câu hỏi là liệu
+phần đóng góp của chúng có tách được khỏi
+
+72
+00:08:47,210 --> 00:08:53,509
+phần còn lại của ánh sáng đến người quan
+sát không. Hình học quan trọng: các lục
+
+73
+00:08:53,549 --> 00:09:00,222
+địa khác nhau lần lượt quay vào tầm nhìn,
+và phần bán cầu tối nhìn thấy được thay
+
+74
+00:09:00,262 --> 00:09:07,307
+đổi khi hành tinh quay quanh sao. Một khí
+quyển hay một kiểu phân bố ánh sáng có thể
+
+75
+00:09:07,347 --> 00:09:14,392
+là lý do cho những quan sát lặp lại trông
+rất khác một lượt quét vô tuyến ngắn. Hãy
+
+76
+00:09:14,432 --> 00:09:21,105
+so mốc thời gian của chúng trước khi so
+tầm xa. Một cuộc tìm kiếm vô tuyến không
+
+77
+00:09:21,145 --> 00:09:28,936
+thấy gì vẫn có thể có lý do tốt để quan
+sát ánh sáng của hành tinh. Còn một lý do
+
+78
+00:09:28,976 --> 00:09:36,394
+nữa để giữ các ví dụ riêng rẽ. Một chất
+hấp thụ trong khí quyển có thể cho ta biết
+
+79
+00:09:36,434 --> 00:09:43,106
+về quá trình tạo ra hóa chất, nhưng việc
+nhận diện nó phụ thuộc vào phần còn lại
+
+80
+00:09:43,146 --> 00:09:50,191
+của phổ và vào việc các quá trình tự nhiên
+có cung cấp được nó không. Một chớp vô
+
+81
+00:09:50,231 --> 00:09:57,277
+tuyến có thể gợi ý công nghệ qua cấu trúc
+của nó, trong khi hướng và nguồn gốc của
+
+82
+00:09:57,317 --> 00:10:04,362
+nó vẫn cần được kiểm tra độc lập. Với ánh
+đèn thành phố, thách thức có thể bắt đầu
+
+83
+00:10:04,402 --> 00:10:11,074
+sớm hơn, ở chỗ ánh sáng bất ngờ có tách
+được khỏi quầng sáng tự nhiên không. Câu
+
+84
+00:10:11,114 --> 00:10:17,786
+hỏi đầu tiên trong kế hoạch theo dõi là
+quan sát nào sẽ biến ứng viên đó thành
+
+85
+00:10:17,826 --> 00:10:25,245
+nhiều hơn một phép đo gây tò mò. Nó thay
+đổi theo dấu hiệu và theo máy thu. Vì vậy
+
+86
+00:10:25,285 --> 00:10:31,957
+chiến lược tốt nhất có thể dùng những cửa
+sổ quan sát rất khác nhau cho cùng một
+
+87
+00:10:31,997 --> 00:10:39,415
+hành tinh. Với vô tuyến, hãy ghi một dải
+đủ rộng để tìm tín hiệu và quay lại để máy
+
+88
+00:10:39,455 --> 00:10:46,873
+thu có thêm cơ hội trùng với máy phát. Với
+ánh sáng phản xạ hoặc phát ra, hãy lên kế
+
+89
+00:10:46,913 --> 00:10:53,958
+hoạch quan sát theo pha quỹ đạo và phủ phổ
+lặp lại. Những lịch đó không thay thế cho
+
+90
+00:10:53,998 --> 00:11:01,417
+nhau được. Nếu một vật thể quá xa cho phép
+đo này nhưng đủ gần cho phép đo khác, phép
+
+91
+00:11:01,457 --> 00:11:08,502
+so sánh gợi ý con đường phát hiện nào có
+cơ hội. Nó không nói gì về việc những
+
+92
+00:11:08,542 --> 00:11:15,960
+người quan sát trên hành tinh đó có ý định
+gửi bức xạ nào trong số ấy cho ai không.
+
+93
+00:11:19,000 --> 00:11:25,940
+Điều gì sẽ để lộ chúng ta trước tiên?
+Trong phép so sánh này, radar hành tinh có
+
+94
+00:11:25,980 --> 00:11:33,307
+thể được phát hiện từ xa hơn khoảng một
+nghìn lần so với dấu hiệu phi vô tuyến dễ
+
+95
+00:11:33,347 --> 00:11:40,287
+phát hiện nhất của chúng ta. Một người
+quan sát ở xa sẽ phải nằm trong chùm phát
+
+96
+00:11:40,327 --> 00:11:48,817
+lúc nó đang phát. Câu trả lời đó có được
+nhờ gán cho mỗi ví dụ một bộ thu và một bộ
+
+97
+00:11:48,857 --> 00:11:56,184
+điều kiện quan sát. Khoảng cách lớn nhất
+trên đồ thị là một cách Trái Đất có thể bị
+
+98
+00:11:56,224 --> 00:12:02,776
+phát hiện. Thí nghiệm Galileo nhắc ta rằng
+một người quan sát đến được hành tinh có
+
+99
+00:12:02,816 --> 00:12:10,144
+thể học rất nhiều từ những phép đo hoàn
+toàn khác. Với một khảo sát từ xa, hãy lập
+
+100
+00:12:10,184 --> 00:12:15,960
+kế hoạch nói trước dấu vết nào nó thật sự
+có thể thu lại được.
+
+101
+00:12:19,000 --> 00:12:24,740
+Dấu vết của Trái Đất trông khác nhau từ
+những khoảng cách khác nhau. Ta có thể
+
+102
+00:12:24,780 --> 00:12:30,860
+chọn cách tìm kiếm cho phù hợp. Nếu bắt
+đầu bằng việc tìm chính sự sống, những thế
+
+103
+00:12:30,900 --> 00:12:35,960
+giới lân cận nào sẽ cho ta thực hiện phép
+đo nhiều thông tin nhất?

@@ -1,0 +1,49 @@
+00:00 Opening
+
+Jerry Ehman's handwritten reaction is still on the Big Ear printout. Now imagine an alert comes in tonight: a narrow line appeared near one of the two original directions, and a screenshot is spreading. What could two observing teams do before the chance to test it is gone?
+
+00:25 Preserve the event
+
+The person at the first receiver has two clocks to watch. One tells them when the line was recorded. The other is the time left before the system replaces the earliest data in its buffer. Before trying to make the screenshot clearer, save the underlying samples. Keep the file that lets someone change the processing and see what happens to the mark. Save the pointing log, the frequency reference and the clock record with it. A filename that says tonight is not a clock record. Another team needs to know which instant the telescope was looking in which direction.
+
+Save the stretches before and after the mark as well. Suppose the first plot shows just one line. Outside that crop there might be similar signals elsewhere in the band, or a change that happens when the receiver is reset. If the original pointing sequence includes a comparison direction, keep it with the target scan. Do not rebuild an off-target scan from an unrelated observing session and imply it happened at the same time. The details that seem incidental while everyone is watching the line may be exactly what helps an investigator find its source.
+
+[PAUSE 3 s]
+
+02:11 Call a second station
+
+The buffer is still filling. If the second station gets only the screenshot, it cannot check what the first receiver actually measured. While one person saves the raw data, another gets a second station looking before the line fades. The second team needs the direction and coordinate frame, time, band, line width and drift, with the pointing and frequency uncertainties. Those numbers tell it where to look. Its own receiver record and observing log tell us what it actually measured.
+
+If the second site sees a line, compare its timing and measured drift with what the first site saw. Check whether both receivers really observed the same direction at overlapping times, and whether the frequency relationship is consistent after correcting for observatory motion. Then ask whether a transmitter nearer Earth could have been visible from both places. In the Phoenix case we saw in episode four, two observatories heard a candidate. The pointing test still mattered. In our exercise, repeat a comparison pointing if the candidate remains visible. Record when the change was made and what happened when the telescope came back.
+
+Suppose instead that the second screen is empty. Go back to the observing window. Perhaps the second telescope had already looked away by the time the first trace peaked. Perhaps it was looking in the right direction but its receiver was tuned to a different part of the band. Perhaps a line at the level the first site measured would have been too weak to show in the second receiver. Each version leaves a different part of the claim untested. The blank frame is useful when it comes with the conditions that would have let this instrument record the signal.
+
+The third decision comes before the two plots are aligned: each team saves its original result so a shared assumption cannot disappear into the combined plot. An observatory that hears the claimed frequency in advance still has to report what it measured and how it decided there was a line. If both groups run the same software, note that common dependency. If both can see the same satellite, note that too. Independence is a property of a specific test. Two files with different station names are useful because they give us a new way to test an explanation, provided we know which errors the files could share. If the two receivers use separate reference systems, preserve those references with their data so the reconciliation can be repeated. If both stations hear tonight's line, does it fall inside either of the two regions Big Ear could have seen?
+
+[PAUSE 3 s]
+
+06:02 Check the historical match
+
+The raw files are safe. The teams can now put Big Ear's record beside tonight's. A similar line shape is one comparison; a common direction is another. Big Ear's two feeds leave two possible directions because the original detection does not identify the feed. The Méndez reanalysis gives a position estimate for each possibility. Averaging them would create a target neither feed measured.
+
+The comparison starts by putting both locations in the same coordinate frame. Right ascension and declination mark where the telescope is looking. The beam and the pointing uncertainty set the patch of sky that could contribute to the measurement. Mark that patch around the new estimate. Does the patch overlap one of the historical regions once each uncertainty is shown? On screen, the practice numbers are marked as invented. The archival estimates sit apart, exactly as published. Overlap is a reason to check the rest of the data. It does not show that the same source emitted both features.
+
+Frequency needs the same care. The number depends on the recording and on the reference used to report it. A subtraction only means something once both estimates use the same convention. If the remaining difference is small compared with the uncertainty, the two are compatible in that particular comparison. If they disagree, a resemblance on the screen does not erase the difference. And if the numbers cannot be made comparable from the surviving records, say that the match could not be tested on that quantity. A result like this gets stronger from independent checks on the new event. It does not become a return because a historical detection gave the observers a good place to look.
+
+The two modern files have to agree on what happened tonight before the teams can make a historical claim. Each team should be able to say what frequency range it recorded, when it observed and what sensitivity it achieved. Share a comparison plot with both axes and both processing histories. If the data support one modern event in both instruments, that is a finding about tonight. A link to the older event would be a further claim. The available measurements could be consistent with it, or could rule out a specific version of it. Keep those conclusions on separate lines. When the records are released, someone else should be able to change one assumption and find out which conclusion actually depends on it.
+
+[PAUSE 3 s]
+
+09:38 Report what the teams know
+
+There are three messages the teams might eventually be able to give. First, they might reproduce the line with an ordinary cause and show which tests connect the cause to the recording. Second, they might preserve a candidate they cannot yet explain. Describe the tests completed, which possibilities remain and what would distinguish them. Third, they might confirm a detection after independent verification. Those messages carry different claims, so use a label that matches the evidence each time. In our exercise, a screenshot shared before any of those checks does not decide which report the team can issue.
+
+For communication, the IAA’s June twenty twenty-six SETI declaration gives the team principles for handling candidates and reporting a confirmed detection. The record matters after the announcement as much as it did before. Preserve the information needed for other groups to assess the result. And if the detection were confirmed, sending a reply is a separate question. Under the declaration, no reply should be sent until international consultations have taken place. That wording describes a recommendation. Our immediate task is still to make sure another team can open the observation, tell what it covers and see which tests led to the conclusion.
+
+[PAUSE 3 s]
+
+11:27 Close the season
+
+The first file in this series was a printout. A narrow part of one observation survived in marks a person could circle. That record is worth revisiting because the marks are real. It also shows exactly what cannot be recovered from a single sheet. When we imagined a new event tonight, the most important work was not naming the line. It was keeping enough of the observation that a different instrument, operated by a different team, could put the same explanation under pressure. Bring back the printout one last time. Beside it, leave the places for the pointing log, the raw samples and the independent record. The next time a candidate appears, those are the records that give it a chance to become a discovery.
+
+[PAUSE 3 s]
