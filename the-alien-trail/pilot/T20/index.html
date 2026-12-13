@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>T20 · The Alien Trail</title>
+<style>body{background:#091628;color:#eff6ff;font:18px system-ui;margin:14vh auto;padding:22px;max-width:640px}audio{width:100%;margin:25px 0}a,small{color:#72dfdc}h1{font-size:42px}</style>
+<small>THE ALIEN TRAIL / 20</small><h1>Bản mix pilot T20</h1>12:28 · Giọng tiếng Anh nháp · MP3 192 kbps
+<audio id="player" controls></audio><p id="statusText">Đang tải và kiểm tra âm thanh…</p><a hidden id="save" download="T20-pilot.mp3">Tải T20-pilot.mp3</a>
+<script>
+(async()=>{
+const parts=await Promise.all(Array.from({length:12},async(_,i)=>{const r=await fetch('./audio-'+String(i).padStart(2,'0')+'.bin');if(!r.ok)throw Error();return r.arrayBuffer()}))
+const file=new Blob(parts,{type:'audio/mpeg'})
+const hash=await crypto.subtle.digest('SHA-256',await file.arrayBuffer())
+if(Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('')!=='76d5e51a2102294345cf1d68d31d3e94b23f1ab72ce4723a700a16d7c785a937')throw Error()
+player.src=save.href=URL.createObjectURL(file);save.hidden=false;statusText.hidden=true
+})().catch(()=>statusText.textContent='Chưa tải được bản đầy đủ. Hãy tải lại trang sau ít phút.')
+</script></html>
