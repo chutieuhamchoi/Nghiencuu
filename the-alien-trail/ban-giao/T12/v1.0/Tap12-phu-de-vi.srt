@@ -1,0 +1,514 @@
+1
+00:00:00,000 --> 00:00:06,541
+Galileo chụp được một mặt trăng phủ băng
+nứt nẻ. Khi Europa đi qua từ trường biến
+
+2
+00:00:06,581 --> 00:00:13,895
+đổi của Sao Mộc, Galileo ghi nhận một phản
+ứng phù hợp với một lớp dẫn điện bên dưới
+
+3
+00:00:13,935 --> 00:00:21,250
+bề mặt. Nước mặn có thể giải thích điều
+đó. Làm sao một con tàu khác kiểm tra một
+
+4
+00:00:21,290 --> 00:00:23,960
+đại dương mà không chạm vào nước?
+
+5
+00:00:24,000 --> 00:00:31,742
+Một con tàu mang từ kế có thể đo từ trường
+dọc đường bay. Trước khi tàu đến gần
+
+6
+00:00:31,782 --> 00:00:39,115
+Europa, Sao Mộc đã tạo sẵn một môi trường
+từ mạnh. Điều nhóm tìm kiếm gần mặt trăng
+
+7
+00:00:39,155 --> 00:00:46,488
+là phần của phép đo khác với từ trường dự
+kiến khi không có Europa. Phần chênh lệch
+
+8
+00:00:46,528 --> 00:00:53,860
+đó thay đổi khi từ trường kích thích thay
+đổi. Lượt bay ngang ngày 3 tháng 1 năm
+
+9
+00:00:53,900 --> 00:01:00,823
+2000 của Galileo cho các nhà nghiên cứu
+thêm một hướng của từ trường kích thích để
+
+10
+00:01:00,863 --> 00:01:08,606
+so với các lượt trước. Phản ứng phù hợp
+với một lớp dẫn điện gần bề mặt. Điều đó
+
+11
+00:01:08,646 --> 00:01:15,978
+khiến một đại dương nước mặn trở thành lời
+giải thích mạnh cho từ trường, dù cảm biến
+
+12
+00:01:16,018 --> 00:01:24,170
+đo từ tính chứ không phải một bề mặt chất
+lỏng. Hãy coi phản ứng như một phép đo có
+
+13
+00:01:24,210 --> 00:01:32,362
+đầu vào và đầu ra. Từ trường biến đổi của
+Sao Mộc là đầu vào. Một lớp dẫn điện có
+
+14
+00:01:32,402 --> 00:01:39,325
+thể mang dòng điện đáp lại, tạo ra từ
+trường riêng. Từ kế ghi từ trường tổng
+
+15
+00:01:39,365 --> 00:01:46,698
+hợp. Để rút ra thông tin về Europa, các
+nhà nghiên cứu so cái thiết bị ghi được
+
+16
+00:01:46,738 --> 00:01:54,480
+với nguồn kích thích bên ngoài dự kiến và
+với các từ trường do những mô hình nội tại
+
+17
+00:01:54,520 --> 00:02:01,853
+ứng viên tạo ra. Nếu hướng của phản ứng đi
+theo những thay đổi của nguồn kích thích
+
+18
+00:02:01,893 --> 00:02:09,635
+bên ngoài, đó là manh mối của cảm ứng. Một
+nam châm vĩnh cửu thuộc về mặt trăng không
+
+19
+00:02:09,675 --> 00:02:14,960
+có lý do gì để đảo chiều đúng nhịp với
+thay đổi đó.
+
+20
+00:02:18,000 --> 00:02:25,185
+Hãy thử vẽ hai phiên bản của đại dương.
+Một bản tương đối mỏng và dẫn điện tốt.
+
+21
+00:02:25,225 --> 00:02:33,214
+Bản kia dày hơn và dẫn điện kém hơn. Dưới
+một kiểu biến đổi cụ thể của từ trường bên
+
+22
+00:02:33,254 --> 00:02:40,840
+ngoài, cả hai có thể cho phản ứng tương
+tự. Mô hình khớp nhất với một phép đo có
+
+23
+00:02:40,880 --> 00:02:48,467
+thể thu hẹp các cấu trúc bên trong khả dĩ
+mà không chọn được giữa hai loại lớp đó.
+
+24
+00:02:48,507 --> 00:02:56,094
+Ta muốn một phép đo thứ hai làm thay đổi
+những mô hình nào khớp. Một biến đổi nhanh
+
+25
+00:02:56,134 --> 00:03:03,721
+hơn và một biến đổi chậm hơn không thăm dò
+lớp dẫn điện theo cùng một cách. Vì vậy
+
+26
+00:03:03,761 --> 00:03:11,749
+cường độ và thời điểm của phản ứng cảm ứng
+có thể giúp tách một số tính chất vốn xuất
+
+27
+00:03:11,789 --> 00:03:14,960
+hiện cùng nhau trong phép đo đầu tiên.
+
+28
+00:03:18,000 --> 00:03:24,679
+Phép khảo sát từ trường của Europa Clipper
+có thể dùng tín hiệu ở nhiều chu kỳ tự
+
+29
+00:03:24,719 --> 00:03:31,398
+nhiên. Môi trường từ của Sao Mộc quét qua
+Europa với chu kỳ khoảng 11,2 giờ. Một chu
+
+30
+00:03:31,438 --> 00:03:38,117
+kỳ khác khoảng 85,2 giờ gắn với quỹ đạo
+của Europa. Thay vì hỏi một mô hình chỉ
+
+31
+00:03:38,157 --> 00:03:45,209
+khớp một lần tiếp cận, hãy so một đại
+dương ứng viên phản ứng ra sao ở những tốc
+
+32
+00:03:45,249 --> 00:03:53,048
+độ biến đổi khác nhau đó. Kết quả có thể
+thu hẹp các tổ hợp độ dày và độ dẫn điện
+
+33
+00:03:53,088 --> 00:03:59,020
+của đại dương. Chúng cũng phụ thuộc vào
+việc các nhà nghiên cứu tách được từ
+
+34
+00:03:59,060 --> 00:04:04,992
+trường cảm ứng khỏi những nhiễu động trong
+plasma quanh mặt trăng tốt đến đâu. Các
+
+35
+00:04:05,032 --> 00:04:12,084
+thiết bị khác giúp mô tả môi trường đó để
+đánh giá được phần đóng góp từ bên ngoài.
+
+36
+00:04:12,124 --> 00:04:18,803
+Giờ hãy nhìn đường bay của tàu. Mỗi lượt
+bay ngang lấy mẫu những vị trí và thời
+
+37
+00:04:18,843 --> 00:04:24,776
+điểm cụ thể. Những đường bay khác nhau
+thấy những phần khác nhau của phản ứng.
+
+38
+00:04:24,816 --> 00:04:32,614
+Một tín hiệu đo ở một vị trí có thể chứa
+phần đóng góp mạnh hơn ở đó do tương tác
+
+39
+00:04:32,654 --> 00:04:39,707
+cục bộ với plasma của Sao Mộc. Hãy tìm một
+khuôn mẫu xuyên suốt các lượt bay cách xa
+
+40
+00:04:39,747 --> 00:04:46,425
+nhau và ghi lại điều kiện của từng lượt.
+Trong một phép dựng lại tổng hợp, biên độ
+
+41
+00:04:46,465 --> 00:04:53,144
+từ, pha và biến thiên theo không gian là
+những phép đo cần khớp cùng nhau. Chúng có
+
+42
+00:04:53,184 --> 00:05:00,610
+thể thu hẹp phạm vi các mô hình đại dương
+hợp lý. Mức độ chúng phân giải được sẽ tùy
+
+43
+00:05:00,650 --> 00:05:07,702
+vào hiệu chuẩn thực tế, độ phủ và sự đa
+dạng của các điều kiện mà tàu gặp. Các
+
+44
+00:05:07,742 --> 00:05:15,167
+phép đo sẽ loại trừ một mô hình như thế
+nào? Hãy gán cho mỗi đại dương đề xuất một
+
+45
+00:05:15,207 --> 00:05:22,633
+phản ứng dự đoán ở các chu kỳ kích thích,
+và so cường độ, thời điểm của phản ứng dọc
+
+46
+00:05:22,673 --> 00:05:29,352
+từng lượt bay. Mang các đóng góp plasma
+hợp lý theo suốt phép so sánh đó. Nếu một
+
+47
+00:05:29,392 --> 00:05:36,817
+mô hình khớp một chu kỳ bằng cách chọn một
+độ dẫn điện cụ thể, nó phải khớp các chu
+
+48
+00:05:36,857 --> 00:05:43,536
+kỳ khác với cùng cấu trúc bên trong. Một
+phép khớp chỉ thành công khi thay đổi tính
+
+49
+00:05:43,576 --> 00:05:50,628
+chất đại dương từ quan sát này sang quan
+sát khác đã lộ ra một sự mâu thuẫn. Điều
+
+50
+00:05:50,668 --> 00:05:57,720
+đó không bảo đảm một cấu trúc bên trong
+duy nhất. Nó làm tập các cấu trúc phù hợp
+
+51
+00:05:57,760 --> 00:05:59,960
+với mọi phép đo hẹp lại.
+
+52
+00:06:03,000 --> 00:06:10,721
+Từ tính có thể gợi ý nước mặn bên dưới.
+Radar có thể cho biết thêm gì về lớp băng
+
+53
+00:06:10,761 --> 00:06:16,929
+phía trên? Radar REASON của Clipper phát
+một xung vào băng. Tiếng vọng đến muộn có
+
+54
+00:06:16,969 --> 00:06:23,525
+thể đánh dấu một ranh giới; thiếu tiếng
+vọng chưa đủ bác bỏ đại dương. Một thay
+
+55
+00:06:23,565 --> 00:06:30,510
+đổi về tính chất điện có thể phản xạ một
+phần năng lượng. Thời gian giữa lúc phát
+
+56
+00:06:30,550 --> 00:06:38,270
+và lúc nhận giúp ước tính xung đã đi bao
+xa, sau khi các nhà nghiên cứu tính đến sự
+
+57
+00:06:38,310 --> 00:06:46,031
+lan truyền qua vật chất. Một số tín hiệu
+trở về có thể đến từ các cấu tạo bề mặt
+
+58
+00:06:46,071 --> 00:06:53,403
+cách xa điểm ngay dưới tàu. Số khác có thể
+đến từ các lớp bên trong băng. Để phân
+
+59
+00:06:53,443 --> 00:07:01,164
+biệt, hãy so vệt radar với địa hình bề mặt
+và dùng các vệt lân cận nếu có. Cùng một
+
+60
+00:07:01,204 --> 00:07:08,536
+tín hiệu trở về có thể mang thông tin về
+hình học lẫn vật chất. Một tiếng vọng từ
+
+61
+00:07:08,576 --> 00:07:15,909
+một ranh giới sâu sẽ giúp ràng buộc độ dày
+của lớp vỏ dọc đường đó. Một khoảng lặng
+
+62
+00:07:15,949 --> 00:07:23,282
+vào đúng thời điểm dự kiến có nhiều cách
+giải thích. Tán xạ hoặc hấp thụ có thể làm
+
+63
+00:07:23,322 --> 00:07:31,042
+yếu tín hiệu về. Một ranh giới phản xạ có
+thể gồ ghề. Tín hiệu cũng có thể khó phân
+
+64
+00:07:31,082 --> 00:07:38,415
+biệt với nhiễu tạp. Phép đo vẫn có thể làm
+lộ những cấu trúc nông hơn, quan trọng cho
+
+65
+00:07:38,455 --> 00:07:45,399
+việc vật chất di chuyển qua lớp băng. Hãy
+gắn mỗi nhận định radar với tín hiệu trở
+
+66
+00:07:45,439 --> 00:07:53,160
+về hỗ trợ nó. Một bản đồ phân lớp nông và
+một phản xạ trực tiếp từ mặt ranh giới
+
+67
+00:07:53,200 --> 00:08:00,920
+dưới sẽ trả lời những câu hỏi khác nhau về
+lớp vỏ. Đây là một phép so sánh hữu ích
+
+68
+00:08:00,960 --> 00:08:08,293
+cho hai thiết bị. Ở một vùng, giả sử radar
+cho thấy những xáo trộn nông dọc một khe
+
+69
+00:08:08,333 --> 00:08:16,053
+nứt nhưng không có tiếng vọng sâu nào diễn
+giải được. Từ kế vẫn có thể ủng hộ một đại
+
+70
+00:08:16,093 --> 00:08:23,038
+dương bên dưới mặt trăng. Ở vùng khác,
+radar có thể làm lộ một mặt ranh giới liên
+
+71
+00:08:23,078 --> 00:08:30,798
+tục hơn và cải thiện hình học dùng trong
+các mô hình từ. Cả hai phép đo đều có thể
+
+72
+00:08:30,838 --> 00:08:38,171
+đúng. Vùng phủ và độ nhạy vật lý của chúng
+khác nhau. Một mô hình nội tại hữu ích
+
+73
+00:08:38,211 --> 00:08:46,319
+phải nói mỗi thiết bị lẽ ra sẽ thấy gì dọc
+đường bay thực tế của nó, kể cả những quan
+
+74
+00:08:46,359 --> 00:08:54,468
+sát nó có thể bỏ lỡ. Hãy khớp dự đoán với
+những đường bay đó thay vì coi mỗi kết quả
+
+75
+00:08:54,508 --> 00:08:57,960
+là một bức ảnh toàn cầu của mặt trăng.
+
+76
+00:09:01,000 --> 00:09:07,937
+Phổ có thể thăm dò vật chất trên bề mặt,
+nơi ánh sáng mang thông tin về thành phần.
+
+77
+00:09:07,977 --> 00:09:14,913
+Ảnh chụp cho thấy vật chất đi theo những
+cấu tạo nào. Hãy đặt hai thứ lên cùng một
+
+78
+00:09:14,953 --> 00:09:22,257
+bản đồ địa hình: một sự gắn kết với khe
+nứt đặt ra câu hỏi về vận chuyển, còn một
+
+79
+00:09:22,297 --> 00:09:29,601
+dấu hiệu phân bố rộng có thể có lịch sử
+khác. Bức xạ làm thay đổi bề mặt sau khi
+
+80
+00:09:29,641 --> 00:09:36,944
+vật chất tới nơi. Để suy ra điều gì đó về
+đại dương, các nhà nghiên cứu cần nối chất
+
+81
+00:09:36,984 --> 00:09:43,921
+được phát hiện với con đường của nó qua
+lớp băng và đánh giá điều gì có thể đã
+
+82
+00:09:43,961 --> 00:09:51,265
+biến đổi nó trên đường đi. Kết quả hữu ích
+đầu tiên có thể là xác định nên tìm mối
+
+83
+00:09:51,305 --> 00:09:58,976
+liên hệ đó ở đâu. Có một cám dỗ là nối bề
+mặt với đại dương bằng một mũi tên duy
+
+84
+00:09:59,016 --> 00:10:05,585
+nhất. Hãy thay mũi tên đó bằng các giai
+đoạn ứng viên. Vật chất có thể di chuyển
+
+85
+00:10:05,625 --> 00:10:12,929
+qua lớp vỏ, lắng đọng trên bề mặt và bị
+biến đổi do chiếu xạ. Mỗi giai đoạn có thể
+
+86
+00:10:12,969 --> 00:10:19,905
+thay đổi thứ thiết bị phát hiện. Ở nơi ảnh
+chụp xác định được một lớp lắng trông còn
+
+87
+00:10:19,945 --> 00:10:26,515
+trẻ, thiết bị phổ có thể hỏi thành phần
+của nó có khác địa hình xung quanh không.
+
+88
+00:10:26,555 --> 00:10:33,858
+Các vệt khác có thể kiểm tra sự gắn kết có
+lặp lại không. Nếu sự gắn kết đứng vững
+
+89
+00:10:33,898 --> 00:10:41,202
+qua nhiều lượt bay, mô hình nối hóa học bề
+mặt với các quá trình dưới bề mặt có một
+
+90
+00:10:41,242 --> 00:10:48,546
+mục tiêu rõ hơn để giải thích. Ngay cả kết
+quả đó vẫn để ngỏ cơ chế vận chuyển chi
+
+91
+00:10:48,586 --> 00:10:55,523
+tiết. Một bản đồ nhất quán vẫn hữu ích dù
+một phần đại dương nằm ngoài tầm quan sát
+
+92
+00:10:55,563 --> 00:11:02,866
+trực tiếp. Nó có thể cho sứ mệnh tiếp theo
+biết địa hình nào cho cơ hội lớn nhất gặp
+
+93
+00:11:02,906 --> 00:11:09,476
+được vật chất liên quan đến bên trong. Nó
+cũng có thể cho thấy những mắt xích nào
+
+94
+00:11:09,516 --> 00:11:16,819
+vẫn còn dựa vào mô hình. Hãy lên kế hoạch
+phép đo tiếp theo từ bản đồ các ràng buộc
+
+95
+00:11:16,859 --> 00:11:21,960
+đó, thay vì coi mọi khe nứt là một con
+đường tới đại dương.
+
+96
+00:11:25,000 --> 00:11:31,927
+Làm sao một con tàu khác kiểm tra một đại
+dương mà không chạm vào nó? So sánh phản
+
+97
+00:11:31,967 --> 00:11:39,260
+ứng từ ở những tốc độ biến đổi khác nhau,
+dùng radar để lập bản đồ tính chất lớp vỏ
+
+98
+00:11:39,300 --> 00:11:46,227
+ở nơi có tiếng vọng, và nối các phép đo bề
+mặt với địa chất. Mỗi phương pháp thử
+
+99
+00:11:46,267 --> 00:11:52,460
+thách một phần khác của mô hình. Nếu các
+ràng buộc của chúng nhất quán, các cấu
+
+100
+00:11:52,500 --> 00:11:59,793
+trúc nội tại hợp lý sẽ thu hẹp lại. Môi
+trường mà chúng mô tả có thể cho ta biết
+
+101
+00:11:59,833 --> 00:12:06,760
+về điều kiện cho sự sống. Một khẳng định
+rằng có sự sống vẫn cần một quan sát phân
+
+102
+00:12:06,800 --> 00:12:13,360
+biệt được sinh học với hóa học. Thách thức
+của Europa là lấy được thông tin xuyên qua
+
+103
+00:12:13,400 --> 00:12:19,593
+lớp băng. Ở Enceladus, một mặt trăng đang
+tự gửi một phần thông tin đó ra không
+
+104
+00:12:19,633 --> 00:12:19,960
+gian.

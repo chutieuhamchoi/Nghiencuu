@@ -1,0 +1,547 @@
+1
+00:00:00,000 --> 00:00:06,115
+Kepler ghi được những lần sụt sáng sâu và
+bất thường của Sao Tabby. Một cấu trúc
+
+2
+00:00:06,155 --> 00:00:12,994
+nhân tạo là một giả thuyết. Bụi là một giả
+thuyết khác. Khi ngôi sao mờ đi lần nữa,
+
+3
+00:00:13,034 --> 00:00:19,874
+các nhà quan sát đo nó qua nhiều kính lọc.
+Cách giải thích nào đứng vững khi họ so
+
+4
+00:00:19,914 --> 00:00:20,960
+sánh màu sắc?
+
+5
+00:00:24,000 --> 00:00:30,870
+Kepler được chế tạo để tìm hành tinh.
+Trong bốn năm, nó đo độ sáng của cùng
+
+6
+00:00:30,910 --> 00:00:38,593
+những ngôi sao mỗi ba mươi phút, tìm những
+lần sụt sáng nhỏ và đều đặn mà một hành
+
+7
+00:00:38,633 --> 00:00:46,317
+tinh tạo ra khi đi qua trước ngôi sao của
+nó. Máy tính sàng phần lớn dữ liệu đó.
+
+8
+00:00:46,357 --> 00:00:52,820
+Nhưng một phần cũng được đưa cho các tình
+nguyện viên trong dự án Planet Hunters,
+
+9
+00:00:52,860 --> 00:00:59,324
+những người xem đường cong ánh sáng bằng
+mắt. Ngay trong mấy tháng dữ liệu đầu
+
+10
+00:00:59,364 --> 00:01:07,454
+tiên, họ đã đánh dấu ngôi sao này. Một lần
+sụt làm mất nửa phần trăm ánh sáng và kéo
+
+11
+00:01:07,494 --> 00:01:15,177
+dài bốn ngày. Các tình nguyện viên gọi nó
+là kỳ quặc, thú vị, một lần đi qua khổng
+
+12
+00:01:15,217 --> 00:01:22,494
+lồ. Mọi chuyện còn lạ hơn. Trong suốt phần
+còn lại của sứ mệnh, ngôi sao giảm sáng
+
+13
+00:01:22,534 --> 00:01:29,810
+hết lần này đến lần khác, vào những thời
+điểm không đều. Có lần kéo dài năm ngày,
+
+14
+00:01:29,850 --> 00:01:37,127
+có lần tám mươi ngày. Lúc sâu nhất, ngôi
+sao mất khoảng một phần năm ánh sáng. Một
+
+15
+00:01:37,167 --> 00:01:44,850
+hành tinh lớn cỡ Sao Mộc đi qua trước một
+ngôi sao như Mặt Trời chỉ che khoảng một
+
+16
+00:01:44,890 --> 00:01:51,760
+phần trăm. Năm 2016, một nhóm do Tabetha
+Boyajian dẫn đầu công bố phân tích đầy đủ.
+
+17
+00:01:51,800 --> 00:01:59,484
+Trước hết họ phải loại trừ những câu trả
+lời tẻ nhạt. Họ kiểm tra xem các lần sụt
+
+18
+00:01:59,524 --> 00:02:07,207
+có thể là trục trặc của tàu hay của khâu
+xử lý dữ liệu không, và kết luận rằng
+
+19
+00:02:07,247 --> 00:02:14,930
+những thay đổi là có thật. Họ cũng nghiên
+cứu chính ngôi sao. Hóa ra đó là một ngôi
+
+20
+00:02:14,970 --> 00:02:22,247
+sao trông bình thường, nóng hơn và lớn hơn
+Mặt Trời một chút, tự quay khoảng hai mươi
+
+21
+00:02:22,287 --> 00:02:29,970
+mốt giờ một vòng, không có dấu hiệu bạn
+đồng hành ở gần. Và nó không có dư hồng
+
+22
+00:02:30,010 --> 00:02:37,693
+ngoại đáng kể. Điều đó quan trọng. Bụi che
+ánh sáng sao thường bị nung ấm, và bụi ấm
+
+23
+00:02:37,733 --> 00:02:45,010
+phát sáng trong hồng ngoại. Ở đây, ánh
+sáng đó vắng mặt. Vì vậy hồ sơ Kepler trao
+
+24
+00:02:45,050 --> 00:02:52,327
+cho các nhà thiên văn ba dữ kiện phải giải
+thích cùng lúc: sụt sáng sâu, thời điểm
+
+25
+00:02:52,367 --> 00:02:59,643
+không đều, và không có vật chất ấm rõ rệt
+quanh ngôi sao. Không dữ kiện nào, đứng
+
+26
+00:02:59,683 --> 00:03:06,960
+riêng, là kỳ lạ. Gộp lại thì có. Những
+kiểu giải thích nào có thể khớp cả ba?
+
+27
+00:03:10,000 --> 00:03:16,782
+Nhóm của Boyajian cân nhắc các phương án
+và thận trọng chọn một: một đàn mảnh sao
+
+28
+00:03:16,822 --> 00:03:24,406
+chổi, cùng sinh ra từ một lần vỡ, đi qua
+trước ngôi sao. Sao chổi có thể đi theo
+
+29
+00:03:24,446 --> 00:03:32,031
+họ. Bụi của chúng có thể vón cục, không
+đều và tồn tại ngắn. Và một họ sao chổi
+
+30
+00:03:32,071 --> 00:03:39,254
+trên quỹ đạo dài, dẹt sẽ không cần giữ
+nhiều bụi ấm gần ngôi sao. Câu hỏi tiếp
+
+31
+00:03:39,294 --> 00:03:45,675
+tục mở rộng. Năm 2016, Jason Wright và
+Steinn Sigurdsson công bố một bản rà soát
+
+32
+00:03:45,715 --> 00:03:54,102
+các họ giải thích và chấm điểm từng họ. Họ
+bắt đầu từ thiết bị và cho rằng sự cố của
+
+33
+00:03:54,142 --> 00:04:02,127
+tàu là rất khó xảy ra. Họ xét những thay
+đổi ở chính ngôi sao, như dao động hay các
+
+34
+00:04:02,167 --> 00:04:10,153
+vết khổng lồ, và đánh giá là ít có khả
+năng. Họ xét vật chất nằm giữa ta và ngôi
+
+35
+00:04:10,193 --> 00:04:16,975
+sao: một cấu trúc nhỏ, đặc trong không
+gian liên sao, hoặc một đám mây tối trôi
+
+36
+00:04:17,015 --> 00:04:25,001
+ngang đường ngắm của ta. Những khả năng đó
+họ gọi là hợp lý. Đàn sao chổi hợp lý với
+
+37
+00:04:25,041 --> 00:04:33,027
+một số lần sụt. Và họ đưa thêm một họ nữa:
+cấu trúc nhân tạo. Hãy hình dung một nền
+
+38
+00:04:33,067 --> 00:04:41,052
+văn minh xây vô số tấm thu quanh ngôi sao
+của mình để gom năng lượng. Khi các tấm ấy
+
+39
+00:04:41,092 --> 00:04:48,275
+đi qua trước ngôi sao, chúng sẽ che sáng
+một cách bất thường. Các tác giả đánh giá
+
+40
+00:04:48,315 --> 00:04:55,499
+một đàn cấu trúc hình cầu đơn giản là ít
+có khả năng, nhưng không loại trừ được
+
+41
+00:04:55,539 --> 00:05:03,123
+những cách sắp xếp khác. Họ gọi đó là lời
+giải thích sau cùng, vì một cấu trúc do
+
+42
+00:05:03,163 --> 00:05:10,748
+những kỹ sư chưa biết tạo ra có thể được
+nặn để khớp gần như mọi đường cong ánh
+
+43
+00:05:10,788 --> 00:05:18,372
+sáng. Đó là vấn đề của một ý tưởng quá
+linh hoạt. Nếu nó giải thích được mọi kết
+
+44
+00:05:18,412 --> 00:05:25,996
+quả, không lần sụt nào kiểm tra được nó.
+Con đường tiếp theo là một phép đo mà các
+
+45
+00:05:26,036 --> 00:05:33,621
+cách giải thích cho kết quả khác nhau. Màu
+sắc là một. Một cấu trúc rắn che mọi bước
+
+46
+00:05:33,661 --> 00:05:40,844
+sóng như nhau. Hạt bụi nhỏ che ánh sáng
+xanh nhiều hơn ánh sáng đỏ. Hồng ngoại là
+
+47
+00:05:40,884 --> 00:05:48,469
+một phép đo khác. Bụi hấp thụ ánh sáng sao
+sẽ ấm lên và phát sáng. Năm 2015, Kính
+
+48
+00:05:48,509 --> 00:05:55,290
+viễn vọng Không gian Spitzer đã nhìn và
+không thấy dư hồng ngoại rõ ràng. Điều đó
+
+49
+00:05:55,330 --> 00:06:02,915
+khớp với mảnh sao chổi trên quỹ đạo dẹt,
+và khó khớp với một đám mây lớn, ấm, gần
+
+50
+00:06:02,955 --> 00:06:10,539
+ngôi sao. Giờ các nhà thiên văn cần ngôi
+sao mờ đi lần nữa trong lúc họ đo theo
+
+51
+00:06:10,579 --> 00:06:16,960
+màu. Khi điều đó xảy ra, màu nào sẽ mờ
+nhiều hơn nếu đây là bụi?
+
+52
+00:06:20,000 --> 00:06:28,136
+Tháng 5 năm 2017, ngôi sao lại bắt đầu mờ
+đi, và lần này các nhà thiên văn đã sẵn
+
+53
+00:06:28,176 --> 00:06:34,676
+sàng. Một mạng lưới người quan sát, cả
+chuyên nghiệp lẫn nghiệp dư, đã theo dõi
+
+54
+00:06:34,716 --> 00:06:42,443
+nó, và trong phần còn lại của năm họ bắt
+được bốn lần sụt chính. Nhóm đặt tên cho
+
+55
+00:06:42,483 --> 00:06:48,166
+chúng: Elsie, Celeste, Skara Brae và
+Angkor. Không lần nào sâu gần bằng những
+
+56
+00:06:48,206 --> 00:06:55,524
+sự kiện sâu nhất Kepler từng thấy. Mỗi lần
+chỉ làm mất khoảng một đến hai phẩy năm
+
+57
+00:06:55,564 --> 00:07:02,881
+phần trăm ánh sáng sao, trong vài ngày đến
+vài tuần. Nhưng độ sâu không phải là phép
+
+58
+00:07:02,921 --> 00:07:10,648
+đo quan trọng. Lần này, ánh sáng được ghi
+cùng lúc qua nhiều kính lọc màu. Đây là lý
+
+59
+00:07:10,688 --> 00:07:18,415
+do điều đó quan trọng. Một vật mờ đục —
+một tấm thu, một hành tinh, một cấu trúc
+
+60
+00:07:18,455 --> 00:07:26,999
+khổng lồ — che ánh sáng như bàn tay che
+đèn pin. Nó lấy đi cùng một tỷ lệ ánh sáng
+
+61
+00:07:27,039 --> 00:07:34,766
+xanh và ánh sáng đỏ. Hạt bụi rất nhỏ thì
+khác. Chúng tán xạ và hấp thụ bước sóng
+
+62
+00:07:34,806 --> 00:07:42,124
+ngắn, màu xanh, hiệu quả hơn bước sóng
+dài, màu đỏ. Vì vậy nếu có bụi mịn chắn
+
+63
+00:07:42,164 --> 00:07:49,891
+đường, ngôi sao phải mờ ở màu xanh nhiều
+hơn màu đỏ. Đó là điều các kính lọc cho
+
+64
+00:07:49,931 --> 00:07:56,431
+thấy. Trong các lần sụt năm 2017, mức suy
+giảm phụ thuộc vào bước sóng. Tabetha
+
+65
+00:07:56,471 --> 00:08:04,198
+Boyajian và cộng sự kết luận rằng dữ liệu
+không phù hợp với vật chất có độ dày quang
+
+66
+00:08:04,238 --> 00:08:12,373
+học lớn, loại vật chất mà một cấu trúc rắn
+sẽ có. Thay vào đó, các phép đo khớp với
+
+67
+00:08:12,413 --> 00:08:19,731
+một vật che chủ yếu là bụi thông thường,
+phần lớn đủ mỏng để ánh sáng xuyên qua,
+
+68
+00:08:19,771 --> 00:08:27,089
+với hạt nhỏ hơn một micromet rất nhiều.
+Một phân tích sau đó do Eva Bodman dẫn đầu
+
+69
+00:08:27,129 --> 00:08:35,265
+tìm thấy cùng sự phụ thuộc vào màu ở cả
+bốn lần sụt. Phân tích cũng thấy sự mờ dần
+
+70
+00:08:35,305 --> 00:08:42,623
+chậm giữa các lần sụt cũng phụ thuộc vào
+bước sóng và thay đổi theo thời gian. Điều
+
+71
+00:08:42,663 --> 00:08:50,390
+này không cho ta biết bụi từ đâu đến. Nhóm
+cũng lưu ý rằng chưa thể loại trừ hoàn
+
+72
+00:08:50,430 --> 00:08:57,339
+toàn những thay đổi trên bề mặt chính ngôi
+sao. Nhưng nó chuyển gánh nặng chứng minh.
+
+73
+00:08:57,379 --> 00:09:05,514
+Một siêu cấu trúc đơn giản dự đoán mức suy
+giảm cùng tỷ lệ ở các bước sóng, nhưng dữ
+
+74
+00:09:05,554 --> 00:09:12,872
+liệu cho thấy các mức khác nhau. Mọi cách
+giải thích nhân tạo giờ phải thêm một thứ
+
+75
+00:09:12,912 --> 00:09:16,960
+gì đó hành xử về màu sắc giống hệt bụi.
+
+76
+00:09:20,000 --> 00:09:26,974
+Các lần sụt không phải câu đố duy nhất.
+Năm 2016, Benjamin Montet và Joshua Simon
+
+77
+00:09:27,014 --> 00:09:34,427
+quay lại một loại dữ liệu Kepler khác: ảnh
+toàn trường, chụp vài chục lần trong suốt
+
+78
+00:09:34,467 --> 00:09:41,879
+sứ mệnh và được hiệu chuẩn độc lập với
+đường cong ánh sáng chính. Họ thấy ngôi
+
+79
+00:09:41,919 --> 00:09:49,770
+sao cũng đã mờ dần chậm suốt thời gian đó.
+Trong khoảng một nghìn ngày, nó mất chừng
+
+80
+00:09:49,810 --> 00:09:57,661
+một phần ba phần trăm độ sáng mỗi năm. Rồi
+trong khoảng hai trăm ngày, nó giảm hơn
+
+81
+00:09:57,701 --> 00:10:05,114
+hai phần trăm. Tổng cộng khoảng ba phần
+trăm trong bốn năm. Họ so sánh với hàng
+
+82
+00:10:05,154 --> 00:10:13,005
+trăm ngôi sao khác, gần đó và tương tự.
+Không ngôi sao nào hành xử như vậy. Một
+
+83
+00:10:13,045 --> 00:10:21,334
+nhận định về lịch sử dài hơn của ngôi sao
+thì ít chắc chắn hơn. Một phân tích các
+
+84
+00:10:21,374 --> 00:10:30,102
+tấm ảnh chụp cũ cho rằng nó đã mờ đi trong
+thế kỷ qua, nhưng các nhà nghiên cứu khác
+
+85
+00:10:30,142 --> 00:10:38,870
+tranh luận về cách đọc những phép đo lưu
+trữ đó. Ta để đó như một câu hỏi còn mở.
+
+86
+00:10:38,910 --> 00:10:47,199
+Sự mờ dần chậm quan trọng vì nó thay đổi
+điều một lời giải thích phải làm được. Vài
+
+87
+00:10:47,239 --> 00:10:55,529
+mảnh sao chổi có thể tạo ra vài lần sụt.
+Chúng khó làm một ngôi sao mờ đều suốt
+
+88
+00:10:55,569 --> 00:11:02,981
+nhiều năm. Wright và Sigurdsson đánh giá
+đàn sao chổi rất khó là nguyên nhân của sự
+
+89
+00:11:03,021 --> 00:11:11,311
+suy giảm dài đó. Dữ liệu màu năm 2017 cũng
+giúp ở đây. Phân tích của Eva Bodman cho
+
+90
+00:11:11,351 --> 00:11:20,078
+thấy mức mờ giữa các lần sụt phụ thuộc vào
+bước sóng và thay đổi theo thời gian — một
+
+91
+00:11:20,118 --> 00:11:27,969
+lần nữa giống bụi hơn là các tấm rắn.
+Nhưng sự mờ dần dài mà Kepler thấy chưa
+
+92
+00:11:28,009 --> 00:11:37,176
+bao giờ được đo theo màu, nên ta không thể
+nói vật chất nào gây ra nó. Còn lại là bài
+
+93
+00:11:37,216 --> 00:11:45,067
+toán năng lượng. Một lượng lớn bụi gần
+ngôi sao phải hấp thụ ánh sáng, ấm lên và
+
+94
+00:11:45,107 --> 00:11:52,519
+phát sáng trong hồng ngoại. Spitzer không
+thấy dư rõ ràng. Một cách khớp tất cả là
+
+95
+00:11:52,559 --> 00:12:00,849
+vật chất hoàn toàn không ở gần ngôi sao:
+bụi ở đâu đó dọc đường ngắm của ta, che
+
+96
+00:12:00,889 --> 00:12:09,178
+tầm nhìn của ta mà không chặn nhiều tổng
+ánh sáng của ngôi sao. Ý tưởng đó đưa ra
+
+97
+00:12:09,218 --> 00:12:17,507
+một dự đoán. Vật chất ở xa phải lạnh. Vật
+chất gần ngôi sao phải ấm lên. Muốn phân
+
+98
+00:12:17,547 --> 00:12:24,960
+biệt chúng cần theo dõi hồng ngoại song
+song với đo màu qua những lần sụt tới.
+
+99
+00:12:28,000 --> 00:12:35,089
+Đây là hiện trạng của bằng chứng. Kepler
+ghi được những lần sụt sâu, bất thường và
+
+100
+00:12:35,129 --> 00:12:43,057
+một sự mờ dần chậm mà không ngôi sao đối
+chứng nào có. Khi ngôi sao mờ lại năm
+
+101
+00:12:43,097 --> 00:12:51,444
+2017, nó mờ ở ánh sáng xanh nhiều hơn ánh
+sáng đỏ. Đó là dấu hiệu của bụi mịn, không
+
+102
+00:12:51,484 --> 00:12:59,412
+phải của các tấm rắn. Dữ liệu không đòi
+hỏi một cấu trúc nhân tạo, và một cấu trúc
+
+103
+00:12:59,452 --> 00:13:07,379
+đơn giản thì không khớp. Điều dữ liệu chưa
+cho biết là bụi ở đâu, hay từ đâu đến.
+
+104
+00:13:07,419 --> 00:13:15,347
+Mảnh sao chổi, một đám mây chắn giữa và
+thay đổi ở chính ngôi sao đều vẫn còn khả
+
+105
+00:13:15,387 --> 00:13:23,734
+năng ở dạng nào đó. Các phép đo còn thiếu
+đã rõ: dữ liệu màu và hồng ngoại qua các
+
+106
+00:13:23,774 --> 00:13:31,702
+lần sụt tương lai, và một cách xác định vị
+trí vật chất dọc đường ngắm của ta. Với
+
+107
+00:13:31,742 --> 00:13:39,250
+kênh này, bài học nằm ở chính phép thử.
+Trong các lần sụt sáng, ánh sáng xanh giảm
+
+108
+00:13:39,290 --> 00:13:46,799
+nhiều hơn ánh sáng đỏ. Kết quả nghiêng về
+bụi mịn hơn một tấm chắn đục đơn giản.
+
+109
+00:13:46,839 --> 00:13:53,928
+Nhưng còn một cách thứ hai để tìm công
+nghệ quanh một ngôi sao. Năng lượng được
+
+110
+00:13:53,968 --> 00:13:58,960
+thu gom và sử dụng không biến mất. Nó sẽ
+đi đâu?
