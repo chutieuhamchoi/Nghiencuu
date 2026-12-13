@@ -1,0 +1,48 @@
+# TAT-04-Video-v0.1 · The Second Telescope
+
+[Previous — The Signal from the Direction of Proxima](../T03/README.md) · [Next — How Much of the Sky Have We Really Searched?](../T05/README.md)
+
+## Production brief
+
+- Editorial scope: Xác minh bằng phép đo độc lập.
+- Episode question: What makes a second telescope an independent test?
+- Target duration: 12:27 provisional. Re-time to the recorded read.
+- Deliverables proposed for approval: clean voice WAV, editable picture and mix project with linked assets, review export, final video, music and effects stem, captions, thumbnail, upload copy.
+- Delivery date and delivery specifications: pending commissioning approval.
+
+## Files and reading order
+
+1. [Editorial script, sources and picture/audio cue sheet](dung.md). Resolve every pending source asset against its authored fallback before export.
+2. [Clean narration for the read-through](loi-thu.md). Confirm pronunciation and lock the text before recording.
+3. [Series handoff notes and shared workflow](../README.md).
+
+## Publishing draft
+
+**Title:** The Second Telescope
+
+**Description:** Episode 4 of The Alien Trail: The Search for a Signal. What makes a second telescope an independent test?
+
+**YouTube chapters** — provisional until picture lock.
+
+00:00 Opening
+
+00:23 The two stations
+
+02:23 Predict what the other dish sees
+
+05:20 EQ Pegasi
+
+08:18 Make the comparison reproducible
+
+12:07 When silence matters
+
+**Thumbnail brief:** Feature Two independent receivers as the single focal element. Keep the framing readable at phone size. Use approved source material or the authored fallback and preserve the distinction between recorded evidence and illustration.
+
+## Acceptance and open items
+
+- [ ] Lock narration, delivery date, delivery specs and final scope.
+- [ ] Open all source links and approve the exact delivery assets, source credits and editorial labels. This script lists 30 picture cues, 10 with rights marked pending.
+- [ ] Verify chapter timing against the recorded narration. Match picture and music to the spoken cue anchors. Check evidence holds and dry recalls.
+- [ ] Check caption accuracy, audio against the episode cue sheet, masters, linked project files and upload metadata.
+
+**Revision 0.1:** packaged from the [pinned season editorial source](https://github.com/chutieuhamchoi/Nghiencuu/blob/5ade5c110aa2eb6cc700501e6045c1fa17220faf/the-alien-trail/index.html). Delivery and approvals are tracked above.
