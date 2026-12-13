@@ -1,0 +1,475 @@
+1
+00:00:00,000 --> 00:00:07,337
+Dấu nhỏ trong video Hải quân này có vẻ lao
+vút ngay trên mặt biển. Nhưng màn hình
+
+2
+00:00:07,377 --> 00:00:15,534
+cũng hiện các con số: góc máy ảnh, độ cao
+máy bay, một cự ly đo được. Đọc chúng cùng
+
+3
+00:00:15,574 --> 00:00:22,911
+nhau, bức tranh thay đổi. NASA đã lấy
+khoảng cách, độ cao và vận tốc từ một hình
+
+4
+00:00:22,951 --> 00:00:24,960
+ảnh phẳng bằng cách nào?
+
+5
+00:00:25,000 --> 00:00:33,657
+Hãy xem lại cái dấu. Khi hệ thống đã bắt
+được nó, cái dấu nằm gần giữa khung hình
+
+6
+00:00:33,697 --> 00:00:41,895
+trong phần lớn đoạn phim. Mặt biển mới là
+thứ tuôn qua hình. Nếu bạn dõi theo nền
+
+7
+00:00:41,935 --> 00:00:51,050
+thay vì tâm ngắm, bạn sẽ cảm thấy tốc độ
+mà lần xem đầu gợi ra. Giờ hãy nhìn mép
+
+8
+00:00:51,090 --> 00:00:59,288
+khung hình. Nó thuộc về một máy bay đang
+chuyển động và một máy ảnh có thể xoay.
+
+9
+00:00:59,328 --> 00:01:08,443
+Hình ảnh cho ta chuyển động so với máy ảnh
+đó. Nó không cho ta một góc nhìn đứng yên
+
+10
+00:01:08,483 --> 00:01:17,597
+về thế giới. Ở đây có một phép đo. Màn
+hình cho biết máy ảnh đang nhìn về đâu so
+
+11
+00:01:17,637 --> 00:01:26,751
+với máy bay. Tại hai thời điểm, ta có thể
+so hướng ngắm và thấy góc thay đổi. Góc là
+
+12
+00:01:26,791 --> 00:01:34,990
+một độ xoay, đo bằng độ. Vận tốc là quãng
+đường đi được trong một khoảng thời gian.
+
+13
+00:01:35,030 --> 00:01:43,229
+Giữa hai thứ còn thiếu một phép chuyển
+đổi. Hãy lấy một đoạn ngắn của phim và hỏi
+
+14
+00:01:43,269 --> 00:01:51,925
+điều gì sẽ cho phép biến sự thay đổi hướng
+đo được thành quãng đường đã đi. Trước khi
+
+15
+00:01:51,965 --> 00:01:56,960
+trả lời, chính chiếc máy bay phải bước vào
+bức tranh.
+
+16
+00:02:00,000 --> 00:02:09,237
+Hãy hình dung bạn nhìn ra cửa sổ tàu hỏa.
+Hàng rào gần có vẻ vụt qua trong khi ngọn
+
+17
+00:02:09,277 --> 00:02:18,514
+đồi ở chân trời gần như đứng yên. Cả hai
+đều có thể cố định trên mặt đất. Thứ thay
+
+18
+00:02:18,554 --> 00:02:28,255
+đổi là vị trí của bạn. Giờ hãy hình dung
+bạn xoay đầu để giữ một cột rào ở giữa tầm
+
+19
+00:02:28,295 --> 00:02:37,068
+nhìn. Mọi thứ phía sau cột rào di chuyển
+qua tầm nhìn đó theo một cách mới. Đó là
+
+20
+00:02:37,108 --> 00:02:45,418
+phần của phép so sánh có ý nghĩa với
+GoFast: máy ảnh có thể bám theo cái dấu
+
+21
+00:02:45,458 --> 00:02:53,303
+trong khi chính bệ đỡ của nó đang di
+chuyển. Trong phép dựng lại của NASA, máy
+
+22
+00:02:53,343 --> 00:03:01,653
+bay đi được khoảng 435 dặm một giờ so với
+mặt đất, chừng 700 kilômét một giờ. Nó
+
+23
+00:03:01,693 --> 00:03:10,466
+cũng đang nghiêng cánh. Vì vậy góc nhìn ở
+một khoảnh khắc được chụp từ một vị trí và
+
+24
+00:03:10,506 --> 00:03:19,279
+hướng khác với góc nhìn vài giây sau. Để
+so các góc nhìn đó, trước hết ta phải dựng
+
+25
+00:03:19,319 --> 00:03:27,165
+lại chuyển động của máy bay. Mặt biển
+chuyển động là manh mối về hình học quan
+
+26
+00:03:27,205 --> 00:03:35,978
+sát. Cảnh nó lao qua khung hình không phải
+đồng hồ tốc độ của mục tiêu. Có một cách
+
+27
+00:03:36,018 --> 00:03:44,327
+thực tế để thấy sự phân biệt này. Dừng
+phát và đánh dấu một mảng nước trong khung
+
+28
+00:03:44,367 --> 00:03:53,605
+đầu tiên. Ở một khung sau, mảng đó có thể
+đã ra khỏi tầm nhìn, trong khi ô bám mục
+
+29
+00:03:53,645 --> 00:04:01,954
+tiêu vẫn ở gần giữa. Mảng nước di chuyển
+qua hình vì đường ngắm thay đổi. Máy ảnh
+
+30
+00:04:01,994 --> 00:04:10,767
+có lý do để giữ cái dấu đang bám trong tầm
+nhìn, nên việc cái dấu dịch chuyển bao
+
+31
+00:04:10,807 --> 00:04:20,044
+nhiêu trên màn hình tự nó cho biết rất ít.
+Thay vào đó, hãy hỏi máy ảnh ở đâu và
+
+32
+00:04:20,084 --> 00:04:28,858
+hướng về đâu trong cả hai khung. Đó là hai
+phép đo ta cần mang sang bước tiếp theo.
+
+33
+00:04:28,898 --> 00:04:33,960
+Vậy thật ra nó cao bao nhiêu, và nhanh đến
+đâu?
+
+34
+00:04:37,000 --> 00:04:46,516
+Hãy đặt ba số đọc lên cùng một sơ đồ. Thứ
+nhất, độ cao của máy bay đặt máy ảnh phía
+
+35
+00:04:46,556 --> 00:04:54,252
+trên mặt biển. Thứ hai, góc của máy ảnh
+cho biết nó nhìn chúc xuống dưới phương
+
+36
+00:04:54,292 --> 00:05:02,443
+ngang bao nhiêu. Thứ ba, cự ly cho một
+khoảng cách dọc đường ngắm đó. Đó là cạnh
+
+37
+00:05:02,483 --> 00:05:11,089
+dài của một tam giác. Độ cao ta cần là
+cạnh thẳng đứng. Hãy đi theo đường từ máy
+
+38
+00:05:11,129 --> 00:05:19,280
+bay đến cái dấu, rồi chiếu điểm đó xuống
+mực nước biển. Điểm đó nằm cao hơn hẳn
+
+39
+00:05:19,320 --> 00:05:27,471
+vùng nước được chiếu phía sau nó. Ví dụ
+của NASA đặt vật thể ở khoảng 13.000 feet
+
+40
+00:05:27,511 --> 00:05:35,207
+trên mặt biển, chừng bốn kilômét. Mảng
+biển phía sau nó trong hình ở xa hơn dọc
+
+41
+00:05:35,247 --> 00:05:43,853
+đường ngắm. Một bức ảnh đơn lẻ ép phẳng
+các độ sâu đó lên cùng một mặt. Để ước
+
+42
+00:05:43,893 --> 00:05:51,589
+tính vận tốc, nghiên cứu dùng một khoảng
+hai mươi hai giây. Dựng lại vị trí của
+
+43
+00:05:51,629 --> 00:05:59,780
+người quan sát, chiếu hướng máy ảnh, và so
+vị trí mục tiêu. Trong khoảng đó, NASA ước
+
+44
+00:05:59,820 --> 00:06:08,426
+tính một độ dời khoảng 390 mét, và vận tốc
+trung bình khoảng 40 dặm một giờ, chừng 65
+
+45
+00:06:08,466 --> 00:06:17,072
+kilômét một giờ. Các con số đó mô tả một
+phép dựng lại từ dữ liệu sẵn có. Chúng
+
+46
+00:06:17,112 --> 00:06:25,718
+không phải số đọc về việc cái dấu chạy qua
+màn hình nhanh đến đâu. Hãy dừng ở tam
+
+47
+00:06:25,758 --> 00:06:33,909
+giác để kiểm tra một điều. Điểm đường ngắm
+chạm mục tiêu không phải điểm nó chạm mặt
+
+48
+00:06:33,949 --> 00:06:42,100
+biển. Nếu âm thầm thay cái này bằng cái
+kia, bạn đặt mục tiêu thấp hơn nhiều mà
+
+49
+00:06:42,140 --> 00:06:49,836
+không thay đổi gì người xem thấy trong
+hình. Các con số trên màn hình quý giá
+
+50
+00:06:49,876 --> 00:06:58,027
+chính vì hình ảnh khiến những điểm đó dễ
+bị nhầm. Phép dựng lại cũng phụ thuộc vào
+
+51
+00:06:58,067 --> 00:07:06,673
+việc đọc góc và cự ly đúng như thiết bị
+định ra. Nếu cách hiểu đó hay mốc thời
+
+52
+00:07:06,713 --> 00:07:15,320
+gian sai, các vị trí sẽ thay đổi. Vì thế
+một bản ghi cảm biến được lưu lại quan
+
+53
+00:07:15,360 --> 00:07:18,960
+trọng hơn một khung cắt riêng cái dấu.
+
+54
+00:07:22,000 --> 00:07:31,082
+Và nếu không có con số cự ly đó, cùng bức
+hình sẽ nói gì? Giờ hãy bỏ số đọc cự ly
+
+55
+00:07:31,122 --> 00:07:38,960
+khỏi một bản sao của sơ đồ. Máy ảnh vẫn
+hướng về cùng một hướng. Một điểm gần máy
+
+56
+00:07:39,000 --> 00:07:46,838
+bay hơn và một điểm xa hơn đều khớp với
+hướng đó. Làm lại ở khoảnh khắc thứ hai.
+
+57
+00:07:46,878 --> 00:07:54,301
+Nếu cho phép khoảng cách thay đổi, ta cũng
+có thể chọn những vị trí khác nhau dọc
+
+58
+00:07:54,341 --> 00:08:02,180
+đường thứ hai. Nối cặp điểm gần, rồi nối
+cặp điểm xa. Cả hai đều phù hợp với cùng
+
+59
+00:08:02,220 --> 00:08:09,643
+hai hướng. Chúng ngụ ý những quãng đường
+khác nhau và thậm chí có thể ngụ ý những
+
+60
+00:08:09,683 --> 00:08:17,106
+hướng chuyển động khác nhau. Đây là những
+vị trí giả định để cho thấy riêng hình ảnh
+
+61
+00:08:17,146 --> 00:08:25,399
+để ngỏ điều gì. Đưa cự ly trở lại, các lựa
+chọn hẹp lại. Cự ly giúp về hình học,
+
+62
+00:08:25,439 --> 00:08:33,277
+nhưng không khí vẫn có thể mang vật thể
+đi. Đây là một sự phân biệt nữa mà hình
+
+63
+00:08:33,317 --> 00:08:41,570
+ảnh tự nó không giải quyết được. Vận tốc
+so với mặt đất và vận tốc so với không khí
+
+64
+00:08:41,610 --> 00:08:48,619
+xung quanh trả lời những câu hỏi khác
+nhau. Đánh giá sau đó của AARO cũng đặt
+
+65
+00:08:48,659 --> 00:08:56,082
+vật thể ở khoảng 13.000 feet. Phân tích
+của cơ quan này tính đến gió và ước tính
+
+66
+00:08:56,122 --> 00:09:03,960
+vận tốc đã hiệu chỉnh theo gió khoảng 5
+đến 92 dặm một giờ, tức 8 đến 148 kilômét
+
+67
+00:09:04,000 --> 00:09:11,838
+một giờ. Con số của NASA đến từ một phép
+dựng hình học. Khoảng ước tính sau đó của
+
+68
+00:09:11,878 --> 00:09:19,301
+AARO có tính đến gió và các hướng chuyển
+động khác nhau. Hãy đặt hai kết quả cạnh
+
+69
+00:09:19,341 --> 00:09:27,594
+nhau với nhãn giữ nguyên. Cả hai đều minh
+họa ấn tượng về tốc độ cực lớn có thể thay
+
+70
+00:09:27,634 --> 00:09:35,058
+đổi bao nhiêu khi tính đến chuyển động của
+người quan sát và hình học. Câu hỏi vật
+
+71
+00:09:35,098 --> 00:09:37,960
+thể là gì vẫn là chuyện riêng.
+
+72
+00:09:41,000 --> 00:09:48,765
+Giả sử một máy ảnh thứ hai đã hiệu chuẩn
+cũng thấy cùng sự kiện. Để các phép đo bổ
+
+73
+00:09:48,805 --> 00:09:55,399
+trợ nhau, đồng hồ của chúng phải chỉ cùng
+một khoảnh khắc và hướng ngắm của chúng
+
+74
+00:09:55,439 --> 00:10:03,204
+phải được biết. Khi đó hai đường ngắm vẽ
+từ hai vị trí đã biết có thể ràng buộc vị
+
+75
+00:10:03,244 --> 00:10:11,009
+trí vật thể. Radar có thể bổ sung một cự
+ly riêng. Lặp lại phép đo đó ở một khoảnh
+
+76
+00:10:11,049 --> 00:10:18,033
+khắc sau, bạn kiểm tra được chuyển động mà
+không cần dựa vào nền di chuyển nhanh đến
+
+77
+00:10:18,073 --> 00:10:25,838
+đâu. Đây là một thiết kế quan sát. Nó cho
+ta biết cần ghi lại gì khi sự kiện vẫn
+
+78
+00:10:25,878 --> 00:10:32,472
+đang diễn ra. GoFast lưu giữ những chi
+tiết hiếm có cho một đoạn phim ngắn: màn
+
+79
+00:10:32,512 --> 00:10:40,277
+hình để lộ một phần hình học. Bản ghi tiếp
+theo sẽ hữu ích hơn nếu thời gian, vị trí
+
+80
+00:10:40,317 --> 00:10:47,692
+máy bay, tư thế bay, thiết lập cảm biến và
+độ bất định của chúng được giữ lại cùng
+
+81
+00:10:47,732 --> 00:10:55,497
+nó. Thời gian và hướng ngắm là thứ cho
+phép một hồ sơ thứ hai gặp hồ sơ thứ nhất.
+
+82
+00:10:55,537 --> 00:11:02,521
+Các thiết lập và độ bất định cho phép một
+người phân tích khác kiểm tra phép dựng
+
+83
+00:11:02,561 --> 00:11:09,545
+lại có thể thay đổi bao nhiêu trước khi
+không còn khớp. Câu hỏi lâu dài là những
+
+84
+00:11:09,585 --> 00:11:16,570
+phép đo nào biến một ấn tượng thuyết phục
+thành một lời giải thích mà người quan sát
+
+85
+00:11:16,610 --> 00:11:23,984
+khác có thể kiểm tra. Còn một khác biệt
+thực tế giữa việc có thêm một góc nhìn và
+
+86
+00:11:24,024 --> 00:11:31,789
+có một phép kiểm độc lập. Hai bản sao của
+cùng một video có thể khớp hoàn hảo mà vẫn
+
+87
+00:11:31,829 --> 00:11:38,814
+mang cùng một lỗi. Một cảm biến thứ hai
+với thời gian và hiệu chuẩn riêng cho một
+
+88
+00:11:38,854 --> 00:11:46,228
+cách khác để kiểm tra hình học. Và nếu hai
+báo cáo mô tả hai khoảnh khắc khác nhau,
+
+89
+00:11:46,268 --> 00:11:53,643
+việc chúng đồng ý về hình dáng của thứ gì
+đó không xác lập được rằng chúng đã đo
+
+90
+00:11:53,683 --> 00:12:00,667
+cùng một chuyển động. Việc đầu tiên là
+khớp thời gian và thứ được đo. Chỉ khi đó
+
+91
+00:12:00,707 --> 00:12:04,960
+dữ liệu thêm mới làm câu trả lời chính xác
+hơn.
+
+92
+00:12:08,000 --> 00:12:15,169
+Một máy ảnh có thể để chuyển động mơ hồ.
+GoFast cho thấy một số đọc cự ly và chuyển
+
+93
+00:12:15,209 --> 00:12:22,018
+động của người quan sát có thể thu hẹp các
+khả năng như thế nào, trong khi danh tính
+
+94
+00:12:22,058 --> 00:12:29,227
+của vật thể vẫn là một câu hỏi khác. Hãy
+hình dung thay vào đó ta có thể khảo sát
+
+95
+00:12:29,267 --> 00:12:36,437
+một mảnh vật chất. Vật liệu và lịch sử của
+nó sẽ phải cho thấy điều gì trước khi ta
+
+96
+00:12:36,477 --> 00:12:38,960
+xác lập được nó đến từ đâu?

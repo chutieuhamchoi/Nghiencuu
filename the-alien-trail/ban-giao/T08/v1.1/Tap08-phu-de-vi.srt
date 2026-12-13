@@ -1,0 +1,380 @@
+1
+00:00:00,000 --> 00:00:06,571
+Đây là một phổ thật từ kính thiên văn
+Webb. Chỗ nhô lên cho thấy nơi khí
+
+2
+00:00:06,611 --> 00:00:13,182
+cacbonic trong khí quyển một hành tinh xa
+xôi đã hấp thụ thêm ánh sáng sao. Liệu
+
+3
+00:00:13,222 --> 00:00:20,571
+Webb có bắt được một loại khí chỉ công
+nghiệp mới tạo ra, và nó phải mạnh đến mức
+
+4
+00:00:20,611 --> 00:00:20,960
+nào?
+
+5
+00:00:21,000 --> 00:00:29,021
+Một lần đi qua cho ta hai quan sát. Đo ánh
+sáng sao khi hành tinh nằm ngoài đĩa sao,
+
+6
+00:00:29,061 --> 00:00:36,276
+rồi đo lại khi hành tinh đi qua phía
+trước. Một phần ánh sáng sao bị chính hành
+
+7
+00:00:36,316 --> 00:00:43,127
+tinh chặn lại. Một phần đi qua một vòng
+khí quyển mỏng trước khi đến kính thiên
+
+8
+00:00:43,167 --> 00:00:50,785
+văn. Ở bước sóng mà một chất khí hấp thụ
+ánh sáng, hành tinh có vẻ che ngôi sao
+
+9
+00:00:50,825 --> 00:00:57,637
+nhiều hơn một chút. Vẽ kích thước biểu
+kiến đó theo bước sóng, ta có phổ truyền
+
+10
+00:00:57,677 --> 00:01:04,892
+qua. Chỗ nhô lúc đầu là một chênh lệch đo
+được giữa các bước sóng. Webb không phải
+
+11
+00:01:04,932 --> 00:01:12,146
+nhìn thấy từng phân tử hay phân giải vòng
+khí quyển mỏng trong một bức ảnh. Câu hỏi
+
+12
+00:01:12,186 --> 00:01:20,207
+đầu tiên về một đặc trưng là điều gì có
+thể tái tạo nó. Hãy khớp phổ bằng các mô
+
+13
+00:01:20,247 --> 00:01:28,268
+hình có chất hấp thụ được đề xuất và các
+mô hình không có nó. Phân tử được nêu có
+
+14
+00:01:28,308 --> 00:01:36,329
+cải thiện độ khớp ở đúng chỗ không? Nó có
+dự đoán một đặc trưng khác ở một bước sóng
+
+15
+00:01:36,369 --> 00:01:43,987
+cũng đã được quan sát không? Hãy xem điều
+gì xảy ra khi các nhóm thay đổi giả định
+
+16
+00:01:44,027 --> 00:01:51,241
+về các khí khác và cách hiệu chuẩn thiết
+bị. Một vùng hẹp có thể trông thuyết phục
+
+17
+00:01:51,281 --> 00:01:58,496
+trong khi nhiều phân tử có tác động chồng
+lấn. Sự nhất quán giữa các đặc trưng, được
+
+18
+00:01:58,536 --> 00:02:05,751
+quan sát trong điều kiện mà nhóm khác có
+thể kiểm tra, cho việc nhận diện một nền
+
+19
+00:02:05,791 --> 00:02:06,960
+móng chắc hơn.
+
+20
+00:02:10,000 --> 00:02:17,922
+Năm 2014, Henry Lin và cộng sự cố ý chọn
+những giả định thuận lợi để hỏi liệu Webb
+
+21
+00:02:17,962 --> 00:02:25,465
+có phát hiện được một số khí công nghiệp
+không. Họ mô hình hóa một hành tinh cỡ
+
+22
+00:02:25,505 --> 00:02:33,008
+Trái Đất quay quanh một sao lùn trắng. Sao
+lùn trắng nhỏ, nên hành tinh và khí quyển
+
+23
+00:02:33,048 --> 00:02:41,389
+của nó che một phần đĩa sao lớn hơn so với
+khi đứng trước một ngôi sao cỡ Mặt Trời.
+
+24
+00:02:41,429 --> 00:02:49,350
+Khí quyển vẫn chỉ là một vòng mỏng. Lợi
+thế đến từ việc vòng đó chiếm tỷ lệ lớn
+
+25
+00:02:49,390 --> 00:02:56,893
+hơn trong lượng ánh sáng ta đang so sánh.
+Đây là một mục tiêu giúp bài toán phát
+
+26
+00:02:56,933 --> 00:03:05,274
+hiện dễ xử lý hơn trong mô hình. Đó không
+phải một hành tinh mà Webb đã tìm thấy các
+
+27
+00:03:05,314 --> 00:03:10,303
+khí ấy. Các tác giả xét tetrafluoromethane
+và trichlorofluoromethane, dùng các dải
+
+28
+00:03:10,343 --> 00:03:18,265
+trong hồng ngoại. Chỗ nhô ta mở đầu đến từ
+một phép đo thật của WASP-39 b. Phép tính
+
+29
+00:03:18,305 --> 00:03:25,808
+CFC mô hình hóa một hành tinh khác, được
+quan sát theo cách khác. Một cái cho thấy
+
+30
+00:03:25,848 --> 00:03:34,189
+cách đọc phổ của một lần đi qua. Cái kia
+cho thấy những điều kiện mà ở đó một khí
+
+31
+00:03:34,229 --> 00:03:37,960
+công nghiệp có thể trở nên phát hiện được.
+
+32
+00:03:41,000 --> 00:03:48,521
+Trong các điều kiện được mô hình hóa, nhóm
+ước tính độ nhạy với nồng độ khoảng mười
+
+33
+00:03:48,561 --> 00:03:56,503
+lần mức trên Trái Đất cho mỗi khí đó. Tổng
+thời gian tích lũy họ ước tính là khoảng
+
+34
+00:03:56,543 --> 00:04:01,544
+1,2 ngày cho trichlorofluoromethane và 1,7
+ngày cho tetrafluoromethane. Thời gian đó
+
+35
+00:04:01,584 --> 00:04:09,525
+mô tả Webb phải thu ánh sáng hữu ích bao
+lâu trong mô hình. Nó không có nghĩa người
+
+36
+00:04:09,565 --> 00:04:17,506
+quan sát có thể hướng kính vào bất kỳ hành
+tinh nào trong hai ngày lịch và thấy tín
+
+37
+00:04:17,546 --> 00:04:26,328
+hiệu. Phải có những lần đi qua của một hệ
+đủ thuận lợi, và thiết bị cần đủ độ nhạy ở
+
+38
+00:04:26,368 --> 00:04:34,309
+các dải mà phép tính đã xét. Có một cách
+hữu ích để giữ ước tính thời gian cho
+
+39
+00:04:34,349 --> 00:04:41,871
+trung thực. Hãy hình dung thời gian quan
+sát là những cửa sổ đi qua riêng rẽ. Chỉ
+
+40
+00:04:41,911 --> 00:04:49,852
+những lát đó mới cộng vào thời gian phơi
+sáng. Ngoài các cửa sổ ấy, ta vẫn học được
+
+41
+00:04:49,892 --> 00:04:57,834
+về ngôi sao và thiết bị, nhưng không thu
+cùng thứ ánh sáng đã qua lọc. Nhiễu có thể
+
+42
+00:04:57,874 --> 00:05:05,395
+giảm khi gộp các lần phơi sáng, miễn là
+các phép đo được đưa về một thang chung
+
+43
+00:05:05,435 --> 00:05:12,956
+đáng tin cậy. Nếu ngôi sao hoặc thiết bị
+biến đổi theo những cách mô hình không nắm
+
+44
+00:05:12,996 --> 00:05:20,938
+được, một chương trình quan sát dài hơn có
+thể cứ thêm dữ liệu mà không giải được sự
+
+45
+00:05:20,978 --> 00:05:28,919
+mơ hồ ban đầu. Thời gian tích lũy là một
+yêu cầu trong mô hình. Kế hoạch quan sát
+
+46
+00:05:28,959 --> 00:05:33,960
+thật sẽ phải chứng minh đã đạt độ chính
+xác cần thiết.
+
+47
+00:05:37,000 --> 00:05:44,709
+Giả sử một nhóm phát hiện một dải hấp thụ
+ứng viên. Dải thứ hai nào sẽ giúp phân
+
+48
+00:05:44,749 --> 00:05:52,458
+biệt các chất khí trước khi ta hỏi chúng
+đến từ đâu? Đặt hai phân tử khả dĩ lên
+
+49
+00:05:52,498 --> 00:06:00,614
+cùng biểu đồ. Nếu cả hai đều khớp chỗ lõm
+đầu tiên nhưng dự đoán độ sâu khác nhau ở
+
+50
+00:06:00,654 --> 00:06:09,179
+dải thứ hai, hãy đo dải thứ hai. Rồi hỏi
+câu thứ hai về việc tạo ra và phá hủy khí
+
+51
+00:06:09,219 --> 00:06:16,520
+đó trong khí quyển thực. Lượng của nó có
+thể cần một nguồn cấp liên tục, tùy phân
+
+52
+00:06:16,560 --> 00:06:24,677
+tử bị phân hủy nhanh đến đâu. Nguồn đó chỉ
+có thể là công nghệ nếu bằng chứng chỉ về
+
+53
+00:06:24,717 --> 00:06:32,425
+phía đó sau khi đã kiểm tra các quá trình
+hóa học cạnh tranh thực tế. Ý nghĩa của
+
+54
+00:06:32,465 --> 00:06:40,174
+một chất khí ở đây phụ thuộc vào điều kiện
+của hành tinh. Ngay cả trên Trái Đất, ta
+
+55
+00:06:40,214 --> 00:06:47,923
+cũng muốn kết quả gắn với đúng phân tử và
+đúng nồng độ. Hãy hình dung đặc trưng dịch
+
+56
+00:06:47,963 --> 00:06:55,264
+chuyển khi dùng một mô hình mây khác, hoặc
+biến mất khi đổi đường nền của thiết bị.
+
+57
+00:06:55,304 --> 00:07:03,421
+Khi đó vấn đề vẫn nằm ở phép đo. Còn nếu
+nó đứng vững qua các quan sát độc lập
+
+58
+00:07:03,461 --> 00:07:11,578
+nhưng hóa học khí quyển có thể cung cấp nó
+ở mức đo được, thì đặc trưng đáng được báo
+
+59
+00:07:11,618 --> 00:07:19,326
+cáo cùng một lời giải thích không cần đến
+công nghiệp. Nồng độ và độ bền cho ta biết
+
+60
+00:07:19,366 --> 00:07:26,667
+một mô hình phải cung cấp nguồn nào. Chúng
+không cho biết ai đã xây nguồn đó. Quan
+
+61
+00:07:26,707 --> 00:07:34,416
+sát trở nên thuyết phục khi các phương án
+khác bị buộc phải dự đoán điều ta kiểm tra
+
+62
+00:07:34,456 --> 00:07:41,757
+được. Một nhận định về công nghệ cũng cần
+một mốc tham chiếu cho điều gì là bất
+
+63
+00:07:41,797 --> 00:07:49,506
+thường trên thế giới đó. Trái Đất cho ta
+ví dụ về các khí do công nghiệp tạo ra,
+
+64
+00:07:49,546 --> 00:07:57,255
+nhưng hành tinh khác có thể có khí quyển,
+môi trường bức xạ và hóa học khác. Hãy xác
+
+65
+00:07:57,295 --> 00:08:04,596
+định các nguồn tự nhiên được đề xuất và
+ước tính chúng có thể cung cấp bao nhiêu
+
+66
+00:08:04,636 --> 00:08:12,345
+trong điều kiện quan sát được. Kiểm tra
+xem ứng viên có các dấu hiệu đi kèm mà một
+
+67
+00:08:12,385 --> 00:08:19,686
+trong các nguồn đó dự đoán không. Việc này
+không đòi hỏi mọi thế giới khả dĩ đều
+
+68
+00:08:19,726 --> 00:08:27,435
+giống Trái Đất. Nó đòi hỏi lời giải thích
+phải đúng với mục tiêu đã đo. Vì vậy hai
+
+69
+00:08:27,475 --> 00:08:33,960
+câu hỏi vẫn tách riêng, dù cùng một phổ là
+điểm xuất phát cho cả hai.
+
+70
+00:08:37,000 --> 00:08:43,823
+Khoảng mười lần mức trên Trái Đất của các
+khí đó, quanh một sao lùn trắng, với nhiều
+
+71
+00:08:43,863 --> 00:08:51,068
+ngày thời gian của Webb, mà ngay cả khi ấy
+chất khí vẫn cần một nguồn mà không quá
+
+72
+00:08:51,108 --> 00:08:57,931
+trình hóa học thông thường nào cung cấp
+được. Đó là câu trả lời về một mô hình
+
+73
+00:08:57,971 --> 00:09:05,176
+thuận lợi và phần việc còn lại sau khi tìm
+thấy một đặc trưng. Phổ đo được của Webb
+
+74
+00:09:05,216 --> 00:09:12,420
+cho WASP-39 b cho thấy ánh sáng tiết lộ
+hóa học khí quyển như thế nào. Phổ CFC mô
+
+75
+00:09:12,460 --> 00:09:19,665
+hình hóa cho thấy loại mục tiêu và công
+sức quan sát mà một cuộc tìm kiếm được đề
+
+76
+00:09:19,705 --> 00:09:27,291
+xuất sẽ đòi hỏi. Vụ tiếp theo cho ta nhìn
+gần hơn một vị khách đến từ ngoài Hệ Mặt
+
+77
+00:09:27,331 --> 00:09:29,960
+Trời, nhưng chỉ trong thời gian ngắn.

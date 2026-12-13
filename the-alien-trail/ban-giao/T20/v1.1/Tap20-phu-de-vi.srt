@@ -1,0 +1,496 @@
+1
+00:00:00,000 --> 00:00:07,621
+Dòng phản ứng viết tay của Jerry Ehman vẫn
+còn trên bản in Big Ear. Giờ hãy hình dung
+
+2
+00:00:07,661 --> 00:00:15,283
+tối nay có một cảnh báo: một vạch hẹp xuất
+hiện gần một trong hai hướng ban đầu, và
+
+3
+00:00:15,323 --> 00:00:22,944
+một ảnh chụp màn hình đang lan đi. Hai
+nhóm quan sát có thể làm gì trước khi mất
+
+4
+00:00:22,984 --> 00:00:24,960
+cơ hội kiểm tra nó?
+
+5
+00:00:25,000 --> 00:00:31,936
+Người ở máy thu thứ nhất phải canh hai
+chiếc đồng hồ. Một chiếc cho biết vạch
+
+6
+00:00:31,976 --> 00:00:39,733
+được ghi lúc nào. Chiếc kia là thời gian
+còn lại trước khi hệ thống ghi đè lên dữ
+
+7
+00:00:39,773 --> 00:00:47,530
+liệu sớm nhất trong bộ đệm. Trước khi cố
+làm ảnh chụp màn hình rõ hơn, hãy lưu các
+
+8
+00:00:47,570 --> 00:00:55,737
+mẫu gốc. Giữ tệp cho phép người khác thay
+đổi cách xử lý và xem điều gì xảy ra với
+
+9
+00:00:55,777 --> 00:01:03,123
+vệt tín hiệu. Lưu cùng với nó nhật ký
+hướng ngắm, chuẩn tần số và bản ghi đồng
+
+10
+00:01:03,163 --> 00:01:11,331
+hồ. Một tên tệp ghi chữ tối nay không phải
+là bản ghi đồng hồ. Nhóm khác cần biết ở
+
+11
+00:01:11,371 --> 00:01:18,307
+khoảnh khắc nào kính thiên văn đang nhìn
+về hướng nào. Hãy lưu cả những đoạn trước
+
+12
+00:01:18,347 --> 00:01:25,693
+và sau vệt tín hiệu. Giả sử đồ thị đầu
+tiên chỉ cho thấy một vạch. Bên ngoài
+
+13
+00:01:25,733 --> 00:01:33,080
+khung cắt đó có thể có những tín hiệu
+tương tự ở chỗ khác trong dải tần, hoặc
+
+14
+00:01:33,120 --> 00:01:40,876
+một thay đổi xảy ra khi máy thu được khởi
+động lại. Nếu chuỗi hướng ngắm ban đầu có
+
+15
+00:01:40,916 --> 00:01:48,263
+một hướng đối chứng, hãy giữ nó cùng lượt
+quét mục tiêu. Đừng dựng lại một lượt quét
+
+16
+00:01:48,303 --> 00:01:56,060
+lệch mục tiêu từ một phiên quan sát không
+liên quan rồi ngụ ý rằng nó diễn ra cùng
+
+17
+00:01:56,100 --> 00:02:03,446
+lúc. Những chi tiết có vẻ phụ khi mọi
+người đang dán mắt vào vạch có thể chính
+
+18
+00:02:03,486 --> 00:02:07,960
+là thứ giúp người điều tra tìm ra nguồn
+của nó.
+
+19
+00:02:11,000 --> 00:02:18,938
+Bộ đệm vẫn đang đầy dần. Nếu chỉ nhận ảnh
+chụp màn hình, trạm thứ hai không thể kiểm
+
+20
+00:02:18,978 --> 00:02:26,916
+tra trạm đầu thực sự đo được gì. Một người
+lưu dữ liệu gốc, người kia gọi trạm thứ
+
+21
+00:02:26,956 --> 00:02:34,894
+hai. Cuộc gọi nêu hướng, hệ tọa độ, thời
+điểm và cửa sổ tần số, gồm độ rộng vạch,
+
+22
+00:02:34,934 --> 00:02:43,291
+độ trôi và độ bất định. Trạm thứ hai dùng
+thông tin đó để ngắm rồi ghi những gì máy
+
+23
+00:02:43,331 --> 00:02:51,269
+thu của mình thực sự thấy. Nếu trạm thứ
+hai thấy một vạch, hãy so thời gian và độ
+
+24
+00:02:51,309 --> 00:02:59,247
+trôi đo được của nó với những gì trạm thứ
+nhất thấy. Kiểm tra xem hai máy thu có
+
+25
+00:02:59,287 --> 00:03:05,546
+thật sự quan sát cùng một hướng trong
+những khoảng thời gian chồng nhau không,
+
+26
+00:03:05,586 --> 00:03:13,104
+và quan hệ tần số có nhất quán sau khi
+hiệu chỉnh chuyển động của đài quan sát
+
+27
+00:03:13,144 --> 00:03:21,501
+không. Rồi hỏi liệu một máy phát gần Trái
+Đất hơn có thể đã nhìn thấy được từ cả hai
+
+28
+00:03:21,541 --> 00:03:29,479
+nơi không. Trong vụ Phoenix ta đã thấy ở
+tập bốn, hai đài quan sát đã nghe được một
+
+29
+00:03:29,519 --> 00:03:36,617
+ứng viên. Phép thử hướng ngắm vẫn quan
+trọng. Trong bài tập của ta, hãy lặp lại
+
+30
+00:03:36,657 --> 00:03:44,175
+một lần hướng sang điểm đối chứng nếu ứng
+viên vẫn còn thấy được. Ghi lại thời điểm
+
+31
+00:03:44,215 --> 00:03:51,733
+chuyển hướng và điều gì xảy ra khi kính
+thiên văn quay lại. Giả sử ngược lại, màn
+
+32
+00:03:51,773 --> 00:03:59,711
+hình thứ hai trống trơn. Hãy quay lại cửa
+sổ quan sát. Có thể kính thứ hai đã nhìn
+
+33
+00:03:59,751 --> 00:04:07,689
+đi chỗ khác vào lúc vệt ở trạm thứ nhất
+đạt đỉnh. Có thể nó nhìn đúng hướng nhưng
+
+34
+00:04:07,729 --> 00:04:16,087
+máy thu được chỉnh sang một phần khác của
+dải tần. Có thể một vạch ở mức mà trạm thứ
+
+35
+00:04:16,127 --> 00:04:24,485
+nhất đo được sẽ quá yếu để hiện lên ở máy
+thu thứ hai. Mỗi trường hợp để một phần
+
+36
+00:04:24,525 --> 00:04:31,623
+khác của nhận định chưa được kiểm tra.
+Khung trống chỉ hữu ích khi đi kèm những
+
+37
+00:04:31,663 --> 00:04:39,601
+điều kiện mà lẽ ra đã cho phép thiết bị
+này ghi được tín hiệu. Quyết định thứ ba
+
+38
+00:04:39,641 --> 00:04:47,999
+đến trước khi căn hai đồ thị với nhau: mỗi
+nhóm lưu kết quả gốc của mình để một giả
+
+39
+00:04:48,039 --> 00:04:55,557
+định chung không thể biến mất vào đồ thị
+gộp. Một đài quan sát nghe trước tần số
+
+40
+00:04:55,597 --> 00:05:03,535
+được báo vẫn phải báo cáo những gì mình đo
+được và cách mình quyết định rằng có một
+
+41
+00:05:03,575 --> 00:05:11,093
+vạch. Nếu cả hai nhóm chạy cùng một phần
+mềm, hãy ghi lại sự phụ thuộc chung đó.
+
+42
+00:05:11,133 --> 00:05:19,070
+Nếu cả hai đều thấy được cùng một vệ tinh,
+cũng ghi lại. Tính độc lập là thuộc tính
+
+43
+00:05:19,110 --> 00:05:27,468
+của một phép thử cụ thể. Hai tệp mang tên
+hai trạm khác nhau có ích vì chúng cho ta
+
+44
+00:05:27,508 --> 00:05:35,026
+một cách mới để kiểm tra một lời giải
+thích, miễn là ta biết những lỗi nào hai
+
+45
+00:05:35,066 --> 00:05:42,584
+tệp có thể cùng mắc. Nếu hai máy thu dùng
+hệ tham chiếu riêng, hãy lưu các tham
+
+46
+00:05:42,624 --> 00:05:50,982
+chiếu đó cùng dữ liệu để việc đối chiếu có
+thể lặp lại. Nếu cả hai trạm đều nghe được
+
+47
+00:05:51,022 --> 00:05:58,960
+vạch tối nay, nó có nằm trong một trong
+hai vùng mà Big Ear có thể đã thấy không?
+
+48
+00:06:02,000 --> 00:06:10,198
+Các tệp gốc đã an toàn. Giờ các nhóm có
+thể đặt hồ sơ của Big Ear cạnh hồ sơ tối
+
+49
+00:06:10,238 --> 00:06:17,258
+nay. Hình dạng vạch giống nhau là một phép
+so sánh; cùng một hướng là phép so sánh
+
+50
+00:06:17,298 --> 00:06:24,711
+khác. Hai đầu thu của Big Ear để lại hai
+hướng khả dĩ vì phát hiện ban đầu không
+
+51
+00:06:24,751 --> 00:06:32,164
+cho biết đầu thu nào. Phân tích lại của
+Méndez đưa ra một ước tính vị trí cho mỗi
+
+52
+00:06:32,204 --> 00:06:39,617
+khả năng. Lấy trung bình chúng sẽ tạo ra
+một mục tiêu mà không đầu thu nào đã đo.
+
+53
+00:06:39,657 --> 00:06:47,463
+Phép so sánh bắt đầu bằng việc đặt cả hai
+vị trí vào cùng một hệ tọa độ. Xích kinh
+
+54
+00:06:47,503 --> 00:06:54,524
+và xích vĩ đánh dấu nơi kính thiên văn
+đang nhìn. Búp sóng và độ bất định hướng
+
+55
+00:06:54,564 --> 00:07:01,584
+ngắm xác định mảng trời có thể góp vào
+phép đo. Đánh dấu mảng đó quanh ước tính
+
+56
+00:07:01,624 --> 00:07:08,645
+mới. Khi hiện mỗi độ bất định, mảng đó có
+chồng lên một trong các vùng lịch sử
+
+57
+00:07:08,685 --> 00:07:16,098
+không? Trên màn hình, các con số luyện tập
+được ghi rõ là bịa ra. Các ước tính lưu
+
+58
+00:07:16,138 --> 00:07:23,943
+trữ nằm riêng, đúng như đã công bố. Chồng
+lấn là lý do để kiểm tra phần còn lại của
+
+59
+00:07:23,983 --> 00:07:31,396
+dữ liệu. Nó không cho thấy cùng một nguồn
+đã phát ra cả hai đặc trưng. Tần số cũng
+
+60
+00:07:31,436 --> 00:07:38,850
+cần cẩn thận như vậy. Con số phụ thuộc vào
+bản ghi và vào chuẩn tham chiếu dùng để
+
+61
+00:07:38,890 --> 00:07:46,695
+báo cáo nó. Một phép trừ chỉ có nghĩa khi
+cả hai ước tính dùng cùng một quy ước. Nếu
+
+62
+00:07:46,735 --> 00:07:54,148
+chênh lệch còn lại nhỏ so với độ bất định,
+hai giá trị tương thích trong phép so sánh
+
+63
+00:07:54,188 --> 00:08:00,816
+cụ thể đó. Nếu chúng bất đồng, một nét
+giống nhau trên màn hình không xóa được
+
+64
+00:08:00,856 --> 00:08:08,662
+khác biệt. Và nếu từ các hồ sơ còn lại
+không thể làm cho các con số so sánh được,
+
+65
+00:08:08,702 --> 00:08:16,115
+hãy nói rằng sự trùng khớp không thể kiểm
+tra trên đại lượng đó. Một kết quả như thế
+
+66
+00:08:16,155 --> 00:08:23,568
+mạnh lên nhờ các phép kiểm độc lập trên sự
+kiện mới. Nó không trở thành sự trở lại
+
+67
+00:08:23,608 --> 00:08:31,413
+chỉ vì một phát hiện lịch sử đã cho người
+quan sát một chỗ tốt để nhìn. Hai tệp hiện
+
+68
+00:08:31,453 --> 00:08:39,258
+đại phải thống nhất về điều đã xảy ra tối
+nay trước khi các nhóm có thể đưa ra nhận
+
+69
+00:08:39,298 --> 00:08:46,711
+định lịch sử. Mỗi nhóm phải nói được mình
+đã ghi dải tần nào, quan sát lúc nào và
+
+70
+00:08:46,751 --> 00:08:54,949
+đạt độ nhạy bao nhiêu. Hãy chia sẻ một đồ
+thị so sánh có cả hai trục và cả hai lịch
+
+71
+00:08:54,989 --> 00:09:03,579
+sử xử lý. Nếu dữ liệu ủng hộ một sự kiện
+hiện đại duy nhất ở cả hai thiết bị, đó là
+
+72
+00:09:03,619 --> 00:09:11,424
+một phát hiện về tối nay. Mối liên hệ với
+sự kiện cũ hơn sẽ là một nhận định nữa.
+
+73
+00:09:11,464 --> 00:09:19,662
+Các phép đo sẵn có có thể phù hợp với nó,
+hoặc có thể loại trừ một phiên bản cụ thể
+
+74
+00:09:19,702 --> 00:09:27,115
+của nó. Hãy giữ các kết luận đó trên những
+dòng riêng. Khi hồ sơ được công bố, người
+
+75
+00:09:27,155 --> 00:09:34,960
+khác phải có thể thay một giả định và tìm
+ra kết luận nào thật sự phụ thuộc vào nó.
+
+76
+00:09:38,000 --> 00:09:45,504
+Có ba thông điệp mà cuối cùng các nhóm có
+thể đưa ra. Thứ nhất, họ có thể tái tạo
+
+77
+00:09:45,544 --> 00:09:51,540
+vạch bằng một nguyên nhân thông thường và
+cho thấy những phép thử nào nối nguyên
+
+78
+00:09:51,580 --> 00:09:59,085
+nhân đó với bản ghi. Thứ hai, họ có thể
+lưu giữ một ứng viên mà họ chưa giải thích
+
+79
+00:09:59,125 --> 00:10:06,252
+được. Mô tả các phép thử đã làm, những khả
+năng còn lại và điều gì sẽ phân biệt
+
+80
+00:10:06,292 --> 00:10:13,042
+chúng. Thứ ba, họ có thể xác nhận một phát
+hiện sau khi được kiểm chứng độc lập.
+
+81
+00:10:13,082 --> 00:10:19,455
+Những thông điệp đó mang những nhận định
+khác nhau, nên lần nào cũng phải dùng nhãn
+
+82
+00:10:19,495 --> 00:10:26,245
+khớp với bằng chứng. Trong bài tập của ta,
+một ảnh chụp màn hình được chia sẻ trước
+
+83
+00:10:26,285 --> 00:10:33,412
+bất kỳ phép kiểm nào không quyết định được
+nhóm có thể đưa ra báo cáo nào. Về truyền
+
+84
+00:10:33,452 --> 00:10:40,579
+thông, Tuyên bố SETI tháng 6 năm 2026 của
+IAA đưa ra cho nhóm các nguyên tắc xử lý
+
+85
+00:10:40,619 --> 00:10:47,746
+ứng viên và báo cáo một phát hiện đã được
+xác nhận. Hồ sơ quan trọng sau thông báo
+
+86
+00:10:47,786 --> 00:10:54,537
+không kém gì trước đó. Hãy lưu giữ thông
+tin cần thiết để các nhóm khác đánh giá
+
+87
+00:10:54,577 --> 00:11:01,327
+kết quả. Và nếu phát hiện được xác nhận,
+gửi hồi đáp là một câu hỏi riêng. Theo
+
+88
+00:11:01,367 --> 00:11:08,494
+tuyên bố, không nên gửi hồi đáp nào cho
+đến khi đã tham vấn quốc tế. Cách diễn đạt
+
+89
+00:11:08,534 --> 00:11:16,038
+đó mô tả một khuyến nghị. Nhiệm vụ trước
+mắt của ta vẫn là bảo đảm một nhóm khác có
+
+90
+00:11:16,078 --> 00:11:23,583
+thể mở quan sát, biết nó bao quát những gì
+và thấy những phép thử nào đã dẫn đến kết
+
+91
+00:11:23,623 --> 00:11:23,960
+luận.
+
+92
+00:11:27,000 --> 00:11:34,916
+Tệp đầu tiên trong loạt phim này là một
+bản in. Một phần hẹp của một lần quan sát
+
+93
+00:11:34,956 --> 00:11:42,454
+còn sót lại trong những ký hiệu mà một
+người có thể khoanh tròn. Hồ sơ đó đáng
+
+94
+00:11:42,494 --> 00:11:50,410
+xem lại vì những ký hiệu là thật. Nó cũng
+cho thấy chính xác những gì không thể khôi
+
+95
+00:11:50,450 --> 00:11:58,366
+phục từ một tờ giấy duy nhất. Khi ta hình
+dung một sự kiện mới tối nay, việc quan
+
+96
+00:11:58,406 --> 00:12:06,741
+trọng nhất không phải là đặt tên cho vạch.
+Mà là giữ đủ phần quan sát để một thiết bị
+
+97
+00:12:06,781 --> 00:12:14,279
+khác, do một nhóm khác vận hành, có thể
+đặt cùng lời giải thích dưới sức ép. Hãy
+
+98
+00:12:14,319 --> 00:12:22,235
+đưa bản in trở lại lần cuối. Bên cạnh nó,
+chừa chỗ cho nhật ký hướng ngắm, các mẫu
+
+99
+00:12:22,275 --> 00:12:31,029
+gốc và hồ sơ độc lập. Lần tới khi một ứng
+viên xuất hiện, đó là những hồ sơ cho nó
+
+100
+00:12:31,069 --> 00:12:33,960
+cơ hội trở thành một khám phá.
