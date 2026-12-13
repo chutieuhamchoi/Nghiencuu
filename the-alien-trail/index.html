@@ -37,10 +37,11 @@
 </div>
 <section id="project-plan" role="tabpanel" aria-labelledby="project-tab-plan">
 <h2 id="ke-hoach-20-tap">Kế hoạch 20 tập đầu</h2>
+<p><a class="btn" href="#ho-so-ban-giao">Tải hồ sơ bàn giao 20 tập</a></p>
 <p>Mùa 1, <em lang="en">The Search for a Signal</em>, đi qua bốn chặng: tín hiệu vô tuyến, dấu vết công nghệ, tìm sự sống, và kiểm tra hồ sơ để xác minh. Tập 01 mở hồ sơ Wow! Signal. Tập 20 trở lại câu hỏi xác minh nếu một tín hiệu tương tự xuất hiện lần nữa.</p><p id="storage-note" aria-live="polite">Thay đổi trong bộ theo dõi, kịch bản tự nhập và liên kết tự nhập được lưu trong trình duyệt này. Dùng nút Xuất dữ liệu để sao lưu hoặc chuyển sang máy khác.</p>
 
-<section class="card" aria-labelledby="production-status-title">
-<h3 id="production-status-title">Hiện trạng sản xuất · 13/12/2026</h3>
+<section class="card" id="ho-so-ban-giao" aria-labelledby="production-status-title">
+<h3 id="production-status-title">Hồ sơ bàn giao 20 tập · v0.2</h3>
 <ul>
 <li><strong>T01–T20 · Sẵn sàng bàn giao sản xuất, ZIP v0.2 đủ sáu tệp.</strong> Lời chưa thu, nên mốc CSV, chapters và phụ đề tiếng Việt là dự kiến, căn lại sau khi thu giọng. Tư liệu chờ quyền dùng fallback trong cue. T04 còn cue nhạc end card E01 chờ duyệt, không chặn thu giọng hay dựng các chương. <a href="ban-giao/README.md">Danh mục bàn giao</a>. Tải ZIP: <a href="ban-giao/T01/TAT-01-Video-v0.2.zip" download>T01</a> · <a href="ban-giao/T02/TAT-02-Video-v0.2.zip" download>T02</a> · <a href="ban-giao/T03/TAT-03-Video-v0.2.zip" download>T03</a> · <a href="ban-giao/T04/TAT-04-Video-v0.2.zip" download>T04</a> · <a href="ban-giao/T05/TAT-05-Video-v0.2.zip" download>T05</a> · <a href="ban-giao/T06/TAT-06-Video-v0.2.zip" download>T06</a> · <a href="ban-giao/T07/TAT-07-Video-v0.2.zip" download>T07</a> · <a href="ban-giao/T08/TAT-08-Video-v0.2.zip" download>T08</a> · <a href="ban-giao/T09/TAT-09-Video-v0.2.zip" download>T09</a> · <a href="ban-giao/T10/TAT-10-Video-v0.2.zip" download>T10</a> · <a href="ban-giao/T11/TAT-11-Video-v0.2.zip" download>T11</a> · <a href="ban-giao/T12/TAT-12-Video-v0.2.zip" download>T12</a> · <a href="ban-giao/T13/TAT-13-Video-v0.2.zip" download>T13</a> · <a href="ban-giao/T14/TAT-14-Video-v0.2.zip" download>T14</a> · <a href="ban-giao/T15/TAT-15-Video-v0.2.zip" download>T15</a> · <a href="ban-giao/T16/TAT-16-Video-v0.2.zip" download>T16</a> · <a href="ban-giao/T17/TAT-17-Video-v0.2.zip" download>T17</a> · <a href="ban-giao/T18/TAT-18-Video-v0.2.zip" download>T18</a> · <a href="ban-giao/T19/TAT-19-Video-v0.2.zip" download>T19</a> · <a href="ban-giao/T20/TAT-20-Video-v0.2.zip" download>T20</a>.</li>
 <li><strong>T20 · Đã chốt mix pilot v3.</strong> Vòng thu thật cần kiểm phát âm, room tone, điểm nối clip giọng và áp automation M1–M4. <a href="pilot/T20/mix-v3.html">Nghe bản pilot v3</a>.</li>
@@ -2730,10 +2731,17 @@ function buildEpisode(ep){
     const badge = el('span',{class:'badge'});
     box.append(el('h4',{},TRACKS[t].label,' ',badge), el('p',{class:'plan',html:t==='video'?ep.video:ep.short}));
     if (t === 'video' && RESEARCH_SCRIPTS[n]) {
-      const progress = n === 20
-        ? 'Đã chốt mix pilot v3. Tiếp theo: thu lời thật và dựng mix trong session.'
-        : 'Đang chuẩn bị sản xuất. Có kịch bản và cue; chờ rà gói bàn giao trước khi thu và dựng.';
-      box.append(el('p',{class:'plan',text:progress}));
+      const episodeCode = pad(n);
+      const packagePath = `ban-giao/T${episodeCode}`;
+      const details = n === 4 ? ' · E01 chờ duyệt' : '';
+      box.append(
+        el('p',{class:'plan'},el('strong',{text:'Sẵn sàng bàn giao sản xuất'+details}),' · Hồ sơ v0.2'),
+        el('p',{class:'plan'},
+          el('a',{class:'btn',href:`${packagePath}/TAT-${episodeCode}-Video-v0.2.zip`,download:'',text:`Tải hồ sơ bàn giao T${episodeCode} (ZIP)`}),
+          ' · ',
+          el('a',{href:`https://github.com/chutieuhamchoi/Nghiencuu/blob/820d7a4552373e85a12416ab6e83606106a38436/the-alien-trail/${packagePath}/v0.2/README.md`,text:'Đọc hồ sơ'})
+        )
+      );
     }
     const sel = el('select',{'data-key':statusKey(n,t),id:`st-${n}-${t}`});
     STATUSES.forEach(s => sel.append(el('option',{text:s})));
