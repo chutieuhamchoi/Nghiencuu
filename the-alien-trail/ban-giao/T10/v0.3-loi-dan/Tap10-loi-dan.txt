@@ -1,0 +1,53 @@
+00:00 Opening
+
+When Galileo flew past Earth on its way to Jupiter, scientists treated our planet as if it were an unfamiliar world. The spacecraft picked up clues in our atmosphere and detected radio emissions from our technology. From another star, which sign of Earth would give us away first?
+
+00:25 Galileo looks home
+
+When a mission flies past Earth to gain speed for a more distant destination, it can also turn its instruments toward us. Carl Sagan and colleagues used Galileo's observations as an experiment in looking for life on a planet whose answer we already know. Work backward from the observations. Where did the light come from? What gases could change its spectrum? Does the surface give a second clue? Was any radio signal structured in a way that ordinary emission from a planet would have trouble explaining? The virtue of looking at Earth as though we had never seen it is that we can compare the inference with a world we can investigate directly.
+
+The observations included oxygen and methane in the atmosphere, a change in reflectance consistent with widespread pigments, and radio emissions that supported a technological interpretation. Those conclusions used patterns and context rather than the name of a single molecule. Now move the observer much farther away. The spacecraft flew close enough to see things a distant telescope might not resolve. Would an observer around another star see a spectrum over one little patch of the surface? Maybe the planet would appear as a point. In that case its continents, clouds and oceans could be mixed into a single measurement, if the instrument could separate the planet from its star at all.
+
+[PAUSE 3 s]
+
+02:27 Compare with the same ruler
+
+The study called Earth Detecting Earth poses a specific version of that problem. Take signatures Earth produces or has produced. Imagine a receiver built with capabilities similar to those we actually have. What is the greatest distance at which each example might be detected under the assumptions of that comparison? That is a useful measure because it puts signals with very different physical origins on a common horizontal axis. It has limits: change the instrument, the observing time or the geometry, and the points can move. The plot compares specific examples. It does not predict the first clue any particular observer would detect.
+
+Look at the distance between the marks. On a logarithmic scale, moving one equal step to the right means multiplying distance by the same factor. A separation of three powers of ten means a thousand times farther. Keep detection distance on the axis. It is easy to confuse with how much power the source puts out, or with how often a survey will catch it. Neither of those measures can be read directly from the separation. The comparison folds together the source, the detector and the assumptions about observing. It tells a survey designer what alternatives deserve separate observing plans.
+
+Move a simulated observer outward one distance step at a time. Close by, more of the examples fit within a plausible instrument's reach. Farther away, the fainter examples drop out of its reach under the comparison's assumptions. Once a mark passes the threshold, it makes no difference that the phenomenon is an important part of life on Earth. There is too little information in that particular signal for this instrument to tell it from the background. Different surveys can rank the same planet differently because they use different instruments. This is one reason to report the assumed detection threshold alongside the range.
+
+[PAUSE 3 s]
+
+05:12 The beam
+
+A planetary radar transmits a narrow, powerful beam toward a target in the Solar System. Much of the energy goes in a limited set of directions. To see why this matters, imagine two receivers equally far from Earth, one lying in the direction of the beam and one just to the side. The first may intercept a transmission while the second sees nothing of it. A radar transmission can travel beyond its intended target's distance. The useful case for the distant listener is an alignment between the receiver, the beam and the time the beam is on. A high peak detection distance therefore describes an opportunity with a geometry and a schedule.
+
+Now put a survey schedule beneath that geometry. During one scan a receiver is looking toward Earth, but the beam is aimed elsewhere. During a different scan it points across the right part of the sky, but the transmitter is off. A third scan overlaps both. Only the third has the conditions implied by the strongest radar example. This is the same distinction we used for the second telescope and the cosmic haystack: a receiver must be looking during the relevant time, in the relevant band, with sufficient sensitivity. Reach on a distance plot does not tell you the fraction of time those conditions apply.
+
+[PAUSE 3 s]
+
+07:11 Atmosphere and lights
+
+Compare this with an atmospheric constituent such as nitrogen dioxide. In the study's model, a future six-metre space telescope could detect nitrogen dioxide at Earth's 1980 peak level from about five point seven light-years, given three hundred hours and a cloud-free atmosphere. Now take the same observer out of the transit window. Which of Earth’s clues could they still measure? One possible signal is a change in the light received from the planet. The observer needs an instrument that can tell that change from the rest of the atmosphere and from the much brighter star. An atmosphere can keep a chemical signature around after a particular source turns off, depending on the gas and the environment. That is a different time dependence from an individual radar transmission. It is also a different contrast problem. How much light is absorbed, what other gases contribute, and which parts of the planet are illuminated all affect the measurement a distant instrument can make.
+
+City lights pose another problem. A nearby image can make them brilliant. At an interstellar distance the question is whether their contribution can be separated from the rest of the light that reaches the observer. Geometry matters: different continents rotate into view, and the visible fraction of the dark hemisphere changes as the planet orbits. An atmosphere or a light pattern can motivate repeated observations that look very different from a short radio scan. Compare their timelines before comparing their ranges. A search that comes up empty on radio may still have a good reason to observe the planet's light.
+
+There is a further reason to keep the examples separate. An atmospheric absorber could tell us about chemical production, but its identification depends on the rest of the spectrum and on whether natural processes can supply it. A radio burst could suggest technology from its structure, while its direction and origin still need independent testing. With city lights the challenge might start earlier, at whether the unexpected light can even be separated from the natural glow. The first question in a follow-up plan is which observation would make that candidate more than a curious measurement. It changes with the signature and with the receiver.
+
+The best strategy might therefore use very different observing windows for the same planet. For radio, record a band broadly enough to find a signal and revisit so the receiver has another chance to coincide with the transmitter. For reflected or emitted light, plan observations around orbital phase and repeated spectral coverage. Those schedules are not interchangeable. If an object is too far for one measurement but close enough for another, the comparison suggests which discovery path has a chance. It says nothing about which of those emissions the observers on the planet intend to send to anyone.
+
+[PAUSE 3 s]
+
+11:09 Verdict
+
+What would give us away first? In this comparison, planetary radar could be detected about a thousand times farther away than our most detectable non-radio signature. A distant observer would have to be in the beam while it was transmitting. That answer comes from giving each example a detector and a set of observing conditions. The largest distance on the plot is one way Earth could be discovered. The Galileo experiment reminds us that an observer who reached the planet could learn a great deal from entirely different measurements. For a distant survey, build a plan that says in advance which trace it could actually recover.
+
+[PAUSE 3 s]
+
+12:09 Bridge
+
+Earth’s traces look different from different distances. We can choose our search accordingly. If we began by looking for life itself, which nearby worlds would let us make the most revealing measurement?
+
+[PAUSE 3 s]
