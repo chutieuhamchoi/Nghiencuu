@@ -2661,6 +2661,20 @@ function save(k,v){ try { localStorage.setItem(PREFIX+k,v); } catch { storageOk=
 const pad = n => String(n).padStart(2,'0');
 const statusKey = (n,t) => `${n}-${t}`;              // giữ khóa cũ của bản trước
 const fieldKey = (n,t,f) => `${n}-${t}-${f}`;
+// Bring pre-handoff tracking values up to the published handoff milestone once.
+const handoffMigrationKey = 'video-handoff-v0.2-status-migrated';
+if (load(handoffMigrationKey) !== '1') {
+  for (const stage of STAGES) {
+    for (const episode of stage.episodes) {
+      const key = statusKey(episode.n,'video');
+      const previous = load(key);
+      if (previous === 'Lên kế hoạch' || previous === 'Đang thực hiện') {
+        save(key,HANDOFF_READY);
+      }
+    }
+  }
+  save(handoffMigrationKey,'1');
+}
 function getStatus(n,t){ const v = load(statusKey(n,t)); return STATUSES.includes(v) ? v : (t === 'video' && RESEARCH_SCRIPTS[n] ? HANDOFF_READY : 'Lên kế hoạch'); }
 function getField(n,t,f){ const v = load(fieldKey(n,t,f)); if (v !== null) return v; return f==='duration' ? TRACKS[t].duration : ''; }
 const isUrl = s => /^https?:\/\/\S+$/i.test(s.trim());
