@@ -25,10 +25,19 @@
 | Sting | Bật 10:19.903. RMS 50 ms lớn nhất −29,8 → **−32,0 dBFS**. 10 ms đầu −35,7 → −49,3 dBFS (vào mềm hơn). Dưới −60 dBFS ở 10:20.785; về 0 ở 10:20.900, sớm hơn thẻ IAA (10:21.0) **0,10 s**. Giọng vào lại ở 10:21.039. |
 | Ngoài các vùng sửa | Hiệu v3 − v2 ở −170,6 dBFS (lớn nhất −114 dBFS), tức **giống hệt**. M1, M3, M4 của v2 giữ nguyên. |
 
-## Để sang vòng bản thu thật
+## Checklist vòng thu thật
 
-- Room tone (M5).
-- Nghe phát âm "Méndez", "IAA's" và các câu ở 00:22, 01:04, 06:00–06:06, 09:50.
-- Nghe chỗ B05 quay vòng ở 04:08.3.
-- Phiếu nghe 2 phút: `pilot/T20/nghe/`.
-- Khi có session thật, áp M1, M2, M3, M4 bằng automation trên track.
+- [ ] M5: dùng room tone lấy từ cùng buổi thu cho các khoảng nghỉ khô. Kiểm kỹ 10:19.2–10:19.85 theo timeline pilot và căn lại theo lời thu thật.
+- [ ] Nghe “Méndez” (06:16), “IAA's” (10:21) và độ rõ lời ở 00:22, 01:04, 06:00–06:06, 09:50.
+- [ ] Nghe chỗ B05 quay vòng ở 04:08.3.
+- [ ] Dùng [phiếu nghe 2 phút](../pilot/T20/nghe/) để xác định mốc. Các clip trên phiếu trích từ v2. Dùng bản thu thật và pilot v3 khi xác nhận sting và các khoảng nghỉ.
+- [ ] Áp M1–M4 bằng automation trên từng track trong session mix thật. B05 −3 dB tại 01:43–01:47, 03:50–03:54 và 04:35–04:42. B04 −3 dB tại 10:00–10:04. M01 −2 dB tại 12:16.8–12:24.2, trả mức đến 12:24.5. T02 −2 dB, fade vào 30 ms, đuôi tắt trước thẻ IAA. Căn lại các mốc theo lời và hình.
+- [ ] Kiểm điểm nối clip giọng và nghe lại bản xuất tại những khoảng nghỉ tương ứng với 14 mốc trong pilot.
+
+### Kiểm nguồn 14 tiếng tích
+
+V0.9f phát hiện các tiếng tích đã có trong v1, nhiều tiếng khoảng 0,45 s trước câu mở đoạn. Script v3 xác định chúng nằm trong vùng gần im lặng ít nhất 100 ms ở hai bên trên bản PCM trộn. Mẫu này phù hợp với giả thuyết có tín hiệu dư ở đầu hoặc cuối clip giọng nháp. Repo chỉ có bản trộn và script xử lý v2/v3 nên chưa xác định được clip hoặc thao tác nối gây ra từng tiếng.
+
+Khi có bản thu thật, solo track giọng và so clip thô với clip đã cắt tại các điểm nối. Nếu tiếng tích có trong clip thô, xử lý tại nguồn. Nếu chỉ có sau dựng, chỉnh biên clip hoặc thêm fade ngắn, rồi thay phần nghỉ bằng room tone sạch. Kiểm lại stem giọng và bản mix xuất cuối.
+
+[Báo cáo A/B V0.9f](TAT-Review-V0.9f-AB-mix-v1-v2-T20.md)
