@@ -37,7 +37,16 @@
 </div>
 <section id="project-plan" role="tabpanel" aria-labelledby="project-tab-plan">
 <h2 id="ke-hoach-20-tap">Kế hoạch 20 tập đầu</h2>
-<p>Mùa 1, <em lang="en">The Search for a Signal</em>, đi qua bốn chặng: tín hiệu vô tuyến, dấu vết công nghệ, tìm sự sống, và kiểm tra hồ sơ để xác minh. Tập 01 mở hồ sơ Wow! Signal. Tập 20 trở lại câu hỏi xác minh nếu một tín hiệu tương tự xuất hiện lần nữa.</p><p id="storage-note" aria-live="polite">Trạng thái, kịch bản và liên kết được lưu trong trình duyệt này. Dùng nút Xuất dữ liệu để sao lưu hoặc chuyển sang máy khác.</p>
+<p>Mùa 1, <em lang="en">The Search for a Signal</em>, đi qua bốn chặng: tín hiệu vô tuyến, dấu vết công nghệ, tìm sự sống, và kiểm tra hồ sơ để xác minh. Tập 01 mở hồ sơ Wow! Signal. Tập 20 trở lại câu hỏi xác minh nếu một tín hiệu tương tự xuất hiện lần nữa.</p><p id="storage-note" aria-live="polite">Thay đổi trong bộ theo dõi, kịch bản tự nhập và liên kết tự nhập được lưu trong trình duyệt này. Dùng nút Xuất dữ liệu để sao lưu hoặc chuyển sang máy khác.</p>
+
+<section class="card" aria-labelledby="production-status-title">
+<h3 id="production-status-title">Hiện trạng sản xuất · 13/12/2026</h3>
+<ul>
+<li><strong>T01–T19 · Đang chuẩn bị sản xuất.</strong> Có kịch bản và cue hình/âm thanh để giao đội chuẩn bị. Còn rà bản lời sạch, nguồn, credit và quyền dùng tư liệu theo từng tập trước khi bàn giao thu và dựng.</li>
+<li><strong>T20 · Đã chốt mix pilot v3.</strong> Bước tiếp theo là thu lời thật, kiểm phát âm, room tone và điểm nối clip giọng, rồi áp automation M1–M4. <a href="pilot/T20/mix-v3.html">Nghe bản pilot v3</a>.</li>
+<li><strong>Short AI · Lên kế hoạch.</strong> Theo dõi riêng theo từng tập.</li>
+</ul>
+</section>
 
 <section class="card" aria-labelledby="filter-title"><h3 id="filter-title">Bộ lọc và tổng quan</h3>
 <div class="toolbar">
@@ -2650,7 +2659,7 @@ function save(k,v){ try { localStorage.setItem(PREFIX+k,v); } catch { storageOk=
 const pad = n => String(n).padStart(2,'0');
 const statusKey = (n,t) => `${n}-${t}`;              // giữ khóa cũ của bản trước
 const fieldKey = (n,t,f) => `${n}-${t}-${f}`;
-function getStatus(n,t){ const v = load(statusKey(n,t)); return STATUSES.includes(v) ? v : STATUSES[0]; }
+function getStatus(n,t){ const v = load(statusKey(n,t)); return STATUSES.includes(v) ? v : (t === 'video' && RESEARCH_SCRIPTS[n] ? 'Đang thực hiện' : 'Lên kế hoạch'); }
 function getField(n,t,f){ const v = load(fieldKey(n,t,f)); if (v !== null) return v; return f==='duration' ? TRACKS[t].duration : ''; }
 const isUrl = s => /^https?:\/\/\S+$/i.test(s.trim());
 const el = (tag, attrs={}, ...kids) => { const e=document.createElement(tag); for (const [k,v] of Object.entries(attrs)) { if (k==='text') e.textContent=v; else if (k==='html') e.innerHTML=v; else e.setAttribute(k,v); } for (const c of kids) if (c) e.append(c); return e; };
@@ -2720,6 +2729,12 @@ function buildEpisode(ep){
     const box = el('section',{class:'track','aria-label':`${TRACKS[t].label} – tập ${pad(n)}`});
     const badge = el('span',{class:'badge'});
     box.append(el('h4',{},TRACKS[t].label,' ',badge), el('p',{class:'plan',html:t==='video'?ep.video:ep.short}));
+    if (t === 'video' && RESEARCH_SCRIPTS[n]) {
+      const progress = n === 20
+        ? 'Đã chốt mix pilot v3. Tiếp theo: thu lời thật và dựng mix trong session.'
+        : 'Đang chuẩn bị sản xuất. Có kịch bản và cue; chờ rà gói bàn giao trước khi thu và dựng.';
+      box.append(el('p',{class:'plan',text:progress}));
+    }
     const sel = el('select',{'data-key':statusKey(n,t),id:`st-${n}-${t}`});
     STATUSES.forEach(s => sel.append(el('option',{text:s})));
     sel.value = getStatus(n,t);
