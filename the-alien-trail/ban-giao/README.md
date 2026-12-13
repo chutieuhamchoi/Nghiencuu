@@ -1,5 +1,7 @@
 # The Alien Trail · Bàn giao sản xuất 20 tập dài
 
+[Tải ZIP T01 v0.2](T01/TAT-01-Video-v0.2.zip) · Đủ sáu tệp nháp, còn chờ khóa lời và duyệt tài sản. T02–T20 chưa có ZIP theo quy cách mới.
+
 Làm việc theo thứ tự **T01 → T20**. Giữ câu nối cuối tập và điểm mở của tập tiếp theo theo kịch bản. T20 có pilot âm thanh để tham chiếu kỹ thuật.
 
 Mỗi gói có README với brief, đầu ra, metadata đăng tải, brief thumbnail, nghiệm thu và mục còn mở, cùng bản lời thu và kịch bản dựng có nguồn, cue hình, cue âm thanh. Thời lượng là dự kiến. Hạn giao, quy cách xuất, khóa lời và quyền dùng từng tư liệu cần được xác nhận trước bước sản xuất tương ứng.

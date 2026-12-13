@@ -1,0 +1,472 @@
+1
+00:00:00,000 --> 00:00:08,639
+Sáu ký tự tăng rồi giảm: sáu, E, Q, U, J,
+năm. Có người khoanh chúng lại và viết bên
+
+2
+00:00:08,679 --> 00:00:16,885
+lề một chữ: “Wow!” Năm 1977, chỉ một bộ
+thu của Big Ear bắt được tín hiệu. Big Ear
+
+3
+00:00:16,925 --> 00:00:22,960
+đã đo được gì, và bằng chứng nào có thể
+xác định nguồn phát?
+
+4
+00:00:27,000 --> 00:00:34,798
+Tờ giấy giúp theo dõi nhiều tần số mà
+không cần một người nhìn năm mươi đồ thị
+
+5
+00:00:34,838 --> 00:00:42,636
+cùng lúc. Mỗi cột tương ứng một kênh thu.
+Mỗi hàng mới ghi một phép đo vừa thực
+
+6
+00:00:42,676 --> 00:00:50,474
+hiện. Các số thông thường biểu thị những
+giá trị yếu hơn. Khi giá trị đạt mười, máy
+
+7
+00:00:50,514 --> 00:00:58,747
+in chuyển sang chữ cái: A là mười, còn U
+là một giá trị trong khoảng ba mươi. Các
+
+8
+00:00:58,787 --> 00:01:06,585
+chữ cái thuộc một thang số. Chúng là cách
+thiết bị ghi gọn công suất. Điều đó thay
+
+9
+00:01:06,625 --> 00:01:15,730
+đổi cách ta đọc sáu ký tự. Số sáu đánh dấu
+mức tăng đầu tiên nhìn thấy được. E và Q
+
+10
+00:01:15,770 --> 00:01:25,309
+đưa ta lên cao hơn mức nền, U là đỉnh, J
+ghi mức suy giảm, và số năm đưa ta trở lại
+
+11
+00:01:25,349 --> 00:01:33,583
+gần nền. Ta có thể đặt các phép đo đó lên
+đồ thị, đồng thời nhìn thấy khoảng trống
+
+12
+00:01:33,623 --> 00:01:40,550
+giữa chúng. Đường nối qua những khoảng
+trống là cách diễn giải công suất đã thay
+
+13
+00:01:40,590 --> 00:01:48,823
+đổi ra sao giữa các lần đo. Tờ giấy chứa
+các điểm giới hạn đường đó. Các mẫu cách
+
+14
+00:01:48,863 --> 00:01:57,097
+nhau khoảng mười hai giây. Sáu mẫu tạo nên
+mô tả quen thuộc rằng sự kiện kéo dài bảy
+
+15
+00:01:57,137 --> 00:02:05,806
+mươi hai giây. Có một con số khác đôi khi
+bị nhầm với con số này. Búp sóng Big Ear
+
+16
+00:02:05,846 --> 00:02:14,514
+rộng khoảng ba mươi bảy giây ở mức một nửa
+độ nhạy cực đại. Con số đó mô tả kính
+
+17
+00:02:14,554 --> 00:02:23,223
+thiên văn, chứ không mô tả tín hiệu. Ý của
+Ehman là sáu số đo tăng rồi giảm như khi
+
+18
+00:02:23,263 --> 00:02:31,932
+một nguồn nhỏ đi qua một búp sóng có đúng
+hình dạng ấy. Phép ghi tần số cũng có sự
+
+19
+00:02:31,972 --> 00:02:38,899
+đánh đổi tương tự. Mỗi kênh rộng mười
+kilohertz. Bản in cho biết kênh nào nhận
+
+20
+00:02:38,939 --> 00:02:46,302
+công suất bất thường. Nó không thể khôi
+phục cấu trúc bên trong kênh. Nếu có một
+
+21
+00:02:46,342 --> 00:02:54,140
+mẫu lặp nhanh hơn nhiều so với nhịp lấy
+mẫu, hoặc các đặc điểm gần nhau hơn bề
+
+22
+00:02:54,180 --> 00:03:02,849
+rộng kênh, số liệu in ra sẽ gộp ảnh hưởng
+của chúng. Hiện vật còn lại cho ta đủ dữ
+
+23
+00:03:02,889 --> 00:03:11,993
+liệu để phác họa sự kiện, và cách thiết kế
+bản ghi cho ta biết bản phác họa có thể đi
+
+24
+00:03:12,033 --> 00:03:18,960
+xa đến đâu. Vậy tại sao chỉ một trong hai
+bộ thu bắt được tín hiệu?
+
+25
+00:03:22,000 --> 00:03:30,104
+Hãy hình dung một ngọn đèn đường nhìn qua
+mép cửa sổ. Khi bạn đi ngang, ánh sáng
+
+26
+00:03:30,144 --> 00:03:38,700
+trong khung có thể sáng lên rồi mờ đi, dù
+bản thân ngọn đèn không thay đổi. Dạng tín
+
+27
+00:03:38,740 --> 00:03:47,749
+hiệu ghi được phù hợp với một nguồn đi qua
+búp sóng của Big Ear. Do Trái Đất tự quay,
+
+28
+00:03:47,789 --> 00:03:57,250
+một nguồn cố định sẽ dễ thu hơn khi đi về
+phía tâm búp sóng và khó thu hơn ở hai
+
+29
+00:03:57,290 --> 00:04:05,394
+mép. Vì vậy, đoạn tăng giảm trên giấy là
+manh mối về cách kính nhìn thấy nguồn. Nó
+
+30
+00:04:05,434 --> 00:04:13,991
+cho ta ít thông tin hơn về chính nguồn
+đang làm gì lúc đó. Big Ear thu qua hai
+
+31
+00:04:14,031 --> 00:04:22,135
+loa thu hướng vào hai dải trời hơi khác
+nhau. Khi Trái Đất quay, một nguồn cố định
+
+32
+00:04:22,175 --> 00:04:30,731
+lẽ ra đi qua loa thứ nhất rồi khoảng ba
+phút sau qua loa còn lại. Tín hiệu Wow!
+
+33
+00:04:30,771 --> 00:04:39,780
+chỉ xuất hiện ở một loa. Độ sáng của nguồn
+cố định có thể đã thay đổi, hoặc tín hiệu
+
+34
+00:04:39,820 --> 00:04:48,376
+đến bộ thu theo đường khác. Vì không biết
+loa nào bắt được tín hiệu, bản ghi để lại
+
+35
+00:04:48,416 --> 00:04:57,425
+hai vị trí khả dĩ. Sự bất định trải về cả
+hai phía trên trục thời gian. Nếu bộ thu
+
+36
+00:04:57,465 --> 00:05:06,474
+đầu tiên thấy tín hiệu, ta thiếu lượt đi
+qua lẽ ra xảy ra sau đó. Nếu bộ thu thứ
+
+37
+00:05:06,514 --> 00:05:15,071
+hai thấy tín hiệu, lượt còn thiếu lẽ ra đã
+xảy ra trước đó. Trên giấy, sáu số đo
+
+38
+00:05:15,111 --> 00:05:23,667
+giống nhau trong cả hai trường hợp. Biết
+bộ thu nào bắt tín hiệu sẽ thay đổi tọa độ
+
+39
+00:05:23,707 --> 00:05:32,716
+bầu trời được gán cho dòng dữ liệu ấy. Từ
+thiết kế kính, ta có thể vẽ hình học quan
+
+40
+00:05:32,756 --> 00:05:41,312
+sát và chỉ ra hai vùng thay vì một điểm.
+Vẽ chi tiết hơn cũng không giúp chọn một
+
+41
+00:05:41,352 --> 00:05:49,456
+trong hai. Một nhóm sau này có thể quan
+sát cả hai hướng bằng thiết bị tốt hơn,
+
+42
+00:05:49,496 --> 00:05:57,600
+nhưng công việc bắt đầu với hai khả năng
+mà bản ghi gốc không phân biệt được. Hình
+
+43
+00:05:57,640 --> 00:06:06,649
+dạng khi đi qua một búp sóng là lý do mạnh
+nhất để nghiêm túc xét nguồn trên trời. Sự
+
+44
+00:06:06,689 --> 00:06:16,150
+im lặng ở búp sóng kia đặt ra câu hỏi khó
+hơn: nguồn nào có thể tạo nên một bản ghi
+
+45
+00:06:16,190 --> 00:06:17,960
+cụ thể như vậy?
+
+46
+00:06:21,000 --> 00:06:28,069
+Kênh đó nằm gần tần số vô tuyến của hydro
+trung hòa. Hydro rất phổ biến, và vạch
+
+47
+00:06:28,109 --> 00:06:35,573
+quen thuộc của nó cho các nhà thiên văn
+một mốc chung để lập kế hoạch tìm kiếm. Nó
+
+48
+00:06:35,613 --> 00:06:43,473
+cũng cho vũ trụ một cách tự nhiên để tạo
+công suất vô tuyến gần những tần số mà một
+
+49
+00:06:43,513 --> 00:06:50,977
+cuộc tìm kiếm có thể quan tâm. Vị trí
+trong dải tần là bằng chứng về tần số của
+
+50
+00:06:51,017 --> 00:06:58,086
+tín hiệu. Muốn xác định nguồn gốc phải có
+thêm phép đo. Ehman xác định tâm kênh ở
+
+51
+00:06:58,126 --> 00:07:04,405
+1420,4556 megahertz. Phân tích lại dữ liệu
+lưu trữ năm 2025 của Abel Méndez và cộng
+
+52
+00:07:04,445 --> 00:07:10,725
+sự ước tính 1420,726 megahertz, với độ bất
+định 0,005 megahertz. Họ ước tính cận dưới
+
+53
+00:07:10,765 --> 00:07:17,439
+của mật độ thông lượng đỉnh khoảng 256
+jansky, với độ bất định được công bố là
+
+54
+00:07:17,479 --> 00:07:24,943
+63. Các giá trị đến từ những cách xử lý
+khác nhau trên cùng một quan sát lịch sử.
+
+55
+00:07:24,983 --> 00:07:32,447
+Bài báo mới hơn dùng thêm tài liệu khảo
+sát lưu trữ để xem lại thang tần số và
+
+56
+00:07:32,487 --> 00:07:40,347
+công suất. Nó cũng thu hẹp các vùng ứng
+viên mà vẫn chưa chỉ ra bộ thu nào thấy sự
+
+57
+00:07:40,387 --> 00:07:47,851
+kiện. Một bài trước đó của cùng nhóm đề
+xuất cơ chế tự nhiên: một đợt bức xạ có
+
+58
+00:07:47,891 --> 00:07:54,565
+thể khuếch đại phát xạ từ đám mây hydro
+lạnh trong thời gian ngắn. Với sự kiện
+
+59
+00:07:54,605 --> 00:08:01,674
+này, giả thuyết phải giải thích được đặc
+điểm hẹp, độ sáng và lượt đi qua thứ hai
+
+60
+00:08:01,714 --> 00:08:09,573
+bị thiếu. Phép đo mới ở các đám mây lạnh
+có thể kiểm tra điều kiện cần cho cơ chế
+
+61
+00:08:09,613 --> 00:08:16,683
+ấy có xuất hiện trong tự nhiên không.
+Riêng các phép đo đó chưa thể gắn một đám
+
+62
+00:08:16,723 --> 00:08:23,792
+mây cụ thể với sáu số đo. Một máy phát
+ngoài không gian cũng phải giải thích lượt
+
+63
+00:08:23,832 --> 00:08:30,901
+đi qua bị thiếu. Một nguyên nhân trên Trái
+Đất cần giải thích năng lượng đã vào bộ
+
+64
+00:08:30,941 --> 00:08:38,800
+thu bằng cách nào và vì sao tạo ra dạng
+đó. Tờ giấy đặt ra yêu cầu cho từng cách
+
+65
+00:08:38,840 --> 00:08:46,305
+giải thích. Một lời giải mạnh hơn sẽ chỉ
+ra một hệ quả có thể kiểm tra, chẳng hạn
+
+66
+00:08:46,345 --> 00:08:53,809
+một nguồn ở một trong hai vị trí hoặc một
+đáp ứng bộ thu tái lập được trong điều
+
+67
+00:08:53,849 --> 00:09:01,708
+kiện tương tự. Đó là bước từ nêu một cơ
+chế hợp lý đến kiểm tra nó có giải thích
+
+68
+00:09:01,748 --> 00:09:08,422
+được chính sự kiện này hay không. Méndez
+và cộng sự nghiêng về nguồn gốc vật lý
+
+69
+00:09:08,462 --> 00:09:15,926
+thiên văn. Trong các kênh họ kiểm tra về
+nhiễu hài bậc hai hoặc bậc ba vào tháng 8
+
+70
+00:09:15,966 --> 00:09:22,641
+năm 1977, họ không thấy đài truyền hình
+UHF nào tại Ohio đang hoạt động. Kết quả
+
+71
+00:09:22,681 --> 00:09:28,960
+làm yếu đi cách giải thích về đài phát cụ
+thể mà họ đã kiểm tra.
+
+72
+00:09:32,000 --> 00:09:39,543
+Hãy trở lại tờ giấy và bỏ những chú thích
+ta thêm vào. Mốc thời gian, số đo từng
+
+73
+00:09:39,583 --> 00:09:46,726
+kênh và thông tin quan sát thuộc bản ghi
+gốc. Hình búp sóng đến từ thiết kế thiết
+
+74
+00:09:46,766 --> 00:09:53,910
+bị. Các vị trí ứng viên trên trời và ước
+tính thông lượng đến từ những diễn giải
+
+75
+00:09:53,950 --> 00:10:01,492
+sau này về các bản ghi. Chúng ăn khớp với
+nhau, nhưng mỗi phần dựa vào một loại bằng
+
+76
+00:10:01,532 --> 00:10:09,075
+chứng khác nhau. Một bản ghi thô sẽ cho
+phép đặt những câu hỏi khác. Nó có thể cho
+
+77
+00:10:09,115 --> 00:10:16,657
+thấy công suất phân bố thế nào trong kênh
+hoặc tần số có thay đổi trong sự kiện hay
+
+78
+00:10:16,697 --> 00:10:23,841
+không. Các khoảng trống đó bắt nguồn từ
+cách bản ghi được tạo ra. Xem kỹ hơn trang
+
+79
+00:10:23,881 --> 00:10:31,423
+giấy còn lại có thể cải thiện những ước
+tính rút ra từ nó, như nghiên cứu sau này
+
+80
+00:10:31,463 --> 00:10:39,006
+đã cho thấy. Việc đó không thể tạo lại các
+phép đo máy in không lưu. Một kính thiên
+
+81
+00:10:39,046 --> 00:10:46,588
+văn về sau có thể tìm tín hiệu lặp ở một
+trong hai vùng ứng viên, trong các giới
+
+82
+00:10:46,628 --> 00:10:54,969
+hạn tần số và độ nhạy đã nêu. Sự kiện gốc
+vẫn chỉ có bản ghi từ một bộ thu, thiếu
+
+83
+00:10:55,009 --> 00:10:58,960
+phép đo thứ hai đồng bộ để định vị nguồn.
+
+84
+00:11:02,000 --> 00:11:10,305
+Tờ giấy vẫn ghi lại một tín hiệu mạnh bất
+thường trong một kênh hẹp. Đoạn tăng giảm
+
+85
+00:11:10,345 --> 00:11:18,187
+cho thấy vì sao đáng cân nhắc một nguồn
+trong trường quan sát của kính. Việc nó
+
+86
+00:11:18,227 --> 00:11:27,924
+chỉ xuất hiện ở một bộ thu cho thấy vì sao
+khó định vị sự kiện. Phân tích lưu trữ làm
+
+87
+00:11:27,964 --> 00:11:37,196
+rõ hơn tọa độ và tần số ta sẽ dùng ngày
+nay. Đó là những cải thiện trong các phép
+
+88
+00:11:37,236 --> 00:11:45,542
+đo rút ra từ bằng chứng còn lại. Jerry
+Ehman ghi phản ứng của mình bên lề. Gần
+
+89
+00:11:45,582 --> 00:11:54,815
+năm mươi năm sau, bản in vẫn đứng vững khi
+được xem xét kỹ. Ta có thể đọc sáu dấu,
+
+90
+00:11:54,855 --> 00:12:04,087
+giải thích máy tạo ra chúng thế nào và vì
+sao nhóm sau đưa ra giá trị khác cho cùng
+
+91
+00:12:04,127 --> 00:12:12,433
+sự kiện. Trang giấy vẫn chưa xác lập được
+nguồn nào. Trong hồ sơ tiếp theo, ta sẽ
+
+92
+00:12:12,473 --> 00:12:20,778
+theo dõi một vạch hẹp qua các phép thử
+khiến nó đáng được xem xét kỹ hơn. Đến
+
+93
+00:12:20,818 --> 00:12:29,587
+cuối mùa, hãy nhớ bản in Big Ear. Nếu một
+kính bắt được mẫu tương tự tối nay, điều
+
+94
+00:12:29,627 --> 00:12:38,396
+gì có sức nặng hơn: một lần thu khác từ
+cùng hướng, hay một kính độc lập bắt được
+
+95
+00:12:38,436 --> 00:12:43,960
+cùng lúc? Lựa chọn đó giải quyết được điểm
+bất định nào?
