@@ -232,6 +232,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 .proposal-item ul{padding:0 16px 12px 32px;margin:0}
 .proposal-item li+li{margin-top:5px}
 #de-xuat{scroll-margin-top:16px}
+.catalogue-vi,.catalogue-review{display:block;margin-top:3px;color:var(--muted)}
 </style></head>
 <body>
 <header><div class="wrap bar">
@@ -438,7 +439,8 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 </section>
 
 <section class="catalogue" aria-labelledby="cat">
-  <div class="section-head"><h2 id="cat">Danh mục <span id="total">49</span> đề tài</h2><p>Kho chờ nghiên cứu gồm 8 hồ sơ giữ lại, 20 hồ sơ mới và 11 đề tài kể lại theo sự kiện. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p></div>
+  <div class="section-head"><h2 id="cat">Danh mục <span id="total">49</span> đề tài</h2><p>Rà soát ngày 15/12/2026 · 10 tập đã xuất bản hoặc bàn giao và 39 đề tài chờ nghiên cứu.</p></div>
+  <p>Kho chờ gồm 20 hồ sơ mới, 8 hồ sơ giữ lại và 11 đề tài đã rà lại hướng kể. Ưu tiên 9 hồ sơ để phát triển đề cương. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -766,7 +768,7 @@ const initialTopics = [
     "id": "archive-6",
     "title": "Hải đăng Flannan Isles",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.nlb.org.uk/history/flannan-isles/?hilite=flannan",
     "due": "",
     "notes": "Những gì đội tiếp tế thực sự thấy khi tới hải đăng cho phép dựng lại đến đâu?\n\nGợi ý minh họa: Nhật ký, sơ đồ đảo và đường đi từ bến lên hải đăng."
   },
@@ -774,7 +776,7 @@ const initialTopics = [
     "id": "archive-9",
     "title": "Chuyến bay Star Dust",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.pbs.org/wgbh/nova/vanished/sten_report.html",
     "due": "",
     "notes": "Những mảnh vỡ xuất hiện trên sông băng giúp thu hẹp cuộc tìm kiếm như thế nào?\n\nGợi ý minh họa: Bản đồ tuyến bay, sông băng và vị trí tìm thấy mảnh vỡ."
   },
@@ -782,7 +784,7 @@ const initialTopics = [
     "id": "archive-13",
     "title": "Tàu København",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.skibsmuseum-nakskov.dk/english-exhibition-texts-part-2",
     "due": "",
     "notes": "Bản đồ liên lạc và các cuộc tìm kiếm cho thấy người ta thực sự biết được bao nhiêu về hành trình cuối?"
   },
@@ -790,7 +792,7 @@ const initialTopics = [
     "id": "archive-14",
     "title": "Tàu Waratah",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.slsa.sa.gov.au/australias-titanic-sinking-of-ss-waratah",
     "due": "",
     "notes": "Nếu chỉ dùng các lần nhìn thấy đã ghi nhận, ta khoanh được khu vực mất tích đến đâu?"
   },
@@ -798,7 +800,7 @@ const initialTopics = [
     "id": "archive-15",
     "title": "Đoàn thám hiểm Franklin",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/decouvertes-discoveries",
     "due": "",
     "notes": "Vì sao lời kể của người Inuit lại quan trọng khi đối chiếu với các tuyến tìm xác tàu?"
   },
@@ -806,7 +808,7 @@ const initialTopics = [
     "id": "archive-16",
     "title": "Chuyến bay Lady Be Good",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196178/AFmuseum/lady-be-good/",
     "due": "",
     "notes": "Vị trí xác máy bay và các dấu vết trên sa mạc kể lại những phần nào của hành trình cuối?"
   },
@@ -814,7 +816,7 @@ const initialTopics = [
     "id": "archive-17",
     "title": "Amelia Earhart",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.archives.gov/college-park/highlights/earhart-log",
     "due": "",
     "notes": "Những liên lạc vô tuyến trước khi mất tích cho biết gì về việc tìm đảo Howland?"
   },
@@ -822,7 +824,7 @@ const initialTopics = [
     "id": "archive-18",
     "title": "Vụ tiền chuộc D. B. Cooper",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
     "due": "",
     "notes": "Số tiền tìm thấy ở bờ sông thu hẹp được giả thuyết nào, và câu hỏi nào vẫn còn?"
   },
@@ -998,7 +1000,7 @@ const initialTopics = [
     "id": "archive-8",
     "title": "Vụ nổ Chelyabinsk",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.nasa.gov/solar-system/five-years-after-the-chelyabinsk-meteor-nasa-leads-efforts-in-planetary-defense/",
     "due": "",
     "notes": "2013 · Mở bằng cửa kính vỡ sau khi vệt sáng đi qua, rồi ráp lại biến cố qua video và mốc thời gian."
   },
@@ -1006,7 +1008,7 @@ const initialTopics = [
     "id": "archive-12",
     "title": "Tàu Frigorifique",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.histomar.net/Manche/Ephemeride/MAR/0319.htm",
     "due": "",
     "notes": "Tái dựng vụ va chạm và hành trình của Frigorifique sau khi thủy thủ rời tàu. Kiểm tra hồ sơ hàng hải đương thời trước khi phát triển."
   },
@@ -1014,7 +1016,7 @@ const initialTopics = [
     "id": "archive-27",
     "title": "Hồ Nyos",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://pubs.usgs.gov/publication/ofr8797",
     "due": "",
     "notes": "Đêm 21/8/1986 · Lần theo các thung lũng bị ảnh hưởng, rồi đọc báo cáo điều tra để tìm nguồn khí CO₂."
   },
@@ -1022,7 +1024,7 @@ const initialTopics = [
     "id": "archive-28",
     "title": "Núi lửa Hunga Tonga",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.usgs.gov/publications/atmospheric-waves-and-global-seismoacoustic-observations-january-2022-hunga-eruption",
     "due": "",
     "notes": "15/1/2022 · Kể lại vụ phun trào Hunga Tonga qua tín hiệu khí áp đi vòng Trái Đất."
   },
@@ -1030,7 +1032,7 @@ const initialTopics = [
     "id": "archive-29",
     "title": "Sóng Draupner",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.ecmwf.int/en/newsletter/148/meteorology/what-conditions-led-draupner-freak-wave",
     "due": "",
     "notes": "1/1/1995 · Từ đêm giàn khoan Draupner gặp sóng dị thường đến bản ghi xác nhận độ cao."
   },
@@ -1038,7 +1040,7 @@ const initialTopics = [
     "id": "archive-36",
     "title": "Tunguska",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/",
     "due": "",
     "notes": "1908 · Mở bằng khu rừng đổ và chuyến khảo sát đến muộn. Kết bằng những gì dấu vết còn lại cho phép xác định."
   },
@@ -1046,7 +1048,7 @@ const initialTopics = [
     "id": "archive-45",
     "title": "Hubble và chiếc gương sai hình",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/",
     "due": "",
     "notes": "1990–1993 · Từ loạt ảnh Hubble bị nhòe đến cuộc điều tra và chuyến sửa kính trong không gian."
   },
@@ -1054,7 +1056,7 @@ const initialTopics = [
     "id": "archive-46",
     "title": "Mô-đun Philae nảy trên sao chổi",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
     "due": "",
     "notes": "2014 · Dựng lại lần hạ cánh, mất dấu và cuộc tìm vị trí Philae."
   },
@@ -1062,7 +1064,7 @@ const initialTopics = [
     "id": "archive-47",
     "title": "Beagle 2",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://science.nasa.gov/resource/found-mars-reconnaissance-orbiter-locates-beagle-2-lander/",
     "due": "",
     "notes": "2003–2015 · Lần theo sự im lặng của Beagle 2 đến bức ảnh quỹ đạo giúp nhận dạng nó."
   },
@@ -1070,11 +1072,247 @@ const initialTopics = [
     "id": "archive-48",
     "title": "Mars Climate Orbiter",
     "stage": "Chờ nghiên cứu",
-    "source": "",
+    "source": "https://www.jpl.nasa.gov/missions/mars-climate-orbiter/",
     "due": "",
     "notes": "1999 · Mở ở lần liên lạc cuối của Mars Climate Orbiter, rồi lần theo sai lệch đơn vị trong báo cáo điều tra."
   }
 ];
+const catalogueReviews = {
+  "archive-6": {
+    "en": "Where Did the Three Flannan Lighthouse Keepers Go?",
+    "vi": "Ba người gác đèn ở Flannan Isles đã đi đâu?",
+    "summary": "Năm 1900, tàu tiếp tế cập hải đăng Flannan Isles và phát hiện ba người gác đèn không còn ở đó. Tập đối chiếu báo cáo thăm trạm và dấu vết tại bến với câu chuyện được kể về sau.",
+    "rank": "Ưu tiên viết đề cương"
+  },
+  "archive-9": {
+    "en": "What Did the Wreck Reveal About Star Dust’s Last Flight?",
+    "vi": "Xác máy bay hé lộ gì về chuyến bay cuối của Star Dust?",
+    "summary": "Star Dust mất tích trên dãy Andes năm 1947 sau một bức điện khó hiểu. Tập đặt điện văn cạnh vật chứng tìm được trên sông băng và tách hai câu hỏi: máy bay gặp nạn ở đâu, và bức điện cuối nghĩa là gì.",
+    "rank": "Ưu tiên viết đề cương"
+  },
+  "archive-13": {
+    "en": "Where Did the Training Ship København Disappear?",
+    "vi": "Tàu huấn luyện København đã mất tích ở đâu?",
+    "summary": "København rời Buenos Aires năm 1928 rồi mất liên lạc trên đường sang Australia. Tập dựng bản đồ những mốc được ghi nhận và các khu vực đã tìm kiếm.",
+    "rank": "Giữ để phát triển"
+  },
+  "archive-14": {
+    "en": "What Was the Last Reliable Sighting of the Waratah?",
+    "vi": "Lần cuối có người xác nhận nhìn thấy tàu Waratah là khi nào?",
+    "summary": "Sau khi rời Durban năm 1909, Waratah không đến được cảng kế tiếp. Tập đối chiếu lời khai và bản đồ để chỉ ra đâu là điểm nhìn thấy có hồ sơ.",
+    "rank": "Giữ để phát triển"
+  },
+  "archive-15": {
+    "en": "How Did Inuit Knowledge Help Find Franklin’s Lost Ships?",
+    "vi": "Tri thức của người Inuit giúp tìm hai tàu Franklin như thế nào?",
+    "summary": "Hai tàu của đoàn Franklin mất dấu ở Bắc Cực. Tập lần theo những ghi chép và tri thức Inuit đã góp phần tìm được hai xác tàu, rồi nêu điều cuộc tìm kiếm chưa làm sáng tỏ.",
+    "rank": "Ưu tiên viết đề cương"
+  },
+  "archive-16": {
+    "en": "What Did the Desert Reveal About the Lady Be Good?",
+    "vi": "Sa mạc hé lộ gì về chuyến bay cuối của Lady Be Good?",
+    "summary": "Một máy bay ném bom mất tích năm 1943 và được tìm thấy ở sa mạc Libya nhiều năm sau. Xác máy bay và các dấu vết trên mặt đất giúp tái dựng hành trình của phi hành đoàn.",
+    "rank": "Giữ để phát triển"
+  },
+  "archive-17": {
+    "en": "What Did Amelia Earhart’s Last Radio Calls Reveal?",
+    "vi": "Những liên lạc cuối của Amelia Earhart hé lộ điều gì?",
+    "summary": "Tập bám nhật ký radio gần đảo Howland năm 1937 để dựng lại những gì đội tìm kiếm biết vào thời điểm đó. Cần kiểm chứng riêng các tuyên bố tìm thấy máy bay trước khi viết.",
+    "rank": "Giữ để phát triển"
+  },
+  "archive-18": {
+    "en": "What Did the Ransom Money Reveal About D. B. Cooper?",
+    "vi": "Số tiền chuộc hé lộ điều gì về D. B. Cooper?",
+    "summary": "Sau vụ không tặc năm 1971, một phần tiền chuộc xuất hiện bên bờ sông. Tập dùng số sê-ri và địa điểm phát hiện để xem manh mối này thu hẹp được phần nào của vụ mất tích.",
+    "rank": "Ưu tiên viết đề cương"
+  },
+  "archive-4": {
+    "en": "What Silenced Voyager 1’s Science Data?",
+    "vi": "Vì sao Voyager 1 gửi về dữ liệu không đọc được?",
+    "summary": "Từ cuối năm 2023, Voyager 1 vẫn liên lạc nhưng dữ liệu trả về không đọc được. Tập theo đội điều khiển khi họ lần ra lỗi bộ nhớ và khôi phục dữ liệu trong năm 2024.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-8": {
+    "en": "Why Did Windows Shatter After the Chelyabinsk Flash?",
+    "vi": "Vì sao cửa kính vỡ sau vệt sáng ở Chelyabinsk?",
+    "summary": "Năm 2013, một vệt sáng xuất hiện trên bầu trời rồi cửa kính mới vỡ. Tập ghép các mốc ghi hình để tái dựng vụ nổ trên không và giải thích khoảng trễ.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-12": {
+    "en": "What Happened to the Frigorifique After the Collision?",
+    "vi": "Điều gì xảy ra với tàu Frigorifique sau vụ va chạm?",
+    "summary": "Tập dự kiến đối chiếu ghi chép về vụ va chạm Frigorifique–Rumney với chuyện con tàu tiếp tục di chuyển sau khi thủy thủ rời nó. Cần thêm hồ sơ đương thời để xác nhận trình tự.",
+    "rank": "Chờ xác minh nguồn đương thời"
+  },
+  "archive-27": {
+    "en": "What Happened Around Lake Nyos on the Night of August 21?",
+    "vi": "Chuyện gì xảy ra quanh hồ Nyos đêm 21 tháng 8?",
+    "summary": "Sau thảm họa năm 1986, đội điều tra lần theo vùng ảnh hưởng và mẫu đo để tìm ra khí thoát từ hồ. Tập đi từ hiện trường đến kết luận trong báo cáo điều tra.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-28": {
+    "en": "How Did Tonga’s Eruption Send a Signal Around the World?",
+    "vi": "Vụ phun trào Tonga phát tín hiệu vòng quanh Trái Đất thế nào?",
+    "summary": "Tập dựng lại ngày 15/1/2022 bằng mốc phun trào và các bản ghi khí áp ở xa. Dấu vết chính là thời điểm cùng một xung đến các trạm khác nhau.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-29": {
+    "en": "How Did One North Sea Platform Record a Rogue Wave?",
+    "vi": "Một giàn khoan ở Biển Bắc đã ghi được sóng dị thường thế nào?",
+    "summary": "Ngày đầu năm 1995, một phép đo ở giàn Draupner ghi được con sóng vượt xa những con sóng xung quanh. Tập mở từ đêm xảy ra sự kiện rồi đọc bản ghi gốc.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-36": {
+    "en": "What Flattened the Forest at Tunguska?",
+    "vi": "Điều gì đã quật đổ rừng ở Tunguska?",
+    "summary": "Một vụ nổ năm 1908 để lại vùng cây đổ ở Siberia. Tập đi theo dấu vết được khảo sát về sau để giải thích vì sao một vụ nổ trên không là cách giải thích mạnh.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-45": {
+    "en": "Why Were Hubble’s First Images Blurry?",
+    "vi": "Vì sao ảnh đầu tiên của Hubble bị nhòe?",
+    "summary": "Tập đi từ những bức ảnh nhòe năm 1990 đến kết quả điều tra chiếc gương và chuyến sửa chữa năm 1993. Các cặp ảnh trước và sau cho thấy kết quả.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-46": {
+    "en": "Where Did Philae End Up After Landing on a Comet?",
+    "vi": "Tàu Philae đã nằm ở đâu sau khi đáp xuống sao chổi?",
+    "summary": "Philae nảy khỏi điểm đáp năm 2014 và đội điều khiển mất dấu vị trí chính xác. Tập nối các tín hiệu sau khi đáp với bức ảnh Rosetta chụp được năm 2016.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-47": {
+    "en": "What Did a Mars Orbiter Reveal About the Silent Beagle 2?",
+    "vi": "Ảnh từ quỹ đạo Sao Hỏa hé lộ gì về tàu Beagle 2?",
+    "summary": "Beagle 2 im lặng sau khi tới Sao Hỏa năm 2003. Tập lần theo cuộc tìm kiếm và ảnh công bố năm 2015, rồi nói rõ ảnh cho phép suy ra đến đâu.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "archive-48": {
+    "en": "How Did One Unit Error Cost NASA the Mars Climate Orbiter?",
+    "vi": "Vì sao một sai lệch đơn vị khiến NASA mất Mars Climate Orbiter?",
+    "summary": "Tập mở ở lần liên lạc cuối năm 1999, rồi lần ngược báo cáo điều tra để chỉ ra sai lệch đơn vị đã đi qua khâu trao đổi dữ liệu nào.",
+    "rank": "Phát triển theo diễn biến vụ việc"
+  },
+  "mystery-01": {
+    "vi": "13 tác phẩm bị đánh cắp ở Boston đã đi đâu?",
+    "summary": "Năm 1990, hai người giả cảnh sát vào Bảo tàng Gardner và 13 tác phẩm biến mất. Từ những chiếc khung trống, tập lần lại đêm xảy ra vụ trộm và cuộc tìm kiếm các tác phẩm.",
+    "rank": "Ưu tiên viết đề cương",
+    "check": "Dùng khung trống làm vật chứng mở. Tách danh sách tranh bị lấy khỏi suy đoán về người đang giữ tranh."
+  },
+  "mystery-02": {
+    "vi": "Ba người vượt ngục Alcatraz có vào được bờ?",
+    "summary": "Cuộc điểm danh sáng năm 1962 phát hiện ba tù nhân biến mất, để lại những chiếc đầu giả trên giường. Tập lần theo vật chứng từ phòng giam ra vịnh để xem có thể xác định số phận họ đến đâu.",
+    "rank": "Ưu tiên viết đề cương",
+    "check": "Giữ câu hỏi có vào bờ hay không. Phân biệt vật chứng tại phòng giam và manh mối ngoài vịnh."
+  },
+  "mystery-03": {
+    "vi": "Máy ảnh hé lộ gì về đoàn thám hiểm Bắc Cực mất tích?",
+    "summary": "Ba người khởi hành bằng khinh khí cầu năm 1897 rồi mất tích. Hơn ba thập kỷ sau, trại cuối cùng, ảnh và nhật ký giúp dựng lại đường đi của họ trên băng.",
+    "rank": "Ưu tiên viết đề cương",
+    "check": "Lấy ảnh và nhật ký làm trục. Diễn biến hành trình có căn cứ, nguyên nhân tử vong cuối cùng còn tranh luận."
+  },
+  "mystery-04": {
+    "vi": "Ai đeo mặt nạ chen sóng truyền hình Chicago?",
+    "summary": "Hai đài truyền hình Chicago bị chen sóng trong cùng một đêm năm 1987. Tập đối chiếu các bản ghi và lời kể của nhà đài để lần theo người bí ẩn trên màn hình.",
+    "rank": "Ưu tiên viết đề cương",
+    "check": "Đối chiếu hai lần gián đoạn phát sóng. Kiểm quyền sử dụng đoạn ghi hình trước khi dựng."
+  },
+  "mystery-05": {
+    "vi": "Vì sao một hồ ở Louisiana rút cạn chỉ trong vài giờ?",
+    "summary": "Một sự cố giàn khoan năm 1980 khiến nước hồ Peigneur đổ xuống mỏ muối bên dưới. Tập theo hai nhóm nhân chứng trên mặt nước và dưới mỏ để dựng lại biến cố.",
+    "rank": "Ưu tiên viết đề cương",
+    "check": "Dựng hai tuyến nhân chứng trên mặt hồ và trong mỏ. Dùng mặt cắt để giải thích diễn biến."
+  },
+  "mystery-06": {
+    "vi": "Vì sao chín người leo núi rời lều giữa tuyết?",
+    "summary": "Đội tìm kiếm phát hiện lều của đoàn Dyatlov trên một sườn tuyết ở Urals năm 1959. Tập đối chiếu dấu vết quanh lều với giả thuyết tuyết tấm trượt và những câu hỏi còn lại.",
+    "rank": "Giữ để phát triển",
+    "check": "Dùng dấu vết tại lều làm câu hỏi trung tâm. Trình bày tuyết tấm trượt như cách giải thích khả dĩ."
+  },
+  "mystery-07": {
+    "vi": "Người phụ nữ được tìm thấy ở thung lũng Isdal là ai?",
+    "summary": "Năm 1970, một phụ nữ được phát hiện tử vong gần Bergen, Na Uy. Tập lần theo hành lý, ghi chép và các tên bà từng dùng khi đi lại để xem chúng tiết lộ gì về danh tính.",
+    "rank": "Giữ để phát triển",
+    "check": "Tập trung nhận dạng từ hành lý và ghi chép. Kiểm tra cập nhật chính thức trước khi viết."
+  },
+  "mystery-08": {
+    "vi": "Vì sao chiến hạm Vasa chìm ngay trong chuyến đi đầu tiên?",
+    "summary": "Năm 1628, chiến hạm mới của Thụy Điển chìm chỉ ít phút sau khi rời bến. Tập dùng hồ sơ điều tra và thân tàu được trục vớt để dựng lại cách nước tràn vào tàu.",
+    "rank": "Giữ để phát triển",
+    "check": "Dùng thân tàu và hồ sơ điều tra để tái dựng vài phút đầu. Tách cơ chế chìm khỏi quy trách nhiệm."
+  },
+  "mystery-09": {
+    "vi": "Hồ sơ cảnh sát hé lộ gì về vụ mất tích của Agatha Christie?",
+    "summary": "Khi chiếc xe bỏ lại của nữ nhà văn được tìm thấy năm 1926, một cuộc tìm kiếm đã đưa cảnh sát tới Harrogate. Tập đọc lại hồ sơ để xem điều gì đã được xác nhận về những ngày bà biến mất.",
+    "rank": "Giữ để phát triển",
+    "check": "Giữ công văn cảnh sát làm trục. Địa điểm tìm thấy đã rõ, còn động cơ cần được trình bày theo nguồn."
+  },
+  "mystery-10": {
+    "vi": "Năm máy bay hải quân biến mất thế nào trong chuyến bay huấn luyện?",
+    "summary": "Năm máy bay của Flight 19 mất tích sau khi cất cánh huấn luyện năm 1945. Tập ráp lại tuyến bay và các liên lạc vô tuyến, rồi xem riêng hồ sơ chiếc máy bay tìm kiếm cũng mất tích.",
+    "rank": "Giữ để phát triển",
+    "check": "Đối chiếu đường bay và liên lạc có ghi nhận. Làm rõ máy bay tìm kiếm là hồ sơ riêng."
+  },
+  "mystery-11": {
+    "vi": "Căn phòng Hổ phách nguyên bản đã đi đâu?",
+    "summary": "Căn phòng bị tháo dỡ và chuyển đến Königsberg trong Thế chiến II. Tập lần theo hồ sơ vận chuyển đến điểm đứt dấu và đối chiếu bản gốc với căn phòng phục dựng.",
+    "rank": "Giữ để phát triển",
+    "check": "Ghi nhãn riêng ảnh phòng gốc và bản phục dựng. Dừng ở dấu vết cuối có hồ sơ."
+  },
+  "mystery-12": {
+    "vi": "Vì sao tàu Mary Celeste được tìm thấy trong tình trạng bỏ trống?",
+    "summary": "Năm 1872, thủy thủ tàu Dei Gratia bắt gặp Mary Celeste trôi trên Đại Tây Dương mà không thấy ai trên boong. Tập đối chiếu lời khai tại Gibraltar với dấu vết trên tàu để tìm hiểu vì sao mọi người rời đi.",
+    "rank": "Giữ để phát triển",
+    "check": "Dùng lời khai tại Gibraltar để lọc các chi tiết truyền miệng. Câu hỏi chính là vì sao mọi người rời tàu."
+  },
+  "mystery-13": {
+    "vi": "Chữ ‘CROATOAN’ hé lộ gì về khu định cư Roanoke mất tích?",
+    "summary": "Khi John White trở lại năm 1590, khu định cư đã vắng người và ông ghi lại chữ CROATOAN. Tập đối chiếu ghi chép, bản đồ và khảo cổ để xem dấu khắc dẫn được đến đâu.",
+    "rank": "Giữ để phát triển",
+    "check": "Dẫn chữ CROATOAN qua lời ghi của John White. Đặt các giả thuyết cạnh chứng cứ khảo cổ và nguồn về cộng đồng bản địa."
+  },
+  "mystery-14": {
+    "vi": "Tàu Endurance được tìm thấy dưới băng Nam Cực bằng cách nào?",
+    "summary": "Băng ép chìm Endurance năm 1915. Tập theo dấu tọa độ ghi trên hành trình cũ đến cuộc tìm kiếm năm 2022, khi đoàn khảo sát ghi hình được tên con tàu dưới đáy biển Weddell.",
+    "rank": "Giữ để phát triển",
+    "check": "Dùng tọa độ lịch sử và ảnh xác tàu để kể cuộc tìm kiếm đã có kết quả."
+  },
+  "mystery-15": {
+    "vi": "Manh mối ADN có xác định được danh tính người đàn ông Somerton?",
+    "summary": "Một người đàn ông được tìm thấy tử vong trên bãi Somerton năm 1948. Tập lần từ hồ sơ vô danh đến kết quả gia phả di truyền công bố tên Carl Webb, rồi xem phần nào của vụ việc vẫn chưa có lời giải.",
+    "rank": "Giữ để phát triển",
+    "check": "Ghi rõ Carl Webb là kết quả được nhóm nghiên cứu công bố. Kiểm tra tình trạng xác nhận của coroner trước khi thu."
+  },
+  "mystery-16": {
+    "vi": "Bức Mona Lisa bị đánh cắp xuất hiện trở lại ở Florence thế nào?",
+    "summary": "Bức tranh biến mất khỏi Louvre năm 1911. Tập theo cuộc tìm kiếm từ Paris đến Florence, nơi một nhà buôn tranh nhận được lời chào bán hai năm sau.",
+    "rank": "Giữ để phát triển",
+    "check": "Đặt đầu mối Florence làm bước ngoặt. Tách động cơ được kể lại khỏi các sự kiện có hồ sơ."
+  },
+  "mystery-17": {
+    "vi": "FBI đã phá vụ cướp Brink’s bằng cách nào?",
+    "summary": "Một nhóm đeo mặt nạ cướp cơ sở Brink’s ở Boston năm 1950 và để lại một chiếc mũ. Tập lần theo hiện trường, lời khai và chuỗi bằng chứng đưa vụ án ra tòa.",
+    "rank": "Giữ để phát triển",
+    "check": "Theo chuỗi chứng cứ dẫn đến phá án. Chiếc mũ là đầu mối mở câu chuyện."
+  },
+  "mystery-18": {
+    "vi": "Vì sao bồn mật rỉ vỡ và tràn ra đường phố Boston?",
+    "summary": "Năm 1919, một bồn chứa vỡ và đẩy mật rỉ qua các phố ở North End. Tập dùng ảnh tư liệu, bản đồ vùng ngập và hồ sơ điều tra để dựng lại sự cố.",
+    "rank": "Giữ để phát triển",
+    "check": "Mở bằng ảnh bồn và hậu quả trên đường phố. Lấy điều tra sau vụ vỡ làm trục kể."
+  },
+  "mystery-19": {
+    "vi": "Một mẩu giấy viết tay đã dẫn đội cứu hộ tới chuyến bay 571 thế nào?",
+    "summary": "Năm 1972, máy bay mất tích trên dãy Andes. Tập kể hành trình của hai người sống sót đi tìm trợ giúp và cách mẩu giấy cầu cứu bên bờ sông mở đường cho cuộc cứu hộ.",
+    "rank": "Giữ để phát triển",
+    "check": "Lấy tờ giấy cứu hộ làm vật chứng mở. Theo hai người sống sót từ điểm rơi tới chỗ gặp người giúp."
+  },
+  "mystery-20": {
+    "vi": "Manh mối nào giúp tìm thấy USS Indianapolis sau 72 năm?",
+    "summary": "Chiến hạm chìm sau khi rời Guam năm 1945. Tập theo các mốc hành trình và hồ sơ gặp tàu để kể cách đoàn tìm kiếm khoanh vùng và xác nhận xác tàu năm 2017.",
+    "rank": "Giữ để phát triển",
+    "check": "Bám hồ sơ khoanh vùng tìm xác tàu. Kiểm tra chính xác nguồn của từng tọa độ khi phát triển."
+  }
+};
 const retiredTopicIds = new Set(["archive-5","archive-7","archive-10","archive-19","archive-20","archive-21","archive-22","archive-23","archive-24","archive-25","archive-26","archive-30","archive-32","archive-33","archive-34","archive-35","archive-37","archive-38","archive-39","archive-40","archive-41","archive-42","archive-43","archive-44","archive-49","archive-50"]);
 const previousTopicFields = {
   "archive-4": {
@@ -1175,6 +1413,9 @@ try {
     if (item.youtube && savedItem) return normalizeTopic({...savedItem, youtube: item.youtube});
     if (['archive-1', 'archive-2'].includes(item.id) && savedItem?.stage === 'Chờ nghiên cứu' || item.id === 'archive-3' && ['Chờ nghiên cứu', 'Kiểm chứng nguồn'].includes(savedItem?.stage)) {
       return {...savedItem, stage: item.stage};
+    }
+    if (savedItem && catalogueReviews[item.id] && !savedItem.source && item.source) {
+      savedItem.source = item.source;
     }
     const previousFields = previousTopicFields[item.id];
     if (savedItem && previousFields) {
@@ -1279,7 +1520,7 @@ function render() {
   const term = byId('query').value.trim().toLocaleLowerCase('vi');
   const shown = topics.filter(item => (!filter.value || item.stage === filter.value)
     && (!catalogueTopic.value || topicType(item) === catalogueTopic.value)
-    && (!term || (numberOf(item) + ' ' + Number(numberOf(item)) + ' ' + item.title + ' ' + item.notes).toLocaleLowerCase('vi').includes(term)));
+    && (!term || [numberOf(item), Number(numberOf(item)), item.title, item.notes, catalogueReviews[item.id]?.en, catalogueReviews[item.id]?.vi, catalogueReviews[item.id]?.summary, catalogueReviews[item.id]?.rank].join(' ').toLocaleLowerCase('vi').includes(term)));
   byId('shown').textContent = shown.length === topics.length ? 'Hiển thị cả ' + topics.length + ' đề tài' : 'Hiển thị ' + shown.length + '/' + topics.length + ' đề tài';
   const rows = byId('rows');
   rows.replaceChildren();
@@ -1296,7 +1537,11 @@ function render() {
     const title = row.insertCell();
     title.className = 'ttl';
     const t = el('span', item.title, 't-title');
-    title.append(t);
+    const review = catalogueReviews[item.id];
+    if (review?.en) title.append(el('span', review.en, 't-title'));
+    title.append(review?.en && item.title === baseById.get(item.id)?.title ? el('span', review.vi, 'catalogue-vi') : t);
+    if (review && !review.en) title.append(el('span', review.vi, 'catalogue-vi'));
+    if (review) title.append(el('small', review.rank, 'catalogue-review'));
     const ls = localState(item);
     if (ls) title.append(el('span', ls === 'added' ? 'Thêm trên trình duyệt' : 'Sửa trên trình duyệt', 'local'));
     const isOpen = openIds.has(item.id);
@@ -1387,6 +1632,9 @@ function topicType(item) {
   if (item.id.startsWith('mystery-')) return topicTypes[2];
   if (item.id === 'solar-04' || item.id === 'mariana-05' || ['ocean-06', 'whale-07', 'blue-hole-08'].includes(item.id)) return topicTypes[0];
   const episode = Number(item.id.match(/^archive-(\d+)$/)?.[1]);
+  if (catalogueReviews[item.id]?.en && [4,45,46,47,48].includes(episode)) return topicTypes[1];
+  if (catalogueReviews[item.id]?.en && [8,27,28,29,36].includes(episode)) return topicTypes[0];
+  if (catalogueReviews[item.id]?.en) return topicTypes[2];
   if (episode >= 1 && episode <= 10) return topicTypes[openingTopicTypes[episode - 1]];
   if (episode >= 11 && episode <= 24) return topicTypes[2];
   if (episode >= 25 && episode <= 38) return topicTypes[0];
@@ -1400,7 +1648,12 @@ function detailPanel(item) {
   const facts = el('div', null, 'facts');
   facts.append(fact('Loại chủ đề', topicType(item)));
   const n = splitNotes(item.notes);
-  facts.append(fact('Câu hỏi của tập', n.question || 'Chưa có câu hỏi.'));
+  const review = catalogueReviews[item.id];
+  if (review) {
+    facts.append(fact('Tóm tắt câu chuyện', review.summary));
+    if (review.check) facts.append(fact('Lưu ý khi phát triển', review.check));
+  }
+  facts.append(fact('Câu hỏi của tập', review?.vi || n.question || 'Chưa có câu hỏi.'));
   facts.append(fact('Gợi ý minh họa', n.visual || 'Chưa có gợi ý.'));
   const st = fact('Trạng thái', item.stage + (item.due ? ' · dự kiến ' + item.due : ''));
   facts.append(st);
