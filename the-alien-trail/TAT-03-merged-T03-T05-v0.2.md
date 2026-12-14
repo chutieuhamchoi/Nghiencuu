@@ -1,7 +1,7 @@
 # Tập 03 — Did Proxima Centauri Send Us a Signal?
 ## Tín hiệu ấy có thật sự đến từ Proxima Centauri?
 
-Bản nháp v0.2 · 15/12/2026 · Kịch bản gộp T03–T05 · 829 từ lời dẫn · 07:34 dự kiến ở 113 từ/phút, gồm các khoảng giữ ngắn.
+Bản nháp v0.2 · 15/12/2026 · Kịch bản gộp T03–T05 · khoảng 830 từ lời dẫn · 07:34 dự kiến ở 113 từ/phút, gồm các khoảng giữ ngắn.
 
 Parkes ghi được một đường mảnh khi nhìn về ngôi sao láng giềng gần nhất. Khi kính quay đi, vệt ấy vắng mặt trong các lượt đối chứng đầu tiên. Vụ BLC1 đổi hướng khi nhóm nghiên cứu mở rộng vùng nhìn trên bản ghi và tìm thấy cả một nhóm vệt có liên hệ với nó. Hai chương cuối lấy chính vụ này để giải thích tại sao cần đo độc lập và khi nào một lần nghe im lặng có giá trị.
 
