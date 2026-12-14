@@ -2,19 +2,17 @@
 
 Bảng cue đã căn theo lời nằm trực tiếp trong từng ZIP. Dùng cột time_in và time_out làm mốc làm việc dự kiến. [Bộ ZIP v0.3 để đối chiếu](https://github.com/chutieuhamchoi/Nghiencuu/blob/4badcfd1453e45bb3bee7e59ae8a37ffa22e135d/the-alien-trail/ban-giao/README.md).
 
-15 tập có bản v1.1 sau rà. T01, T06, T09, T18 và T19 dùng bản v1.0 hiện hành. [Chi tiết rà và cập nhật](../review/TAT-Review-V1.1-sau-cham-lai.md).
+T03 v2.0 gộp T03–T05. Kế hoạch hiện có 18 video, giữ mã T06–T20 cho các hồ sơ đã bàn giao. [Rà soát v1.1 của các hồ sơ còn lại](../review/TAT-Review-V1.1-sau-cham-lai.md).
 
-20 ZIP theo thứ tự T01 → T20. Mỗi ZIP có tối thiểu kịch bản, lời thu, CSV, chapters, SRT tiếng Việt và README. Mốc được ước tính theo bản lời sửa ở 113 từ/phút, giữ các khoảng nghỉ cuối chương. Căn lại theo bản thu, khóa asset/credit trước khi xuất và đo master ở vòng dựng. Trạng thái “Sẵn sàng bàn giao sản xuất” là trạng thái bộ hồ sơ, chưa ghi nhận đã giao cho đối tác. 
+18 ZIP hiện hành. Mỗi ZIP có tối thiểu kịch bản, lời thu, CSV, chapters, SRT tiếng Việt và README. Mốc được ước tính theo bản lời sửa ở 113 từ/phút, giữ các khoảng nghỉ cuối chương. Căn lại theo bản thu, khóa asset/credit trước khi xuất và đo master ở vòng dựng. Trạng thái “Sẵn sàng bàn giao sản xuất” là trạng thái bộ hồ sơ, chưa ghi nhận đã giao cho đối tác. 
 
-T04 giữ end card khô. T14 thêm phép thử khoáng–hữu cơ. T05, T08, T11, T15, T19 giữ định dạng tập ngắn. T17 đã rà quyền dùng biên tập cho 12 cue hình; xem nguồn và credit trong hồ sơ T17. T16 đã chuyển 17 cue còn lại sang thẻ hình tự dựng làm phương án chính. Bộ ZIP T16 có thêm tệp thẻ hình 16:9. [Quy trình](../QUY-TRINH.md) · [Review V1.0](../review/TAT-Review-V1.0-cham-diem-20-tap.md) · [Bản v0.2 đối chiếu](https://github.com/chutieuhamchoi/Nghiencuu/blob/820d7a4552373e85a12416ab6e83606106a38436/the-alien-trail/ban-giao/README.md)
+T14 thêm phép thử khoáng–hữu cơ. T08, T11, T15, T19 giữ định dạng tập ngắn. T17 đã rà quyền dùng biên tập cho 12 cue hình; xem nguồn và credit trong hồ sơ T17. T16 đã chuyển 17 cue còn lại sang thẻ hình tự dựng làm phương án chính. Bộ ZIP T16 có thêm tệp thẻ hình 16:9. [Quy trình](../QUY-TRINH.md) · [Review V1.0](../review/TAT-Review-V1.0-cham-diem-20-tap.md) · [Bản v0.2 đối chiếu](https://github.com/chutieuhamchoi/Nghiencuu/blob/820d7a4552373e85a12416ab6e83606106a38436/the-alien-trail/ban-giao/README.md)
 
 | Tập | Hồ sơ | Thời lượng dự kiến | SRT tiếng Việt | Trạng thái | ZIP |
 |---|---|---:|---:|---|---|
 | T01 | [The Wow! Signal](T01/v1.0/README.md) | 12:52 | 96 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T01/TAT-01-Video-v1.0.zip) |
 | T02 | [What Would an Alien Signal Look Like?](T02/v1.1/README.md) | 12:20 | 86 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T02/TAT-02-Video-v1.1.zip) |
-| T03 | [The Signal from the Direction of Proxima](T03/v1.1/README.md) | 12:45 | 93 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T03/TAT-03-Video-v1.1.zip) |
-| T04 | [The Second Telescope](T04/v1.1/README.md) | 12:31 | 99 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T04/TAT-04-Video-v1.1.zip) |
-| T05 | [How Much of the Sky Have We Really Searched?](T05/v1.1/README.md) | 08:54 · ngắn | 74 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T05/TAT-05-Video-v1.1.zip) |
+| T03 | [Did Proxima Centauri Send Us a Signal?](T03/v2.0/README.md) | 12:08 | 117 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T03/TAT-03-Video-v2.0.zip) |
 | T06 | [The Star That Kept Dimming](T06/v1.0/README.md) | 14:02 | 110 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T06/TAT-06-Video-v1.0.zip) |
 | T07 | [Where Would an Alien City Hide Its Heat?](T07/v1.1/README.md) | 12:30 | 101 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T07/TAT-07-Video-v1.1.zip) |
 | T08 | [Could We Detect Alien Industry?](T08/v1.1/README.md) | 09:33 · ngắn | 78 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T08/TAT-08-Video-v1.1.zip) |

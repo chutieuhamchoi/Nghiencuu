@@ -1,0 +1,548 @@
+1
+00:00:00,000 --> 00:00:04,156
+Ăng-ten quay đi. Vệt tín hiệu biến mất.
+
+2
+00:00:04,216 --> 00:00:07,940
+Quay lại, vệt ấy xuất hiện lần nữa.
+
+3
+00:00:08,550 --> 00:00:16,602
+Đó là dấu hiệu ta mong đợi nếu tín hiệu
+đến từ ngôi sao gần Mặt Trời nhất.
+
+4
+00:00:16,662 --> 00:00:22,303
+Nhưng mỗi lần ăng-ten quay,
+thời gian cũng trôi qua.
+
+5
+00:00:22,363 --> 00:00:28,990
+Vệt ấy đi theo hướng kính nhìn,
+hay chỉ tình cờ tắt đúng lúc?
+
+6
+00:00:32,050 --> 00:00:39,244
+Chuyện xảy ra ở đài Parkes, Australia.
+Tháng 4 năm 2019, kính đang quan sát
+
+7
+00:00:39,304 --> 00:00:40,888
+Proxima Centauri.
+
+8
+00:00:40,948 --> 00:00:48,239
+Khi rà bản ghi sau đó, nhóm nghiên cứu
+chú ý đến vệt này. Họ gọi nó là BLC1,
+
+9
+00:00:48,299 --> 00:00:53,365
+viết tắt của Ứng viên số Một
+của Breakthrough Listen.
+
+10
+00:00:53,425 --> 00:00:58,008
+Đây là kiểu tín hiệu đáng
+giữ lại để xem kỹ hơn.
+
+11
+00:00:58,618 --> 00:01:06,104
+Hãy nhìn vào đầu vệt rồi lần theo nó
+theo thời gian. Vệt dịch nhẹ sang bên.
+
+12
+00:01:06,164 --> 00:01:13,649
+Trên hình này, dịch ngang nghĩa là tần
+số thay đổi. Nếu nghe được dưới dạng
+
+13
+00:01:13,709 --> 00:01:17,070
+một âm, ta sẽ thấy cao độ đổi nhẹ.
+
+14
+00:01:17,130 --> 00:01:24,414
+Đó là độ trôi tần số. Chuyển động có
+thể gây ra nó. Thiết bị điện tử cũng
+
+15
+00:01:24,474 --> 00:01:27,231
+vậy. Hãy nhớ độ nghiêng này.
+
+16
+00:01:27,841 --> 00:01:36,046
+Giờ đặt bản ghi hướng về ngôi sao cạnh
+bản ghi đối chứng. Cùng một dải tần,
+
+17
+00:01:36,106 --> 00:01:37,699
+hai hướng nhìn.
+
+18
+00:01:37,759 --> 00:01:45,193
+Vệt xuất hiện khi kính hướng về
+Proxima và vắng trong bản đối chứng.
+
+19
+00:01:45,253 --> 00:01:53,348
+Nhìn lại giờ ghi: hai lượt diễn ra nối
+tiếp nhau. Khoảng trống cho ta biết
+
+20
+00:01:53,408 --> 00:01:56,985
+máy thu nghe được gì vào lúc sau.
+
+21
+00:01:57,595 --> 00:02:06,295
+Lượt đối chứng có lý do của nó. Kính
+vô tuyến có thể thu tín hiệu từ thiết
+
+22
+00:02:06,355 --> 00:02:12,333
+bị trên Trái Đất ngay cả
+khi hướng về một ngôi sao.
+
+23
+00:02:12,393 --> 00:02:20,974
+Quay sang hướng khác giúp xem nhiễu
+đó có xuất hiện lại không. Nếu cả hai
+
+24
+00:02:21,034 --> 00:02:28,669
+hướng đều có cùng một vệt, nguồn
+gần Trái Đất đáng được kiểm tra.
+
+25
+00:02:28,729 --> 00:02:33,641
+Ở Parkes, phép thử này vẫn để ngỏ câu hỏi.
+
+26
+00:02:34,251 --> 00:02:43,005
+Hãy hình dung một máy phát gần Parkes.
+Nó hoạt động khi kính hướng về sao,
+
+27
+00:02:43,065 --> 00:02:46,579
+rồi tắt khi ăng-ten đang quay.
+
+28
+00:02:46,639 --> 00:02:55,393
+Ta có thể nhận được hai hình giống hệt.
+Nhóm cần một cách để phân biệt hai
+
+29
+00:02:55,453 --> 00:02:56,465
+khả năng.
+
+30
+00:02:56,525 --> 00:03:05,042
+Đến đây ta mới nhìn một lát rất hẹp
+của bản ghi. Nếu mở rộng dải tần thì
+
+31
+00:03:05,102 --> 00:03:05,518
+sao?
+
+32
+00:03:08,578 --> 00:03:15,255
+Sofia Sheikh và cộng sự mở rộng tìm
+kiếm. Họ thấy một vệt nghiêng quen
+
+33
+00:03:15,315 --> 00:03:18,142
+thuộc, rồi thêm nhiều vệt nữa.
+
+34
+00:03:18,202 --> 00:03:25,071
+Một số nghiêng theo chiều ngược lại.
+Có những vệt tương tự ở tần số khác
+
+35
+00:03:25,131 --> 00:03:29,498
+ngay trong các lượt kính
+nhìn ra khỏi Proxima.
+
+36
+00:03:29,558 --> 00:03:36,619
+BLC1 vẫn vắng ở tần số ban đầu trong
+lượt đối chứng đầu tiên. Manh mối mới
+
+37
+00:03:36,679 --> 00:03:39,314
+là những vệt họ hàng của nó.
+
+38
+00:03:39,924 --> 00:03:48,091
+Đặt vị trí của một số vệt lên cùng một
+dải. Ban đầu chúng có vẻ rải rác. Rồi
+
+39
+00:03:48,151 --> 00:03:51,231
+đặt một chiếc thước bên dưới.
+
+40
+00:03:51,291 --> 00:03:59,134
+Trong một nhóm, các dấu cách xa nhau
+vẫn nằm trên lưới có bước khoảng hai
+
+41
+00:03:59,194 --> 00:04:03,464
+megahertz. Một khoảng cách bằng 63 bước.
+
+42
+00:04:03,524 --> 00:04:11,691
+Mẫu này giúp nhóm kiểm tra xem các vệt
+có giống nhau ở cả vị trí, ngoài hình
+
+43
+00:04:11,751 --> 00:04:13,315
+dáng hay không.
+
+44
+00:04:13,925 --> 00:04:22,214
+Hình dung hai âm đi vào một mạch điện.
+Trong một số điều kiện, mạch tạo thêm
+
+45
+00:04:22,274 --> 00:04:26,938
+âm ở các tần số liên
+hệ với hai âm ban đầu.
+
+46
+00:04:26,998 --> 00:04:34,738
+Nếu một âm gốc trượt lên, một âm mới
+có thể trượt lên theo, còn âm khác
+
+47
+00:04:34,798 --> 00:04:36,056
+trượt xuống.
+
+48
+00:04:36,116 --> 00:04:44,295
+Trên đồ thị, chúng nghiêng khác chiều
+dù cùng do một quá trình trộn tạo ra.
+
+49
+00:04:44,355 --> 00:04:48,909
+Kỹ sư gọi đó là hiện tượng xuyên điều chế.
+
+50
+00:04:49,519 --> 00:04:57,092
+Trở lại các vệt đo được. Hình dáng là
+đầu mối đầu tiên. Khoảng cách đều là
+
+51
+00:04:57,152 --> 00:05:04,725
+đầu mối thứ hai. Những lượt kính nhìn
+lệch khỏi Proxima là đầu mối thứ ba.
+
+52
+00:05:04,785 --> 00:05:12,565
+Một vệt trông giống nhau có thể chỉ là
+trùng hợp. Nhưng cả một mẫu liên quan
+
+53
+00:05:12,625 --> 00:05:20,301
+xuất hiện ngoài hướng ngôi sao là điều
+lời giải thích bằng thiết bị điện tử
+
+54
+00:05:20,361 --> 00:05:21,848
+có thể lý giải.
+
+55
+00:05:22,458 --> 00:05:29,983
+Nhóm truy BLC1 về tín hiệu nhiễu do
+thiết bị điện tử trên Trái Đất tạo ra.
+
+56
+00:05:30,043 --> 00:05:33,878
+Họ chưa xác định được thiết bị cụ thể.
+
+57
+00:05:33,938 --> 00:05:41,360
+Họ giải thích được vì sao vệt ấy từng
+thuyết phục đến vậy: nhiễu thay đổi
+
+58
+00:05:41,420 --> 00:05:48,842
+theo thời gian, và lúc nó xuất hiện
+trùng với cách Parkes xen kẽ các lượt
+
+59
+00:05:48,902 --> 00:05:49,765
+quan sát.
+
+60
+00:05:49,825 --> 00:05:54,787
+Mở rộng góc nhìn đã đổi
+cách đọc bản ghi ban đầu.
+
+61
+00:05:55,397 --> 00:06:03,348
+Còn một cách hỏi xem vệt có gắn với
+Proxima hay không. Nhóm quay lại nghe
+
+62
+00:06:03,408 --> 00:06:08,615
+ngôi sao, nhưng các lượt
+sau không thu lại BLC1.
+
+63
+00:06:08,675 --> 00:06:16,954
+Một nguồn phát gián đoạn có thể im đúng
+lúc quan sát lại. Vì vậy, những lượt
+
+64
+00:06:17,014 --> 00:06:20,905
+im lặng chỉ giúp đến một mức nào đó.
+
+65
+00:06:20,965 --> 00:06:28,257
+Đầu mối mạnh hơn là những vệt liên
+quan có sẵn trong dữ liệu trước.
+
+66
+00:06:28,867 --> 00:06:35,844
+Tín hiệu ứng viên tiếp theo có thể
+không có vệt tương tự trong bản ghi. Nó
+
+67
+00:06:35,904 --> 00:06:41,170
+cũng có thể biến mất trước
+khi ta lên lịch quan sát lại.
+
+68
+00:06:41,230 --> 00:06:47,922
+Nếu chỉ có một cơ hội kiểm tra ngay
+khi nó còn xuất hiện, ta sẽ làm gì?
+
+69
+00:06:50,982 --> 00:06:58,936
+Cho kính thứ hai cùng một ngôi sao, cùng
+dải tần và cùng thời gian quan sát.
+
+70
+00:06:58,996 --> 00:07:01,995
+Đặt nó cách xa kính thứ nhất.
+
+71
+00:07:02,055 --> 00:07:10,009
+Nếu cả hai bắt được một vệt tương ứng,
+ta có hai bản ghi độc lập để so sánh.
+
+72
+00:07:10,069 --> 00:07:17,707
+Một thiết bị lỗi cạnh một ăng-ten khó
+giải thích được tín hiệu mà ăng-ten
+
+73
+00:07:17,767 --> 00:07:21,187
+bên kia đại dương cũng nghe thấy.
+
+74
+00:07:21,797 --> 00:07:29,952
+Project Phoenix từng có cơ hội thử
+cách tương tự. Theo lời kể của Seth
+
+75
+00:07:30,012 --> 00:07:38,753
+Shostak về lượt quan sát EQ Pegasi,
+Arecibo ở Puerto Rico và Jodrell Bank ở
+
+76
+00:07:38,813 --> 00:07:42,743
+Anh đều bắt được một tín hiệu hẹp.
+
+77
+00:07:42,803 --> 00:07:51,544
+Hai nơi cách nhau cả đại dương. Sau đó
+nhóm lặp lại phép thử ở Parkes: quay
+
+78
+00:07:51,604 --> 00:07:54,126
+kính ra khỏi ngôi sao.
+
+79
+00:07:54,736 --> 00:08:01,455
+Lần này, vệt vẫn còn. Shostak cho
+rằng khả năng cao đó là vệ tinh.
+
+80
+00:08:01,515 --> 00:08:09,158
+Từ đủ cao trên Trái Đất, một vệ tinh
+có thể nằm trong tầm nhìn của hai trạm
+
+81
+00:08:09,218 --> 00:08:09,979
+xa nhau.
+
+82
+00:08:10,039 --> 00:08:17,374
+Kính thứ hai giúp trả lời một câu hỏi.
+Lượt nhìn lệch giúp hỏi tiếp: tín
+
+83
+00:08:17,434 --> 00:08:22,818
+hiệu có thực sự gắn với hướng
+ấy trên bầu trời không?
+
+84
+00:08:23,428 --> 00:08:31,911
+Hãy hình dung hai nhật ký nằm trên cùng
+một bàn. Một cuốn ghi vệt xuất hiện
+
+85
+00:08:31,971 --> 00:08:36,467
+ở Arecibo. Cuốn kia ghi nó cũng tới Anh.
+
+86
+00:08:36,527 --> 00:08:43,529
+Rồi thêm dòng thứ ba: vệt vẫn
+còn khi kính rời hướng ngôi sao.
+
+87
+00:08:43,589 --> 00:08:51,730
+Quan sát cuối làm đổi cách đọc hai
+dòng trước. Hai trạm thực sự bắt được
+
+88
+00:08:51,790 --> 00:08:57,881
+vệt. Điều không đứng vững là
+mối liên hệ với ngôi sao.
+
+89
+00:08:58,491 --> 00:09:06,000
+Có một chi tiết khi đối chiếu hai vệt.
+Khi Trái Đất quay, mỗi trạm chuyển
+
+90
+00:09:06,060 --> 00:09:11,600
+động hơi khác nhau theo hướng
+tới hoặc ra xa ngôi sao.
+
+91
+00:09:11,660 --> 00:09:19,480
+Điều đó có thể làm tần số hai kính đo
+được khác nhau. Hãy giữ mốc giờ và bản
+
+92
+00:09:19,540 --> 00:09:24,042
+ghi, tính đến chuyển
+động ấy rồi mới so vệt.
+
+93
+00:09:24,102 --> 00:09:29,227
+Một đài quan sát khác có
+thể kiểm tra lại kết quả.
+
+94
+00:09:29,837 --> 00:09:38,511
+Nếu kính thứ hai không nghe gì thì sao?
+Hãy kiểm tra bản ghi trước khi gạch
+
+95
+00:09:38,571 --> 00:09:41,073
+tên tín hiệu ứng viên.
+
+96
+00:09:41,133 --> 00:09:48,643
+Kính có thể bắt đầu quá muộn, nghe
+sai tần số hoặc thiếu độ nhạy.
+
+97
+00:09:48,703 --> 00:09:57,377
+Sự im lặng chỉ có giá trị khi máy thực
+sự có khả năng nghe tín hiệu. Vậy cả
+
+98
+00:09:57,437 --> 00:10:01,104
+một đêm yên lặng cho ta biết gì?
+
+99
+00:10:04,164 --> 00:10:11,739
+Hình dung ta nghe một ngôi sao suốt một
+giờ. Màn hình yên lặng. Năm phút sau
+
+100
+00:10:11,799 --> 00:10:15,154
+khi ta dừng, một máy phát bật lên.
+
+101
+00:10:15,214 --> 00:10:20,880
+Hoặc nó phát suốt giờ ấy nhưng
+ngay ngoài dải tần đã ghi.
+
+102
+00:10:20,940 --> 00:10:28,414
+Trong cả hai trường hợp, kính hướng
+đúng ngôi sao mà tín hiệu vẫn nằm ngoài
+
+103
+00:10:28,474 --> 00:10:30,122
+phạm vi tìm kiếm.
+
+104
+00:10:30,732 --> 00:10:40,202
+Nhật ký cho biết kính hướng đâu, nghe
+dải nào, bắt được tín hiệu yếu đến mức
+
+105
+00:10:40,262 --> 00:10:42,710
+nào và nghe lúc nào.
+
+106
+00:10:42,770 --> 00:10:51,864
+Jason Wright và cộng sự dùng các giới
+hạn như vậy để ước tính phần đã tìm
+
+107
+00:10:51,924 --> 00:10:56,378
+trong một phạm vi vô tuyến xác định.
+
+108
+00:10:56,438 --> 00:11:04,654
+Đổi loại tín hiệu được tính vào,
+và phạm vi cần tìm cũng đổi theo.
+
+109
+00:11:05,264 --> 00:11:15,160
+Nhật ký giúp nhóm sau biết nên làm gì.
+Bỏ lỡ thời điểm thì quay lại. Bỏ sót
+
+110
+00:11:15,220 --> 00:11:18,611
+dải tần thì nghe dải khác.
+
+111
+00:11:18,671 --> 00:11:25,779
+Nếu tín hiệu có thể quá yếu,
+hãy dùng hệ thu nhạy hơn.
+
+112
+00:11:25,839 --> 00:11:35,469
+Một đêm yên lặng có thể cho biết nên
+dành giờ quan sát tiếp theo vào đâu.
+
+113
+00:11:36,079 --> 00:11:44,181
+Ở Parkes, đầu mối đầu tiên là một vệt
+lúc hiện lúc mất. Lời giải nằm ở những
+
+114
+00:11:44,241 --> 00:11:49,013
+phần của cùng bản ghi
+mà nhóm chưa đối chiếu.
+
+115
+00:11:49,073 --> 00:11:57,067
+Tập sau, ta sẽ theo một thứ biến mất
+trong bản ghi khác. Một ngôi sao nhiều
+
+116
+00:11:57,127 --> 00:12:00,074
+lần mờ hẳn rồi lại sáng lên.
+
+117
+00:12:00,134 --> 00:12:04,692
+Điều gì có thể chắn
+nhiều ánh sáng đến vậy?
