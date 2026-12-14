@@ -5,20 +5,20 @@ Draft v0.1 · 14/12/2026 · Hợp nhất nội dung T03–T05 · Video nghiên c
 
 **Tóm tắt:** Kính Parkes phát hiện một vệt vô tuyến hẹp trong các lượt hướng về Proxima Centauri. Kịch bản lần theo lý do BLC1 vượt vòng lọc, rồi mở rộng phổ để tìm dấu vết của cùng một cơ chế trong những lượt nhìn sang hướng khác. Vụ việc đặt ra hai câu hỏi cuối: một kính độc lập sẽ kiểm tra được gì, và một lần nghe im lặng có giá trị đến đâu?
 
-**Timing:** Provisional. Record and time the read before conforming cues. Allow a 3 s evidence hold at chapter transitions where marked. No simulated radio audio. On first evidence reveals, use T02 only if its tail clears the source shot, then leave at least four seconds dry. Reuse source figures only after clearance. Where figure reuse is pending, prepare an accurately plotted substitute from verified data if available, or a clearly labeled conceptual diagram with no invented measurements.
+**Timing:** Approximately 10:47 at 113 words per minute with chapter holds. Provisional. Record and time the read before conforming cues. Allow a 3 s evidence hold at chapter transitions where marked. No simulated radio audio. On first evidence reveals, use T02 only if its tail clears the source shot, then leave at least four seconds dry. Reuse source figures only after clearance. Where figure reuse is pending, prepare an accurately plotted substitute from verified data if available, or a clearly labeled conceptual diagram with no invented measurements.
 
 ## 00:00–00:30 · The line
 
 **Narration**
 
-Look at this narrow line. In April 2019, the Parkes radio telescope picked it up while pointed toward Proxima Centauri. The line drifted, and it was missing from the comparison scans that first helped it pass the search filters. The candidate became known as BLC1. So what would tell us whether it came from the direction of our nearest neighboring star, or from electronics much closer to the telescope?
+Look at this narrow line. Parkes recorded it while pointed at Proxima Centauri. The line drifted. In the first comparison scans, it was missing. This was BLC1. What would tell us whether it came from the direction of our nearest neighboring star, or from electronics much closer to the telescope?
 
 | On | Picture, text and label | Exit on | Fallback |
 |---|---|---|---|
 | “Look at this narrow line.” | Smith Fig. 1, visible by second 3. Keep axes. PUBLISHED EVIDENCE · PARKES · ~982 MHz. | “The line drifted” | Authored pointing diagram and text describing the observation. Label ILLUSTRATION. |
 | “The line drifted” | Reveal the target and comparison rows from the same figure by second 15. Keep panels in time order. | Chapter cut | Same diagram with two lanes and the published detection status. |
 
-## 00:30–02:45 · Why it survived
+## 00:30–02:30 · Why it survived
 
 **Narration**
 
@@ -37,7 +37,7 @@ The early filter did its job. It gave the team a line worth investigating. To se
 | “Put the observation times next to the pointing labels.” | Highlight observation times in the source panel, then animate a separate diagram with successive windows. TIME CHANGES WITH POINTING. | “The early filter did its job.” | Timeline alone, label ILLUSTRATION. |
 | “The early filter did its job.” | Return to original narrow trace for 4 s, then pull back to an empty search frame. | Chapter cut | Source-linked observation card. |
 
-## 02:45–06:35 · The other lines
+## 02:30–05:32 · The other lines
 
 **Narration**
 
@@ -59,7 +59,7 @@ Return to the first image. BLC1 looked special in that tight frame. In the wider
 | “Here is one way electronics can generate that kind of relationship.” | Animate two inputs and combination products. ILLUSTRATION · MIXING CAN CREATE NEW TONES. | “Return to the first image.” | Static diagram with progressive highlights. |
 | “Return to the first image.” | Hold Smith Fig. 1 for 4 s, then compare with Sheikh Fig. 5b on separate panels. Hold 3 s at chapter end. | Chapter cut | Authored comparison of the published conclusions. |
 
-## 06:35–09:15 · Give the sky a second witness
+## 05:32–07:58 · Give the sky a second witness
 
 **Narration**
 
@@ -80,13 +80,13 @@ That second panel is a proposed test. The evidence that explained BLC1 came from
 | “Now give the second telescope an empty panel.” | Compare sensitivity, frequency coverage and recording gap one at a time. MOCK DATA. | “A match would be worth investigating too.” | Three reveal cards over receiver diagram. |
 | “That second panel is a proposed test.” | Return to Sheikh Fig. 5b for 4 s, caption BLC1 · ACTUAL EVIDENCE. | Chapter cut | Cited conceptual summary. |
 
-## 09:15–11:50 · What silence covers
+## 07:58–10:47 · What silence covers
 
 **Narration**
 
 Take the recording from Parkes and mark out the part of the search it represents. Begin with a direction. Add the frequencies the instrument could use. Then draw the periods in which it was actually listening. The same star can sit in the middle of the frame on two different nights, while a transmitter that switches on between those nights misses both visits.
 
-Now add how faint a signal the system could detect. The speech on a distant transmitter could be strong or weak at Earth, depending on its power and how it beams that power. A survey's reach changes with its assumptions about what it is looking for. Researchers have modeled this as a search through several dimensions at once. Covering more of the sky fills in only one part of that search.
+Now add how faint a signal the system could detect. A distant transmitter could be strong or weak at Earth, depending on its power and where it directs that power. A survey's reach changes with its assumptions about what it is looking for. Researchers have modeled this as a search through several dimensions at once. Covering more of the sky fills in only one part of that search.
 
 Try two thought experiments. Move the hypothetical signal outside the receiver's tuned band while keeping its direction and timing fixed. Then put the frequency back and move the broadcast into an unobserved hour. In both cases, the observing log still shows that the telescope visited the star. In both cases, it would miss the signal.
 
