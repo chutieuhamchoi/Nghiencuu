@@ -4,6 +4,25 @@
 
 Áp dụng đầy đủ [bộ 10 quy tắc viết và dựng kịch bản](./quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md#bộ-10-quy-tắc-viết-và-dựng-kịch-bản), theo mức **Bắt buộc** hoặc **Gợi ý** ghi ở từng mục. Các mục dưới đây là chỉ dẫn triển khai về đoạn mở, cue và phụ đề.
 
+## Bảng chấm điểm kịch bản The Masked Archivist
+
+Dùng bảng này từ lúc chọn đề tài, khi lên đề cương và khi rà bản cuối trước bàn giao. Ở vòng chọn đề tài, ghi rõ câu hỏi trung tâm và vật chứng dự kiến. Khi đã có bản thảo, gắn mỗi nhận xét với một chương, câu thoại, cue, mốc thời gian hoặc nguồn cụ thể. Với mỗi mục dưới 10, ghi lý do và một sửa đổi có thể kiểm tra. Sửa các điểm yếu có ảnh hưởng lớn nhất rồi chấm lại để đưa kịch bản lên mức cao nhất có thể.
+
+| # | Tiêu chí | Điểm | Điều kiện để đạt điểm tối đa |
+|---|---|---|---|
+| 1 | Chủ đề | __ / 10 | Tiền đề có thật, rõ trong một câu, đủ sức gợi tò mò và phù hợp thời lượng. |
+| 2 | Chiều sâu khoa học | __ / 10 | Nguồn và vật chứng đủ để kiểm tra các diễn giải chính. Phân biệt quan sát, suy luận và giới hạn của bằng chứng. Với hồ sơ lịch sử, đánh giá chiều sâu kiểm chứng theo cùng nguyên tắc. |
+| 3 | Tính bí ẩn | __ / 10 | Xác định điều bất thường, vì sao nó từng khó giải thích và phần nào đã có lời giải hoặc còn bỏ ngỏ. |
+| 4 | Hook mở đầu | __ / 10 | Khung đầu khớp tiêu đề và thumbnail trong 3 giây. Vật chứng hoặc biến cố tạo tò mò trước 15 giây. Câu hỏi trung tâm rõ trước 30 giây. |
+| 5 | Storytelling | __ / 10 | Mỗi chương nối tiếp một câu hỏi hoặc phát hiện từ chương trước. Người xem theo được ai làm gì, ở đâu và vì sao manh mối tiếp theo quan trọng. |
+| 6 | Plot twist | __ / 10 | Một phát hiện có nguồn khiến người xem đổi cách hiểu về vụ việc. Chọn đúng lúc lật lại giả thuyết và cho thấy vật chứng dẫn tới bước ngoặt. |
+| 7 | Khả năng giữ chân người xem | __ / 10 | Mỗi chặng có tiến triển rõ. Luân phiên diễn biến, vật chứng và câu hỏi. Quay lại vật chứng trong tối đa 90 giây theo tiêu chuẩn dựng. |
+| 8 | Phù hợp chủ đề kênh The Masked Archivist | __ / 10 | Tập lần theo một sự kiện hoặc vụ việc có thật, với dấu vết cụ thể để dựng lại chuyện đã xảy ra. Dùng khoa học khi nó giúp giải một manh mối của hồ sơ. |
+| 9 | Tổng thể | __ / 10 | Tiêu đề, lời dẫn, hình ảnh và kết luận cùng trả lời câu hỏi trung tâm. Nhịp, độ rõ và độ tin cậy được duy trì đến cuối tập. |
+| 10 | Điểm TB | __ / 10 | Cộng điểm mục 1–9, chia 9 và làm tròn một chữ số thập phân. |
+
+Chấm các mục 1–9 trên thang 0–10, có thể dùng nửa điểm. **Tổng thể** là điểm nhận định biên tập ở mục 9. **Điểm TB** là kết quả tính ở mục 10.
+
 ## Phân cảnh mở theo mốc 3 – 15 – 30 giây
 
 - 0–3 giây: khung đầu có chuyển động, đủ sáng, đọc được trên điện thoại, khớp với tiêu đề và thumbnail. Tránh mở bằng ảnh tĩnh tối, logo hay thẻ chữ. Có thể giữ 3–4 giây không lời.
