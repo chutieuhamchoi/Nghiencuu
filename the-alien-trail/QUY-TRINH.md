@@ -1,6 +1,6 @@
 # The Alien Trail — Quy trình sản xuất và bàn giao
 
-Phiên bản 1.1 · 12/12/2026 (bổ sung mục 1.1 Nhạc nền; bản 1.0 ngày 10/12/2026)
+Phiên bản 1.2 · 14/12/2026 (bổ sung mục 1.2 Đánh giá kịch bản)
 
 Đọc tài liệu này trước khi viết kịch bản, chuẩn bị sản xuất hoặc đóng gói bàn giao. Áp dụng cho kênh documentary tiếng Anh The Alien Trail. Trao đổi nội bộ bằng tiếng Việt. Lời dẫn, chữ trên hình và chỉ dẫn sản xuất dùng tiếng Anh.
 
@@ -14,7 +14,7 @@ Phiên bản 1.1 · 12/12/2026 (bổ sung mục 1.1 Nhạc nền; bản 1.0 ngà
 2. **Lập hồ sơ nguồn.** Ưu tiên dữ liệu gốc, bài báo, tài liệu của cơ quan nghiên cứu và hồ sơ công khai. Ghi từng phát biểu chính cùng đường dẫn, trang hoặc hình nếu có. Phân biệt điều quan sát được, suy luận, giả thuyết và dữ liệu còn thiếu. Kiểm tra quyền sử dụng, credit và phương án thay thế cho hình hoặc âm thanh.
 3. **Viết đề cương và lời dẫn.** Mỗi chương làm rõ một bước điều tra. Cài bối cảnh đủ cho người xem mới. Dùng mốc mở đầu 3–15–30 giây theo cách áp dụng cho kênh này: đến giây 3 đưa dấu vết lên hình hoặc âm thanh, đến giây 15 cho thấy điều bất thường, đến giây 30 đặt câu hỏi điều tra. Kết tập bằng kết luận có giới hạn và câu hỏi dẫn sang tập tiếp theo.
 4. **Viết chỉ dẫn dựng.** Ghi riêng Narration, Visual, On-screen text, Audio và nguồn ở từng mốc cần thiết. Cue âm thanh ghi nhạc theo bộ nhạc nền của kênh (mục 1.1). Gắn nhãn minh họa, mô phỏng hoặc tái dựng trên hình khi cần. Với dữ liệu được chuyển thành âm thanh, ghi rõ cách thể hiện. Ghi mốc tạm theo bản đọc và cập nhật sau khi có voice chính thức.
-5. **Duyệt bản thu và bản dựng.** Rà phát biểu theo nguồn, đọc thử thời lượng, kiểm tra mạch chương, cách đọc thuật ngữ, credit và phương án thay tư liệu. Sau khi ông chủ chốt, khóa lời dẫn theo phiên bản. Mọi thay đổi sau duyệt có phiên bản và ghi chú thay đổi.
+5. **Duyệt bản thu và bản dựng.** Rà phát biểu theo nguồn, đọc thử thời lượng, kiểm tra mạch chương, cách đọc thuật ngữ, credit và phương án thay tư liệu. Chấm chất lượng kịch bản theo mục 1.2 trước khi chốt lời dẫn. Sau khi ông chủ chốt, khóa lời dẫn theo phiên bản. Mọi thay đổi sau duyệt có phiên bản và ghi chú thay đổi.
 
 ### 1.1 Nhạc nền (bổ sung 12/12/2026)
 
@@ -53,6 +53,23 @@ Mọi video nghiên cứu của mùa 1 (T01–T20) dùng chung **bộ nhạc n�
 **Mẫu ghi cue:** `Audio: B01 (BGM-INV-002, loop 2:05) · in on "…" · −20 dB under voice · out on "…" (2 s fade)`. Ghi đủ mã mùa 1, mã kho, bản tệp, câu neo vào/ra, mức âm và cách vào/ra. Đọc lưu ý dựng trong mô tả từng bài trước khi đặt (ví dụ nốt nhấn của B01 ở 2:15, đoạn nâng của B04).
 
 **Thêm hoặc thay bài nhạc:** tạo trên Suno theo prompt trong brief (Instrumental, Style of Music, Exclude Styles). Tèo xử lý theo quy ước kho: chuẩn hóa −18 LUFS, MP3 320 kbps, cắt bản lặp hoặc bản ngắn, ghi mô tả, phân tích kỹ thuật và cách cắt, rồi đồng bộ lên trang. Ghi gói Suno hoặc giấy phép vào `license_note` trước khi dùng cho video bật kiếm tiền.
+
+### 1.2 Đánh giá chất lượng kịch bản
+
+Dùng bảng này khi rà kịch bản video nghiên cứu. Ghi mã tập và phiên bản được chấm. Cho điểm theo thang 10 và kèm nhận xét cụ thể dựa trên bản đang rà. Nếu cần chỉnh, chỉ ra đoạn hoặc mốc liên quan.
+
+| STT | Tiêu chí | Cách chấm |
+|---|---|---|
+| 1 | Chủ đề | Câu hỏi trung tâm có rõ và đủ sức thu hút người xem không? |
+| 2 | Chiều sâu khoa học | Bằng chứng, phương pháp kiểm tra và giới hạn kết luận có được giải thích đủ rõ không? |
+| 3 | Tính bí ẩn | Điều chưa rõ có tạo ra một câu hỏi đáng theo dõi và có thể điều tra không? |
+| 4 | Hook mở đầu | Đoạn mở có đưa dấu vết, điều bất thường và câu hỏi điều tra vào đúng mốc 3–15–30 giây không? |
+| 5 | Storytelling | Các phát hiện và phép thử có nối tiếp nhau thành một câu chuyện dễ theo dõi không? |
+| 6 | Plot twist | Bằng chứng hoặc phát hiện nào làm thay đổi cách hiểu của người xem? Bước ngoặt có được chuẩn bị hợp lý không? |
+| 7 | Khả năng giữ chân người xem | Chương nào tạo động lực xem tiếp? Đoạn nào dễ chậm nhịp hoặc lặp ý? |
+| 8 | Phù hợp với The Alien Trail | Tập có bám định vị của kênh và theo đuổi câu hỏi bằng chứng cứ không? |
+| 9 | Tổng thể | Nhận xét và cho điểm độc lập về chất lượng kịch bản khi đọc liền mạch. |
+| 10 | Điểm TB | Tính trung bình cộng của các mục 1–8, làm tròn đến một chữ số thập phân. |
 
 ## 2. Short AI · 20–35 giây
 
