@@ -1,6 +1,6 @@
 # The Alien Trail — Quy trình sản xuất và bàn giao
 
-Phiên bản 1.2 · 14/12/2026 (bổ sung mục 1.2 Đánh giá kịch bản)
+Phiên bản 1.3 · 15/12/2026 (bổ sung chuẩn lời dẫn đại chúng và hook mở đầu)
 
 Đọc tài liệu này trước khi viết kịch bản, chuẩn bị sản xuất hoặc đóng gói bàn giao. Áp dụng cho kênh documentary tiếng Anh The Alien Trail. Trao đổi nội bộ bằng tiếng Việt. Lời dẫn, chữ trên hình và chỉ dẫn sản xuất dùng tiếng Anh.
 
@@ -15,6 +15,13 @@ Phiên bản 1.2 · 14/12/2026 (bổ sung mục 1.2 Đánh giá kịch bản)
 3. **Viết đề cương và lời dẫn.** Mỗi chương làm rõ một bước điều tra. Cài bối cảnh đủ cho người xem mới. Dùng mốc mở đầu 3–15–30 giây theo cách áp dụng cho kênh này: đến giây 3 đưa dấu vết lên hình hoặc âm thanh, đến giây 15 cho thấy điều bất thường, đến giây 30 đặt câu hỏi điều tra. Kết tập bằng kết luận có giới hạn và câu hỏi dẫn sang tập tiếp theo.
 4. **Viết chỉ dẫn dựng.** Ghi riêng Narration, Visual, On-screen text, Audio và nguồn ở từng mốc cần thiết. Cue âm thanh ghi nhạc theo bộ nhạc nền của kênh (mục 1.1). Gắn nhãn minh họa, mô phỏng hoặc tái dựng trên hình khi cần. Với dữ liệu được chuyển thành âm thanh, ghi rõ cách thể hiện. Ghi mốc tạm theo bản đọc và cập nhật sau khi có voice chính thức.
 5. **Duyệt bản thu và bản dựng.** Rà phát biểu theo nguồn, đọc thử thời lượng, kiểm tra mạch chương, cách đọc thuật ngữ, credit và phương án thay tư liệu. Chấm chất lượng kịch bản theo mục 1.2 trước khi chốt lời dẫn. Sau khi ông chủ chốt, khóa lời dẫn theo phiên bản. Mọi thay đổi sau duyệt có phiên bản và ghi chú thay đổi.
+
+**Lời dẫn và hook cho khán giả đại chúng**
+
+- Viết tiếng Anh tự nhiên như lời kể. Cho khán giả thấy chuyện gì xảy ra trước khi gọi tên thuật ngữ. Mỗi câu ưu tiên một ý. Dùng số liệu và hình gốc để người xem kiểm tra được lập luận.
+- Mở vào một vật chứng hoặc hành động cụ thể. Theo mốc 3–15–30, đến giây 3 cho thấy dấu vết, đến giây 15 chỉ rõ điều bất thường, đến giây 30 đặt câu hỏi mà người xem có lý do muốn theo đến cùng. Dùng hình và lời dẫn để làm rõ vì sao chi tiết ấy đáng quan tâm.
+- Ngay sau hook, tiến thêm một bước trong cuộc điều tra. Chỉ đưa bối cảnh cần thiết để hiểu bước đó. Giữ lời hứa của đoạn mở bằng một lời giải hoặc giới hạn có căn cứ trong tập.
+- Khi đọc thử, kiểm tra cả 30 giây đầu và đoạn ngay sau đó. Người nghe lần đầu cần kể lại được họ vừa thấy gì, điều gì lạ và họ muốn biết câu trả lời nào. Nếu họ còn phải chờ lời dạo đầu mới hiểu câu chuyện bắt đầu ở đâu, viết lại đoạn mở rồi đọc thử lần nữa.
 
 ### 1.1 Nhạc nền (bổ sung 12/12/2026)
 
@@ -63,7 +70,7 @@ Dùng bảng này khi rà kịch bản video nghiên cứu. Ghi mã tập và ph
 | 1 | Chủ đề | Câu hỏi trung tâm có rõ và đủ sức thu hút người xem không? |
 | 2 | Chiều sâu khoa học | Bằng chứng, phương pháp kiểm tra và giới hạn kết luận có được giải thích đủ rõ không? |
 | 3 | Tính bí ẩn | Điều chưa rõ có tạo ra một câu hỏi đáng theo dõi và có thể điều tra không? |
-| 4 | Hook mở đầu | Đoạn mở có đưa dấu vết, điều bất thường và câu hỏi điều tra vào đúng mốc 3–15–30 giây không? |
+| 4 | Hook mở đầu | Đoạn mở có đạt 3–15–30, tạo một câu hỏi người xem muốn theo đến cùng và dẫn ngay sang bước điều tra tiếp theo không? |
 | 5 | Storytelling | Các phát hiện và phép thử có nối tiếp nhau thành một câu chuyện dễ theo dõi không? |
 | 6 | Plot twist | Bằng chứng hoặc phát hiện nào làm thay đổi cách hiểu của người xem? Bước ngoặt có được chuẩn bị hợp lý không? |
 | 7 | Khả năng giữ chân người xem | Chương nào tạo động lực xem tiếp? Đoạn nào dễ chậm nhịp hoặc lặp ý? |
