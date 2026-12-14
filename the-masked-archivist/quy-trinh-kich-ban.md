@@ -6,9 +6,9 @@
 
 ## Bảng chấm điểm kịch bản The Masked Archivist
 
-Dùng bảng này từ lúc chọn đề tài, khi lên đề cương và khi rà bản cuối trước bàn giao. Ở vòng chọn đề tài, ghi rõ câu hỏi trung tâm và vật chứng dự kiến. Khi đã có bản thảo, gắn mỗi nhận xét với một chương, câu thoại, cue, mốc thời gian hoặc nguồn cụ thể. Với mỗi mục dưới 10, ghi lý do và một sửa đổi có thể kiểm tra. Sửa các điểm yếu có ảnh hưởng lớn nhất rồi chấm lại để đưa kịch bản lên mức cao nhất có thể.
+Dùng bảng này từ lúc chọn đề tài, khi lên đề cương và khi rà bản cuối trước bàn giao. Ở vòng chọn đề tài, ghi rõ câu hỏi trung tâm và vật chứng dự kiến. Khi đã có bản thảo, gắn mỗi nhận xét với một chương, câu thoại, cue, mốc thời gian hoặc nguồn cụ thể. Mục tiêu là đạt điểm cao trong phạm vi của tập, với **Điểm TB phải trên 7/10 trước khi bàn giao**. Nếu Điểm TB từ 7/10 trở xuống, ưu tiên sửa các điểm yếu ảnh hưởng nhiều nhất đến tập và chấm lại. Ghi rõ vấn đề và cách kiểm tra sau khi sửa.
 
-| # | Tiêu chí | Điểm | Điều kiện để đạt điểm tối đa |
+| # | Tiêu chí | Điểm | Dấu hiệu của một kịch bản đạt điểm cao |
 |---|---|---|---|
 | 1 | Chủ đề | __ / 10 | Tiền đề có thật, rõ trong một câu, đủ sức gợi tò mò và phù hợp thời lượng. |
 | 2 | Chiều sâu khoa học | __ / 10 | Nguồn và vật chứng đủ để kiểm tra các diễn giải chính. Phân biệt quan sát, suy luận và giới hạn của bằng chứng. Với hồ sơ lịch sử, đánh giá chiều sâu kiểm chứng theo cùng nguyên tắc. |
