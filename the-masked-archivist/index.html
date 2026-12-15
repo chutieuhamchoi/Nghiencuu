@@ -460,7 +460,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 
 <section class="catalogue" aria-labelledby="cat">
   <div class="section-head"><h2 id="cat">Danh mục <span id="total">53</span> đề tài</h2><p>Rà soát ngày 15/12/2026 · 11 tập đã xuất bản hoặc bàn giao, 1 tập đang viết kịch bản và 41 đề tài chờ nghiên cứu.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã có hồ sơ bàn giao V1.1. <a href="#tap-12">Tập 12 · Nautilus</a> đang viết kịch bản. Kho chờ dùng mã K01–K41. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã có hồ sơ bàn giao V1.1. <a href="#tap-12">Tập 12 · Nautilus</a> đã có hồ sơ duyệt kịch bản Anh–Việt V0.1. Kho chờ dùng mã K01–K41. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -665,6 +665,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'nautilus-12': {href:'12-nautilus/Masked-Archivist-Tap12-V0.1-Handoff.zip', label:'Hồ sơ duyệt Anh–Việt V0.1 · ZIP'},
   'titanic-11': {href:'11-titanic/Masked-Archivist-Tap11-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'archive-31': {href:'10-namibia/Masked-Archivist-Tap10-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'archive-11': {href:'09-baychimo/Masked-Archivist-Tap09-V1.2-Handoff.zip', label:'Hồ sơ bàn giao V1.2 · ZIP'},
@@ -678,6 +679,7 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+  'nautilus-12': {path:'12-nautilus/kich-ban.md'},
   'titanic-11': {path:'11-titanic/kich-ban.md'},
   'archive-31': {path:'10-namibia/kich-ban.md'},
   'archive-11': {path:'09-baychimo/kich-ban.md'},
@@ -802,7 +804,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://www.amphilsoc.org/exhibits/nautilus/chronology.htm",
     "due": "",
-    "notes": "Đề cương đã duyệt · 10–12 phút dự kiến. Mở bằng lần lặn ngày 31/8/1931, khi tàu lùi khỏi băng sau khi máy khoan hỏng. Lần lặn ngày 4/9 để ghi hình là điểm dẫn của hồ sơ.\n\nGợi ý minh họa: Mặt cắt tàu dưới mép băng, hai mốc 31/8 và 4/9, ảnh Danenhower và cụm khoan trong lưu trữ Ohio State University: https://library.osu.edu/under-the-north-pole/the-arctic-dive"
+    "notes": "Hồ sơ duyệt V0.1 · 10:13 dự kiến · 20 cue và 79 khối phụ đề Việt. Bản Anh để đọc thử, bản Việt để duyệt.\n\nGợi ý minh họa: Hai lần lặn 31/8 và 4/9, mặt cắt tàu và bộ khoan. Kiểm ngày và quyền của ảnh lưu trữ."
   },
   {
     "id": "archive-6",
@@ -1389,7 +1391,7 @@ const catalogueReviews = {
   "nautilus-12": {
     "vi": "Vì sao Nautilus lại lặn xuống dưới băng?",
     "summary": "Tàu ngầm Nautilus tiến xuống dưới băng Bắc Cực dù đã mất cánh lái lặn. Khi máy khoan hỏng, đoàn lùi tàu ra. Bốn ngày sau, họ thử lặn lần nữa để quay phim.",
-    "rank": "Tập 12 · Đề cương đã duyệt",
+    "rank": "Tập 12 · Bản duyệt Anh–Việt V0.1",
     "check": "Kiểm tra ngày, nguồn và quyền của tư liệu hình trước khi dùng. Phân biệt mục đích quay phim với những gì thực sự ghi được. Nghi vấn phá hoại chỉ có thể kể như nghi ngờ của Wilkins."
   }
 };
