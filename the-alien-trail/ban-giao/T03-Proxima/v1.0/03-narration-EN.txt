@@ -1,0 +1,79 @@
+The dish points toward the nearest star to our Sun. A bright line appears.
+
+The dish turns away. The line disappears.
+
+The first comparison scans came back empty.
+
+Was something sending a signal from that direction? Or had something much closer to the telescope gone quiet?
+
+This is Parkes, a radio telescope in Australia. In April 2019, it was watching Proxima Centauri. Light from that star takes more than four years to reach us.
+
+The team was studying activity on the star. They kept the recordings, so researchers could go back and look for things the original observations were never meant to find. One of those things was this narrow line. It came to be called BLC1.
+
+Look at the line. It leans a little. Think of a car horn changing pitch as the car passes you. A change in radio frequency can leave a visible slope too. Now look at the picture again. A piece of electronics on Earth can make a sloping line of its own.
+
+What got the team's attention was where the line turned up in the observing schedule. Point toward Proxima, and there it was. In the first comparison scans, taken in other directions, it was missing. If a signal came from around the star, that is the kind of pattern you might expect.
+
+Now look at the time next to each scan. The dish changed direction. The clock moved on too.
+
+Suppose a device nearby stopped transmitting while the dish was turning. You would get the same two pictures. A line in one. Nothing at that frequency in the other.
+
+Both stories fit those scans. So where would you look for the next clue? Would you zoom in on the line, or pull back to see what else was in the recording?
+
+Sofia Sheikh and her colleagues pulled back. They looked across a wider stretch of frequencies, like turning a radio dial well past the spot where you heard a strange sound.
+
+They found other narrow lines that looked like BLC1. Some leaned the other way. And here is what changed the case. Some of those lines had turned up while the dish was pointed away from Proxima.
+
+A similar slope might be a coincidence. The researchers tried another comparison. How far apart were the lines on the radio dial?
+
+Look at these two marks. One is BLC1. The other is a lookalike. See that gap? The researchers found gaps that fit a regular spacing. That gave them a clue: the lines might be coming from the same electronics.
+
+How could a piece of electronics leave a pattern like that? Imagine two radio tones going into a circuit. The circuit can produce extra tones at frequencies related to the ones that went in. If one input shifts, the extra tones can shift too. Look at the two outputs in this diagram. One can slope up while another slopes down. A circuit can leave a family of lines in different places on the dial.
+
+Go back to the opening picture. With one line on the screen, there were two plausible stories. Pull back and one of them starts to explain more. Electronics could make a whole group of lines with those spacings. And some of that group turned up while the telescope was looking elsewhere.
+
+The evidence pointed to interference from electronics on Earth. The team had a way to explain the line. The identity of the exact device remained open.
+
+Now imagine a second telescope had been listening when the line first appeared. Would two recordings have settled it any faster?
+
+Project Phoenix had a case in which two telescopes really did pick up a narrow signal.
+
+Astronomer Seth Shostak recalls a signal recorded at Arecibo while the dish was aimed toward a star called EQ Pegasi. A second dish, at Jodrell Bank in England, picked it up too.
+
+Look at those two places on the map. A device sitting next to one dish would have a hard time explaining a line recorded at both. That second recording gave the team a good reason to follow up.
+
+Then came the pointing test. The telescope looked away from the star.
+
+The signal was still there.
+
+In Shostak's account, a satellite was the likely source. Picture something high above Earth within reach of both dishes. Both stations could pick up the same transmission even if it had nothing to do with the star.
+
+That is what the second dish bought the team. It made some explanations less plausible. Moving off the star gave them a different check. Would the signal stay where a source at that star should be?
+
+Now change one detail. Imagine the first dish drew a line and the other recorded silence. What would you make of that?
+
+Check the clocks first. Maybe the second dish started a few minutes later. Maybe it was listening at a different frequency. Or maybe the signal was too weak for that receiver to see.
+
+A quiet recording can help you decide only if the second telescope had a fair chance of hearing the signal. That same question comes up when an entire search comes back quiet.
+
+Imagine two teams looking for signals from the same list of stars.
+
+The first listens across a wide range of frequencies. It visits each star once and then moves on. The second listens across a narrower range but comes back on several nights.
+
+Put an imaginary transmitter beside one of those stars. Let it broadcast continuously at a frequency only the first team covers. The first team has a chance to hear it. The second could come back night after night and still be listening in the wrong place on the dial.
+
+Keep the transmitter. Move it to a frequency both teams cover, and let it switch on for just a few minutes. If those minutes fall on a night when the second team has come back, it has a chance to hear what the first team missed.
+
+Both teams looked at the same number of stars. They listened to different parts of the same search.
+
+Jason Wright and his colleagues described the search as looking for a needle in a haystack. Here, picking the right star is one step. You also have to be listening at the right frequency and the right time, with a receiver sensitive enough to hear the signal. To know how much of that haystack we have searched, we need to know what our telescopes could actually have picked up.
+
+At Parkes, one narrow line was enough to start an investigation. At EQ Pegasi, even two matching detections left room for a source close to Earth. In both cases, the next look was what made the first one useful.
+
+That closes Part One of The Alien Trail, our search for traces in radio signals.
+
+But suppose a distant technology never sent a transmission our way. Could it leave a mark on something that already reaches Earth every night?
+
+Starlight.
+
+Look at this star's brightness over time. It drops. The star brightens again. Then it dips again. This is Tabby's Star. What could block that much of a star's light? That's where Part Two begins.
