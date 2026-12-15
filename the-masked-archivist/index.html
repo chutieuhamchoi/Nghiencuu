@@ -459,8 +459,8 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 </section>
 
 <section class="catalogue" aria-labelledby="cat">
-  <div class="section-head"><h2 id="cat">Danh mục <span id="total">50</span> đề tài</h2><p>Rà soát ngày 15/12/2026 · 10 tập đã xuất bản hoặc bàn giao và 40 đề tài chờ nghiên cứu.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> được ưu tiên viết đề cương. Kho chờ còn có 20 hồ sơ đề xuất, 8 hồ sơ giữ lại và 11 đề tài đã rà lại hướng kể. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <div class="section-head"><h2 id="cat">Danh mục <span id="total">50</span> đề tài</h2><p>Rà soát ngày 15/12/2026 · 11 tập đã xuất bản hoặc bàn giao và 39 đề tài chờ nghiên cứu.</p></div>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã có kịch bản và hồ sơ bàn giao V1.1. Kho chờ còn có 20 hồ sơ đề xuất, 8 hồ sơ giữ lại và 11 đề tài đã rà lại hướng kể. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -665,6 +665,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'titanic-11': {href:'11-titanic/Masked-Archivist-Tap11-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'archive-31': {href:'10-namibia/Masked-Archivist-Tap10-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'archive-11': {href:'09-baychimo/Masked-Archivist-Tap09-V1.2-Handoff.zip', label:'Hồ sơ bàn giao V1.2 · ZIP'},
   'blue-hole-08': {href:'08-blue-hole/Masked-Archivist-Tap08-V2.3.1-Handoff.zip', label:'Hồ sơ bàn giao V2.3.1 · ZIP'},
@@ -677,6 +678,7 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+  'titanic-11': {path:'11-titanic/kich-ban.md'},
   'archive-31': {path:'10-namibia/kich-ban.md'},
   'archive-11': {path:'09-baychimo/kich-ban.md'},
   'blue-hole-08': {path:'08-blue-hole/kich-ban.md'},
@@ -786,11 +788,11 @@ const initialTopics = [
   },
   {
     "id": "titanic-11",
-    "title": "Titanic: The Signals That Night",
-    "stage": "Chờ nghiên cứu",
-    "source": "https://www.gov.uk/maib-reports/actions-taken-by-steamship-ss-californian-during-the-sinking-of-passenger-cruise-ship-rms-titanic",
+    "title": "Why the Titanic Assassination Theory Won’t Die",
+    "stage": "Đã bàn giao",
+    "source": "https://www.govinfo.gov/content/pkg/SERIALSET-06179_00_00-019-0933-0000/pdf/SERIALSET-06179_00_00-019-0933-0000.pdf#page=5",
     "due": "",
-    "notes": "Gợi ý minh họa: Bản đồ Titanic–Californian, giờ phát cảnh báo băng và điện cầu cứu, lời khai về pháo sáng, ảnh hai phần xác tàu.\n\nĐề cương 13–15 phút. Mở trên boong Californian, lùi lại các cảnh báo băng, lần theo điện cầu cứu rồi trở lại cảnh nhìn thấy pháo sáng. Kết ngắn bằng phát hiện hai phần xác tàu năm 1985.\n\nHook 15 giây: Thủy thủ trên một tàu khác thấy pháo sáng giữa đêm và báo thuyền trưởng. Con tàu vẫn đứng yên. Trong đêm đó, Titanic đang phát điện cầu cứu."
+    "notes": "V1.1 · 12:54 dự kiến · 29 cue · 105 khối phụ đề Việt. Đã đồng bộ lời thu, CSV, chapter và ZIP.\n\nGợi ý minh họa: Hồ sơ hành khách, mẩu báo về Morgan, lá thư Straus năm 1911 và biên bản tưởng niệm ghi bốn cái tên."
   },
   {
     "id": "archive-6",
@@ -1341,10 +1343,10 @@ const catalogueReviews = {
     "check": "Bám hồ sơ khoanh vùng tìm xác tàu. Kiểm tra chính xác nguồn của từng tọa độ khi phát triển."
   },
   "titanic-11": {
-    "vi": "Titanic: Những tín hiệu trong đêm định mệnh",
-    "summary": "Bốn manh mối của đêm Titanic chìm: cảnh báo băng, điện cầu cứu, pháo sáng nhìn từ Californian và lời kể về việc tàu gãy đôi được đối chiếu với xác tàu. Trọng tâm là những gì thủy thủ Californian biết lúc đó và họ có thể làm gì.",
-    "rank": "Tập 11 · Ưu tiên viết đề cương",
-    "check": "Đối chiếu điều tra năm 1912 với bản tái thẩm định MAIB năm 1992. Tách lời khai, vị trí ước tính và giả định về khả năng cứu hộ."
+    "vi": "Vì sao thuyết ám sát trên Titanic vẫn sống dai?",
+    "summary": "Ba tài phiệt thiệt mạng trên Titanic và J. P. Morgan đổi kế hoạch. Tập đối chiếu lời đồn ám sát với hồ sơ hành khách, thư của Isidor Straus và biên bản tưởng niệm ghi thêm người thứ tư.",
+    "rank": "Tập 11 · Hồ sơ bàn giao V1.1",
+    "check": "V1.1 có lời giới thiệu và cue ảnh chuẩn sau hook, cùng lời mời đăng ký sau câu hỏi cuối. Căn timecode theo bản thu."
   }
 };
 const retiredTopicIds = new Set(["archive-5","archive-7","archive-10","archive-19","archive-20","archive-21","archive-22","archive-23","archive-24","archive-25","archive-26","archive-30","archive-32","archive-33","archive-34","archive-35","archive-37","archive-38","archive-39","archive-40","archive-41","archive-42","archive-43","archive-44","archive-49","archive-50"]);
@@ -1425,6 +1427,13 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
+    if (item.id === 'titanic-11' && savedItem) {
+      const migrated = {...savedItem};
+      for (const [field, previousValue] of Object.entries({"title":"Titanic: The Signals That Night","stage":"Chờ nghiên cứu","notes":"Gợi ý minh họa: Bản đồ Titanic–Californian, giờ phát cảnh báo băng và điện cầu cứu, lời khai về pháo sáng, ảnh hai phần xác tàu.\n\nĐề cương 13–15 phút. Mở trên boong Californian, lùi lại các cảnh báo băng, lần theo điện cầu cứu rồi trở lại cảnh nhìn thấy pháo sáng. Kết ngắn bằng phát hiện hai phần xác tàu năm 1985.\n\nHook 15 giây: Thủy thủ trên một tàu khác thấy pháo sáng giữa đêm và báo thuyền trưởng. Con tàu vẫn đứng yên. Trong đêm đó, Titanic đang phát điện cầu cứu.","source":"https://www.gov.uk/maib-reports/actions-taken-by-steamship-ss-californian-during-the-sinking-of-passenger-cruise-ship-rms-titanic"})) {
+        if (migrated[field] === previousValue) migrated[field] = item[field];
+      }
+      return migrated;
+    }
     if (item.id === 'archive-31' && savedItem) {
       return {...savedItem,
         title: savedItem.title === "Vòng tròn tiên ở Namibia" ? item.title : savedItem.title,
@@ -1603,18 +1612,20 @@ function render() {
       rd.setAttribute('aria-label', 'Đọc kịch bản ' + item.title + ' ngay trên trang');
       rd.onclick = () => toggle(item.id, true);
       doc.append(rd);
-    } else if (dossier) {
+    }
+    if (dossier) {
+      if (scripts[item.id]?.path) doc.append(el('br'));
       const a = el('a', 'Mở hồ sơ ↗');
       a.href = dossier.href; a.target = '_blank'; a.rel = 'noopener';
       a.setAttribute('aria-label', 'Mở hồ sơ ' + item.title + ' (' + dossier.label + ')');
       doc.append(a, el('br'), el('small', dossier.label));
       doc.lastChild.style.color = 'var(--muted)';
-    } else if (/^https?:\/\//i.test(item.source)) {
+    } else if (!scripts[item.id]?.path && /^https?:\/\//i.test(item.source)) {
       const a = el('a', 'Mở nguồn ↗');
       a.href = item.source; a.target = '_blank'; a.rel = 'noopener';
       a.setAttribute('aria-label', 'Mở nguồn ' + item.title);
       doc.append(a);
-    } else doc.append(el('span', 'Chưa có link', 'none'));
+    } else if (!scripts[item.id]?.path) doc.append(el('span', 'Chưa có link', 'none'));
     const act = row.insertCell();
     act.className = 'act';
     const edit = el('button', 'Sửa', 'edit');
