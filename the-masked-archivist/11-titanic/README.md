@@ -1,8 +1,8 @@
-# The Masked Archivist · Tập 11 · Titanic · V1.0
+# The Masked Archivist · Tập 11 · Titanic · V1.1
 
 **Why the Titanic Assassination Theory Won’t Die**
 
-Lời thu và chỉ dẫn dựng tiếng Anh. Phụ đề tiếng Việt. 1308 từ · 12:35 dự kiến · 27 cue · 102 khối SRT. Dự toán 122 từ/phút ở đoạn mở, 108 từ/phút sau đó và 33.5 giây giữ hình. Căn theo bản thu, chưa có take final.
+Lời thu và chỉ dẫn dựng tiếng Anh. Phụ đề tiếng Việt. 1340 từ · 12:54 dự kiến · 29 cue · 105 khối SRT. Dự toán 122 từ/phút ở đoạn mở, 108 từ/phút sau đó và 34.5 giây giữ hình. Căn theo bản thu, chưa có take final.
 
 - [Kịch bản và cue](kich-ban.md) · [Lời thu sạch](Tap11-loi-dan.txt) · [Lời thu có mốc](Tap11-loi-dan-co-moc.txt)
 - [CSV dựng](Tap11-moc-dung.csv) · [Chapters](Tap11-chapters.txt) · [SRT Việt](Tap11-phu-de-vi.srt)
@@ -10,11 +10,11 @@ Lời thu và chỉ dẫn dựng tiếng Anh. Phụ đề tiếng Việt. 1308 t
 
 ## Điểm đã khóa trong bản này
 
-Tiêu đề giữ nguyên. Ảnh bìa THREE TARGETS? Mở theo 3–15–30, neo bằng “Three men died on Titanic.” Lá thư Straus xuất hiện ở cue 4.1, neo “The letter is dated October twenty-fifth, 1911.” Cú lật thứ hai ở cue 6.1, neo “Look at this memorial from 1912.” Dùng ví dụ Instagram tháng 1/2023 đã có nguồn. Kết bằng câu hỏi cho người xem sau khi đọc thư.
+Tiêu đề giữ nguyên. Ảnh bìa THREE TARGETS? Mở theo 3–15–30, neo bằng “Three men died on Titanic.” Lá thư Straus xuất hiện ở cue 4.1, neo “The letter is dated October twenty-fifth, 1911.” Cú lật thứ hai ở cue 6.1, neo “Look at this memorial from 1912.” Dùng ví dụ Instagram tháng 1/2023 đã có nguồn. Kết hồ sơ bằng câu hỏi, sau đó mời đăng ký. V1.1 thay V1.0 và đồng bộ nhạc đề xuất hiện hành. Cue 2.0 giới thiệu nhân vật tại 00:45.803 bằng [ảnh chuẩn The-Masked-Archivist-Official.png](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk). Cue 7.4 mời đăng ký sau câu hỏi cuối.
 
 ## Nhạc nền đề xuất để dựng thử
 
-Giữ khô hook, hai cue đọc thư (4.1–4.2), cue đài tưởng niệm (6.1) và phần kết luận. Dùng Archive dưới đoạn tra hồ sơ (2.1–2.2, 4.3–4.4), Evidence Board dưới timeline và phần đối chiếu (3.1–3.3, 6.3–6.4). Return to the Window chỉ vào sau câu hỏi cuối, nếu end card còn thời gian. Điểm vào/ra và fallback nằm trong kịch bản và CSV. Căn mức nhạc theo bản thu và thử tải trực tiếp trước khi gửi hồ sơ. Kiểm tra ghi chú quyền Suno trong danh mục nếu video bật kiếm tiền.
+Giữ khô hook, hai cue đọc thư (4.1–4.2), cue đài tưởng niệm (6.1) và phần kết luận. Dùng Archive dưới đoạn tra hồ sơ (2.1–2.2, 4.3–4.4), Evidence Board dưới timeline và phần đối chiếu (3.1–3.3, 6.3–6.4). Return to the Window chỉ vào sau lời mời đăng ký, nếu end card còn thời gian. Điểm vào/ra và fallback nằm trong kịch bản và CSV. Căn mức nhạc theo bản thu và thử tải trực tiếp trước khi gửi hồ sơ. Kiểm tra ghi chú quyền Suno trong danh mục nếu video bật kiếm tiền.
 
 - `BGM-INV-001` · Evidence Board · [MP3 bản đầy đủ](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3)
 - `BGM-RES-001` · Return to the Window · [MP3 bản đầy đủ](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-RES-001_return-to-the-window.mp3)
@@ -22,7 +22,7 @@ Giữ khô hook, hai cue đọc thư (4.1–4.2), cue đài tưởng niệm (6.1
 
 ## Tỷ lệ hình dự kiến
 
-Phương án dựng cơ sở dùng 755 giây đồ họa động có chức năng giải thích (C), gồm các đoạn giữ hình ngắn trong cùng cue. A chỉ chữ: 0 giây. Ảnh hoặc tài liệu gốc là phương án thay thế theo quyền, chưa tính vào phương án cơ sở. CSV ghi thời lượng cue và điểm đổi tài sản. Các khung mở, thư, biên bản và kết luận điều tra có thể dùng đồ họa dẫn nguồn cho tới khi quyền từng bản scan được xác minh.
+Phương án dựng cơ sở dùng 774 giây đồ họa động có chức năng giải thích (C), gồm các đoạn giữ hình ngắn trong cùng cue. A chỉ chữ: 0 giây. Ảnh hoặc tài liệu gốc là phương án thay thế theo quyền, chưa tính vào phương án cơ sở. CSV ghi thời lượng cue và điểm đổi tài sản. Các khung mở, thư, biên bản và kết luận điều tra có thể dùng đồ họa dẫn nguồn cho tới khi quyền từng bản scan được xác minh.
 
 ## Chấm theo quy trình
 

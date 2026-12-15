@@ -22,3 +22,7 @@
 ## Rights and fallbacks
 
 The working plan uses original vector ship imagery, illustrated maps, data cards and document locators. Build these from the facts, bibliographic data and cited paraphrases. Original newspaper scans, archive portraits and source screenshots are optional and pending verification of the particular file and terms. If a replacement is cleared, record its filename, original source, credit and replacement interval in the CSV before export. Do not use generic documentary footage as original evidence. Show no fabricated radio recordings or archival dialogue.
+
+## Channel identity
+
+Use the approved [The-Masked-Archivist-Official.png](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk) at cue 2.0. Keep the asset in its approved appearance. Add a copy to the editor’s asset folder if available via Drive. A wordmark fallback is specified in the cue. End card and subscription invitation begin only after the final case question.

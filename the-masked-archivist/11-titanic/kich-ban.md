@@ -1,8 +1,8 @@
 # Why the Titanic Assassination Theory Won’t Die
 
-The Masked Archivist · Episode 11 · V1.0 · Recording and editing handoff
+The Masked Archivist · Episode 11 · V1.1 · Recording and editing handoff
 
-1308 spoken words · 12:35 provisional. Retain exact spoken anchors after recording. See [sources and rights](nguon-va-quyen.md).
+1340 spoken words · 12:54 provisional. Retain exact spoken anchors after recording. See [sources and rights](nguon-va-quyen.md).
 
 ## 00:00 · Three names
 
@@ -40,14 +40,27 @@ Their names are in the passenger records. Morgan’s change of plans made the pa
 - Picture + source: Move the passenger register and newspaper bibliographic cards into separate positions on the desk. [1,2]
 - Text: PASSENGER RECORD / PRESS REPORT
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
-- Exit on: “Start with the passenger records.”
+- Exit on: “I'm the Masked Archivist.”
 - Fallback: Build an original document comparison with a cited paraphrase and separate source locator using [1,2]. Label SOURCE-CITED ILLUSTRATION.
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
 ## 00:45 · The man who stayed ashore
 
-### 2.1 · 00:00:45.803–00:01:14.636
+### 2.0 · 00:00:45.803–00:00:56.303
+
+I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
+
+- On: “I'm the Masked Archivist.”
+- Picture + source: Show The-Masked-Archivist-Official.png on a brief, subtly animated identification card. Keep the official silhouette, mask and palette. Fade to the passenger records. [IDENTITY]
+- Text: THE MASKED ARCHIVIST
+- Label: OFFICIAL CHANNEL ART
+- Exit on: “Start with the passenger records.”
+- Fallback: Use the approved channel wordmark on an original moving dossier graphic if the official PNG is unavailable. Keep the spoken identification.
+- Audio: Dry narration and room tone.
+- [PAUSE 0s] During pause: —
+
+### 2.1 · 00:00:56.303–00:01:25.136
 
 Start with the passenger records. John Jacob Astor made his fortune in property. Benjamin Guggenheim came from a mining and industrial family. Isidor Straus helped build Macy’s. All three were aboard. All three died. In the days after the sinking, their names were among those that stood out in the coverage.
 
@@ -60,7 +73,7 @@ Start with the passenger records. John Jacob Astor made his fortune in property.
 - Audio: Music in BGM-MYS-002 · The Alien Trail · Archive on “Start with the passenger records.”. Use the full asset at about −22 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 2.2 · 00:01:14.636–00:01:42.914
+### 2.2 · 00:01:25.136–00:01:53.414
 
 Now move to a newspaper dated April nineteenth, four days after Titanic sank. The Chicago Record-Herald reported that Morgan had arranged space aboard the ship and then decided to stay abroad longer. That account came from his associates. The same report also said the reservation changed hands before the voyage.
 
@@ -73,7 +86,7 @@ Now move to a newspaper dated April nineteenth, four days after Titanic sank. Th
 - Audio: Continue BGM-MYS-002 · The Alien Trail · Archive from the preceding cue. Use the full asset at about −22 dB relative to narration. Fade out over the final 2 s before “Try reading it as someone who has just heard about the sinking.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 2.3 · 00:01:42.914–00:02:17.303
+### 2.3 · 00:01:53.414–00:02:27.803
 
 Try reading it as someone who has just heard about the sinking. A man was close to taking the voyage. A change of plans kept him away. It’s the sort of detail you remember. Set the clipping beside the passenger list. One record tells us who was aboard. The other tells us what was reported about a man who stayed behind.
 
@@ -86,7 +99,7 @@ Try reading it as someone who has just heard about the sinking. A man was close 
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 2.4 · 00:02:17.303–00:02:48.359
+### 2.4 · 00:02:27.803–00:02:58.859
 
 Here is the difference we’ll keep coming back to. A reservation tells you something about a journey someone expected to make. A dated message sent before departure might tell you what that person knew. We have an account of the first kind. Look at its date again. The paper went to press after the disaster.
 
@@ -99,7 +112,7 @@ Here is the difference we’ll keep coming back to. A reservation tells you some
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 2.5 · 00:02:48.359–00:03:08.581
+### 2.5 · 00:02:58.859–00:03:19.081
 
 To get from there to an assassination, we’d need a reason those three men were targets. The rumor supplies one. And it borrows a piece of history that really was secret.
 
@@ -112,9 +125,9 @@ To get from there to an assassination, we’d need a reason those three men were
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
-## 03:08 · The meeting that really was secret
+## 03:19 · The meeting that really was secret
 
-### 3.1 · 00:03:08.581–00:03:34.637
+### 3.1 · 00:03:19.081–00:03:45.137
 
 In 1907, banks came under pressure as people tried to get their money back. There was no Federal Reserve yet. Private bankers, including Morgan, helped organize support for the financial system. The crisis set off a fight over how the country should handle the next one.
 
@@ -127,7 +140,7 @@ In 1907, banks came under pressure as people tried to get their money back. Ther
 - Audio: Music in BGM-INV-001 · Evidence Board on “In 1907, banks came under pressure as people tried to get their money back.”. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 3.2 · 00:03:34.637–00:04:06.804
+### 3.2 · 00:03:45.137–00:04:17.304
 
 In 1910, a group of bankers and officials met privately on Jekyll Island in Georgia. They worked on a banking plan and took steps to hide the purpose of the meeting. Put that event on the timeline. It belongs there. Then add April 1912, when Titanic sank, and December 1913, when the Federal Reserve Act became law.
 
@@ -140,7 +153,7 @@ In 1910, a group of bankers and officials met privately on Jekyll Island in Geor
 - Audio: Continue BGM-INV-001 · Evidence Board from the preceding cue. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 3.3 · 00:04:06.804–00:04:37.304
+### 3.3 · 00:04:17.304–00:04:47.804
 
 The proposals changed along the way. Aldrich’s plan was already being discussed before the voyage; the law signed under President Woodrow Wilson came out of a later political fight. So even the phrase “the central bank plan” can make several stages sound like one decision. On the timeline, give each stage its own space.
 
@@ -153,7 +166,7 @@ The proposals changed along the way. Aldrich’s plan was already being discusse
 - Audio: Continue BGM-INV-001 · Evidence Board from the preceding cue. Use the full asset at about −24 dB relative to narration. Fade out over the final 2 s before “Draw a straight arrow through those dates and it starts to look like a plan.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 3.4 · 00:04:37.304–00:05:13.637
+### 3.4 · 00:04:47.804–00:05:24.137
 
 Draw a straight arrow through those dates and it starts to look like a plan. Now erase the arrow. Keep the dates. To put that connection back, we’d need to know what Astor, Guggenheim and Straus were doing to block the reform. A passenger list can’t answer that question. One of the three men spoke for himself in a newspaper.
 
@@ -166,9 +179,9 @@ Draw a straight arrow through those dates and it starts to look like a plan. Now
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
-## 05:13 · The letter the story leaves out
+## 05:24 · The letter the story leaves out
 
-### 4.1 · 00:05:13.637–00:05:40.248
+### 4.1 · 00:05:24.137–00:05:50.748
 
 The letter is dated October twenty-fifth, 1911. That puts it nearly six months before Titanic sank. The name on it is Isidor Straus. He was writing to The New York Times about a proposal connected to Senator Nelson Aldrich. The proposal called for a central reserve association.
 
@@ -181,7 +194,7 @@ The letter is dated October twenty-fifth, 1911. That puts it nearly six months b
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 4.2 · 00:05:40.248–00:06:08.248
+### 4.2 · 00:05:50.748–00:06:18.748
 
 Look at what Straus was asking for. He wanted banks to be able to count notes from the proposed reserve association as part of their reserves. The rumor casts him as an obstacle. Here he is, in print, arguing for one part of the plan.
 
@@ -194,7 +207,7 @@ Look at what Straus was asking for. He wanted banks to be able to count notes fr
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
-### 4.3 · 00:06:08.248–00:06:38.748
+### 4.3 · 00:06:18.748–00:06:49.248
 
 The law that passed in 1913 took a different form. Straus had died by then. His letter gives us something narrower and more valuable: what he argued for in 1911, under his own name. For Astor and Guggenheim, the sources we checked give us no reliable record of a campaign to stop the reform.
 
@@ -207,7 +220,7 @@ The law that passed in 1913 took a different form. Straus had died by then. His 
 - Audio: Music in BGM-MYS-002 · The Alien Trail · Archive on “The law that passed in 1913 took a different form.”. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 4.4 · 00:06:38.748–00:07:07.859
+### 4.4 · 00:06:49.248–00:07:18.359
 
 Go back to the newspaper that reported Morgan’s change of plans. The clipping hasn’t changed. He still stayed abroad. What changed was the reason the rumor gave us to treat his decision as suspicious. Can the story make that connection from the record of the sinking itself?
 
@@ -220,9 +233,9 @@ Go back to the newspaper that reported Morgan’s change of plans. The clipping 
 - Audio: Continue BGM-MYS-002 · The Alien Trail · Archive from the preceding cue. Use the full asset at about −24 dB relative to narration. Fade out over the final 2 s before “In 1912, the British inquiry heard witnesses and examined how Titanic was being navigated.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
-## 07:07 · What the inquiry found
+## 07:18 · What the inquiry found
 
-### 5.1 · 00:07:07.859–00:07:36.692
+### 5.1 · 00:07:18.359–00:07:47.192
 
 In 1912, the British inquiry heard witnesses and examined how Titanic was being navigated. Its finding was that the ship struck an iceberg while traveling at excessive speed. Put that finding beside the assassination claim. Both accounts have to tell us how the ship ended up in the path of ice.
 
@@ -235,7 +248,7 @@ In 1912, the British inquiry heard witnesses and examined how Titanic was being 
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 5.2 · 00:07:36.692–00:08:08.303
+### 5.2 · 00:07:47.192–00:08:18.803
 
 The claim of a plot needs more. Who could make the ship follow a particular course? Who knew when the three men would board? What record connects anyone who could act on that knowledge to a plan? Try putting one of those records next to the passenger list. That is the step the assassination story needs.
 
@@ -248,7 +261,7 @@ The claim of a plot needs more. Who could make the ship follow a particular cour
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 5.3 · 00:08:08.303–00:08:42.692
+### 5.3 · 00:08:18.803–00:08:53.192
 
 A name can also look important simply because it appears at the right spot in a story. Morgan matters to the history of banking reform. That makes him a recognisable figure to put on screen when the subject turns to money. It gives us a reason to look for documents about him. We still have to see what those documents say.
 
@@ -261,7 +274,7 @@ A name can also look important simply because it appears at the right spot in a 
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 5.4 · 00:08:42.692–00:09:15.692
+### 5.4 · 00:08:53.192–00:09:26.192
 
 There’s already human responsibility to examine in the inquiry’s account. Speed was a decision. The time available once the iceberg was seen was a consequence. To examine those things, investigators could question the people who had been there. The rumor offers a simpler shape: one man, one motive, three targets. But why those three?
 
@@ -274,9 +287,9 @@ There’s already human responsibility to examine in the inquiry’s account. Sp
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
-## 09:15 · The version that travels
+## 09:26 · The version that travels
 
-### 6.1 · 00:09:15.692–00:09:43.414
+### 6.1 · 00:09:26.192–00:09:53.914
 
 Look at this memorial from 1912. It was printed in the Commercial and Financial Chronicle, recording a resolution from the New York Chamber of Commerce. There are the three names again. And there’s a fourth: John B. Thayer Junior. He was a railroad executive and died on Titanic too.
 
@@ -289,7 +302,7 @@ Look at this memorial from 1912. It was printed in the Commercial and Financial 
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 6.2 · 00:09:43.414–00:10:16.136
+### 6.2 · 00:09:53.914–00:10:26.636
 
 Put Thayer back in the frame. There’s no allegation here about him. The memorial lets us see something about the way the story is assembled. When we start with only three portraits, they already look like a group. In the newspaper, that selection looks a little different. The frame was part of what made the rumor feel convincing.
 
@@ -302,7 +315,7 @@ Put Thayer back in the frame. There’s no allegation here about him. The memori
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 6.3 · 00:10:16.136–00:10:48.303
+### 6.3 · 00:10:26.636–00:10:58.803
 
 Try the same experiment with the dates. First show April 1912 and December 1913 with a straight line between them. Then put the document from 1911 back between the portraits and the claim. The dates are still true. The story now has to make room for a man whose own words complicate the motive it assigns him.
 
@@ -315,7 +328,7 @@ Try the same experiment with the dates. First show April 1912 and December 1913 
 - Audio: Music in BGM-INV-001 · Evidence Board on “Try the same experiment with the dates.”. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 6.4 · 00:10:48.303–00:11:25.747
+### 6.4 · 00:10:58.803–00:11:36.247
 
 Psychologists who study conspiracy beliefs describe a familiar pull. For a catastrophe this large, a cause can feel more satisfying when it seems just as large. A hidden plan gives you someone to follow. A chain of decisions asks you to keep more pieces in your head. In January 2023, the claim was still circulating on Instagram, with the same three names.
 
@@ -328,9 +341,9 @@ Psychologists who study conspiracy beliefs describe a familiar pull. For a catas
 - Audio: Continue BGM-INV-001 · Evidence Board from the preceding cue. Use the full asset at about −24 dB relative to narration. Fade out over the final 2 s before “One last look at the four names we started with.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
-## 11:25 · The missing link
+## 11:36 · The missing link
 
-### 7.1 · 00:11:25.747–00:11:58.469
+### 7.1 · 00:11:36.247–00:12:08.969
 
 One last look at the four names we started with. Morgan changed his plans. Astor, Guggenheim and Straus died. The Federal Reserve Act became law the next year. Every one of those facts can go on a timeline. The missing piece is a record that shows the men were targeted and the ship was used to kill them.
 
@@ -343,7 +356,7 @@ One last look at the four names we started with. Morgan changed his plans. Astor
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 7.2 · 00:11:58.469–00:12:19.525
+### 7.2 · 00:12:08.969–00:12:30.025
 
 Straus’s letter gives us a documented position on the earlier proposal. The British inquiry points to ice and speed. Those are two records we can put next to the allegation and ask what it can still explain.
 
@@ -356,15 +369,28 @@ Straus’s letter gives us a documented position on the earlier proposal. The Br
 - Audio: Dry narration and room tone; no archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
-### 7.3 · 00:12:19.525–00:12:34.747
+### 7.3 · 00:12:30.025–00:12:45.247
 
 So which detail made you lean in at the beginning? And after seeing the letter, does that detail still feel the same?
 
 - On: “So which detail made you lean in at the beginning?”
-- Picture + source: Hold the letter's date and author, then dissolve to the channel end card after the question. [4]
+- Picture + source: Hold the letter’s date and author through the closing question. Keep the letter visible during the hold. [4]
 - Text: —
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
-- Exit on: End card clears
+- Exit on: “If you want the next file opened, subscribe.”
 - Fallback: Build an original document comparison with a cited paraphrase and separate source locator using [4]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Music in BGM-RES-001 · Return to the Window after the final spoken question, on the end card. Use a short piano-led excerpt at low level. Fade out as the end card clears. Fallback: room tone through the end card. No archival audio reconstruction.
-- [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
+- Audio: Dry narration and room tone.
+- [PAUSE 3s] During pause: Hold the letter for 3s before the invitation.
+
+### 7.4 · 00:12:45.247–00:12:53.747
+
+If you want the next file opened, subscribe. The archive is far from empty.
+
+- On: “If you want the next file opened, subscribe.”
+- Picture + source: Dissolve from the letter to the approved channel end card. Bring up the subscribe element on the spoken invitation. [IDENTITY]
+- Text: SUBSCRIBE
+- Label: CHANNEL END CARD
+- Exit on: End card clears
+- Fallback: Use the approved channel wordmark on an original moving dossier graphic if the official PNG is unavailable. Keep the spoken identification.
+- Audio: Dry through the spoken subscription line. Then use a short low-level BGM-RES-001 · Return to the Window fade on the end card, or room tone. MP3: https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-RES-001_return-to-the-window.mp3
+- [PAUSE 1s] During pause: Hold the end card for the final second and fade out.
