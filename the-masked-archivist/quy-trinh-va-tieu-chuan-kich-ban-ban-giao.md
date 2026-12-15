@@ -17,6 +17,8 @@ Tài liệu này có thể dùng trực tiếp khi khởi động project khác.
 
 ## 1. Chốt hướng kể và nghiên cứu
 
+Dùng [mã kho K và số Tập](./quy-trinh-kich-ban.md#mã-kho-và-số-tập) theo quy trình dự án. Chỉ cấp số Tập khi chính thức bắt đầu xây dựng kịch bản.
+
 1. Viết câu hỏi trung tâm, câu trả lời mà tập có thể chứng minh và phần còn bỏ ngỏ. Chọn tiêu đề, thumbnail và hình mở cùng hứa hẹn một câu chuyện. Có thể dùng tiêu đề dạng câu hỏi nếu hợp định dạng của kênh.
 2. Lập bảng bằng chứng: nhận định, nguồn, trang/hình/mốc, mức chắc chắn và hình có thể dùng. Ưu tiên hồ sơ gốc, nghiên cứu, bảo tàng, cơ quan lưu trữ và lời kể trực tiếp. Phân biệt quan sát, diễn giải và giả thuyết. Ghi rõ nếu chỉ có bản tóm lược thay cho nguồn gốc.
 3. Xác định mâu thuẫn hoặc điểm có nhiều cách giải thích. Nếu muốn gợi tranh luận, đặt câu hỏi cụ thể về bằng chứng và trình bày các khả năng theo mức hỗ trợ của dữ liệu. Có thể dùng câu hỏi cuối để mời người xem bình luận khi còn điều đáng bàn.

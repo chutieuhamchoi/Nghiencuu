@@ -4,6 +4,12 @@
 
 Áp dụng đầy đủ [bộ 10 quy tắc viết và dựng kịch bản](./quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md#bộ-10-quy-tắc-viết-và-dựng-kịch-bản), theo mức **Bắt buộc** hoặc **Gợi ý** ghi ở từng mục. Các mục dưới đây là chỉ dẫn triển khai về đoạn mở, cue và phụ đề.
 
+## Mã kho và số tập
+
+- Khi bổ sung chủ đề vào kho chính thức, cấp mã **K01, K02, K03…** để tra cứu. Mã K dùng cho các đề tài đang chọn, kiểm chứng nguồn hoặc lên đề cương. Chủ đề mới nhận mã K chưa dùng tiếp theo.
+- Chỉ cấp **số Tập** khi đã chọn chủ đề và chính thức bắt đầu xây dựng kịch bản. Trong giai đoạn đề cương, kể cả đề tài ưu tiên vẫn dùng mã K.
+- Khi cấp số Tập, đồng bộ trang, thư mục kịch bản và hồ sơ theo cùng số. Giữ mã K để tra cứu lịch sử. Các số Tập đã cấp tiếp tục dùng số hiện hành khi danh mục đổi thứ tự.
+
 ## Bảng chấm điểm kịch bản The Masked Archivist
 
 Dùng bảng này từ lúc chọn đề tài, khi lên đề cương và khi rà bản cuối trước bàn giao. Ở vòng chọn đề tài, ghi rõ câu hỏi trung tâm và vật chứng dự kiến. Khi đã có bản thảo, gắn mỗi nhận xét với một chương, câu thoại, cue, mốc thời gian hoặc nguồn cụ thể. Mục tiêu là đạt điểm cao trong phạm vi của tập, với **Điểm TB phải trên 7/10 trước khi bàn giao**. Nếu Điểm TB từ 7/10 trở xuống, ưu tiên sửa các điểm yếu ảnh hưởng nhiều nhất đến tập và chấm lại. Ghi rõ vấn đề và cách kiểm tra sau khi sửa.
