@@ -4,6 +4,21 @@
 
 Áp dụng đầy đủ [bộ 10 quy tắc viết và dựng kịch bản](./quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md#bộ-10-quy-tắc-viết-và-dựng-kịch-bản), theo mức **Bắt buộc** hoặc **Gợi ý** ghi ở từng mục. Các mục dưới đây là chỉ dẫn triển khai về đoạn mở, cue và phụ đề.
 
+## Lộ trình sản xuất và điểm kiểm tra
+
+Áp dụng cho mọi tập của The Masked Archivist. Ghi kết quả ngay trong đề cương, bảng nguồn, cue hoặc README đang dùng.
+
+| Chặng | Đầu ra cần kiểm trước khi chuyển bước |
+|---|---|
+| Chọn đề tài | Một câu hỏi về vụ việc có thật, một vật chứng để mở và điều khán giả sẽ hiểu ở cuối. Dùng mã K đến khi chính thức bắt đầu viết kịch bản. |
+| Kiểm chứng và lên đề cương | Ghi nguồn đến trang, hình hoặc mốc cụ thể. Đánh dấu điều được xác nhận, quan sát có giới hạn, giả thuyết và cáo buộc. Tìm ít nhất một cách giải thích cạnh tranh nếu hồ sơ có tranh luận thực sự. |
+| Viết và đọc thử | Viết lời dẫn tiếng Anh phổ thông. Mỗi chương đi từ câu hỏi đến manh mối rồi chỉ ra điều đã đổi trong cách hiểu. Kiểm hook 3–15–30, hai câu nhận diện trong lời dẫn và Điểm TB **trên 7/10** trước bàn giao. |
+| Chuẩn bị dựng | Mỗi cue có câu neo, hình, nguồn, nhãn, điểm thoát, fallback và âm thanh. Cảnh chính phải có hình có thể dùng, đồ họa có thể dựng hoặc phương án thay thế trung thực. Nếu cả ba đều thiếu, sửa cue hoặc lời dẫn trước khi khóa thu. |
+| Thu và dựng thử | Khóa lời thu theo phiên bản. Dựng thử đoạn mở, cú lật và đoạn giải thích khó nhất. Căn CSV, chapter và phụ đề Việt theo bản thu. Kiểm độ dễ đọc trên điện thoại. |
+| Nghiệm thu và đăng | Kiểm dữ kiện, quyền, credit, nhạc, phụ đề, tiêu đề, thumbnail, chapter và ZIP. Ghi rõ trạng thái trên trang theo quyết định thực tế. Sau khi đăng, dùng dữ liệu giữ chân nếu có để rút kinh nghiệm cho tập sau. |
+
+Ở vòng đề cương, ghi ngắn theo mẫu **câu hỏi → manh mối → phép kiểm → điều thay đổi → câu hỏi tiếp theo**. Khi đọc thử, rà theo đoạn 60–90 giây để phát hiện phần đứng ý. Các mốc nhịp trong cẩm nang là gợi ý biên tập. Quy tắc mở 3–15–30 và yêu cầu quay lại vật chứng vẫn theo tiêu chuẩn hiện hành.
+
 ## Mã kho và số tập
 
 - Khi bổ sung chủ đề vào kho chính thức, cấp mã **K01, K02, K03…** để tra cứu. Mã K dùng cho các đề tài đang chọn, kiểm chứng nguồn hoặc lên đề cương. Chủ đề mới nhận mã K chưa dùng tiếp theo.
@@ -34,7 +49,8 @@ Chấm các mục 1–9 trên thang 0–10, có thể dùng nửa điểm. **T�
 - 0–3 giây: khung đầu có chuyển động, đủ sáng, đọc được trên điện thoại, khớp với tiêu đề và thumbnail. Tránh mở bằng ảnh tĩnh tối, logo hay thẻ chữ. Có thể giữ 3–4 giây không lời.
 - Trước 15 giây: người xem biết video trả lời câu hỏi gì, hoặc thấy vật chứng lạ nhất.
 - Trước 30 giây: câu hỏi trung tâm đã được nói ra và mâu thuẫn chính đã hiện trên hình. Khi lời dẫn nói mâu thuẫn sau giây 30, đưa mâu thuẫn lên chữ trên hình trước giây 30.
-- Giới thiệu kênh chỉ đặt sau mốc 30 giây.
+- Mỗi tập có câu giới thiệu chuẩn trong lời thu tiếng Anh, đặt **sau giây 30**, sau câu hỏi hoặc vật chứng mở đầu và trước khi vào hồ sơ. Ghi tên và link ảnh chuẩn ở cue xuất hiện đầu tiên. Xem [hồ sơ nhận diện nhân vật](./nhan-dien-nhan-vat.md#hai-đoạn-lời-dẫn-cần-có-trong-mỗi-kịch-bản).
+- Mỗi tập có lời mời đăng ký bằng tiếng Anh **sau câu kết của hồ sơ**. Có thể điều chỉnh lời mời cho hợp giọng kể của tập.
 - Ưu tiên sửa bằng hình và chữ trên hình, hạn chế đổi lời dẫn.
 - Hình mở phải có nguồn hoặc nhãn. README ghi đúng tên tệp cần tải.
 - Đối chiếu đoạn mở của video tham khảo và ghi kết quả đã xác minh. Bỏ câu điều kiện “nếu…”.

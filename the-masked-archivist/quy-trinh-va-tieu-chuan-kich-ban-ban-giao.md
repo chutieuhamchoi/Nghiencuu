@@ -24,6 +24,14 @@ Dùng [mã kho K và số Tập](./quy-trinh-kich-ban.md#mã-kho-và-số-tập)
 3. Xác định mâu thuẫn hoặc điểm có nhiều cách giải thích. Nếu muốn gợi tranh luận, đặt câu hỏi cụ thể về bằng chứng và trình bày các khả năng theo mức hỗ trợ của dữ liệu. Có thể dùng câu hỏi cuối để mời người xem bình luận khi còn điều đáng bàn.
 4. Đối chiếu một video tham khảo nếu có. Ghi điều đã kiểm tra và mốc tương ứng. Khi chỉ đọc tiêu đề/chapter, chỉ kết luận về tiêu đề/chapter. Ghi riêng phần hình hoặc âm thanh chưa xác minh.
 
+### Bảng kiểm chứng dùng khi viết
+
+| Câu hoặc hình cần kiểm | Loại nhận định | Nguồn và vị trí | Giới hạn bằng chứng | Cách thể hiện |
+|---|---|---|---|---|
+| Câu thoại, thẻ chữ hoặc chi tiết hình | Sự kiện / quan sát / giả thuyết / cáo buộc | Tài liệu gốc hoặc bản thứ cấp được ghi rõ, kèm trang / hình / mốc | Nguồn xác nhận điều gì và phần còn bỏ ngỏ | Lời dẫn, nhãn hình hoặc phương án thay thế |
+
+Ghi phản chứng cạnh nhận định mà nó kiểm tra. Với mỗi chương, ghi câu hỏi đầu chương, vật chứng làm đổi hiểu biết và câu hỏi chuyển tiếp nếu còn. Đọc lời dẫn bằng giọng nói tự nhiên trước khi khóa thu.
+
 ## 2. Viết lời thu và chia chương
 
 - Mỗi chương tiến thêm một bước: nêu câu hỏi phụ, mở vật chứng, giải thích ý nghĩa và nối sang bước kế tiếp. Bỏ đoạn lặp nếu không làm rõ bằng chứng hoặc tăng sức nặng cho kết luận.
@@ -38,7 +46,9 @@ Dùng [mã kho K và số Tập](./quy-trinh-kich-ban.md#mã-kho-và-số-tập)
 | 0–3 giây | Chủ thể hoặc hành động đã xuất hiện từ khung đầu, đủ sáng và đọc được trên điện thoại. Hình khớp tiêu đề và thumbnail. Có thể mở 3–4 giây không lời nếu hình đủ rõ. |
 | Trước giây 15 | Người xem đã biết video sẽ giải đáp điều gì hoặc đã thấy vật chứng lạ nhất. |
 | Trước giây 30 | Lời dẫn đã nêu câu hỏi trung tâm, còn hình hoặc chữ cho thấy mâu thuẫn. Nếu lời dẫn giải thích mâu thuẫn muộn hơn, cho thấy mâu thuẫn trên hình trước. |
-| Sau giây 30 | Mới đưa lời giới thiệu kênh và hình nhận diện vào. |
+| Sau giây 30 | Đặt câu giới thiệu chuẩn sau câu hỏi hoặc vật chứng mở đầu và trước khi vào hồ sơ. Cue xuất hiện đầu tiên ghi tên và link ảnh chuẩn. |
+
+Lời thu tiếng Anh của mỗi tập có cả **câu giới thiệu kênh** và **lời mời đăng ký sau câu kết hồ sơ**. Dùng câu chuẩn, câu mẫu và ảnh trong [hồ sơ nhận diện nhân vật](./nhan-dien-nhan-vat.md).
 
 Tính từ khung hình đầu, kể cả đoạn im, ngắt và giữ hình. Neo cú cắt vào lời thu thực tế. Khi sửa nhịp mở, kiểm tra lại mọi mốc phía sau và đồng bộ các tệp. Ưu tiên sửa hình/chữ trước khi sửa lời đã duyệt.
 
@@ -60,6 +70,10 @@ Fallback: [Specific replacement, how it explains the same point, and its label]
 - Tách nhãn hình khỏi nhãn âm thanh và phân biệt ảnh thật, tái hiện, sơ đồ và dữ liệu minh họa. Giữ ghi nguồn cho tư liệu thật. “If cleared”, “Main” và “Fallback” là chỉ dẫn cho đội dựng.
 - Ghi rõ ảnh, clip hoặc âm thanh nào đã có quyền, đang chờ quyền hoặc chỉ dùng làm tham chiếu. Mỗi tư liệu cần quyền có phương án thay thế cụ thể, với nguồn và nhãn phù hợp. Tránh dùng ảnh tư liệu của một sự kiện để ngầm minh họa một sự kiện khác.
 - Kiểm tra chủ thể, thẻ và số liệu trên điện thoại. Đoạn tối vẫn cần điểm nhìn rõ. Chỉ ước tính tỷ lệ hình chân thực theo cue và thời lượng đã phân bổ, phân biệt tệp đã xác định với tệp còn thiếu, và tránh cộng trùng tư liệu thay thế.
+
+### Kiểm tra khả năng dựng trước khi khóa thu
+
+Với từng cue, ghi tình trạng **có tư liệu dùng được**, **có thể tự dựng**, **dùng fallback** hoặc **cần sửa**. Dùng các nhãn này trong cột kiểm tra tư liệu để tránh nhầm với nhóm A/B/C của báo cáo tỷ lệ hình. Cue cần sửa phải được đổi hình hoặc đổi lời trước khi khóa thu. Ưu tiên dựng thử đoạn mở, cú lật và phần giải thích kỹ thuật để kiểm vị trí bằng chứng, nhãn nguồn và độ dễ đọc.
 
 ### Chọn nhạc nền khi viết cue
 
@@ -86,12 +100,20 @@ Khi người duyệt chốt, dùng phiên bản bàn giao chính thức, ví d�
 
 ## 6. Checklist trước khi bàn giao
 
+- [ ] Đủ lời giới thiệu tiếng Anh sau giây 30, cue ảnh nhận diện có tên và link, cùng lời mời đăng ký sau câu kết hồ sơ.
+- [ ] Đã tự chấm theo bảng 10 mục của kênh. Điểm TB trên 7/10 và các điểm yếu chính đã được rà lại.
+- [ ] Mọi cue có tư liệu hoặc phương án dựng được. Nhạc dùng trong cue có mã, điểm vào/ra và tệp hoặc link tải đã kiểm theo quyền truy cập.
+
 - [ ] Tiêu đề, thumbnail và đoạn mở cùng dẫn tới câu hỏi trung tâm. Đã kiểm tra mốc 3–15–30 theo lời đọc.
 - [ ] Nhận định quan trọng có nguồn và vị trí đối chiếu. Chi tiết chưa chắc được diễn đạt đúng mức.
 - [ ] Cue vào/thoát, khoảng giữ và phương án hình thay thế đủ rõ để dựng.
 - [ ] Lời thu, chương, CSV, SRT và README khớp bản hiện hành.
 - [ ] ZIP mở được, đủ sáu tệp, có đúng phiên bản và đường tải đã kiểm tra.
 - [ ] Người duyệt biết các phần còn chờ quyền, đọc thử hoặc căn theo âm thanh, nếu có.
+
+## 7. Kiểm bản dựng và đăng tải
+
+Trước khi xuất, đối chiếu bản dựng với lời thu đã khóa. Xem đoạn mở, cú lật và đoạn kết ở kích thước điện thoại. Kiểm phụ đề theo bản thu, nhạc, quyền và credit của từng tư liệu sử dụng. Tiêu đề, thumbnail, mô tả và chapter phải cùng hứa hẹn nội dung thực sự có trong video. Sau khi đăng, ghi URL và xem dữ liệu giữ chân thực tế khi đã có đủ để rút kinh nghiệm.
 
 ## Tài liệu tham chiếu
 
