@@ -152,7 +152,7 @@
  "stages": [
   {
    "stage": "1 · Tín hiệu vô tuyến",
-   "eps": "01–03",
+   "eps": "01–02",
    "bed": "B01 + B06",
    "color": "Lạnh, nhiều pad"
   },
@@ -188,23 +188,13 @@
   },
   {
    "ep": "02",
-   "title": "Alien Signal",
-   "open": "M01 6 s sau câu hỏi",
-   "bed": "B01",
-   "tension": "Ch6 peryton",
-   "hypothetical": "—",
-   "verdict": "B04",
-   "note": "Không nhạc khi Petroff Fig. 1/2 lên lần đầu"
-  },
-  {
-   "ep": "03",
-   "title": "Proxima Centauri · tập gộp",
-   "open": "Khô trên waterfall",
-   "bed": "B01 + B02; B06 cho Phoenix",
-   "tension": "B03 khi đối chiếu họ tín hiệu",
-   "hypothetical": "B05 cho ví dụ giả định có nhãn",
-   "verdict": "B04; E01 ở câu chuyển tập",
-   "note": "Dùng cue v2.0 để căn nhạc. Giữ khô ở hai bước ngoặt."
+   "title": "Proxima Centauri · kết Phần 1",
+   "open": "Khô trên vệt BLC1",
+   "bed": "B06 → B01; B02 cho so sánh",
+   "tension": "B03 khi đối chiếu khoảng cách tần số",
+   "hypothetical": "B05 cho sơ đồ và phép thử giả định",
+   "verdict": "B04; chuyển qua ánh sáng sao",
+   "note": "Căn theo cue T02 v1.0. Giữ khô trên vật chứng."
   },
   {
    "ep": "06",
