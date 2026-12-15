@@ -65,6 +65,8 @@ Mở [kho nhạc nền của kênh](https://chutieuhamchoi.github.io/Nghiencuu/t
 
 Trong chỉ dẫn dựng tiếng Anh, ghi `Music` (mã bài + tên), `On` và `Exit` (câu thoại nguyên văn hoặc sự kiện trên hình), cách hạ nhạc hoặc fade khi cần, và `Fallback`. Dùng `Silence` khi ưu tiên tiếng hiện trường hoặc cần thời gian đọc vật chứng. Trong bản bàn giao, kiểm tra đường dẫn âm thanh, điểm vào/ra theo bản thu và thông tin quyền sử dụng. Chỉ ghi lặp khi đoạn nối đã nghe thử.
 
+Trong danh sách tài nguyên bàn giao, mỗi bài được dùng phải có mã, tên, phiên bản tệp và **link tải trực tiếp mà đối tác có quyền truy cập**, hoặc **đường dẫn tương đối tới tệp âm thanh thực tế trong ZIP**, ví dụ `audio/TMA-BGM-001_three-names.wav`. Khi đóng gói, thử mở link với quyền của người nhận hoặc giải nén ZIP và đối chiếu tệp với mã trong cue. Nếu còn thiếu tệp hoặc link, ghi rõ bài nào đang chờ và phương án dựng dự phòng.
+
 ## 5. Đồng bộ và đóng gói
 
 | Tệp | Nội dung |
