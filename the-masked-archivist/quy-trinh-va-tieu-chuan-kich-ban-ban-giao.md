@@ -59,6 +59,12 @@ Fallback: [Specific replacement, how it explains the same point, and its label]
 - Ghi rõ ảnh, clip hoặc âm thanh nào đã có quyền, đang chờ quyền hoặc chỉ dùng làm tham chiếu. Mỗi tư liệu cần quyền có phương án thay thế cụ thể, với nguồn và nhãn phù hợp. Tránh dùng ảnh tư liệu của một sự kiện để ngầm minh họa một sự kiện khác.
 - Kiểm tra chủ thể, thẻ và số liệu trên điện thoại. Đoạn tối vẫn cần điểm nhìn rõ. Chỉ ước tính tỷ lệ hình chân thực theo cue và thời lượng đã phân bổ, phân biệt tệp đã xác định với tệp còn thiếu, và tránh cộng trùng tư liệu thay thế.
 
+### Chọn nhạc nền khi viết cue
+
+Mở [kho nhạc nền của kênh](https://chutieuhamchoi.github.io/Nghiencuu/the-masked-archivist/#nhac-nen) và chọn theo chức năng của cảnh. Dùng các mục mô tả, `use_for` và tag trong [danh mục nhạc](../nhac-nen/catalog.json) để tìm nhạc mở, đọc hồ sơ, đối chiếu, hành trình, lộ vật chứng hoặc kết tập. Nghe thử phần sẽ dùng dưới lời dẫn trước khi chốt.
+
+Trong chỉ dẫn dựng tiếng Anh, ghi `Music` (mã bài + tên), `On` và `Exit` (câu thoại nguyên văn hoặc sự kiện trên hình), cách hạ nhạc hoặc fade khi cần, và `Fallback`. Dùng `Silence` khi ưu tiên tiếng hiện trường hoặc cần thời gian đọc vật chứng. Trong bản bàn giao, kiểm tra đường dẫn âm thanh, điểm vào/ra theo bản thu và thông tin quyền sử dụng. Chỉ ghi lặp khi đoạn nối đã nghe thử.
+
 ## 5. Đồng bộ và đóng gói
 
 | Tệp | Nội dung |
