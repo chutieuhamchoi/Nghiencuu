@@ -57,7 +57,7 @@ Start with the passenger records. John Jacob Astor made his fortune in property.
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “Now move to a newspaper dated April nineteenth, four days after Titanic sank.”
 - Fallback: Build an original document comparison with a cited paraphrase and separate source locator using [1,7]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Music in BGM-MYS-002 · The Alien Trail · Archive on “Start with the passenger records.”. Use the full asset at about −22 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
 ### 2.2 · 00:01:14.636–00:01:42.914
@@ -70,7 +70,7 @@ Now move to a newspaper dated April nineteenth, four days after Titanic sank. Th
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “Try reading it as someone who has just heard about the sinking.”
 - Fallback: Build an original document comparison with a cited paraphrase and separate source locator using [2]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Continue BGM-MYS-002 · The Alien Trail · Archive from the preceding cue. Use the full asset at about −22 dB relative to narration. Fade out over the final 2 s before “Try reading it as someone who has just heard about the sinking.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
 ### 2.3 · 00:01:42.914–00:02:17.303
@@ -124,7 +124,7 @@ In 1907, banks came under pressure as people tried to get their money back. Ther
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “In 1910, a group of bankers and officials met privately on Jekyll Island in Georgia.”
 - Fallback: Build an original dated map and timeline using [3]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Music in BGM-INV-001 · Evidence Board on “In 1907, banks came under pressure as people tried to get their money back.”. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
 ### 3.2 · 00:03:34.637–00:04:06.804
@@ -137,7 +137,7 @@ In 1910, a group of bankers and officials met privately on Jekyll Island in Geor
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “The proposals changed along the way.”
 - Fallback: Build an original dated map and timeline using [3]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Continue BGM-INV-001 · Evidence Board from the preceding cue. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
 ### 3.3 · 00:04:06.804–00:04:37.304
@@ -150,7 +150,7 @@ The proposals changed along the way. Aldrich’s plan was already being discusse
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “Draw a straight arrow through those dates and it starts to look like a plan.”
 - Fallback: Build an original dated map and timeline using [3]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Continue BGM-INV-001 · Evidence Board from the preceding cue. Use the full asset at about −24 dB relative to narration. Fade out over the final 2 s before “Draw a straight arrow through those dates and it starts to look like a plan.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
 ### 3.4 · 00:04:37.304–00:05:13.637
@@ -204,7 +204,7 @@ The law that passed in 1913 took a different form. Straus had died by then. His 
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “Go back to the newspaper that reported Morgan’s change of plans.”
 - Fallback: Build an original document comparison with a cited paraphrase and separate source locator using [3,4,7]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Music in BGM-MYS-002 · The Alien Trail · Archive on “The law that passed in 1913 took a different form.”. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
 ### 4.4 · 00:06:38.748–00:07:07.859
@@ -217,7 +217,7 @@ Go back to the newspaper that reported Morgan’s change of plans. The clipping 
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “In 1912, the British inquiry heard witnesses and examined how Titanic was being navigated.”
 - Fallback: Build an original document comparison with a cited paraphrase and separate source locator using [2,4,6]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Continue BGM-MYS-002 · The Alien Trail · Archive from the preceding cue. Use the full asset at about −24 dB relative to narration. Fade out over the final 2 s before “In 1912, the British inquiry heard witnesses and examined how Titanic was being navigated.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
 ## 07:07 · What the inquiry found
@@ -312,7 +312,7 @@ Try the same experiment with the dates. First show April 1912 and December 1913 
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “Psychologists who study conspiracy beliefs describe a familiar pull.”
 - Fallback: Build an original name comparison with date and attribution using [3,4]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Music in BGM-INV-001 · Evidence Board on “Try the same experiment with the dates.”. Use the full asset at about −24 dB relative to narration. Carry across the next cut. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 0.5s] During pause: Hold the final evidence position for 0.5s; clear any transient overlay at the next anchor.
 
 ### 6.4 · 00:10:48.303–00:11:25.747
@@ -325,7 +325,7 @@ Psychologists who study conspiracy beliefs describe a familiar pull. For a catas
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: “One last look at the four names we started with.”
 - Fallback: Build an original name comparison with date and attribution using [7,8]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Continue BGM-INV-001 · Evidence Board from the preceding cue. Use the full asset at about −24 dB relative to narration. Fade out over the final 2 s before “One last look at the four names we started with.”. Fallback: dry narration and room tone. No archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
 
 ## 11:25 · The missing link
@@ -366,5 +366,5 @@ So which detail made you lean in at the beginning? And after seeing the letter, 
 - Label: SOURCE-CITED ILLUSTRATION; ARCHIVE label on cleared originals
 - Exit on: End card clears
 - Fallback: Build an original document comparison with a cited paraphrase and separate source locator using [4]. Label SOURCE-CITED ILLUSTRATION.
-- Audio: Dry narration and room tone; no archival audio reconstruction.
+- Audio: Music in BGM-RES-001 · Return to the Window after the final spoken question, on the end card. Use a short piano-led excerpt at low level. Fade out as the end card clears. Fallback: room tone through the end card. No archival audio reconstruction.
 - [PAUSE 3s] During pause: Hold the final evidence position for 3s; clear any transient overlay at the next anchor.
