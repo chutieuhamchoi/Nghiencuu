@@ -1,4 +1,4 @@
-# Nguồn và quyền · G20 V0.2
+# Nguồn và quyền · G20 V1.0
 
 | ID | Tài liệu và phần đối chiếu | Dùng trong bản dựng |
 |---|---|---|
@@ -19,3 +19,5 @@
 **Mức chắc chắn:** Tư cách thành viên, việc dự họp và việc ủng hộ văn kiện là ba dữ kiện kiểm riêng. Lý do chi tiết trong thương lượng được giữ ở mức hồ sơ công khai cho phép. Câu về thực thi mô tả nguyên tắc chung.
 
 **Âm thanh:** Bản cơ sở VO khô. Dự phòng cue G01 là VO thuần khi thiếu Foley tự thu. Chưa chọn nhạc kho cho nháp này nên ZIP không cần WAV hay link nhạc.
+
+**Bản dựng cơ sở V1.0:** đồ họa gắn nguồn và lời thu khô. Nếu chưa xác nhận quyền chèn bản chụp, dùng SOURCE SUMMARY theo cue. Dùng wordmark đã duyệt nếu thiếu PNG nhận diện. Mở tên Brazil lần đầu ở G15.

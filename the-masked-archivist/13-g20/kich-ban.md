@@ -1,12 +1,13 @@
 # Who Really Runs the G20?
 ## Ai thực sự điều hành G20?
 
-V0.2 · Bản duyệt · 08:58 dự kiến
+Tập 13 · V1.0 · Bản bàn giao · 976 từ EN · 08:24 dự kiến
+
 ### 00:00–00:04 · G01
 
-A country can belong to the G20 and still be left outside the summit.
+A G20 member was left outside the summit.
 
-- **On** — A country can belong to the G20 and still be left outside the summit.
+- **On** — A G20 member was left outside the summit.
 - **Picture + source** — Animate a magnifier across page 8; frame the summit title and two name tabs. [S1]
 - **On-screen text** — DORAL DECLARATION · PAGE 8
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
@@ -58,15 +59,15 @@ In 1999, in the aftermath of the Asian financial crisis, a new group met in Berl
 - **Picture + source** — Trace a route to Berlin and reveal participant roles around a diagram of the table. [S4/S5]
 - **On-screen text** — BERLIN · 1999
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
-- **Exit on** — Imagine a factory that makes most of its sales overseas.
+- **Exit on** — Picture a factory with orders to fill.
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 01:10–01:36 · G06
+### 01:10–01:24 · G06
 
-Imagine a factory that makes most of its sales overseas. Its customers can still place orders. But if the bank won’t lend the factory enough to buy materials, those orders can’t be filled. The problem started on a bank’s books. Now it’s on the factory floor, and the buyer can be in another country.
+Picture a factory with orders to fill. If the bank stops lending, it may run out of money for materials. The crisis has now reached a buyer in another country.
 
-- **On** — Imagine a factory that makes most of its sales overseas.
+- **On** — Picture a factory with orders to fill.
 - **Picture + source** — Trace order to bank to materials to factory and overseas buyer; mark the example as hypothetical. [S4]
 - **On-screen text** — ILLUSTRATION · WHEN CREDIT STOPS
 - **Label** — ILLUSTRATION
@@ -74,7 +75,7 @@ Imagine a factory that makes most of its sales overseas. Its customers can still
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 01:36–02:00 · G07
+### 01:24–01:48 · G07
 
 In November 2008, with another financial crisis unfolding, the meeting moved up a level. Presidents and prime ministers met in Washington. By Pittsburgh the following year, the leaders had made the G20 their main forum for international economic cooperation.
 
@@ -86,7 +87,7 @@ In November 2008, with another financial crisis unfolding, the meeting moved up 
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 02:00–02:26 · G08
+### 01:48–02:14 · G08
 
 Open the London summit statement from April 2009. On page one, the leaders put a number on what they had agreed: an additional programme of support worth one point one trillion dollars. That figure combines several measures. One was support for trade finance, the kind of financing that helps an order cross a border.
 
@@ -98,7 +99,7 @@ Open the London summit statement from April 2009. On page one, the leaders put a
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 02:26–02:52 · G09
+### 02:14–02:40 · G09
 
 Look at the organisations named in that paragraph. The IMF is there. Development banks are there. The leaders were agreeing to mobilise resources through several channels. That is one reason the G20 matters: governments can coordinate at the table and put their commitments to work through institutions that already exist.
 
@@ -110,7 +111,7 @@ Look at the organisations named in that paragraph. The IMF is there. Development
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 02:52–03:18 · G10
+### 02:40–03:06 · G10
 
 Look at the host line on the Miami record. It says United States. Go back one summit, and you find South Africa. That change is part of the design. The presidency rotates, and each host gets to set priorities, organise the summit and invite guests.
 
@@ -118,23 +119,23 @@ Look at the host line on the Miami record. It says United States. Go back one su
 - **Picture + source** — Return to the declaration beside the Council summit record; highlight the host fields in sequence. [S1/S2/S6]
 - **On-screen text** — JOHANNESBURG 2025 → MIAMI 2026
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
-- **Exit on** — Before leaders enter the room, officials have already spent months preparing what they’ll discuss.
+- **Exit on** — Long before the leaders arrive, their representatives are already working through the agenda.
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 03:18–03:44 · G11
+### 03:06–03:17 · G11
 
-Before leaders enter the room, officials have already spent months preparing what they’ll discuss. The finance side brings in finance ministries and central banks. Another track brings together representatives known as sherpas. Think of them as the people who prepare the ground: they work through priorities and disagreements before the cameras arrive.
+Long before the leaders arrive, their representatives are already working through the agenda. At the G20, some of those officials are called sherpas.
 
-- **On** — Before leaders enter the room, officials have already spent months preparing what they’ll discuss.
-- **Picture + source** — Animate two preparation tracks converging at summit table; distinguish explanatory diagram from access to negotiations. [S4/S11]
-- **On-screen text** — FINANCE TRACK / SHERPA TRACK
+- **On** — Long before the leaders arrive, their representatives are already working through the agenda.
+- **Picture + source** — Animate the sherpa preparation track feeding the summit agenda. [S4/S11]
+- **On-screen text** — SHERPAS · PREPARING THE AGENDA
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
 - **Exit on** — That power has consequences.
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 03:44–04:12 · G12
+### 03:17–03:45 · G12
 
 That power has consequences. The United States did not invite South Africa to Miami. South Africa still appears on the membership list. The African Union has its own membership, and its representatives attended. On the map, link each name to its own row before you compare who was in the room.
 
@@ -146,7 +147,7 @@ That power has consequences. The United States did not invite South Africa to Mi
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 04:12–04:38 · G13
+### 03:45–04:11 · G13
 
 Spain offers an easy way to see the difference. It is a regular guest. It can appear at a summit even though it is listed separately from the members. In Miami, South Africa was in the reverse position: its membership remained, but it had no invitation to this summit. A seat in the forum and an invitation to a particular meeting are two different records to check.
 
@@ -154,47 +155,47 @@ Spain offers an easy way to see the difference. It is a regular guest. It can ap
 - **Picture + source** — Reopen Council membership list and cross-check Spain guest and South Africa member with attendance. [S2/S3/S6]
 - **On-screen text** — SPAIN · GUEST / SOUTH AFRICA · MEMBER
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
-- **Exit on** — So the host can shape who sits at the table.
+- **Exit on** — Remember the two missing names?
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 04:38–04:54 · G14
+### 04:11–04:23 · G14
 
-So the host can shape who sits at the table. Can it also decide what everyone at the table agrees to? Turn back to the last page. This time, check Brazil.
+Remember the two missing names? The guest list explains one. For the other, open the European Council’s summit summary and look at the footnote.
 
-- **On** — So the host can shape who sits at the table.
-- **Picture + source** — Bring page 8 back at readable scale; hold a Brazil name tab outside the document. [S1/S2]
-- **On-screen text** — NOW CHECK BRAZIL
+- **On** — Remember the two missing names?
+- **Picture + source** — Return to page 8, then open the Council summit summary. Keep Brazil out of the crop until G15. [S1/S2]
+- **On-screen text** — TWO NAMES · TWO RECORDS
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
-- **Exit on** — The list includes invited countries that backed the declaration.
+- **Exit on** — Brazil was in the room.
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 04:54–05:16 · G15
+### 04:23–04:48 · G15
 
-The list includes invited countries that backed the declaration. Vietnam is there. Brazil attended as a member, and it’s missing from the list. For the reason, open the European Council’s summit summary and look at the footnote.
+Brazil was in the room. It told the summit it would not endorse the declaration. Now go back to the last page. Vietnam, an invited guest, is on the list of those backing the text. Brazil, a member that attended, is missing.
 
-- **On** — The list includes invited countries that backed the declaration.
-- **Picture + source** — Track to Vietnam on page 8, then open and zoom the actual footnote or use the labelled paraphrase. [S1/S2]
-- **On-screen text** — VIETNAM · GUEST ENDORSER
+- **On** — Brazil was in the room.
+- **Picture + source** — Reveal Brazil in the Council footnote on the spoken name, then cross-check Vietnam and the membership distinction on page 8. [S1/S2]
+- **On-screen text** — BRAZIL · DID NOT ENDORSE
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
-- **Exit on** — Brazil told the summit it would not endorse the declaration.
+- **Exit on** — Put the two records side by side.
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 05:16–05:43 · G16
+### 04:48–05:09 · G16
 
-Brazil told the summit it would not endorse the declaration. Here’s the difference. South Africa’s name takes us to the decision about invitations. Brazil’s name takes us to a decision Brazil made for itself. Put the two records side by side and you can see exactly where the host’s power stops.
+Put the two records side by side. South Africa’s absence takes us to the invitation. Brazil’s takes us to a decision Brazil made for itself. The host could shape who attended. Each government still decided whether to back the text.
 
-- **On** — Brazil told the summit it would not endorse the declaration.
-- **Picture + source** — Align AP invitation report with the Council footnote; route each to its row on the case board. [S2/S3]
+- **On** — Put the two records side by side.
+- **Picture + source** — Compare the invitation record and the Council footnote side by side. [S2/S3]
 - **On-screen text** — INVITATION / ENDORSEMENT
 - **Label** — SOURCE SUMMARY / SHOW SOURCE ID
 - **Exit on** — The Doral text describes the G20 as a forum that works by consensus.
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 05:43–06:05 · G17
+### 05:09–05:31 · G17
 
 The Doral text describes the G20 as a forum that works by consensus. That’s why it matters to ask who actually backed a particular declaration. The title identifies the document. The list at the end tells you whose support it records.
 
@@ -206,7 +207,7 @@ The Doral text describes the G20 as a forum that works by consensus. That’s wh
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 06:05–06:31 · G18
+### 05:31–05:57 · G18
 
 Imagine reading a headline the morning after the summit. It says the G20 reached an agreement. Before repeating it, ask a narrower question: agreement by whom, and on which text? In Doral, the document was published and countries endorsed it. The Council’s own account also records Brazil’s refusal. Both facts belong in the same story.
 
@@ -218,7 +219,7 @@ Imagine reading a headline the morning after the summit. It says the G20 reached
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 06:31–06:59 · G19
+### 05:57–06:25 · G19
 
 There’s another kind of power you won’t see on a seating plan. In Miami, President Trump defended tariffs as a way to drive growth. President Xi called for more cooperation to address trade imbalances. Their positions were public. The record we have leaves open how each line of the declaration was negotiated.
 
@@ -230,7 +231,7 @@ There’s another kind of power you won’t see on a seating plan. In Miami, Pre
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 06:59–07:25 · G20
+### 06:25–06:51 · G20
 
 This is where claims about a hidden hand often get ahead of the evidence. Negotiations can happen in private. To show that one government controlled the result, you would need to trace its proposal through the negotiations and into the final wording. For this case, the final page can tell us who backed the text. It can’t tell us who wrote every line.
 
@@ -242,7 +243,7 @@ This is where claims about a hidden hand often get ahead of the evidence. Negoti
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 07:25–07:50 · G21
+### 06:51–07:16 · G21
 
 And a declaration is only part of the work. Take a promise to change a regulation. After the summit, the governments and agencies with authority over that rule still have to act. The G20 can coordinate the commitment. Putting it into practice takes decisions back home.
 
@@ -254,7 +255,7 @@ And a declaration is only part of the work. Take a promise to change a regulatio
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 07:50–08:16 · G22
+### 07:16–07:42 · G22
 
 That takes us back to London. The leaders could announce support for international lending. The money still had to move through the institutions and instruments named in the statement. In Miami the topics were different, but the distinction still helps: getting something onto the agenda, getting others to back it and carrying it out are three separate jobs.
 
@@ -266,7 +267,7 @@ That takes us back to London. The leaders could announce support for internation
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 08:16–08:46 · G23
+### 07:42–08:12 · G23
 
 So who ran the G20 in Miami? The United States ran the meeting. Governments decided which commitments they could support. And each government goes home with decisions of its own to make. The next time a headline says the G20 agreed, turn to the last page. Whose agreement does it record?
 
@@ -278,7 +279,7 @@ So who ran the G20 in Miami? The United States ran the meeting. Governments deci
 - **Fallback** — Animate a labelled reconstruction of the cited fields and relationships; keep added text outside any document facsimile.
 - **Audio** — Dry VO; no BGM in baseline
 
-### 08:46–08:58 · G24
+### 08:12–08:24 · G24
 
 If you want the next file opened, subscribe. The archive is far from empty.
 

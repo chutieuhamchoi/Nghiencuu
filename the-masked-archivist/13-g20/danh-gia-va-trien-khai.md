@@ -1,26 +1,20 @@
-# Đánh giá và triển khai · G20 V0.2
+# Tập 13 · Đánh giá và nghiệm thu V1.0
 
-| Tiêu chí | Điểm | Điểm tựa trong bản thảo |
-|---|---:|---|
-| Chủ đề | 8.5 | Sự kiện Miami và câu hỏi quyền lực ở đoạn mở |
-| Chiều sâu kiểm chứng | 8.5 | Kiểm riêng lời mời, tư cách thành viên và tuyên bố tại khối Miami và London |
-| Tính bí ẩn | 7.5 | Hai tên vắng mặt có hai lời giải, thương lượng từng dòng còn bỏ ngỏ |
-| Hook | 9 | Trang 8 hiện ngay và mâu thuẫn xuất hiện trong 15 giây đầu theo timing nháp |
-| Storytelling | 8.5 | Miami → Berlin → Miami → chú thích Brazil |
-| Plot twist | 8.5 | Footnote khối chú thích Brazil chuyển từ quyền mời sang quyền ủng hộ |
-| Giữ chân | 8.5 | Quay lại chứng cứ ở trang London, hồ sơ Miami, chú thích Brazil và trang cuối Doral |
-| Phù hợp kênh | 8 | Điều tra một văn kiện sau vụ việc có thật, định dạng thời sự ngắn |
-| Tổng thể | 8.5 | Ba lớp quyền cân nhau và được trả lời ở đoạn kết |
-| Điểm TB | **8.4** | 75.5 / 9, làm tròn một chữ số |
+| Tiêu chí | Điểm |
+|---|---:|
+| Chủ đề | 8,5 |
+| Chiều sâu khoa học và kiểm chứng | 8,5 |
+| Tính bí ẩn | 7,5 |
+| Hook | 9,0 |
+| Storytelling | 9,0 |
+| Plot twist | 9,0 |
+| Giữ chân | 8,5 |
+| Phù hợp kênh | 8,5 |
+| Tổng thể | 8,5 |
+| Điểm TB | **8,6** (77 ÷ 9) |
 
-**3–15–30:** 00:00 đồ họa tài liệu cận cảnh có chuyển động, 00:04 manh mối Nam Phi và thành viên thứ hai lên hình, câu hỏi trung tâm nằm trong G02 trước 00:28 theo mốc dự kiến. 00:35 nhận diện và intro đọc đúng câu chuẩn. cue đăng ký cuối đặt CTA sau câu kết hồ sơ.
+Ảnh bìa dùng WHO RUNS THE G20?, cận trang văn kiện và hai nhãn biên tập SOUTH AFRICA / ?. Nếu chưa xác nhận quyền bản chụp, dùng đồ họa tự dựng có nhãn SOURCE SUMMARY.
 
-**Hình dự kiến:** 538 giây đồ họa có chuyển động mang thông tin, 0 giây cảnh chỉ chữ nếu dựng đúng CSV. G04 dùng avatar trên thẻ hồ sơ chuyển động. Nếu chèn ảnh/footage thật, thay cùng thời lượng, ghi lại tỉ lệ và căn cứ quyền. Không tính hai lần. Bản dựng thực tế chưa đo.
+Khung đầu có đồ họa tài liệu chuyển động. Câu hỏi trung tâm ở G02, dự kiến kết thúc trước 00:30. Thu thử để xác nhận. G04 bắt đầu nhận diện tại 00:35. G15 mở tên Brazil tại 04:23 theo mốc dự kiến. G24 mời đăng ký sau câu kết, tại 08:12.
 
-**Ảnh bìa:** WHO RUNS THE G20? Khung cận tài liệu và hai nhãn bên ngoài SOUTH AFRICA / ? để giữ phát hiện Brazil. Bản cơ sở là đồ họa tài liệu có ghi SOURCE SUMMARY. Dùng cùng bố cục ở giây đầu.
-
-**Điểm duyệt trước khi khóa:** Đọc thử G02 để bảo đảm nói xong câu hỏi trước 00:30. Kiểm vị trí chú thích Brazil và trang 8 trên màn hình điện thoại. Kiểm tốc độ đọc SRT, retime theo audio, rồi xuất lại CSV, chapter và ZIP. Rà lại văn kiện hoặc đính chính phát sinh ngay trước xuất bản.
-
-**Prompt cho Tèo**
-
-Rà V0.2 Who Really Runs the G20? của The Masked Archivist. Kiểm 3–15–30 và intro sau 00:30, kết hồ sơ trước CTA, mốc trở lại vật chứng, độ trung thực của trang 1/8 Doral và chú thích Brazil. Phân biệt tư cách thành viên, lời mời và việc ủng hộ văn kiện. Báo lỗi theo cue, kèm nguồn và đề xuất câu thay cụ thể. Kiểm SRT, phương án hình dự phòng và chấm đủ 10 mục, tính lại điểm TB. Đánh dấu riêng lỗi chặn thu, dựng, đăng.
+Dựng cơ sở bằng đồ họa động có thông tin và nhận diện được duyệt, dự kiến 0 giây cảnh chỉ có chữ. Đo lại tỉ lệ trên bản dựng. Đối chiếu trang 1 và 8 Doral, chú thích Hội đồng châu Âu và trang 1 London trước xuất. Căn toàn bộ mốc theo audio thật. Dùng phương án âm thanh khô khi chưa có Foley tự thu.
