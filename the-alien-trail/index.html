@@ -2759,7 +2759,7 @@ function buildEpisode(ep){
       const episodeCode = pad(n);
       const packagePath = n === 3 ? 'ban-giao/T03-Proxima' : `ban-giao/T${episodeCode}`;
       const handoffVersion = UPDATED_HANDOFF_EPISODES.has(n) ? 'v1.1' : 'v1.0';
-      const details = n === 3 ? ' · BLC1 · 13:40 dự kiến' : '';
+      const details = n === 3 ? ' · BLC1 · 13:40 dự kiến · Cập nhật 10:26 ngày 16/12/2026 (giờ Việt Nam)' : '';
       box.append(
         el('p',{class:'plan',text:'Hồ sơ '+handoffVersion+details}),
         el('p',{class:'plan'},
