@@ -13,15 +13,15 @@ Khung đầu là mặt cắt tàu lùi ra; câu hỏi mở tại 00:00:14.000; n
 | Tiêu chí | Điểm biên tập |
 |---|---:|
 | Chủ đề | 8,5 |
-| Chiều sâu khoa học | 8,0 |
+| Chiều sâu khoa học | 8,5 |
 | Tính bí ẩn | 8,0 |
 | Hook | 8,5 |
-| Storytelling | 8,5 |
+| Storytelling | 9,0 |
 | Plot twist | 8,5 |
-| Giữ chân | 8,0 |
+| Giữ chân | 8,5 |
 | Phù hợp kênh | 9,0 |
 | Tổng thể | 8,5 |
-| Điểm TB | **8,4** |
+| Điểm TB | **8,6** |
 
 ## Dựng và nghiệm thu
 
@@ -31,3 +31,5 @@ Khung đầu là mặt cắt tàu lùi ra; câu hỏi mở tại 00:00:14.000; n
 - Kiểm so khớp bản dựng với câu neo, giữ nhận diện sau 00:30 và CTA sau câu kết. Căn mốc SRT, chapter và cue theo bản thu thực tế trước xuất bản.
 
 V1.1 rút lời ở cue 3.1 và 3.3. Sơ đồ tiếp tục thể hiện chuyển động của cánh lái và góc chúi. Giữ một câu chuyển duy nhất trước ngày 4/9.
+
+Chốt thu và dựng V1.1 ngày 16/12/2026. Điểm trung bình 77 ÷ 9, làm tròn một chữ số.
