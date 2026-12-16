@@ -1,0 +1,73 @@
+If we ever hear from another world, one of our first questions will be for someone here on Earth. Did you hear it too?
+
+One September night, two radio telescopes an ocean apart were pointed at the same star. Both picked up a signal. How could they tell if it came from the star?
+
+In the observing notes from Jodrell Bank in England, the whole episode takes up barely a sentence. The name of the star. A few minutes of excitement. And then the search moved on.
+
+The star was EQ Pegasi. What happened in those few minutes helps explain why, after years of searching for a signal that someone else could hear, the astronomers had to find a place where they could hear nothing at all.
+
+Just a few nights earlier, the team in England had heard from a spacecraft that left Earth in 1972. Pioneer 10 was already well beyond the orbit of Pluto, roughly ten billion kilometers from home.
+
+Arecibo, in Puerto Rico, could still pick up the faint transmission. And on two nights in September, so could Jodrell Bank. For a team preparing to listen for another civilization, the best way to test the equipment was to listen for our own.
+
+With Pioneer, they knew where to look. They knew there was a transmitter. They could even follow the slight change in its frequency as the spacecraft moved. With EQ Pegasi, they had to work backwards.
+
+They had a direction on the sky and a thin line on a screen. Somewhere along that line of sight lay a nearby star. Much closer to home, satellites were passing overhead.
+
+On an ordinary photograph, you might see a satellite trail cross a star and know at once that one was far in front of the other. A line on a radio display gives you no such sense of depth.
+
+Where do you begin when you have a signal and no idea how far it has traveled? At Arecibo, the first place to look was sometimes just a few feet away. Inside the equipment itself.
+
+A fault in a receiver can leave a mark in a recording. Once it’s there, you can send the file to observatories all over the world. Every one of them will see the same mark.
+
+Project Phoenix had a way around that problem. In Puerto Rico, a receiver spent about five minutes at a time searching a small part of the radio spectrum. Signals it recognized were set aside. A second receiver measured the ones that remained.
+
+What crossed the Atlantic was a description of what to look for. The Lovell Telescope in England was already following the same star. It could make a fresh observation while the signal was still there.
+
+A problem in a receiver in Puerto Rico was unlikely to turn up inside another receiver in England. But the two teams had a curious arrangement. To find the same signal, they would deliberately tune their instruments to different frequencies.
+
+In its account of the search, Jodrell Bank gives an example. The frequency they listened for in England was about two thousand hertz lower. That small difference had a great deal to do with where the two telescopes stood.
+
+Think of the sudden drop in the pitch of a siren as an ambulance passes you. The driver hasn’t changed the sound. A moment ago the ambulance was coming toward you. Now it’s moving away.
+
+Radio waves carry a similar trace of motion. And the two telescopes, firmly anchored to the ground, were moving too. As Earth turned, one observatory could be traveling toward the star a little faster than the other.
+
+The astronomers could calculate the difference in advance. They could tell their colleagues in England where a signal from a distant star ought to appear. And on the night they followed EQ Pegasi, the second telescope found something.
+
+For most of the night, the search could move on to the next group of frequencies while the two receivers checked what they had found. A detection at both sites was reason to interrupt that rhythm.
+
+Now there was a prediction anyone could understand. If the signal was coming from the star, it should fade as the most sensitive part of the telescope’s beam moved away from it. They could even estimate how much it should fade.
+
+For several minutes, the observers had watched a signal persist. Now they had a reason to hope it would disappear. Astronomer Seth Shostak recalled what happened when the telescope pointed away from EQ Pegasi.
+
+The signal was still there.
+
+The distance between the two observatories had seemed so reassuring. What could go wrong in a room at Arecibo and leave a trace in England? Now there was a different question. How far above the Atlantic would you have to go to see both shores?
+
+From the right orbit, a satellite could be in view of both telescopes. And a dish can pick up a strong transmission coming in from the side, even while it’s trained on a distant star.
+
+Shostak considered a satellite the most likely explanation. Identifying one would take another piece of evidence, a match between a particular transmitter, its path across the sky and the signal in the recording. His account leaves the satellite unnamed.
+
+What the team knew was enough to move on. The two observatories had agreed that something was there. It took a look at the sky beside the star to show how easily we could be mistaken about where it was.
+
+Imagine telling the story of that night with just two pictures. One shows the signal at Arecibo. The other shows the detection in England. Suppose each picture captures exactly what the observers saw.
+
+You could put them side by side on the front page of a newspaper. Every detail in the pictures could be accurate. And the one observation that would change your mind about the story would be missing.
+
+Years later, another search, in the direction of Proxima Centauri, turned on what lay outside a narrow frame. A signal that appeared to be unique had close relatives elsewhere in the radio spectrum. They helped researchers trace it back to technology on Earth.
+
+For Proxima, you had to widen the picture to see the frequencies on either side. For EQ Pegasi, you had to let the recording run a little longer. In both cases, the most convincing picture would have been the easiest one to misunderstand.
+
+That’s why the records have to outlive the excitement of a discovery. Which way was the dish pointing? What else was the receiver picking up? Someone who wasn’t there, working years later, may be the first person to know which question to ask.
+
+There is one last detail in the account from Jodrell Bank. It concerns all the signals we never hear about. The faint ones that caught the attention of a receiver in Puerto Rico and went no further.
+
+Suppose Arecibo had been working alone. Every time a faint line looked promising, the telescope might have to interrupt its search, turn away from the star and check again. Imagine doing that over and over, through a night crowded with interference.
+
+There was a simple way to save time. Set the receiver to flag only stronger signals. There would be fewer false alarms. But somewhere among the faint signals you chose to ignore might be the very one you came to find.
+
+With Jodrell Bank following up those faint leads, Arecibo could keep searching. The presence of a second telescope had changed something long before the two instruments ever agreed on a signal. It had changed how faint a signal the search could afford to take seriously.
+
+We remember the few minutes when both telescopes were listening to EQ Pegasi. It’s harder to picture all the hours when nothing remarkable happened in England, and the search in Puerto Rico quietly moved on to the next frequency.
+
+Did you hear it too? One day, the answer to that question may change everything we know about our place in the universe. But before anyone can ask it, somewhere on Earth a telescope has to catch the faintest whisper. This is The Alien Trail.

@@ -1,0 +1,646 @@
+1
+00:00:00,000 --> 00:00:02,971
+Nếu một ngày chúng ta nhận được tín hiệu
+
+2
+00:00:03,011 --> 00:00:04,587
+từ một thế giới khác,
+
+3
+00:00:04,627 --> 00:00:07,452
+có lẽ một trong những câu hỏi đầu tiên
+
+4
+00:00:07,492 --> 00:00:10,536
+sẽ dành cho một người ngay trên Trái Đất.
+
+5
+00:00:10,576 --> 00:00:12,960
+Ở bên ấy, có nghe thấy gì không?
+
+6
+00:00:13,000 --> 00:00:18,381
+Một đêm tháng Chín, hai chiếc
+kính thiên văn ở hai bờ Đại Tây
+
+7
+00:00:18,421 --> 00:00:23,976
+Dương cùng hướng về một ngôi sao.
+Cả hai đều thu được tín hiệu.
+
+8
+00:00:24,016 --> 00:00:28,960
+Làm sao biết tín hiệu ấy có
+thật sự đến từ ngôi sao kia?
+
+9
+00:00:29,000 --> 00:00:34,729
+Trong bản tường thuật của
+đài Jodrell Bank ở Anh,
+
+10
+00:00:34,769 --> 00:00:41,652
+câu chuyện ấy chỉ chiếm vỏn
+vẹn một dòng. Tên một ngôi sao.
+
+11
+00:00:41,692 --> 00:00:46,960
+Vài phút xôn xao. Rồi
+cuộc tìm kiếm tiếp tục.
+
+12
+00:00:47,000 --> 00:00:49,795
+Ngôi sao ấy mang tên EQ Pegasi.
+
+13
+00:00:49,835 --> 00:00:54,669
+Điều xảy ra trong vài phút
+ngắn ngủi ấy nghe có vẻ lạ.
+
+14
+00:00:54,709 --> 00:01:01,226
+Sau bao năm tìm kiếm một tín hiệu mà
+cả hai đài đều có thể nghe thấy, giờ
+
+15
+00:01:01,266 --> 00:01:07,960
+đây các nhà thiên văn lại cần tìm một
+khoảng trời nơi tín hiệu ấy biến mất.
+
+16
+00:01:11,000 --> 00:01:15,989
+Chỉ vài đêm trước đó, đài
+quan sát ở Anh đã nhận được
+
+17
+00:01:16,029 --> 00:01:20,739
+tín hiệu của một con tàu
+rời Trái Đất từ năm 1972.
+
+18
+00:01:20,779 --> 00:01:25,676
+Pioneer 10 khi ấy đã vượt
+xa quỹ đạo Sao Diêm Vương,
+
+19
+00:01:25,716 --> 00:01:29,960
+cách nơi nó khởi hành
+khoảng mười tỷ kilômét.
+
+20
+00:01:30,000 --> 00:01:36,093
+Chiếc kính ở Arecibo, Puerto Rico,
+vẫn thu được tín hiệu yếu ớt ấy.
+
+21
+00:01:36,133 --> 00:01:40,513
+Trong hai đêm tháng Chín,
+Jodrell Bank cũng vậy.
+
+22
+00:01:40,553 --> 00:01:46,646
+Trước khi lắng nghe một nền văn
+minh khác, các nhà thiên văn đã thử
+
+23
+00:01:46,686 --> 00:01:52,960
+những chiếc máy thu của mình bằng
+tín hiệu do chính con người gửi đi.
+
+24
+00:01:53,000 --> 00:01:59,904
+Với Pioneer, họ biết phải hướng kính
+về đâu. Biết ở đó có một máy phát.
+
+25
+00:01:59,944 --> 00:02:05,787
+Thậm chí, họ còn theo dõi được
+tần số thay đổi từng chút một
+
+26
+00:02:05,827 --> 00:02:11,960
+khi con tàu di chuyển. Đến EQ
+Pegasi, họ phải lần ngược từ đầu.
+
+27
+00:02:12,000 --> 00:02:18,639
+Họ có một hướng nhìn trên bầu trời
+và một vệt mảnh trên màn hình.
+
+28
+00:02:18,679 --> 00:02:22,787
+Phía xa, theo hướng ấy, là một ngôi sao.
+
+29
+00:02:22,827 --> 00:02:28,960
+Còn ở gần chúng ta hơn rất nhiều,
+những vệ tinh vẫn bay qua.
+
+30
+00:02:29,000 --> 00:02:31,380
+Trong một bức ảnh chụp đêm,
+
+31
+00:02:31,420 --> 00:02:36,651
+đôi khi vệt sáng của một vệ
+tinh cắt ngang qua một ngôi sao.
+
+32
+00:02:36,691 --> 00:02:42,787
+Nhìn bức ảnh, ta vẫn biết giữa chúng
+là cả một khoảng không mênh mông.
+
+33
+00:02:42,827 --> 00:02:45,120
+Còn trên màn hình máy thu,
+
+34
+00:02:45,160 --> 00:02:49,960
+vệt tín hiệu không cho ta
+biết nguồn phát ở gần hay xa.
+
+35
+00:02:53,000 --> 00:03:01,245
+Khi chưa biết tín hiệu đã vượt qua bao
+nhiêu năm ánh sáng để đến với mình,
+
+36
+00:03:01,285 --> 00:03:05,332
+ta sẽ bắt đầu tìm từ đâu? Ở Arecibo,
+
+37
+00:03:05,372 --> 00:03:11,960
+có khi nơi đầu tiên cần xem
+xét lại ở ngay trong phòng máy.
+
+38
+00:03:12,000 --> 00:03:18,791
+Một trục trặc trong máy thu có
+thể để lại một vệt trên bản ghi.
+
+39
+00:03:18,831 --> 00:03:26,477
+Khi ấy, dù có gửi bản ghi này đến
+bao nhiêu đài quan sát trên thế giới,
+
+40
+00:03:26,517 --> 00:03:30,960
+ở đâu người ta cũng sẽ thấy cùng một vệt.
+
+41
+00:03:31,000 --> 00:03:37,108
+Dự án Phoenix có một cách để kiểm
+tra điều đó. Tại Puerto Rico,
+
+42
+00:03:37,148 --> 00:03:44,314
+cứ khoảng năm phút, máy thu lại dò
+xong một phần nhỏ của dải tần vô tuyến.
+
+43
+00:03:44,354 --> 00:03:49,021
+Những tín hiệu quen thuộc
+được gạt sang một bên.
+
+44
+00:03:49,061 --> 00:03:52,960
+Một máy thu khác đo kỹ những gì còn lại.
+
+45
+00:03:53,000 --> 00:03:59,773
+Thứ được gửi qua Đại Tây Dương là
+những đặc điểm giúp người ta tìm lại
+
+46
+00:03:59,813 --> 00:04:06,778
+tín hiệu. Ở Anh, kính thiên văn Lovell
+đã hướng sẵn về cùng ngôi sao ấy.
+
+47
+00:04:06,818 --> 00:04:11,960
+Họ có thể tự mình quan sát
+ngay khi tín hiệu vẫn còn.
+
+48
+00:04:12,000 --> 00:04:19,424
+Một trục trặc bên trong máy thu ở
+Puerto Rico khó lòng lặp lại trong chiếc
+
+49
+00:04:19,464 --> 00:04:26,491
+máy thu tận nước Anh. Nhưng giữa hai
+đài còn có một thỏa thuận khá lạ.
+
+50
+00:04:26,531 --> 00:04:32,960
+Để tìm cùng một tín hiệu, họ chủ
+động dò ở hai tần số khác nhau.
+
+51
+00:04:36,000 --> 00:04:42,891
+Trong bản tường thuật về đợt quan
+sát, Jodrell Bank nêu một ví dụ.
+
+52
+00:04:42,931 --> 00:04:50,029
+Tần số họ cần dò ở Anh thấp hơn
+khoảng hai nghìn hertz. Sự khác biệt
+
+53
+00:04:50,069 --> 00:04:56,960
+nhỏ ấy bắt nguồn từ chính vị trí
+của hai chiếc kính trên Trái Đất.
+
+54
+00:04:57,000 --> 00:05:03,522
+Có lẽ bạn đã từng nghe tiếng còi
+xe cứu thương bỗng trầm xuống khi
+
+55
+00:05:03,562 --> 00:05:10,378
+chiếc xe vừa đi qua. Tiếng còi phát
+ra vẫn vậy. Chỉ một thoáng trước,
+
+56
+00:05:10,418 --> 00:05:15,960
+chiếc xe còn đang tiến về
+phía bạn. Giờ nó đã đi xa dần.
+
+57
+00:05:16,000 --> 00:05:22,505
+Sóng vô tuyến cũng mang theo dấu vết
+của chuyển động. Và hai chiếc kính
+
+58
+00:05:22,545 --> 00:05:29,233
+tưởng như đứng yên trên mặt đất cũng
+đang chuyển động. Khi Trái Đất quay,
+
+59
+00:05:29,273 --> 00:05:35,960
+có lúc một đài quan sát tiến về phía
+ngôi sao nhanh hơn đài kia một chút.
+
+60
+00:05:36,000 --> 00:05:42,345
+Độ chênh lệch ấy có thể tính trước
+được. Nhờ đó, người ta biết phải
+
+61
+00:05:42,385 --> 00:05:49,106
+tìm ở đâu trên dải tần bên Anh nếu
+tín hiệu đến từ một ngôi sao xa xôi.
+
+62
+00:05:49,146 --> 00:05:55,960
+Và đêm họ dõi theo EQ Pegasi, chiếc
+kính thứ hai cũng thu được tín hiệu.
+
+63
+00:05:59,000 --> 00:06:03,917
+Trong lúc hai máy thu kiểm
+tra những gì vừa tìm thấy,
+
+64
+00:06:03,957 --> 00:06:10,066
+cuộc tìm kiếm ở Arecibo vẫn có thể
+tiếp tục trên một dải tần khác.
+
+65
+00:06:10,106 --> 00:06:14,105
+Chỉ khi cả hai nơi cùng
+phát hiện tín hiệu,
+
+66
+00:06:14,145 --> 00:06:17,960
+người ta mới cần dừng việc dò tìm ấy lại.
+
+67
+00:06:18,000 --> 00:06:22,725
+Lúc này, điều họ chờ đợi
+lại rất dễ hình dung.
+
+68
+00:06:22,765 --> 00:06:26,172
+Nếu tín hiệu phát đi từ ngôi sao,
+
+69
+00:06:26,212 --> 00:06:33,573
+nó sẽ yếu dần khi ngôi sao rời khỏi
+vùng mà chiếc kính thu sóng rõ nhất.
+
+70
+00:06:33,613 --> 00:06:39,960
+Thậm chí, người ta còn có thể
+ước tính nó sẽ yếu đi bao nhiêu.
+
+71
+00:06:40,000 --> 00:06:45,906
+Suốt mấy phút liền, vệt tín hiệu là
+lý do để người ta tiếp tục dõi theo.
+
+72
+00:06:45,946 --> 00:06:51,851
+Giờ đây, điều khiến họ hy vọng nhất
+lại là một màn hình trống. Nhà thiên
+
+73
+00:06:51,891 --> 00:06:57,960
+văn Seth Shostak kể lại điều đã xảy
+ra khi chiếc kính quay khỏi EQ Pegasi.
+
+74
+00:06:58,000 --> 00:07:00,960
+Tín hiệu vẫn còn.
+
+75
+00:07:04,000 --> 00:07:09,905
+Khoảng cách giữa hai đài
+từng khiến người ta yên tâm.
+
+76
+00:07:09,945 --> 00:07:17,942
+Một sự cố trong phòng máy ở Arecibo
+làm sao để lại dấu vết tận nước Anh?
+
+77
+00:07:17,982 --> 00:07:24,547
+Giờ đây, câu hỏi đã khác. Từ
+độ cao nào trên Đại Tây Dương,
+
+78
+00:07:24,587 --> 00:07:27,960
+ta có thể nhìn thấy cả hai bờ?
+
+79
+00:07:28,000 --> 00:07:30,520
+Từ một quỹ đạo thích hợp,
+
+80
+00:07:30,560 --> 00:07:35,836
+một vệ tinh có thể nằm trong
+tầm nhìn của cả hai đài.
+
+81
+00:07:35,876 --> 00:07:41,545
+Ngay cả khi chiếc kính đang
+hướng về một ngôi sao rất xa,
+
+82
+00:07:41,585 --> 00:07:46,960
+nó vẫn có thể thu được sóng
+đủ mạnh từ một hướng khác.
+
+83
+00:07:47,000 --> 00:07:51,501
+Theo Shostak, nhiều khả
+năng đó là một vệ tinh.
+
+84
+00:07:51,541 --> 00:07:56,798
+Muốn biết chính xác vệ tinh
+nào, còn phải đối chiếu tín
+
+85
+00:07:56,838 --> 00:08:02,379
+hiệu thu được với máy phát và
+đường bay của nó vào đêm ấy.
+
+86
+00:08:02,419 --> 00:08:07,960
+Trong lời kể của ông, không
+có tên một vệ tinh cụ thể nào.
+
+87
+00:08:08,000 --> 00:08:13,454
+Những gì biết được khi ấy đã đủ
+để họ tiếp tục cuộc tìm kiếm.
+
+88
+00:08:13,494 --> 00:08:16,555
+Hai đài cùng xác nhận có tín hiệu.
+
+89
+00:08:16,595 --> 00:08:22,935
+Phải đến khi nhìn sang khoảng trời
+bên cạnh ngôi sao, người ta mới nhận
+
+90
+00:08:22,975 --> 00:08:28,960
+ra mình có thể nhầm về nơi phát đi
+tín hiệu ấy dễ dàng đến thế nào.
+
+91
+00:08:32,000 --> 00:08:35,560
+Hãy thử kể lại đêm ấy bằng hai bức ảnh.
+
+92
+00:08:35,600 --> 00:08:39,880
+Một bức ghi lại lúc
+Arecibo phát hiện tín hiệu.
+
+93
+00:08:39,920 --> 00:08:44,380
+Bức kia ghi lại lúc đài
+bên Anh cũng thu được nó.
+
+94
+00:08:44,420 --> 00:08:49,960
+Giả sử cả hai bức ảnh đều chân
+thực, và đều được chọn rất kỹ.
+
+95
+00:08:50,000 --> 00:08:55,355
+Ta có thể đặt chúng cạnh nhau
+trên trang nhất một tờ báo.
+
+96
+00:08:55,395 --> 00:08:59,913
+Từng chi tiết trong hai
+bức ảnh đều có thể đúng.
+
+97
+00:08:59,953 --> 00:09:04,937
+Chỉ thiếu một lần quan sát.
+Lần quan sát có thể khiến
+
+98
+00:09:04,977 --> 00:09:09,960
+người đọc hiểu toàn bộ câu
+chuyện theo một cách khác.
+
+99
+00:09:10,000 --> 00:09:15,035
+Nhiều năm sau, trong cuộc tìm
+kiếm về hướng Proxima Centauri,
+
+100
+00:09:15,075 --> 00:09:21,092
+manh mối cũng nằm ngoài một khung hình
+hẹp. Tín hiệu tưởng như chỉ có một
+
+101
+00:09:21,132 --> 00:09:26,985
+lại có cả một họ tín hiệu tương tự
+ở những tần số khác. Chính những dấu
+
+102
+00:09:27,025 --> 00:09:32,960
+vết ấy đã giúp các nhà nghiên cứu lần
+về nguồn gốc của nó trên Trái Đất.
+
+103
+00:09:33,000 --> 00:09:39,951
+Với Proxima, phải mở rộng bức ảnh
+mới thấy những tần số nằm hai bên.
+
+104
+00:09:39,991 --> 00:09:44,916
+Với EQ Pegasi, phải xem
+thêm vài phút tiếp theo.
+
+105
+00:09:44,956 --> 00:09:50,489
+Trong cả hai câu chuyện,
+bức ảnh dễ khiến chúng ta tin
+
+106
+00:09:50,529 --> 00:09:55,960
+nhất cũng là bức ảnh dễ
+khiến chúng ta hiểu lầm nhất.
+
+107
+00:09:56,000 --> 00:10:01,187
+Bởi vậy, khi niềm háo hức
+của một phát hiện đã qua đi,
+
+108
+00:10:01,227 --> 00:10:07,555
+những bản ghi vẫn cần được giữ lại.
+Lúc ấy kính đang hướng về đâu?
+
+109
+00:10:07,595 --> 00:10:12,497
+Máy thu còn ghi nhận được
+gì? Có khi nhiều năm sau,
+
+110
+00:10:12,537 --> 00:10:18,960
+một người không có mặt trong đêm
+ấy mới nghĩ ra câu hỏi cần đặt ra.
+
+111
+00:10:22,000 --> 00:10:28,627
+Trong bản tường thuật của Jodrell Bank
+còn một chi tiết ít được nhắc đến.
+
+112
+00:10:28,667 --> 00:10:35,474
+Nó liên quan đến những tín hiệu mà
+chúng ta hầu như chẳng bao giờ được nghe
+
+113
+00:10:35,514 --> 00:10:41,960
+kể. Những tín hiệu yếu ớt chỉ vừa đủ
+khiến máy thu ở Puerto Rico chú ý.
+
+114
+00:10:42,000 --> 00:10:45,448
+Giả sử Arecibo phải làm việc một mình.
+
+115
+00:10:45,488 --> 00:10:49,651
+Mỗi khi một vệt mờ có
+vẻ đáng chú ý xuất hiện,
+
+116
+00:10:49,691 --> 00:10:53,318
+người ta có thể phải dừng cuộc tìm kiếm,
+
+117
+00:10:53,358 --> 00:10:57,074
+quay kính khỏi ngôi sao rồi kiểm tra lại.
+
+118
+00:10:57,114 --> 00:11:03,960
+Trong một đêm có vô số tín hiệu nhiễu,
+họ sẽ phải làm như thế bao nhiêu lần?
+
+119
+00:11:04,000 --> 00:11:08,191
+Có một cách đơn giản
+để tiết kiệm thời gian.
+
+120
+00:11:08,231 --> 00:11:15,430
+Chỉ yêu cầu máy thu báo khi tín hiệu
+đủ mạnh. Số lần báo động nhầm sẽ ít đi.
+
+121
+00:11:15,470 --> 00:11:20,883
+Nhưng biết đâu, giữa những
+vệt mờ mà ta buộc phải bỏ qua,
+
+122
+00:11:20,923 --> 00:11:25,960
+lại có chính tín hiệu mà ta
+đã dành bao năm tìm kiếm.
+
+123
+00:11:26,000 --> 00:11:31,085
+Khi có Jodrell Bank cùng kiểm
+tra những dấu vết mờ nhạt ấy,
+
+124
+00:11:31,125 --> 00:11:34,159
+Arecibo vẫn có thể tiếp tục dò tìm.
+
+125
+00:11:34,199 --> 00:11:39,198
+Từ trước khi cả hai chiếc kính
+cùng thu được một tín hiệu,
+
+126
+00:11:39,238 --> 00:11:44,238
+chiếc kính thứ hai đã làm thay
+đổi cuộc tìm kiếm. Giờ đây,
+
+127
+00:11:44,278 --> 00:11:49,960
+người ta có thể dành sự chú ý cho
+cả những tín hiệu yếu hơn trước.
+
+128
+00:11:50,000 --> 00:11:57,635
+Chúng ta nhớ vài phút ngắn ngủi khi
+cả hai đài cùng hướng về EQ Pegasi.
+
+129
+00:11:57,675 --> 00:12:04,244
+Ít ai nghĩ đến những giờ dài
+bên Anh chẳng có gì khác thường,
+
+130
+00:12:04,284 --> 00:12:10,960
+còn ở Puerto Rico, chiếc kính
+khổng lồ vẫn tiếp tục lắng nghe.
+
+131
+00:12:11,000 --> 00:12:17,107
+Ở bên ấy, có nghe thấy gì không? Một
+ngày nào đó, câu trả lời có thể làm
+
+132
+00:12:17,147 --> 00:12:23,592
+thay đổi tất cả những gì chúng ta từng
+nghĩ về vị trí của mình trong vũ trụ.
+
+133
+00:12:23,632 --> 00:12:29,234
+Và để có được ngày ấy, có lẽ trước
+hết, chúng ta phải đủ kiên nhẫn
+
+134
+00:12:29,274 --> 00:12:34,960
+lắng nghe cả những tiếng thì thầm
+nhỏ nhất. Đây là The Alien Trail.
