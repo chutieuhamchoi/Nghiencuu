@@ -1,0 +1,370 @@
+{
+ "version": "1.0",
+ "updated": "2026-12-16",
+ "season": "Season 1 · The Search for a Signal",
+ "brief": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/music/TAT-Music-Brief-S1.md",
+ "identity": "Patient, precise, slightly cold, human underneath. Think of an observatory control room at 3 a.m.: warm analog pads, a low felt piano, bowed strings or bowed metal used as texture, and a soft pulse that feels like a clock rather than a heartbeat. Minimal melody; harmony moves slowly. Nothing that sounds like a signal, a beep, a radar ping, static, a theremin or a \"UFO\" cliché.",
+ "key_tempo": "D minor / D Dorian · 72 BPM",
+ "parts": [
+  {
+   "code": "M01",
+   "name": "Signature motif",
+   "use": "Mở tập (0–3 s hoặc sau câu hỏi mở), kết tập, end card, Short AI",
+   "deliver": "3 s · 6 s · 12 s",
+   "status": "done",
+   "bgm": "BGM-THM-001",
+   "prompt": "Instrumental signature motif for a science documentary channel, 12 seconds, D minor, 72 BPM. A felt piano plays a simple, memorable 5-note figure that rises, then falls, over a soft warm analog pad. The last note lands on the fifth (A) and stays unresolved, with a natural decay tail. Mood: calm, precise, curious, quietly serious. No drums, no percussion, no vocals, no synth beeps, no radio static, no theremin, no whooshes, no sci-fi sound effects.",
+   "style": "instrumental, felt piano, analog pad, minimal, documentary, calm, precise, D minor, 72 bpm, no drums, no vocals",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Motif nhận diện 4–5 nốt piano nỉ trên pad analog. Ngắn, dễ nhớ, chỉ cần piano cũng nhận ra. Là chữ ký âm thanh của kênh, nối mở và kết mọi tập."
+  },
+  {
+   "code": "B01",
+   "name": "Investigate",
+   "use": "Giải thích, đặt câu hỏi, dựng phép đo (bed chính)",
+   "deliver": "2:30, lặp được, stems",
+   "status": "done",
+   "bgm": "BGM-INV-002",
+   "prompt": "Documentary underscore for narration, 2 minutes 30, loopable, D Dorian, 72 BPM. Warm analog pad, sparse low felt piano notes, very soft muted pulse like a clock. Minimal melody, slow harmonic movement, lots of space for a voice. Neutral and attentive, not mysterious. No beeps, static, radar pings, theremin or whooshes.",
+   "style": "instrumental, documentary underscore, analog pad, felt piano, soft muted pulse, minimal, D dorian, 72 bpm, loopable",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed trung tính dưới lời dẫn: pad ấm, vài nốt piano thưa, nhịp rất nhẹ như đồng hồ. Không giai điệu nổi, không cao trào, nhường hoàn toàn chỗ cho giọng đọc."
+  },
+  {
+   "code": "B05",
+   "name": "Hypothetical",
+   "use": "Mọi cảnh HYPOTHETICAL / MOCK DATA",
+   "deliver": "2:00, lặp được, stems",
+   "status": "done",
+   "bgm": "BGM-WON-002",
+   "prompt": "Underscore for a clearly hypothetical scenario, 2 minutes, loopable, A minor, 72 BPM. Celesta or glass-like mallets with a filtered thin pad, light and slightly unreal, clearly different in color from the main documentary beds. No beeps, no signal-like tones.",
+   "style": "instrumental, celesta, glass mallets, filtered pad, light, unreal, A minor, 72 bpm, loopable",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Màu nhạc riêng cho cảnh giả định: celesta, chuông thủy tinh, pad lọc mỏng. Sáng và hơi 'không thật', để tai người xem phân biệt giả lập với dữ liệu thật."
+  },
+  {
+   "code": "T02",
+   "name": "Evidence drop",
+   "use": "Ngay trước khi vật chứng lên hình lần đầu",
+   "deliver": "1 s rồi im",
+   "status": "done",
+   "bgm": "BGM-INV-002 · bản cắt T02",
+   "prompt": "One-second musical dropout: the pad and pulse pull back to silence with a short natural tail, so a voice can say \"look at this\" in silence.",
+   "style": "instrumental, pad, decay to silence, 1 second",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Khoảnh khắc nhạc rút về im trong khoảng 1 giây ngay trước khi vật chứng lên hình, để câu 'look at…' vang trong im lặng."
+  },
+  {
+   "code": "B02",
+   "name": "Measure",
+   "use": "Sơ đồ, số liệu, so sánh hai bản ghi",
+   "deliver": "2:00, lặp được, stems",
+   "status": "done",
+   "bgm": "BGM-INV-003",
+   "prompt": "Analytical underscore, 2 minutes, loopable, D minor, 72 BPM. Steady soft pulse in eighth notes, muted plucked synth, thin pad. Feels like careful measurement and comparison. No melody, no risers, no data-like sounds.",
+   "style": "instrumental, analytical underscore, soft eighth-note pulse, muted pluck, thin pad, D minor, 72 bpm, loopable",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed phân tích: nhịp mềm đều, pluck tắt tiếng, pad mỏng. Cảm giác đo đạc và so sánh cẩn thận; không giai điệu."
+  },
+  {
+   "code": "B03",
+   "name": "Counter-evidence",
+   "use": "Phản biện, giả thuyết bị thử",
+   "deliver": "1:30, lặp được, stems",
+   "status": "done",
+   "bgm": "BGM-TEN-002",
+   "prompt": "Restrained tension underscore, 1 minute 30, loopable, D minor, 72 BPM. Low bowed strings or bowed metal sustain, slow dissonant suspensions that resolve back to the root, quiet pulse. Serious, not scary. No hits, no horror stingers, no sci-fi effects.",
+   "style": "instrumental, restrained tension, low bowed strings, bowed metal, suspensions, D minor, 72 bpm, loopable",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed phản biện: dây trầm kéo dài, hòa âm treo rồi trở về chủ âm. Nghiêm, căng vừa phải, không dọa."
+  },
+  {
+   "code": "B04",
+   "name": "Verdict",
+   "use": "Phần Verdict, kết luận có giới hạn",
+   "deliver": "1:30",
+   "status": "done",
+   "bgm": "BGM-RES-002",
+   "prompt": "Concluding underscore, 1 minute 30, F major moving to D minor, 72 BPM. Felt piano chords and warm pad, gentle lift in the middle, ends open and slightly unresolved. Honest and thoughtful, not triumphant.",
+   "style": "instrumental, felt piano chords, warm pad, reflective, open ending, F major to D minor, 72 bpm",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed kết luận: hợp âm piano nỉ và pad ấm, nâng nhẹ ở giữa, kết mở. Suy tư, trung thực, không ăn mừng."
+  },
+  {
+   "code": "B06",
+   "name": "Archive",
+   "use": "Hồ sơ lịch sử: Big Ear 1977, Phoenix, Navy 2004, điều trần",
+   "deliver": "2:00, lặp được, stems",
+   "status": "done",
+   "bgm": "BGM-MYS-002",
+   "prompt": "Archival underscore, 2 minutes, loopable, D minor, 72 BPM. Felt piano and soft strings with gentle tape saturation and warmth, a sense of old paper records and patient work. No retro sci-fi synths, no radio static.",
+   "style": "instrumental, felt piano, soft strings, tape saturation, warm, archival, D minor, 72 bpm, loopable",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed hồ sơ lịch sử: piano nỉ, dây nhẹ, độ ấm của băng từ. Gợi giấy tờ cũ và công việc kiên nhẫn; không màu sci-fi hoài cổ."
+  },
+  {
+   "code": "B07",
+   "name": "Worlds",
+   "use": "Chặng 3: Europa, Enceladus, Sao Hỏa, nguồn gốc sự sống",
+   "deliver": "2:30, lặp được, stems",
+   "status": "done",
+   "bgm": "BGM-WON-003",
+   "prompt": "Planetary underscore, 2 minutes 30, loopable, D Dorian, 72 BPM. Analog pad with bowed strings and soft wooden percussion, slow and spacious, a sense of distant icy and rocky worlds without sci-fi clichés. No beeps or whooshes.",
+   "style": "instrumental, analog pad, bowed strings, soft wooden percussion, spacious, D dorian, 72 bpm, loopable",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Bed các thế giới (chặng 3): pad analog, dây kéo, gõ gỗ nhẹ. Rộng và chậm, gợi Europa, Enceladus, Sao Hỏa mà không sáo rỗng."
+  },
+  {
+   "code": "T01",
+   "name": "Chapter turn",
+   "use": "Chuyển chương",
+   "deliver": "1,5 s và 3 s",
+   "status": "done",
+   "bgm": "BGM-THM-001 · bản cắt T01",
+   "prompt": "Two transition cues, 1.5 and 3 seconds, D minor: a soft piano note with pad swell that decays naturally. No whoosh.",
+   "style": "instrumental, single piano note, pad swell, natural decay, D minor",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Âm chuyển chương: một nốt piano với pad phồng nhẹ rồi tắt tự nhiên. Có bản 1,5 s và 3 s, đặt vừa khoảng giữ 3 s cuối chương."
+  },
+  {
+   "code": "E01",
+   "name": "Bridge / end card",
+   "use": "Câu chuyển sang tập sau và end card",
+   "deliver": "15 s và 25 s",
+   "status": "done",
+   "bgm": "BGM-THM-001 · bản ghép E01 (dựng thử)",
+   "prompt": "End-card cue, 15 and 25 second versions, D minor, 72 BPM. Builds gently from the B01 texture and ends on the signature motif.",
+   "style": "instrumental, analog pad, felt piano, gentle build, ends on signature motif, D minor, 72 bpm",
+   "exclude": "vocals, choir, drums, EDM, epic trailer hits, synth beeps, radio static, radar pings, sonar, morse, theremin, whooshes, sci-fi sound effects",
+   "desc": "Nhạc end card: dựng nhẹ từ chất liệu B01 và kết bằng motif M01. Có bản 15 s và 25 s."
+  }
+ ],
+ "rules": [
+  "Vật chứng lên hình lần đầu, hoặc lời dẫn bảo người xem nhìn: dùng T02 rồi tắt nhạc ít nhất 4 s.",
+  "Không đặt nhạc dưới âm thanh gốc (phiên điều trần nếu dùng) và dưới câu trích văn bản.",
+  "B05 chỉ dùng cho cảnh HYPOTHETICAL hoặc MOCK DATA; cảnh giả định không dùng bed khác.",
+  "Khoảng giữ 3 s cuối chương: giữ đuôi bed hoặc đặt T01; không cắt giữa phách.",
+  "Khoảng 50–60% thời lượng tập có nhạc. Đoạn mở trước câu hỏi giữ khô hoặc chỉ M01.",
+  "Lời dẫn khoảng −16 LUFS; bed thấp hơn lời 18–22 dB, ducking theo giọng. Bản trộn cuối khoảng −14 LUFS, true peak ≤ −1 dBTP.",
+  "Cấm mọi âm giống tín hiệu: bíp, sweep tần số, nhiễu vô tuyến, sonar, morse, theremin.",
+  "Ghi trong cue: Audio: B01 · in on \"…\" · −20 dB under voice · out on \"…\" (2 s fade). Chưa có tệp: B01 · MUSIC PENDING · owner track."
+ ],
+ "stages": [
+  {
+   "stage": "1 · Tín hiệu vô tuyến",
+   "eps": "01–04",
+   "bed": "B01 + B06",
+   "color": "Lạnh, nhiều pad"
+  },
+  {
+   "stage": "2 · Dấu vết công nghệ",
+   "eps": "06–10",
+   "bed": "B01 + B02",
+   "color": "Pulse rõ hơn"
+  },
+  {
+   "stage": "3 · Tìm sự sống",
+   "eps": "11–15",
+   "bed": "B07",
+   "color": "Thêm dây và gỗ"
+  },
+  {
+   "stage": "4 · Kiểm tra hồ sơ và xác minh",
+   "eps": "16–20",
+   "bed": "B01 + B03",
+   "color": "Ít lớp nhất"
+  }
+ ],
+ "map": [
+  {
+   "ep": "01",
+   "title": "Wow!",
+   "open": "Khô trên bản in, M01 sau câu hỏi",
+   "bed": "B06 → B01",
+   "tension": "Ch4 các nguyên nhân cạnh tranh",
+   "hypothetical": "Cue 5.5, 6.6",
+   "verdict": "B04",
+   "note": "Mùa mở bằng M01 bản 12 s"
+  },
+  {
+   "ep": "02",
+   "title": "Alien Signal",
+   "open": "M01 6 s sau câu hỏi",
+   "bed": "B01",
+   "tension": "Ch6 peryton",
+   "hypothetical": "—",
+   "verdict": "B04",
+   "note": "Không nhạc khi Petroff Fig. 1/2 lên lần đầu"
+  },
+  {
+   "ep": "03",
+   "title": "Proxima Centauri · kết Phần 1",
+   "open": "Khô trên vệt BLC1",
+   "bed": "B06 → B01; B02 cho so sánh",
+   "tension": "B03 khi đối chiếu khoảng cách tần số",
+   "hypothetical": "B05 cho sơ đồ và phép thử giả định",
+   "verdict": "B04; chuyển qua ánh sáng sao",
+   "note": "Căn theo cue T03 v1.0. Giữ khô trên vật chứng."
+  },
+  {
+   "ep": "04",
+   "title": "The Second Telescope",
+   "open": "M01 sau câu hỏi mở",
+   "bed": "B06 · B02",
+   "tension": "B03 trước khi đổi hướng kính",
+   "hypothetical": "B05 · minh họa giả định",
+   "verdict": "B04",
+   "note": "T04 v2.1 · Giữ im lặng sau cảnh 22. Kết không nhạc."
+  },
+  {
+   "ep": "06",
+   "title": "Tabby's Star",
+   "open": "Khô trên Kepler",
+   "bed": "B01 + B02",
+   "tension": "Ch3–4 giả thuyết",
+   "hypothetical": "—",
+   "verdict": "B04",
+   "note": "Không nhạc khi so màu"
+  },
+  {
+   "ep": "07",
+   "title": "Waste Heat",
+   "open": "M01",
+   "bed": "B02",
+   "tension": "Ch4 Arp 220 / bụi",
+   "hypothetical": "Minh họa thang city → galaxy",
+   "verdict": "B04",
+   "note": ""
+  },
+  {
+   "ep": "08",
+   "title": "Alien Industry",
+   "open": "Khô trên phổ Webb",
+   "bed": "B02",
+   "tension": "Ch5 nguồn gốc",
+   "hypothetical": "Phổ CFC mô hình",
+   "verdict": "B04",
+   "note": "Phổ đo thật khô"
+  },
+  {
+   "ep": "09",
+   "title": "ʻOumuamua",
+   "open": "Khô trên ảnh",
+   "bed": "B01",
+   "tension": "Ch4–5 giả thuyết lực đẩy",
+   "hypothetical": "Cánh buồm, hydro",
+   "verdict": "B04",
+   "note": "Không nhạc gợi chuyến bay"
+  },
+  {
+   "ep": "10",
+   "title": "Detect Earth",
+   "open": "M01",
+   "bed": "B02",
+   "tension": "—",
+   "hypothetical": "Người quan sát giả định",
+   "verdict": "B04",
+   "note": "Không \"tiếng radio\""
+  },
+  {
+   "ep": "11",
+   "title": "Look First",
+   "open": "M01",
+   "bed": "B07",
+   "tension": "Ch6 so sánh phép thử",
+   "hypothetical": "—",
+   "verdict": "B04",
+   "note": "Tập 9:00"
+  },
+  {
+   "ep": "12",
+   "title": "Europa",
+   "open": "Khô trên ảnh Galileo",
+   "bed": "B07 + B02",
+   "tension": "Ch5 radar",
+   "hypothetical": "Hai mô hình đại dương",
+   "verdict": "B04",
+   "note": ""
+  },
+  {
+   "ep": "13",
+   "title": "Enceladus",
+   "open": "Khô trên chùm phun",
+   "bed": "B07",
+   "tension": "Ch5 sinh học hay hóa học",
+   "hypothetical": "—",
+   "verdict": "B04",
+   "note": ""
+  },
+  {
+   "ep": "14",
+   "title": "Cheyava Falls",
+   "open": "Khô trên ảnh đá",
+   "bed": "B07",
+   "tension": "Ch4",
+   "hypothetical": "—",
+   "verdict": "B04",
+   "note": "Không nhạc dưới trích H264"
+  },
+  {
+   "ep": "15",
+   "title": "Life → Intelligence",
+   "open": "M01",
+   "bed": "B05 (ch2–3), B07 (kết)",
+   "tension": "—",
+   "hypothetical": "Cả tập",
+   "verdict": "B04",
+   "note": "Thí nghiệm tư duy"
+  },
+  {
+   "ep": "16",
+   "title": "Tic Tac",
+   "open": "Khô trên FLIR",
+   "bed": "B06 → B01",
+   "tension": "Ch4–5 hai bản ghi",
+   "hypothetical": "—",
+   "verdict": "B04",
+   "note": "Không nhạc dưới FLIR, GoFast, hình điều trần lần đầu"
+  },
+  {
+   "ep": "17",
+   "title": "Camera",
+   "open": "Khô trên GoFast",
+   "bed": "B02",
+   "tension": "Ch5 không có cự ly",
+   "hypothetical": "Cặp điểm gần/xa",
+   "verdict": "B04",
+   "note": ""
+  },
+  {
+   "ep": "18",
+   "title": "Alien Probe",
+   "open": "M01",
+   "bed": "B01",
+   "tension": "Ch3–4 IM1 và phản biện",
+   "hypothetical": "—",
+   "verdict": "B04",
+   "note": ""
+  },
+  {
+   "ep": "19",
+   "title": "Proof",
+   "open": "M01",
+   "bed": "B01",
+   "tension": "Ch4 Venus",
+   "hypothetical": "Ba tiêu đề giả định ch2",
+   "verdict": "B04",
+   "note": "Ch5 đổi bed theo hồ sơ"
+  },
+  {
+   "ep": "20",
+   "title": "Signal Returns",
+   "open": "Khô trên bản in, rồi B05",
+   "bed": "B05",
+   "tension": "Ch4 đối chiếu lịch sử",
+   "hypothetical": "Cả tập",
+   "verdict": "B04 → M01 12 s",
+   "note": "Khép mùa bằng M01 như T01"
+  }
+ ]
+}

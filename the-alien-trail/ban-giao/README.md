@@ -1,31 +1,37 @@
-# The Alien Trail · Hồ sơ bàn giao mùa 1 · phiên bản hiện hành
+# The Alien Trail · 14 tập chính · 17/12/2026
 
-Bảng cue đã căn theo lời nằm trực tiếp trong từng ZIP. Dùng cột time_in và time_out làm mốc làm việc dự kiến. [Bộ ZIP v0.3 để đối chiếu](https://github.com/chutieuhamchoi/Nghiencuu/blob/4badcfd1453e45bb3bee7e59ae8a37ffa22e135d/the-alien-trail/ban-giao/README.md).
+[Trang theo dõi](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#ke-hoach-20-tap) · [Kho tạm theo mã cũ](kho-tam-2026-12-17.md) · [Tra kịch bản cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html)
 
-T03 Proxima v1.1 dùng đoạn mở đã duyệt và mở Phần 2. Kế hoạch hiện có 19 video, giữ mã T06–T20 cho các hồ sơ đã bàn giao. [Rà soát v1.1 của các hồ sơ còn lại](../review/TAT-Review-V1.1-sau-cham-lai.md).
-
-19 ZIP hiện hành. Mỗi ZIP có tối thiểu kịch bản, lời thu, CSV, chapters, SRT tiếng Việt và README. Mốc được ước tính theo bản lời sửa ở 113 từ/phút, giữ các khoảng nghỉ cuối chương. Căn lại theo bản thu, khóa asset/credit trước khi xuất và đo master ở vòng dựng. Trạng thái “Sẵn sàng bàn giao sản xuất” là trạng thái bộ hồ sơ, chưa ghi nhận đã giao cho đối tác. 
-
-T14 thêm phép thử khoáng–hữu cơ. T08, T11, T15, T19 giữ định dạng tập ngắn. T17 đã rà quyền dùng biên tập cho 12 cue hình; xem nguồn và credit trong hồ sơ T17. T16 đã chuyển 17 cue còn lại sang thẻ hình tự dựng làm phương án chính. Bộ ZIP T16 có thêm tệp thẻ hình 16:9. [Quy trình](../QUY-TRINH.md) · [Review V1.0](../review/TAT-Review-V1.0-cham-diem-20-tap.md) · [Bản v0.2 đối chiếu](https://github.com/chutieuhamchoi/Nghiencuu/blob/820d7a4552373e85a12416ab6e83606106a38436/the-alien-trail/ban-giao/README.md)
+T01–T03 có gói bàn giao. T04 gộp đang chờ duyệt, không dùng ZIP T04 cũ cho tập mới. Từ T05 trở đi, không suy ra đường dẫn tệp từ mã phát mới. Các thư mục sản xuất cũ giữ nguyên để bảo toàn liên kết.
 
 | Tập | Hồ sơ | Thời lượng dự kiến | SRT tiếng Việt | Trạng thái | ZIP |
 |---|---|---:|---:|---|---|
 | T01 | [The Wow! Signal](T01/v1.0/README.md) | 12:52 | 96 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T01/TAT-01-Video-v1.0.zip) |
 | T02 | [What Would an Alien Signal Look Like?](T02/v1.1/README.md) | 12:20 | 86 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T02/TAT-02-Video-v1.1.zip) |
 | T03 | [BLC1: The Signal That Passed the Test](T03-Proxima/v1.1/README.md) | 13:40 | 105 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T03-Proxima/TAT-03-Video-v1.1.zip) |
-| T04 | [The Second Telescope](T04/v2.1/README.md) | 12:38 | 134 khối | Đã duyệt · Sẵn sàng bàn giao sản xuất | [Tải ZIP](T04/TAT-04-Video-v2.1.zip) |
-| T06 | [The Star That Kept Dimming](T06/v1.0/README.md) | 14:02 | 110 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T06/TAT-06-Video-v1.0.zip) |
-| T07 | [Where Would an Alien City Hide Its Heat?](T07/v1.1/README.md) | 12:30 | 101 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T07/TAT-07-Video-v1.1.zip) |
-| T08 | [Could We Detect Alien Industry?](T08/v1.1/README.md) | 09:33 · ngắn | 78 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T08/TAT-08-Video-v1.1.zip) |
-| T09 | [The Visitor Called ʻOumuamua](T09/v1.0/README.md) | 13:18 | 104 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T09/TAT-09-Video-v1.0.zip) |
-| T10 | [Could Another World Detect Earth?](T10/v1.1/README.md) | 12:39 | 103 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T10/TAT-10-Video-v1.1.zip) |
-| T11 | [Where Should We Look for Life First?](T11/v1.1/README.md) | 09:12 · ngắn | 78 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T11/TAT-11-Video-v1.1.zip) |
-| T12 | [What’s Beneath Europa’s Ice?](T12/v1.1/README.md) | 12:23 | 104 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T12/TAT-12-Video-v1.1.zip) |
-| T13 | [Can Enceladus Send Us a Sample?](T13/v1.1/README.md) | 12:13 | 97 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T13/TAT-13-Video-v1.1.zip) |
-| T14 | [The Case for Life on Mars](T14/v1.1/README.md) | 12:01 | 102 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T14/TAT-14-Video-v1.1.zip) |
-| T15 | [If We Find Life, How Close Are We to Finding Intelligence?](T15/v1.1/README.md) | 07:47 · ngắn | 65 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T15/TAT-15-Video-v1.1.zip) |
-| T16 | [The Tic Tac Encounter](T16/v1.1/README.md) | 13:36 | 112 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T16/TAT-16-Video-v1.1.zip) |
-| T17 | [What a UFO Camera Can’t Tell You](T17/v1.1/README.md) | 12:42 | 96 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T17/TAT-17-Video-v1.1.zip) |
-| T18 | [What Would an Alien Probe Leave Behind?](T18/v1.0/README.md) | 12:46 | 109 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T18/TAT-18-Video-v1.0.zip) |
-| T19 | [What Would Count as Proof?](T19/v1.0/README.md) | 10:58 · ngắn | 93 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T19/TAT-19-Video-v1.0.zip) |
-| T20 | [If the Signal Came Back Tonight](T20/v1.1/README.md) | 12:37 | 102 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T20/TAT-20-Video-v1.1.zip) |
+
+## 1 · Từ tín hiệu đến cái bóng
+
+- [T01 · The Wow! Signal](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-01) · Có ZIP
+- [T02 · What Would an Alien Signal Look Like?](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-02) · Có ZIP
+- [T03 · Did the Signal Really Come from Proxima Centauri?](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-03) · Có ZIP
+- [T04 · The Star That Kept Dimming](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-04) · Bản gộp v3.1 · 14:28 · Chờ duyệt
+
+## 2 · Những cuộc chạm trán
+
+- [T05 · Falcon Lake](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-05) · Lên kế hoạch
+- [T06 · Ariel School](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-06) · Lên kế hoạch
+- [T07 · The Tic Tac Encounter](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-07) · Lên kế hoạch · [Tham khảo T16 cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html#tap-16)
+- [T08 · Betty and Barney Hill](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-08) · Lên kế hoạch
+
+## 3 · Dấu vết tại hiện trường
+
+- [T09 · Shag Harbour](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-09) · Lên kế hoạch
+- [T10 · Kelly–Hopkinsville](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-10) · Lên kế hoạch
+- [T11 · Rendlesham Forest](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-11) · Lên kế hoạch
+
+## 4 · Những vị khách từ xa
+
+- [T12 · The Visitor Called ʻOumuamua](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-12) · Lên kế hoạch · [Tham khảo T09 cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html#tap-09)
+- [T13 · The Martian Meteorite · ALH84001](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-13) · Lên kế hoạch · [Tham khảo T14 cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html#tap-14)
+- [T14 · Cassini and Enceladus](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-14) · Lên kế hoạch · [Tham khảo T13 cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html#tap-13)

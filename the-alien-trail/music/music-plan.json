@@ -1,6 +1,6 @@
 {
  "version": "1.0",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "season": "Season 1 · The Search for a Signal",
  "brief": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/music/TAT-Music-Brief-S1.md",
  "identity": "Patient, precise, slightly cold, human underneath. Think of an observatory control room at 3 a.m.: warm analog pads, a low felt piano, bowed strings or bowed metal used as texture, and a soft pulse that feels like a clock rather than a heartbeat. Minimal melody; harmony moves slowly. Nothing that sounds like a signal, a beep, a radar ping, static, a theremin or a \"UFO\" cliché.",
@@ -151,28 +151,28 @@
  ],
  "stages": [
   {
-   "stage": "1 · Tín hiệu vô tuyến",
+   "stage": "1 · Từ tín hiệu đến cái bóng",
    "eps": "01–04",
-   "bed": "B01 + B06",
-   "color": "Lạnh, nhiều pad"
+   "bed": "Theo cue từng tập",
+   "color": "Theo hồ sơ"
   },
   {
-   "stage": "2 · Dấu vết công nghệ",
-   "eps": "06–10",
-   "bed": "B01 + B02",
-   "color": "Pulse rõ hơn"
+   "stage": "2 · Những cuộc chạm trán",
+   "eps": "05–08",
+   "bed": "Chưa chốt",
+   "color": "—"
   },
   {
-   "stage": "3 · Tìm sự sống",
-   "eps": "11–15",
-   "bed": "B07",
-   "color": "Thêm dây và gỗ"
+   "stage": "3 · Dấu vết tại hiện trường",
+   "eps": "09–11",
+   "bed": "Chưa chốt",
+   "color": "—"
   },
   {
-   "stage": "4 · Kiểm tra hồ sơ và xác minh",
-   "eps": "16–20",
-   "bed": "B01 + B03",
-   "color": "Ít lớp nhất"
+   "stage": "4 · Những vị khách từ xa",
+   "eps": "12–14",
+   "bed": "Chưa chốt",
+   "color": "—"
   }
  ],
  "map": [
@@ -198,173 +198,123 @@
   },
   {
    "ep": "03",
-   "title": "Proxima Centauri · kết Phần 1",
+   "title": "Proxima Centauri",
    "open": "Khô trên vệt BLC1",
    "bed": "B06 → B01; B02 cho so sánh",
    "tension": "B03 khi đối chiếu khoảng cách tần số",
    "hypothetical": "B05 cho sơ đồ và phép thử giả định",
    "verdict": "B04; chuyển qua ánh sáng sao",
-   "note": "Căn theo cue T03 v1.0. Giữ khô trên vật chứng."
+   "note": "Theo hồ sơ T03 v1.1"
   },
   {
    "ep": "04",
-   "title": "The Second Telescope",
-   "open": "M01 sau câu hỏi mở",
+   "title": "The Star That Kept Dimming",
+   "open": "M01 sau hook",
    "bed": "B06 · B02",
-   "tension": "B03 trước khi đổi hướng kính",
-   "hypothetical": "B05 · minh họa giả định",
+   "tension": "B03",
+   "hypothetical": "B05",
    "verdict": "B04",
-   "note": "T04 v2.1 · Giữ im lặng sau cảnh 22. Kết không nhạc."
+   "note": "Bản gộp v3.1 · Chờ duyệt"
+  },
+  {
+   "ep": "05",
+   "title": "Falcon Lake",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
+   "hypothetical": "—",
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "06",
-   "title": "Tabby's Star",
-   "open": "Khô trên Kepler",
-   "bed": "B01 + B02",
-   "tension": "Ch3–4 giả thuyết",
+   "title": "Ariel School",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
    "hypothetical": "—",
-   "verdict": "B04",
-   "note": "Không nhạc khi so màu"
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "07",
-   "title": "Waste Heat",
-   "open": "M01",
-   "bed": "B02",
-   "tension": "Ch4 Arp 220 / bụi",
-   "hypothetical": "Minh họa thang city → galaxy",
-   "verdict": "B04",
-   "note": ""
+   "title": "The Tic Tac Encounter",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
+   "hypothetical": "—",
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "08",
-   "title": "Alien Industry",
-   "open": "Khô trên phổ Webb",
-   "bed": "B02",
-   "tension": "Ch5 nguồn gốc",
-   "hypothetical": "Phổ CFC mô hình",
-   "verdict": "B04",
-   "note": "Phổ đo thật khô"
+   "title": "Betty and Barney Hill",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
+   "hypothetical": "—",
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "09",
-   "title": "ʻOumuamua",
-   "open": "Khô trên ảnh",
-   "bed": "B01",
-   "tension": "Ch4–5 giả thuyết lực đẩy",
-   "hypothetical": "Cánh buồm, hydro",
-   "verdict": "B04",
-   "note": "Không nhạc gợi chuyến bay"
+   "title": "Shag Harbour",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
+   "hypothetical": "—",
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "10",
-   "title": "Detect Earth",
-   "open": "M01",
-   "bed": "B02",
+   "title": "Kelly–Hopkinsville",
+   "open": "—",
+   "bed": "—",
    "tension": "—",
-   "hypothetical": "Người quan sát giả định",
-   "verdict": "B04",
-   "note": "Không \"tiếng radio\""
+   "hypothetical": "—",
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "11",
-   "title": "Look First",
-   "open": "M01",
-   "bed": "B07",
-   "tension": "Ch6 so sánh phép thử",
+   "title": "Rendlesham Forest",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
    "hypothetical": "—",
-   "verdict": "B04",
-   "note": "Tập 9:00"
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "12",
-   "title": "Europa",
-   "open": "Khô trên ảnh Galileo",
-   "bed": "B07 + B02",
-   "tension": "Ch5 radar",
-   "hypothetical": "Hai mô hình đại dương",
-   "verdict": "B04",
-   "note": ""
+   "title": "The Visitor Called ʻOumuamua",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
+   "hypothetical": "—",
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "13",
-   "title": "Enceladus",
-   "open": "Khô trên chùm phun",
-   "bed": "B07",
-   "tension": "Ch5 sinh học hay hóa học",
+   "title": "The Martian Meteorite · ALH84001",
+   "open": "—",
+   "bed": "—",
+   "tension": "—",
    "hypothetical": "—",
-   "verdict": "B04",
-   "note": ""
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   },
   {
    "ep": "14",
-   "title": "Cheyava Falls",
-   "open": "Khô trên ảnh đá",
-   "bed": "B07",
-   "tension": "Ch4",
-   "hypothetical": "—",
-   "verdict": "B04",
-   "note": "Không nhạc dưới trích H264"
-  },
-  {
-   "ep": "15",
-   "title": "Life → Intelligence",
-   "open": "M01",
-   "bed": "B05 (ch2–3), B07 (kết)",
+   "title": "Cassini and Enceladus",
+   "open": "—",
+   "bed": "—",
    "tension": "—",
-   "hypothetical": "Cả tập",
-   "verdict": "B04",
-   "note": "Thí nghiệm tư duy"
-  },
-  {
-   "ep": "16",
-   "title": "Tic Tac",
-   "open": "Khô trên FLIR",
-   "bed": "B06 → B01",
-   "tension": "Ch4–5 hai bản ghi",
    "hypothetical": "—",
-   "verdict": "B04",
-   "note": "Không nhạc dưới FLIR, GoFast, hình điều trần lần đầu"
-  },
-  {
-   "ep": "17",
-   "title": "Camera",
-   "open": "Khô trên GoFast",
-   "bed": "B02",
-   "tension": "Ch5 không có cự ly",
-   "hypothetical": "Cặp điểm gần/xa",
-   "verdict": "B04",
-   "note": ""
-  },
-  {
-   "ep": "18",
-   "title": "Alien Probe",
-   "open": "M01",
-   "bed": "B01",
-   "tension": "Ch3–4 IM1 và phản biện",
-   "hypothetical": "—",
-   "verdict": "B04",
-   "note": ""
-  },
-  {
-   "ep": "19",
-   "title": "Proof",
-   "open": "M01",
-   "bed": "B01",
-   "tension": "Ch4 Venus",
-   "hypothetical": "Ba tiêu đề giả định ch2",
-   "verdict": "B04",
-   "note": "Ch5 đổi bed theo hồ sơ"
-  },
-  {
-   "ep": "20",
-   "title": "Signal Returns",
-   "open": "Khô trên bản in, rồi B05",
-   "bed": "B05",
-   "tension": "Ch4 đối chiếu lịch sử",
-   "hypothetical": "Cả tập",
-   "verdict": "B04 → M01 12 s",
-   "note": "Khép mùa bằng M01 như T01"
+   "verdict": "—",
+   "note": "Chưa chốt nhạc"
   }
  ]
 }
