@@ -247,7 +247,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 </div>
 <div id="panel-ho-so" role="tabpanel" aria-labelledby="tab-ho-so">
 <section aria-labelledby="now">
-  <div class="section-head"><h2 id="now">Đã và đang thực hiện</h2><p>Cập nhật gần nhất <time datetime="2026-12-09">09/12/2026</time></p></div>
+  <div class="section-head"><h2 id="now">Đã và đang thực hiện</h2><p>Cập nhật gần nhất <time datetime="2026-12-16">16/12/2026</time></p></div>
   <p><a href="https://drive.google.com/drive/folders/1lkHrIQmjden07RnLt4D-hiuWMrwImdi4">Thư mục sản xuất trên Drive</a> · <a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/nhan-dien-nhan-vat.md">Ảnh chuẩn và hướng dẫn dùng Archivist</a> · <a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/quy-trinh-kich-ban.md">Quy trình kịch bản</a> · Mỗi tập có thư mục riêng trong 6. The-masked-archivist để lưu toàn bộ tệp bàn giao.</p>
   <div class="tools" role="group" aria-label="Lọc các tập đang thực hiện"><label class="filter-field">Chủ đề<select id="featured-topic"><option value="">Mọi chủ đề</option></select></label><label class="filter-field">Trạng thái<select id="featured-status"><option value="">Mọi trạng thái</option></select></label><p class="count" id="featured-count" role="status"></p></div>
   <p id="featured-empty" hidden>Không có tập đang thực hiện khớp bộ lọc.</p>
@@ -459,8 +459,8 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 </section>
 
 <section class="catalogue" aria-labelledby="cat">
-  <div class="section-head"><h2 id="cat">Danh mục <span id="total">53</span> đề tài</h2><p>Rà soát ngày 15/12/2026 · 11 tập đã xuất bản hoặc bàn giao, 1 tập đang viết kịch bản và 41 đề tài chờ nghiên cứu.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã có hồ sơ bàn giao V1.1. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. Kho chờ dùng mã K01–K41. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <div class="section-head"><h2 id="cat">Danh mục <span id="total">54</span> đề tài</h2><p>Rà soát ngày 16/12/2026 · 10 tập đã xuất bản, 3 tập đã bàn giao và 41 đề tài chờ nghiên cứu.</p></div>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. Kho chờ dùng mã K01–K41. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -795,7 +795,8 @@ const initialTopics = [
   {
     "id": "titanic-11",
     "title": "Why the Titanic Assassination Theory Won’t Die",
-    "stage": "Đã bàn giao",
+    "stage": "Đã xuất bản",
+    "youtube": "https://youtu.be/eqYHoiZt7v8?si=UYoGxpRsVeLTFRRu",
     "source": "https://www.govinfo.gov/content/pkg/SERIALSET-06179_00_00-019-0933-0000/pdf/SERIALSET-06179_00_00-019-0933-0000.pdf#page=5",
     "due": "",
     "notes": "V1.1 · 12:54 dự kiến · 29 cue · 105 khối phụ đề Việt. Đã đồng bộ lời thu, CSV, chapter và ZIP.\n\nGợi ý minh họa: Hồ sơ hành khách, mẩu báo về Morgan, lá thư Straus năm 1911 và biên bản tưởng niệm ghi bốn cái tên."
@@ -1485,7 +1486,7 @@ try {
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
     if (item.id === 'titanic-11' && savedItem) {
-      const migrated = {...savedItem};
+      const migrated = {...savedItem, youtube: item.youtube, stage: item.stage};
       for (const [field, previousValue] of Object.entries({"title":"Titanic: The Signals That Night","stage":"Chờ nghiên cứu","notes":"Gợi ý minh họa: Bản đồ Titanic–Californian, giờ phát cảnh báo băng và điện cầu cứu, lời khai về pháo sáng, ảnh hai phần xác tàu.\n\nĐề cương 13–15 phút. Mở trên boong Californian, lùi lại các cảnh báo băng, lần theo điện cầu cứu rồi trở lại cảnh nhìn thấy pháo sáng. Kết ngắn bằng phát hiện hai phần xác tàu năm 1985.\n\nHook 15 giây: Thủy thủ trên một tàu khác thấy pháo sáng giữa đêm và báo thuyền trưởng. Con tàu vẫn đứng yên. Trong đêm đó, Titanic đang phát điện cầu cứu.","source":"https://www.gov.uk/maib-reports/actions-taken-by-steamship-ss-californian-during-the-sinking-of-passenger-cruise-ship-rms-titanic"})) {
         if (migrated[field] === previousValue) migrated[field] = item[field];
       }
