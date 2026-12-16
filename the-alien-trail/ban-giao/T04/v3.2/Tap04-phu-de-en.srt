@@ -1,0 +1,776 @@
+1
+00:00:00,000 --> 00:00:04,078
+If we ever discover another civilization,
+
+2
+00:00:04,118 --> 00:00:08,293
+our first glimpse of it might be a shadow.
+
+3
+00:00:08,333 --> 00:00:14,960
+In the constellation Cygnus, a star
+once lost a fifth of its light.
+
+4
+00:00:15,000 --> 00:00:22,061
+Then the light came back. Months
+went by. When the star dimmed again,
+
+5
+00:00:22,101 --> 00:00:28,960
+the shadow had changed shape. What
+could be passing in front of it?
+
+6
+00:00:29,000 --> 00:00:35,315
+The people who first noticed something
+odd were looking for planets.
+
+7
+00:00:35,355 --> 00:00:40,197
+They had seen shadows before.
+But a planet generally
+
+8
+00:00:40,237 --> 00:00:45,355
+keeps its appointments. This
+shadow could arrive alone,
+
+9
+00:00:45,395 --> 00:00:49,960
+or in a crowd, and nobody
+knew when to expect it.
+
+10
+00:00:50,000 --> 00:00:55,422
+Among the explanations astronomers
+would consider was an extraordinary
+
+11
+00:00:55,462 --> 00:01:00,729
+possibility. Perhaps, more than a
+thousand light-years away, someone
+
+12
+00:01:00,769 --> 00:01:05,960
+had built something large enough
+for us to notice it here on Earth.
+
+13
+00:01:09,000 --> 00:01:13,652
+For decades we’ve listened for
+signs of other civilizations.
+
+14
+00:01:13,692 --> 00:01:18,960
+One September night, two telescopes
+were listening toward EQ Pegasi.
+
+15
+00:01:19,000 --> 00:01:23,007
+Arecibo picked up a signal in Puerto Rico.
+
+16
+00:01:23,047 --> 00:01:26,960
+Across the Atlantic, so did Jodrell Bank.
+
+17
+00:01:27,000 --> 00:01:29,453
+If it came from the star,
+
+18
+00:01:29,493 --> 00:01:33,960
+it should fade when the
+telescope turned away.
+
+19
+00:01:34,000 --> 00:01:37,138
+The telescope turned. The signal stayed.
+
+20
+00:01:37,178 --> 00:01:40,782
+Astronomer Seth Shostak
+suspected a satellite.
+
+21
+00:01:40,822 --> 00:01:43,960
+Once again, we may have heard ourselves.
+
+22
+00:01:47,000 --> 00:01:54,134
+But how would you know a coastline
+was inhabited if nobody on shore
+
+23
+00:01:54,174 --> 00:02:01,731
+ever spoke to you? Think of a ship
+coming in from the open sea at dusk.
+
+24
+00:02:01,771 --> 00:02:07,217
+Long before the outline of
+a house comes into view,
+
+25
+00:02:07,257 --> 00:02:09,960
+the first lights come on.
+
+26
+00:02:10,000 --> 00:02:15,316
+A light in a kitchen. A
+row of lamps along a road.
+
+27
+00:02:15,356 --> 00:02:20,672
+An entire city gradually
+taking shape in the dark.
+
+28
+00:02:20,712 --> 00:02:26,659
+Every one of those lights was
+meant for someone on land.
+
+29
+00:02:26,699 --> 00:02:32,960
+Together they tell a stranger
+at sea that people live here.
+
+30
+00:02:33,000 --> 00:02:37,946
+A city a thousand light-years
+away would be lost
+
+31
+00:02:37,986 --> 00:02:43,237
+in the glare of its sun.
+But imagine a civilization
+
+32
+00:02:43,277 --> 00:02:48,427
+that learned to draw power
+directly from that sun,
+
+33
+00:02:48,467 --> 00:02:55,142
+on a scale that changed how much
+of its light escaped. From here,
+
+34
+00:02:55,182 --> 00:03:01,960
+the city might give itself away
+by making the sky a little darker.
+
+35
+00:03:02,000 --> 00:03:05,973
+The people who sent a telescope into space
+
+36
+00:03:06,013 --> 00:03:09,987
+to watch those stars had a different hope.
+
+37
+00:03:10,027 --> 00:03:15,960
+Somewhere among the shadows,
+they wanted to find another Earth.
+
+38
+00:03:19,000 --> 00:03:25,041
+For four years, NASA’s Kepler
+space telescope watched the same
+
+39
+00:03:25,081 --> 00:03:31,219
+patch of sky. For most of its
+targets, roughly every half hour,
+
+40
+00:03:31,259 --> 00:03:37,589
+it recorded how bright each star
+appeared. Put those measurements
+
+41
+00:03:37,629 --> 00:03:43,960
+side by side and you can watch
+four years go by in a few seconds.
+
+42
+00:03:44,000 --> 00:03:47,505
+On a project called Planet Hunters,
+
+43
+00:03:47,545 --> 00:03:52,134
+anyone with an internet
+connection could help.
+
+44
+00:03:52,174 --> 00:03:57,945
+The screen showed about thirty
+days in the life of a star.
+
+45
+00:03:57,985 --> 00:04:05,036
+You could mark a possible planet
+crossing and move on to the next star.
+
+46
+00:04:05,076 --> 00:04:09,960
+Or you could stay and talk
+about what you’d seen.
+
+47
+00:04:10,000 --> 00:04:16,324
+On the project’s discussion board,
+one star kept drawing people back.
+
+48
+00:04:16,364 --> 00:04:21,233
+KIC 8462852. In the first
+few months of observations,
+
+49
+00:04:21,273 --> 00:04:26,687
+its light had dipped by half
+a percent for about four days.
+
+50
+00:04:26,727 --> 00:04:31,960
+Some wondered if something
+enormous had crossed the star.
+
+51
+00:04:32,000 --> 00:04:36,102
+The discussion lasted
+far longer than the dip.
+
+52
+00:04:36,142 --> 00:04:41,565
+Every few months another
+installment of Kepler data came out.
+
+53
+00:04:41,605 --> 00:04:46,412
+The volunteers could go back
+to the same star and look
+
+54
+00:04:46,452 --> 00:04:51,347
+for the object’s return.
+Toward the end of the mission,
+
+55
+00:04:51,387 --> 00:04:54,960
+the conversation grew especially lively.
+
+56
+00:04:58,000 --> 00:05:03,333
+A planet the size of Jupiter
+crossing a star the size
+
+57
+00:05:03,373 --> 00:05:08,806
+of our Sun would block about
+one percent of its light.
+
+58
+00:05:08,846 --> 00:05:13,383
+During the deepest dips
+Kepler recorded here,
+
+59
+00:05:13,423 --> 00:05:17,960
+roughly twenty percent
+of the light was gone.
+
+60
+00:05:18,000 --> 00:05:24,329
+And a planet gives us something
+as useful as its shadow.
+
+61
+00:05:24,369 --> 00:05:31,480
+It gives us a date. Once we know
+how long it takes to go around
+
+62
+00:05:31,520 --> 00:05:37,960
+its star, we can mark the
+calendar for its next crossing.
+
+63
+00:05:38,000 --> 00:05:43,042
+Try doing that with this
+star. A long quiet stretch.
+
+64
+00:05:43,082 --> 00:05:47,453
+A deep, uneven dip.
+Another stretch of quiet.
+
+65
+00:05:47,493 --> 00:05:53,590
+Then a whole procession of dips,
+some crowded so close together
+
+66
+00:05:53,630 --> 00:05:58,960
+that the light barely had
+time to recover between them.
+
+67
+00:05:59,000 --> 00:06:03,991
+Astronomer Tabetha Boyajian
+and her colleagues checked the
+
+68
+00:06:04,031 --> 00:06:09,107
+spacecraft and the way the
+measurements had been processed.
+
+69
+00:06:09,147 --> 00:06:14,138
+The dips survived. The star
+itself looked fairly ordinary,
+
+70
+00:06:14,178 --> 00:06:17,634
+a little larger and hotter than the Sun.
+
+71
+00:06:17,674 --> 00:06:20,960
+It would become known as Tabby’s Star.
+
+72
+00:06:24,000 --> 00:06:28,470
+In one of the proposals
+Boyajian’s team explored,
+
+73
+00:06:28,510 --> 00:06:31,356
+a large comet had broken apart.
+
+74
+00:06:31,396 --> 00:06:36,317
+Think of the fragments strung
+out along the same path,
+
+75
+00:06:36,357 --> 00:06:41,819
+some close together, others
+separated by enormous distances.
+
+76
+00:06:41,859 --> 00:06:46,960
+They would cross the face of
+the star one after another.
+
+77
+00:06:47,000 --> 00:06:54,257
+A comet can spread a veil of
+material over an area far larger than
+
+78
+00:06:54,297 --> 00:07:01,663
+its solid core. There was a way to
+look for that material even when
+
+79
+00:07:01,703 --> 00:07:08,960
+it wasn’t passing in front of the
+star. Look for the warmth of it.
+
+80
+00:07:09,000 --> 00:07:15,514
+Anything that absorbs starlight warms
+up and gives off infrared light.
+
+81
+00:07:15,554 --> 00:07:21,329
+The Spitzer Space Telescope found
+no clear excess in the bands
+
+82
+00:07:21,369 --> 00:07:27,052
+it measured. That made it harder
+to hide a great deal of warm
+
+83
+00:07:27,092 --> 00:07:32,960
+material close to the star. A
+passing cloud was still possible.
+
+84
+00:07:33,000 --> 00:07:36,979
+Astronomers Jason Wright
+and Steinn Sigurdsson
+
+85
+00:07:37,019 --> 00:07:40,313
+considered a more unusual possibility.
+
+86
+00:07:40,353 --> 00:07:45,700
+Suppose a civilization had learned
+to collect energy in space.
+
+87
+00:07:45,740 --> 00:07:50,659
+Its first collectors might be
+too small for us to notice.
+
+88
+00:07:50,699 --> 00:07:55,960
+But what would we see after a
+thousand years of construction?
+
+89
+00:07:56,000 --> 00:08:02,258
+Imagine watching a sunrise on that
+world. Across the face of the sun,
+
+90
+00:08:02,298 --> 00:08:06,846
+you might see the work of
+generations. From Earth,
+
+91
+00:08:06,886 --> 00:08:11,254
+all those separate
+structures would blend into a
+
+92
+00:08:11,294 --> 00:08:16,022
+single changing shadow.
+And here was the difficulty.
+
+93
+00:08:16,062 --> 00:08:21,960
+An imaginary engineer could build
+almost any shadow we asked for.
+
+94
+00:08:22,000 --> 00:08:27,106
+To put the idea to a test,
+take the simplest design.
+
+95
+00:08:27,146 --> 00:08:31,280
+Solid panels that block all visible light.
+
+96
+00:08:31,320 --> 00:08:35,746
+Give a passing cloud
+exactly the same shadow.
+
+97
+00:08:35,786 --> 00:08:41,960
+From a thousand light-years away,
+how could we tell them apart?
+
+98
+00:08:45,000 --> 00:08:49,101
+For all the years Kepler
+had watched this star,
+
+99
+00:08:49,141 --> 00:08:54,364
+it had left behind a record
+with one frustrating limitation.
+
+100
+00:08:54,404 --> 00:08:59,713
+For each moment there was
+essentially one brightness reading,
+
+101
+00:08:59,753 --> 00:09:03,336
+with many colors of light added together.
+
+102
+00:09:03,376 --> 00:09:06,960
+The astronomers wanted those colors back.
+
+103
+00:09:07,000 --> 00:09:12,763
+It was too late to separate
+the light of the deepest dips.
+
+104
+00:09:12,803 --> 00:09:17,780
+Those particular rays had
+reached Earth years ago.
+
+105
+00:09:17,820 --> 00:09:24,468
+To make the measurement, someone
+would have to be watching the next
+
+106
+00:09:24,508 --> 00:09:30,960
+time the star began to fade. No
+one could say when that would be.
+
+107
+00:09:31,000 --> 00:09:35,659
+Now people around the world
+helped buy time on telescopes.
+
+108
+00:09:35,699 --> 00:09:40,119
+A crowdfunding campaign
+supported observations with the
+
+109
+00:09:40,159 --> 00:09:44,500
+Las Cumbres Observatory
+network. All that effort might
+
+110
+00:09:44,540 --> 00:09:48,960
+buy another perfectly ordinary
+night. And then another.
+
+111
+00:09:49,000 --> 00:09:54,557
+In May 2017 the brightness
+began to fall. It fell quickly.
+
+112
+00:09:54,597 --> 00:10:01,007
+Around May nineteenth it reached
+its lowest point. Then, on the way
+
+113
+00:10:01,047 --> 00:10:07,173
+back up, the recovery seemed to
+hesitate. From beginning to end,
+
+114
+00:10:07,213 --> 00:10:12,960
+the whole event lasted about
+five days. They named it Elsie.
+
+115
+00:10:13,000 --> 00:10:16,110
+A few weeks later came Celeste.
+
+116
+00:10:16,150 --> 00:10:20,440
+Then Skara Brae. Then
+Angkor. Four shadows,
+
+117
+00:10:20,480 --> 00:10:27,527
+each taking away only about one to
+two and a half percent of the light.
+
+118
+00:10:27,567 --> 00:10:33,334
+Even the deepest was small
+beside the one Kepler had seen.
+
+119
+00:10:33,374 --> 00:10:37,960
+This time, though, they
+had caught the colors.
+
+120
+00:10:41,000 --> 00:10:43,680
+This time, as the shadow passed,
+
+121
+00:10:43,720 --> 00:10:48,625
+the observers measured the
+light through different filters.
+
+122
+00:10:48,665 --> 00:10:53,817
+One set of measurements followed
+the blue light from the star.
+
+123
+00:10:53,857 --> 00:10:55,960
+Another followed the red.
+
+124
+00:10:56,000 --> 00:11:00,496
+If you hold a coin in
+front of a white lamp,
+
+125
+00:11:00,536 --> 00:11:04,428
+the covered part disappears from view.
+
+126
+00:11:04,468 --> 00:11:09,166
+The coin blocks the blue
+and the red together.
+
+127
+00:11:09,206 --> 00:11:14,912
+In the simplest picture, a
+large opaque panel crossing a
+
+128
+00:11:14,952 --> 00:11:20,960
+star should take away much the
+same fraction of each color.
+
+129
+00:11:21,000 --> 00:11:26,542
+Now think of the Sun near the
+horizon. The longer journey
+
+130
+00:11:26,582 --> 00:11:32,412
+through our atmosphere scatters
+away much of the blue light,
+
+131
+00:11:32,452 --> 00:11:38,378
+leaving the Sun a deeper red.
+A cloud of very small particles
+
+132
+00:11:38,418 --> 00:11:43,960
+in space could also let more
+red light through than blue.
+
+133
+00:11:44,000 --> 00:11:49,687
+When the two curves were laid
+side by side, both went down.
+
+134
+00:11:49,727 --> 00:11:54,460
+One went farther. The blue
+one. In all four dips,
+
+135
+00:11:54,500 --> 00:12:00,187
+the amount of light that
+disappeared depended on its color.
+
+136
+00:12:00,227 --> 00:12:04,960
+A simple opaque screen
+couldn’t account for that.
+
+137
+00:12:05,000 --> 00:12:11,115
+The shadows had given away something
+about the size of the particles
+
+138
+00:12:11,155 --> 00:12:17,537
+casting them. More than a thousand
+light-years from Earth, the evidence
+
+139
+00:12:17,577 --> 00:12:23,960
+pointed to grains smaller than a
+thousandth of a millimeter. Fine dust.
+
+140
+00:12:27,000 --> 00:12:32,818
+There is a temptation to go
+back to the deepest dip in
+
+141
+00:12:32,858 --> 00:12:38,463
+the Kepler record and write
+the word dust beside it.
+
+142
+00:12:38,503 --> 00:12:44,960
+But that was the very shadow
+whose colors we never measured.
+
+143
+00:12:45,000 --> 00:12:50,114
+Where did the dust come
+from? And why did the star
+
+144
+00:12:50,154 --> 00:12:55,370
+also grow fainter over the
+years Kepler watched it?
+
+145
+00:12:55,410 --> 00:13:00,120
+A cloud might explain a
+few nights of dimming.
+
+146
+00:13:00,160 --> 00:13:03,960
+Could it explain years of fading too?
+
+147
+00:13:04,000 --> 00:13:09,111
+At EQ Pegasi, the observers
+had their answer in minutes.
+
+148
+00:13:09,151 --> 00:13:12,544
+With Tabby’s Star, they waited years.
+
+149
+00:13:12,584 --> 00:13:18,960
+And the answer they finally got
+belonged to four much smaller shadows.
+
+150
+00:13:19,000 --> 00:13:23,164
+Fine dust fits the observations from 2017.
+
+151
+00:13:23,204 --> 00:13:29,813
+We have no evidence that anyone
+built a structure around this star.
+
+152
+00:13:29,853 --> 00:13:35,289
+But each time the light begins
+to fade, there’s still a
+
+153
+00:13:35,329 --> 00:13:40,960
+reason to watch. How deep will
+the shadow grow this time?
+
+154
+00:13:41,000 --> 00:13:46,160
+The old shadow is still
+there in the Kepler record.
+
+155
+00:13:46,200 --> 00:13:53,260
+We know when it came, how long it
+stayed, how much light it took away.
+
+156
+00:13:53,300 --> 00:13:58,260
+There’s one question that
+curve can never answer.
+
+157
+00:13:58,300 --> 00:14:00,960
+What color was the shadow?
+
+158
+00:14:04,000 --> 00:14:10,721
+In 1967, on a road in Manitoba,
+a man waved down a police car.
+
+159
+00:14:10,761 --> 00:14:17,375
+When the officer came closer,
+the man asked him to stay back.
+
+160
+00:14:17,415 --> 00:14:22,633
+What had happened in the
+woods near Falcon Lake?
+
+161
+00:14:22,673 --> 00:14:25,960
+Next time, on The Alien Trail.

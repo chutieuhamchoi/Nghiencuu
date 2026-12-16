@@ -1,0 +1,83 @@
+If we ever discover another civilization, our first glimpse of it might be a shadow. In the constellation Cygnus, a star once lost a fifth of its light.
+
+Then the light came back. Months went by. When the star dimmed again, the shadow had changed shape. What could be passing in front of it?
+
+The people who first noticed something odd were looking for planets. They had seen shadows before. But a planet generally keeps its appointments. This shadow could arrive alone, or in a crowd, and nobody knew when to expect it.
+
+Among the explanations astronomers would consider was an extraordinary possibility. Perhaps, more than a thousand light-years away, someone had built something large enough for us to notice it here on Earth.
+
+For decades we’ve listened for signs of other civilizations. One September night, two telescopes were listening toward EQ Pegasi.
+
+Arecibo picked up a signal in Puerto Rico. Across the Atlantic, so did Jodrell Bank.
+
+If it came from the star, it should fade when the telescope turned away.
+
+The telescope turned. The signal stayed. Astronomer Seth Shostak suspected a satellite. Once again, we may have heard ourselves.
+
+But how would you know a coastline was inhabited if nobody on shore ever spoke to you? Think of a ship coming in from the open sea at dusk. Long before the outline of a house comes into view, the first lights come on.
+
+A light in a kitchen. A row of lamps along a road. An entire city gradually taking shape in the dark. Every one of those lights was meant for someone on land. Together they tell a stranger at sea that people live here.
+
+A city a thousand light-years away would be lost in the glare of its sun. But imagine a civilization that learned to draw power directly from that sun, on a scale that changed how much of its light escaped. From here, the city might give itself away by making the sky a little darker.
+
+The people who sent a telescope into space to watch those stars had a different hope. Somewhere among the shadows, they wanted to find another Earth.
+
+For four years, NASA’s Kepler space telescope watched the same patch of sky. For most of its targets, roughly every half hour, it recorded how bright each star appeared. Put those measurements side by side and you can watch four years go by in a few seconds.
+
+On a project called Planet Hunters, anyone with an internet connection could help. The screen showed about thirty days in the life of a star. You could mark a possible planet crossing and move on to the next star. Or you could stay and talk about what you’d seen.
+
+On the project’s discussion board, one star kept drawing people back. KIC 8462852. In the first few months of observations, its light had dipped by half a percent for about four days. Some wondered if something enormous had crossed the star.
+
+The discussion lasted far longer than the dip. Every few months another installment of Kepler data came out. The volunteers could go back to the same star and look for the object’s return. Toward the end of the mission, the conversation grew especially lively.
+
+A planet the size of Jupiter crossing a star the size of our Sun would block about one percent of its light. During the deepest dips Kepler recorded here, roughly twenty percent of the light was gone.
+
+And a planet gives us something as useful as its shadow. It gives us a date. Once we know how long it takes to go around its star, we can mark the calendar for its next crossing.
+
+Try doing that with this star. A long quiet stretch. A deep, uneven dip. Another stretch of quiet. Then a whole procession of dips, some crowded so close together that the light barely had time to recover between them.
+
+Astronomer Tabetha Boyajian and her colleagues checked the spacecraft and the way the measurements had been processed. The dips survived. The star itself looked fairly ordinary, a little larger and hotter than the Sun. It would become known as Tabby’s Star.
+
+In one of the proposals Boyajian’s team explored, a large comet had broken apart. Think of the fragments strung out along the same path, some close together, others separated by enormous distances. They would cross the face of the star one after another.
+
+A comet can spread a veil of material over an area far larger than its solid core. There was a way to look for that material even when it wasn’t passing in front of the star. Look for the warmth of it.
+
+Anything that absorbs starlight warms up and gives off infrared light. The Spitzer Space Telescope found no clear excess in the bands it measured. That made it harder to hide a great deal of warm material close to the star. A passing cloud was still possible.
+
+Astronomers Jason Wright and Steinn Sigurdsson considered a more unusual possibility. Suppose a civilization had learned to collect energy in space. Its first collectors might be too small for us to notice. But what would we see after a thousand years of construction?
+
+Imagine watching a sunrise on that world. Across the face of the sun, you might see the work of generations. From Earth, all those separate structures would blend into a single changing shadow. And here was the difficulty. An imaginary engineer could build almost any shadow we asked for.
+
+To put the idea to a test, take the simplest design. Solid panels that block all visible light. Give a passing cloud exactly the same shadow. From a thousand light-years away, how could we tell them apart?
+
+For all the years Kepler had watched this star, it had left behind a record with one frustrating limitation. For each moment there was essentially one brightness reading, with many colors of light added together. The astronomers wanted those colors back.
+
+It was too late to separate the light of the deepest dips. Those particular rays had reached Earth years ago. To make the measurement, someone would have to be watching the next time the star began to fade. No one could say when that would be.
+
+Now people around the world helped buy time on telescopes. A crowdfunding campaign supported observations with the Las Cumbres Observatory network. All that effort might buy another perfectly ordinary night. And then another.
+
+In May 2017 the brightness began to fall. It fell quickly. Around May nineteenth it reached its lowest point. Then, on the way back up, the recovery seemed to hesitate. From beginning to end, the whole event lasted about five days. They named it Elsie.
+
+A few weeks later came Celeste. Then Skara Brae. Then Angkor. Four shadows, each taking away only about one to two and a half percent of the light. Even the deepest was small beside the one Kepler had seen. This time, though, they had caught the colors.
+
+This time, as the shadow passed, the observers measured the light through different filters. One set of measurements followed the blue light from the star. Another followed the red.
+
+If you hold a coin in front of a white lamp, the covered part disappears from view. The coin blocks the blue and the red together. In the simplest picture, a large opaque panel crossing a star should take away much the same fraction of each color.
+
+Now think of the Sun near the horizon. The longer journey through our atmosphere scatters away much of the blue light, leaving the Sun a deeper red. A cloud of very small particles in space could also let more red light through than blue.
+
+When the two curves were laid side by side, both went down. One went farther. The blue one. In all four dips, the amount of light that disappeared depended on its color. A simple opaque screen couldn’t account for that.
+
+The shadows had given away something about the size of the particles casting them. More than a thousand light-years from Earth, the evidence pointed to grains smaller than a thousandth of a millimeter. Fine dust.
+
+There is a temptation to go back to the deepest dip in the Kepler record and write the word dust beside it. But that was the very shadow whose colors we never measured.
+
+Where did the dust come from? And why did the star also grow fainter over the years Kepler watched it? A cloud might explain a few nights of dimming. Could it explain years of fading too?
+
+At EQ Pegasi, the observers had their answer in minutes. With Tabby’s Star, they waited years. And the answer they finally got belonged to four much smaller shadows.
+
+Fine dust fits the observations from 2017. We have no evidence that anyone built a structure around this star. But each time the light begins to fade, there’s still a reason to watch. How deep will the shadow grow this time?
+
+The old shadow is still there in the Kepler record. We know when it came, how long it stayed, how much light it took away. There’s one question that curve can never answer. What color was the shadow?
+
+In 1967, on a road in Manitoba, a man waved down a police car. When the officer came closer, the man asked him to stay back. What had happened in the woods near Falcon Lake? Next time, on The Alien Trail.
