@@ -1,39 +1,70 @@
-The drill failed. Nautilus had to back out from under the Arctic ice. Four days later, the crew went under again. This time, they wanted it on film.
+00:00:00.000 · 1.1
+The drill failed. Under the Arctic ice, Nautilus had one way out. Back the way it came. Four days later, the crew tried to go under again.
 
-Why go back under a roof you couldn’t drill through? To answer that, we need to see what the drill was meant to do, and what the crew had already lost before the first dive.
+00:00:14.000 · 1.2
+Why go back under the ice after it had already forced them out? The expedition’s chronology gives us two dates. Start with the first. Before the ice was even above them, the crew had already lost one of the controls they needed to dive.
+[PAUSE 1s]
 
+00:00:34.556 · 1.3
 I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
+[PAUSE 1s]
 
-In nineteen thirty-one, Hubert Wilkins took a retired American submarine north. The plan was to use it to explore beneath Arctic ice. Put the boat beside the edge of a floe. In open water, the surface is right above it. Go far enough under the floe and the surface becomes a roof. Going up and getting out are suddenly two different things.
+00:00:45.841 · 2.1
+In nineteen thirty-one, Hubert Wilkins took a retired American submarine north to explore beneath Arctic ice. Picture the boat beside a floe. There’s open water behind it. Ahead, the same water continues under a roof of ice. Once the boat crosses that edge, rising is one thing. Finding a place to come up is another.
+[PAUSE 1s]
 
-The designers had thought about that roof. Look on top of the boat. The large drill was meant to cut upward through the ice so the crew could get fresh air and run the engines to charge the batteries. The plan depended on that equipment working in a place where testing it was part of the expedition itself.
+00:01:18.270 · 3.1
+And the boat was already missing its diving planes. Look at the small surfaces on the drawing. As the boat moves, they help control whether it climbs or descends. Take those surfaces away. The ice edge is still ahead, but Danenhower has lost his normal way of guiding the boat down.
+[PAUSE 1s]
 
-That was the design on paper. Near the ice, Commander Sloan Danenhower had a more immediate question. Could he make the boat go down in the first place? An equipment check put the whole dive in doubt.
+00:01:48.413 · 3.3
+Danenhower still had one adjustment he could make. He could change how the boat sat in the water. Watch the bow. It dips a little below the stern. Now the boat can approach the edge nose down. That’s the manoeuvre the record describes. The exact track under the floe is harder to reconstruct.
+[PAUSE 2s]
 
-Put the design next to the job. Under a sheet of ice, the crew needed a way to get down, a way to work, and a way back to open water. The drill was supposed to help them stay under the floe. The next discovery would take away a different part of the plan before they even began.
-
-The diving planes were missing. Think of them as small movable surfaces that help control how the submarine goes up or down as it moves through the water. Their absence made an ordinary dive impossible. Stand at the edge of the floe again. There is the route Wilkins wants to take. Now remove a normal way of controlling the boat on that route.
-
+00:02:20.698 · 3.2
 How they went missing is a separate question. Ohio State’s account of Wilkins’s papers says he suspected sabotage by members of the crew. The missing parts tell us what Danenhower had to work without. They leave Wilkins’s suspicion unproven. For the dive itself, the next piece of evidence is a record of what Danenhower did with the boat.
+[PAUSE 1s]
 
-Put the boat back in the water beside the floe. Danenhower still had a way to change how it sat in the water. He could adjust its trim, bringing the bow lower than the stern. That gave him a way to approach the ice with the nose pointed down. We can follow the attempt without pretending we know every movement of the boat.
+00:02:54.841 · 2.2
+Now look at the top of the boat. If it could get under the floe, the crew had a second problem. How would they reach the air? The designers had fitted a drill to cut upward through the ice. The opening was meant to let in fresh air and allow the engines to run so the batteries could recharge. In August, the crew was about to try that plan under real ice.
+[PAUSE 2s]
 
+00:03:37.984 · 4.1
 On August thirty-first, Nautilus went under a floe about three feet thick, just under a metre. Watch the upper outline of the boat as it moves forward. Wilkins later described the sound of ice scraping overhead as severe enough to make him think the structure above him was being torn apart. An inspection from inside found no damage, and Danenhower continued.
+[PAUSE 2s]
 
-Now look at the drill again. On the drawing, there is a neat path from the boat up through the ice. The crew tried to make that path in the real floe. The drill shaft failed. Take the upward arrow off the screen. The record of what happened next gives us one direction the boat could still use.
+00:04:14.841 · 4.2
+Then they tried the drill. Follow the arrow from the top of the boat to the air above the floe. That’s the route the designers wanted to open. The drill shaft failed. Take that arrow away. On this dive, the route the crew could still use was the one behind them.
+[PAUSE 1s]
 
-Danenhower backed out from beneath the floe. In the same side view, watch the ice edge pass back over the bow. We’ve reached the moment from the opening. The boat had gone in and come out. The drill test had failed. If this were just a story about escaping the ice, this would be the end. The chronology has another entry.
+00:04:44.984 · 4.3
+Danenhower backed out from beneath the floe. Watch the edge pass over the bow again. A moment ago, it marked the way in. Now it marks the way out. That could have been the last entry about a dive under the ice. Turn to the next date.
+[PAUSE 2s]
 
-September fourth. The American Philosophical Society’s chronology records a second attempt to dive beneath the ice to film the event. Put that line next to the August entry. The first records how the boat went in and why it backed out. The second gives us a reason to go under again: to make a visual record of it.
+00:05:13.841 · 5.1
+September fourth. There’s a second attempt in the chronology. And right beside it is the reason recorded for going back. They were trying to film the dive. Set the two entries next to each other. On August thirty-first, the crew tried out the boat and the drill. On September fourth, they wanted a visual record of the attempt.
+[PAUSE 2s]
 
-Ohio State’s collection includes a view of the underside of an ice floe and a photograph of Danenhower at the hatch with ice on the drill. They let us look at parts of the world the crew was dealing with. Here, their catalogue captions are all we need. A photograph of ice shows ice. To put it on September fourth, we would need a date the archive can support.
+00:05:48.984 · 5.2a
+There was a practical reason to bring a camera on the expedition. Ohio State’s exhibit says filming mattered to Wilkins’s agreement with Hearst Enterprises. The chronology gives us a purpose for the second dive. The agreement helps explain why a film record mattered to the expedition. The two sources stop short of telling us who made the final decision on deck, or exactly what they discussed.
+[PAUSE 1s]
 
-Put the two attempts next to each other. On August thirty-first, the problem was practical: would their improvised dive and their drill work under a real floe? On September fourth, the chronology gives us another purpose for going down: recording it. That shift matters. The camera was a way to show a result that the expedition’s original plan could only promise.
+00:06:27.698 · 5.2
+The archive does preserve a view beneath a floe and a photo of Danenhower at the hatch with ice on the drill. Look at the captions before you look at the pictures. They identify what we can see. They give us too little to tie those images to the September fourth dive.
+[PAUSE 1s]
 
+00:06:58.413 · 5.3
 Filming was one part of a larger experiment. The expedition’s scientists took water measurements and collected material such as plankton. They were using the boat to learn about a place that was difficult to reach from above. That is why a short trip under the ice still mattered, even with the Pole far beyond it.
+[PAUSE 1s]
 
+00:07:30.841 · 6.1
 On September sixth, as the weather worsened and further scientific work became impractical, Wilkins ended the expedition. Nautilus headed south. It was eventually deliberately sunk off Bergen, Norway. The chart can now show two different endpoints: the Arctic goal the boat never reached, and the Norwegian waters where its story ended.
+[PAUSE 1s]
 
-Look once more at the line where open water meets ice. This expedition got a submarine under that line and back out. It also found a limit, right there on the drill shaft. The second attempt is the ending I keep coming back to. The crew had learned how little of the original plan they could rely on. They still wanted a record of what they could do.
+00:08:00.984 · 6.2
+Look once more at the edge of the ice. The first dive tells us how the crew got a submarine in and back out. The second entry tells us why they tried to cross that edge again. They wanted to put the attempt on film. Two dates give us two different pieces of the story. The pictures we can date are a question for the archive itself.
+[PAUSE 2s]
 
+00:08:41.270 · 6.3
 If you want the next file opened, subscribe. The archive is far from empty.
+[PAUSE 2s]

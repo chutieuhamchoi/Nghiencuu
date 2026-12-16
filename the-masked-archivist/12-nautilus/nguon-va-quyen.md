@@ -1,9 +1,9 @@
-# Sources and rights · Episode 12 · V0.1
+# Sources and rights · Episode 12 · V0.2
 
 | ID | Source | Claim and limit |
 |---|---|---|
 | S1 | [American Philosophical Society · Chronology](https://www.amphilsoc.org/exhibits/nautilus/chronology.htm) | Entries for August 31 and September 4–6. Chronology documents the purpose of filming, not the contents of surviving footage. |
-| S2 | [Ohio State University Libraries · The Arctic Dive](https://library.osu.edu/under-the-north-pole/the-arctic-dive) | Missing planes, suspicion attributed to Wilkins, dive and drill failure. Wilkins Papers 15/28 p. 70 is cited on the exhibit for the sound account. |
+| S2 | [Ohio State University Libraries · The Arctic Dive](https://library.osu.edu/under-the-north-pole/the-arctic-dive) | Missing planes, suspicion attributed to Wilkins, dive and drill failure. The caption about Hearst supports why filming mattered to the agreement, not that the agreement caused the second dive. Wilkins Papers 15/28 p. 70 is cited on the exhibit for the sound account. |
 | S3 | [Ohio State University Libraries · The Submarine](https://library.osu.edu/under-the-north-pole/the-submarine) | O-12 and intended drill function. Design intention is distinct from what worked. |
 | S4 | [Ohio State University Libraries · Purpose of the Expedition](https://library.osu.edu/under-the-north-pole/purpose-of-the-expedition) | Expedition objectives. See S2 for measurements actually reported. |
 | S5 | [Ohio State University Libraries · Danenhower at the hatch](https://library.osu.edu/site/nautilus/arctic-dive/nggallery/image/wilkins33_13_1-2/) | Image 8 of 9. Caption confirms ice on the drill. The asset is not assigned to August 31 or September 4. |

@@ -1,95 +1,87 @@
 # Tập 12 · Vì sao Nautilus lại lặn xuống dưới băng?
 
-Bản duyệt tiếng Việt V0.1 · Toàn bộ lời dẫn, dùng chung chương và cue với bản tiếng Anh.
+Bản duyệt V0.2 · 16/12/2026 · Mốc dự kiến.
 
 ## 00:00 · Họ quay lại
 
 ### 1.1 · 00:00:00.000
 
-Máy khoan hỏng. Nautilus phải lùi ra khỏi tảng băng Bắc Cực. Bốn ngày sau, thủy thủ đoàn lại lặn xuống. Lần này, họ muốn ghi hình.
+Máy khoan hỏng. Dưới lớp băng Bắc Cực, Nautilus chỉ còn một lối thoát. Lùi theo đường vừa vào. Bốn ngày sau, thủy thủ đoàn lại thử lặn xuống.
 
-### 1.2 · 00:00:13.770
+### 1.2 · 00:00:14.000
 
-Vì sao họ quay lại dưới một mái băng mà máy khoan không xuyên qua được? Muốn trả lời, ta cần xem máy khoan được thiết kế để làm gì, và thủy thủ đoàn đã mất gì trước lần lặn đầu.
+Vì sao họ quay lại nơi vừa buộc họ rút lui? Biên niên của chuyến thám hiểm ghi hai mốc. Hãy bắt đầu với mốc đầu tiên. Khi lớp băng còn chưa ở ngay trên đầu, thủy thủ đoàn đã mất một bộ phận dùng để điều khiển tàu lặn.
 
-### 1.3 · 00:00:31.983
+### 1.3 · 00:00:34.556
 
 Tôi là Người Lưu Trữ Đeo Mặt Nạ. Kênh mở những hồ sơ có thật về Trái Đất và khoa học. Hãy mở hồ sơ lần này.
 
-## 00:43 · Mái băng trên nóc tàu
+## 00:45 · Mép băng
 
-### 2.1 · 00:00:43.269
+### 2.1 · 00:00:45.841
 
-Năm 1931, Hubert Wilkins đưa một tàu ngầm Mỹ đã ngừng phục vụ lên phương bắc. Ông muốn khám phá bên dưới băng Bắc Cực. Hãy đặt con tàu cạnh mép tảng băng. Ngoài vùng nước trống, mặt biển ở ngay phía trên. Đi sâu dưới băng, mặt biển biến thành một mái chắn. Đi lên và thoát ra bỗng thành hai việc khác nhau.
+Năm 1931, Hubert Wilkins đưa một tàu ngầm Mỹ đã ngừng phục vụ lên phương bắc để thám hiểm dưới băng Bắc Cực. Hãy hình dung con tàu ở sát mép băng. Phía sau là vùng nước trống. Phía trước, nước vẫn kéo dài nhưng có một mái băng phía trên. Một khi vượt qua mép ấy, tàu có thể đi lên mà vẫn chưa thể nổi lên mặt biển.
 
-### 2.2 · 00:01:19.698
+## 01:18 · Cánh lái biến mất
 
-Những người thiết kế đã tính đến mái băng. Nhìn lên nóc tàu. Máy khoan lớn được thiết kế để khoan xuyên băng từ dưới lên, giúp thủy thủ lấy không khí và chạy động cơ để sạc pin. Kế hoạch phụ thuộc vào một thiết bị mà chính chuyến đi này mới có dịp thử dưới băng.
+### 3.1 · 00:01:18.270
 
-### 2.3 · 00:01:54.841
+Và con tàu đã mất các cánh lái lặn. Nhìn vào những cánh nhỏ trên sơ đồ. Khi tàu chạy, chúng giúp điều khiển tàu đi lên hay đi xuống. Giờ bỏ chúng khỏi hình. Mép băng vẫn ở ngay phía trước, nhưng Danenhower đã mất cách thông thường để điều khiển tàu lặn.
 
-Đó là thiết kế trên giấy. Khi đến gần băng, chỉ huy Sloan Danenhower có một câu hỏi cấp thiết hơn. Ông có thể cho tàu lặn xuống được không? Một lần kiểm tra thiết bị khiến cả cuộc lặn trở nên bất định.
+### 3.3 · 00:01:48.413
 
-### 2.4 · 00:02:16.984
+Danenhower vẫn còn một cách. Ông có thể chỉnh tư thế con tàu trong nước. Hãy nhìn mũi tàu. Nó hạ xuống thấp hơn đuôi một chút. Giờ tàu có thể tiến về mép băng với mũi chúi xuống. Đó là thao tác được ghi trong hồ sơ. Đường đi chính xác của tàu dưới băng khó dựng lại hơn.
 
-Đặt thiết kế cạnh công việc thực tế. Dưới băng, thủy thủ đoàn cần cách lặn xuống, cách làm việc và đường về vùng nước trống. Máy khoan được kỳ vọng giúp họ ở lại dưới băng. Phát hiện tiếp theo sẽ lấy đi một phần khác của kế hoạch ngay trước khi họ bắt đầu.
-
-## 02:51 · Cánh lái bị mất
-
-### 3.1 · 00:02:51.127
-
-Cánh lái lặn đã biến mất. Đó là những cánh nhỏ có thể điều chỉnh, giúp tàu đi lên hoặc xuống khi di chuyển trong nước. Thiếu chúng, tàu không thể lặn theo cách thông thường. Trở lại mép băng. Đó là đường Wilkins muốn đi. Giờ hãy bỏ đi một cách điều khiển tàu vốn cần cho đường ấy.
-
-### 3.2 · 00:03:28.127
+### 3.2 · 00:02:20.698
 
 Chúng biến mất bằng cách nào là câu hỏi riêng. Theo hồ sơ Wilkins tại Đại học Bang Ohio, ông nghi có thủy thủ phá hoại. Những bộ phận bị mất cho biết Danenhower phải xoay xở khi thiếu thứ gì. Chúng chưa chứng minh được nghi ngờ của Wilkins. Muốn hiểu lần lặn, hãy xem ghi chép về cách Danenhower điều khiển tàu.
 
-### 3.3 · 00:04:02.270
+### 2.2 · 00:02:54.841
 
-Đặt tàu trở lại vùng nước cạnh tảng băng. Danenhower vẫn có thể thay đổi tư thế tàu trên nước. Ông điều chỉnh độ chúi để mũi thấp hơn đuôi. Nhờ vậy tàu có thể tiến đến băng với mũi hướng xuống. Ta có thể theo dõi cách ông làm mà không cần giả định từng chuyển động cụ thể.
+Giờ hãy nhìn nóc tàu. Vào được dưới băng rồi, thủy thủ đoàn còn một vấn đề. Họ lấy không khí từ đâu? Người thiết kế lắp một máy khoan để khoan từ dưới lên. Lỗ khoan được tính để lấy không khí và cho động cơ chạy để sạc pin. Tháng Tám năm đó, thủy thủ đoàn sắp thử kế hoạch này dưới một tảng băng thật.
 
-## 04:40 · Bên dưới tảng băng
+## 03:37 · Dưới tảng băng
 
-### 4.1 · 00:04:40.270
+### 4.1 · 00:03:37.984
 
 Ngày 31 tháng 8, Nautilus tiến dưới một tảng băng dày khoảng ba feet, tức gần một mét. Nhìn đường viền phía trên con tàu khi nó đi tới. Wilkins kể tiếng băng cọ phía trên dữ dội đến mức ông tưởng phần kết cấu trên đầu đang bị xé nát. Kiểm tra từ bên trong không thấy hư hại, và Danenhower tiếp tục.
 
-### 4.2 · 00:05:17.127
+### 4.2 · 00:04:14.841
 
-Giờ nhìn lại máy khoan. Trên sơ đồ, có một lối thẳng từ tàu xuyên lên qua băng. Thủy thủ đoàn thử mở lối ấy trên tảng băng thật. Trục khoan hỏng. Hãy bỏ mũi tên hướng lên. Ghi chép về điều xảy ra sau đó cho thấy con tàu vẫn còn một hướng để đi.
+Rồi họ thử máy khoan. Hãy theo mũi tên từ nóc tàu lên vùng không khí trên tảng băng. Đó là đường người thiết kế muốn mở. Trục khoan hỏng. Xóa mũi tên ấy đi. Trong lần lặn này, đường thủy thủ đoàn còn có thể dùng nằm ngay phía sau họ.
 
-### 4.3 · 00:05:51.270
+### 4.3 · 00:04:44.984
 
-Danenhower cho tàu lùi ra khỏi tảng băng. Từ cùng góc nhìn ngang, hãy xem mép băng trượt ngược qua mũi tàu. Đây là khoảnh khắc mở đầu. Tàu đã vào rồi ra. Phép thử máy khoan thất bại. Nếu câu chuyện chỉ kể chuyện thoát khỏi băng, đến đây đã có thể kết. Nhưng biên niên còn một mục nữa.
+Danenhower cho tàu lùi ra khỏi tảng băng. Nhìn mép băng đi qua mũi tàu lần nữa. Vừa rồi, đó là lối vào. Giờ nó đánh dấu lối ra. Chuyện lặn dưới băng có thể đã dừng ở dòng ghi chép ấy. Hãy lật sang mốc tiếp theo.
 
-## 06:28 · Dòng ghi thứ hai
+## 05:13 · Mốc thứ hai
 
-### 5.1 · 00:06:28.127
+### 5.1 · 00:05:13.841
 
-Ngày 4 tháng 9. Biên niên của Hội Triết học Hoa Kỳ ghi một lần thử lặn thứ hai để quay lại sự kiện. Đặt dòng ấy cạnh mục tháng 8. Dòng đầu ghi tàu vào bằng cách nào và vì sao nó lùi ra. Dòng thứ hai cho biết lý do họ quay xuống: để ghi lại bằng hình ảnh.
+Ngày 4 tháng 9. Biên niên ghi một lần thử lặn nữa. Và ngay bên cạnh là mục đích được ghi lại. Họ muốn quay cảnh lặn. Hãy đặt hai mốc cạnh nhau. Ngày 31 tháng 8, thủy thủ đoàn thử cho tàu lặn và vận hành máy khoan. Ngày 4 tháng 9, họ muốn ghi lại lần thử bằng hình ảnh.
 
-### 5.2 · 00:07:03.270
+### 5.2a · 00:05:48.984
 
-Bộ sưu tập của Đại học Bang Ohio có một hình nhìn mặt dưới tảng băng và một ảnh Danenhower ở cửa tàu, với băng bám trên máy khoan. Chúng cho ta thấy vài chi tiết của môi trường thủy thủ đoàn phải đối mặt. Ở đây ta dùng đúng chú thích lưu trữ. Muốn gắn bức ảnh với ngày 4 tháng 9, ta cần ngày do hồ sơ xác nhận.
+Có một lý do thực tế để mang máy quay theo chuyến thám hiểm. Triển lãm của Đại học Ohio State ghi rằng việc quay phim có ý nghĩa đối với thỏa thuận của Wilkins với Hearst Enterprises. Biên niên cho biết họ thử lặn lần hai để làm gì. Thỏa thuận giúp ta hiểu vì sao hình ảnh có giá trị với chuyến đi. Hai nguồn chưa cho biết ai quyết định cuối cùng trên tàu hay họ đã bàn với nhau những gì.
 
-### 5.2a · 00:07:43.699
+### 5.2 · 00:06:27.698
 
-Đặt hai lần thử cạnh nhau. Ngày 31 tháng 8, câu hỏi là cách lặn ứng biến và máy khoan có hoạt động dưới tảng băng thật không. Ngày 4 tháng 9, biên niên ghi thêm một mục đích: quay phim. Máy quay cho họ cách ghi lại điều mà kế hoạch ban đầu mới chỉ hứa hẹn.
+Kho lưu trữ có ảnh mặt dưới một tảng băng và ảnh Danenhower bên cửa khoang, với băng bám trên máy khoan. Hãy đọc chú thích trước khi nhìn ảnh. Chú thích cho ta biết trong ảnh có gì. Chừng đó chưa đủ để gắn hai ảnh với lần lặn ngày 4 tháng 9.
 
-### 5.3 · 00:08:19.556
+### 5.3 · 00:06:58.413
 
 Quay phim là một phần của thử nghiệm lớn hơn. Các nhà khoa học trong đoàn đo nước và lấy mẫu, chẳng hạn sinh vật phù du. Họ dùng tàu để tìm hiểu một nơi khó tiếp cận từ phía trên. Vì thế, một chuyến ngắn dưới băng vẫn có ý nghĩa dù Bắc Cực còn ở xa.
 
-## 08:51 · Con tàu đã chứng minh được gì
+## 07:30 · Điều hồ sơ cho biết
 
-### 6.1 · 00:08:51.985
+### 6.1 · 00:07:30.841
 
 Ngày 6 tháng 9, khi thời tiết xấu đi khiến công việc khoa học khó tiếp tục, Wilkins kết thúc chuyến đi. Nautilus quay về phía nam. Cuối cùng, tàu được đánh chìm có chủ đích ngoài khơi Bergen, Na Uy. Bản đồ giờ có hai điểm kết khác nhau: Bắc Cực mà tàu không tới và vùng biển Na Uy nơi câu chuyện của tàu kết thúc.
 
-### 6.2 · 00:09:22.128
+### 6.2 · 00:08:00.984
 
-Hãy nhìn lại đường ranh giữa vùng nước trống và băng. Chuyến đi đưa được tàu ngầm qua ranh giới ấy rồi trở ra. Nó cũng chạm một giới hạn ngay ở trục khoan. Lần thử thứ hai là đoạn kết đáng nhớ. Thủy thủ đoàn đã thấy kế hoạch ban đầu có thể thay đổi đến mức nào. Họ vẫn muốn ghi lại điều mình làm được.
+Hãy nhìn lại mép băng. Lần lặn đầu cho ta biết thủy thủ đoàn đã đưa tàu vào rồi lùi ra thế nào. Mốc thứ hai cho biết vì sao họ thử vượt qua mép băng lần nữa. Họ muốn ghi hình lần lặn. Hai ngày để lại hai phần khác nhau của câu chuyện. Còn hình nào xác định được ngày, hồ sơ lưu trữ vẫn phải trả lời.
 
-### 6.3 · 00:10:02.985
+### 6.3 · 00:08:41.270
 
 Muốn mở hồ sơ tiếp theo, hãy đăng ký. Kho lưu trữ vẫn còn nhiều chuyện.
