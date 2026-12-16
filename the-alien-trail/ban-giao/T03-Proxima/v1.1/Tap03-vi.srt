@@ -1,0 +1,500 @@
+1
+00:00:00,000 --> 00:00:04,327
+Điều đáng sợ nhất trong cuộc tìm kiếm
+người ngoài hành tinh có thể không
+
+2
+00:00:04,427 --> 00:00:08,753
+phải là vũ trụ im lặng.
+
+3
+00:00:08,853 --> 00:00:14,840
+Mà là một tín hiệu thật sự xuất hiện —
+và chúng ta không biết mình đang
+
+4
+00:00:14,940 --> 00:00:20,927
+nghe một thế giới khác,
+hay chỉ nghe chính mình.
+
+5
+00:00:21,027 --> 00:00:27,843
+Ngày 29 tháng 4 năm 2019, kính thiên
+văn Parkes ở Australia ghi lại một
+
+6
+00:00:27,943 --> 00:00:34,760
+dấu vết lạ từ hướng ngôi
+sao gần Mặt Trời nhất.
+
+7
+00:00:34,860 --> 00:00:38,080
+Không có giọng nói. Không có lời
+chào. Chỉ có một đường sáng rất mảnh
+
+8
+00:00:38,180 --> 00:00:41,400
+trong dữ liệu.
+
+9
+00:00:42,000 --> 00:00:50,091
+Nhưng nó có một đặc điểm
+khiến người ta phải dừng lại.
+
+10
+00:00:50,191 --> 00:00:53,913
+Khi kính thiên văn hướng về ngôi sao
+gần Mặt Trời nhất, vệt ấy xuất
+
+11
+00:00:54,013 --> 00:00:57,736
+hiện.
+
+12
+00:00:57,836 --> 00:01:01,558
+Khi kính quay đi, nó biến mất.
+
+13
+00:01:01,658 --> 00:01:06,472
+Và khi kính quay trở
+lại, nó lại hiện ra.
+
+14
+00:01:06,572 --> 00:01:10,295
+Trong một chuỗi quan sát kéo dài
+khoảng năm tiếng, thiết bị ghi lại hiện
+
+15
+00:01:10,395 --> 00:01:14,117
+tượng ấy.
+
+16
+00:01:14,217 --> 00:01:18,759
+Tín hiệu dường như đang trôi rất chậm
+trên dải tần số, giống dấu vết của
+
+17
+00:01:18,859 --> 00:01:23,400
+một máy phát đang chuyển động.
+
+18
+00:01:24,000 --> 00:01:30,493
+Nếu nó thật sự đến từ hệ sao ấy, ánh
+sáng và sóng vô tuyến đã phải vượt
+
+19
+00:01:30,593 --> 00:01:37,085
+qua hơn bốn năm ánh
+sáng để tới Trái Đất.
+
+20
+00:01:37,185 --> 00:01:41,480
+Nhưng đêm hôm đó, không ai
+nhận ra điều bất thường.
+
+21
+00:01:41,580 --> 00:01:45,875
+Hơn một năm sau, một sinh viên tìm
+thấy nó giữa hơn bốn triệu dấu vết vô
+
+22
+00:01:45,975 --> 00:01:50,270
+tuyến.
+
+23
+00:01:50,370 --> 00:01:54,391
+Và khi các nhà khoa học điều tra, họ
+phát hiện một điều còn khó tin hơn
+
+24
+00:01:54,491 --> 00:01:58,511
+cả tín hiệu ban đầu.
+
+25
+00:01:58,611 --> 00:02:03,456
+Manh mối quyết định đã ở trong dữ
+liệu từ đầu. Chỉ là họ đang tìm sai
+
+26
+00:02:03,556 --> 00:02:08,400
+chỗ.
+
+27
+00:02:09,000 --> 00:02:15,900
+Ngôi sao Parkes theo dõi là Proxima
+Centauri. Nhóm quan sát các vụ bùng
+
+28
+00:02:16,000 --> 00:02:22,900
+phát của nó để hiểu chúng có thể ảnh
+hưởng thế nào đến các hành tinh lân
+
+29
+00:02:23,000 --> 00:02:29,900
+cận. Một trong số đó, Proxima b, có
+quỹ đạo mà nước lỏng có thể tồn tại
+
+30
+00:02:30,000 --> 00:02:36,900
+nếu điều kiện phù hợp.
+
+31
+00:02:45,000 --> 00:02:52,900
+Breakthrough Listen dùng cùng dữ liệu
+để tìm dấu hiệu công nghệ. Họ sàng
+
+32
+00:02:53,000 --> 00:03:00,900
+lọc hơn bốn triệu lượt phát hiện. Muốn
+biết vì sao chỉ một vệt vượt qua,
+
+33
+00:03:01,000 --> 00:03:08,900
+hãy xem họ đã loại những gì.
+
+34
+00:03:18,000 --> 00:03:25,714
+Một lượt phát hiện là một dấu vết phần
+mềm nhận ra. Một nguồn có thể để
+
+35
+00:03:25,714 --> 00:03:33,429
+lại nhiều dấu. Vệ tinh bay ngang,
+radar phát xung, thiết bị ở gần rò ra
+
+36
+00:03:33,429 --> 00:03:41,143
+một chút năng lượng. Muốn tìm điều
+bất thường, trước hết phải gạt bớt
+
+37
+00:03:41,143 --> 00:03:48,857
+những thứ quen thuộc
+đang phủ kín màn hình.
+
+38
+00:03:52,000 --> 00:04:00,572
+Phép thử như sau. Chĩa kính về
+Proxima, rồi nhìn sang hướng khác. Vệt
+
+39
+00:04:00,572 --> 00:04:09,143
+hiện ở cả hai hướng thì có lý do để
+nghi là nhiễu. Vệt chỉ hiện khi nhìn
+
+40
+00:04:09,143 --> 00:04:17,715
+đúng mục tiêu được xem kỹ hơn. Nhờ
+vậy, nhóm thu hẹp dữ liệu đến mức con
+
+41
+00:04:17,715 --> 00:04:26,286
+người có thể rà soát.
+
+42
+00:04:30,000 --> 00:04:40,095
+Sau những vòng lọc đầu tiên, còn 5.160
+trường hợp cần rà. Sinh viên Shane
+
+43
+00:04:40,095 --> 00:04:50,191
+Smith tham gia kiểm tra. Một trường hợp
+vượt qua mọi vòng. Nó được gọi là
+
+44
+00:04:50,191 --> 00:05:00,286
+BLC1, ứng viên đầu tiên của
+Breakthrough Listen được điều tra ở mức này.
+
+45
+00:05:04,000 --> 00:05:11,429
+Vệt ấy đây. Tần số của nó gần 982
+megahertz. Trong khoảng năm tiếng quan
+
+46
+00:05:11,429 --> 00:05:18,857
+sát, nó xuất hiện ở năm lượt nhìn về
+Proxima, mỗi lượt nửa tiếng. Cộng
+
+47
+00:05:18,857 --> 00:05:26,286
+lại là khoảng hai tiếng rưỡi. Trên
+bản ghi có những khoảng gián đoạn.
+
+48
+00:05:26,286 --> 00:05:33,714
+Chúng nằm ngay đây.
+
+49
+00:05:41,000 --> 00:05:49,714
+Hãy nhìn độ dốc. Tần số nhích dần lên.
+Hãy nghĩ đến tiếng còi đổi cao độ
+
+50
+00:05:49,714 --> 00:05:58,429
+khi xe chạy ngang qua. Chuyển động
+tương đối cũng có thể làm dịch tần số
+
+51
+00:05:58,429 --> 00:06:07,143
+vô tuyến. Một vệt hẹp và trôi như vậy
+đáng để cuộc tìm kiếm công nghệ chú
+
+52
+00:06:07,143 --> 00:06:15,857
+ý. Giờ nhóm phải tìm xem
+còn thứ gì tạo được nó.
+
+53
+00:06:19,000 --> 00:06:24,943
+Sofia Sheikh và nhóm kiểm tra những
+lời giải dễ thấy trước. Tần số nằm
+
+54
+00:06:24,943 --> 00:06:30,886
+trong dải dành cho dẫn đường hàng
+không. Nhưng trong bán kính một nghìn
+
+55
+00:06:30,886 --> 00:06:36,828
+kilômét, không có máy phát đăng ký
+nào khớp đúng tần số. Máy bay và vệ
+
+56
+00:06:36,828 --> 00:06:42,771
+tinh cũng khó giải thích vì sao vệt ấy
+cứ hiện theo hướng đó trong chuỗi
+
+57
+00:06:42,771 --> 00:06:48,714
+quan sát.
+
+58
+00:06:52,000 --> 00:06:58,971
+Loại được các nghi phạm quen thuộc vẫn
+còn nhiều khả năng nhiễu. Vệt yếu
+
+59
+00:06:58,971 --> 00:07:05,943
+có thể lọt qua một lượt nhìn lệch
+ngắn. Nguồn phát có thể đổi cường độ.
+
+60
+00:07:05,943 --> 00:07:12,914
+Với hàng triệu lượt phát hiện, sẽ có
+rất nhiều cơ hội để một vệt tình cờ
+
+61
+00:07:12,914 --> 00:07:19,886
+cư xử khác thường. Nhóm cần manh mối
+đứng vững ngoài chuỗi quan sát ban
+
+62
+00:07:19,886 --> 00:07:26,857
+đầu.
+
+63
+00:07:30,000 --> 00:07:36,857
+Vì vậy họ quan sát lại. Các đợt theo
+dõi cộng lại được 39 giờ. Vệt ấy
+
+64
+00:07:36,857 --> 00:07:43,715
+không trở lại. Giả thuyết về một tín
+hiệu phát lặp yếu đi. Nhưng nhóm vẫn
+
+65
+00:07:43,715 --> 00:07:50,572
+chưa có thêm nhiều dữ kiện. Manh mối
+tốt nhất vẫn nằm trong năm lượt quan
+
+66
+00:07:50,572 --> 00:07:57,429
+sát của một ngày năm 2019.
+
+67
+00:08:01,000 --> 00:08:09,857
+Sau đó họ đổi cách tìm. Hãy tưởng
+tượng bạn có một dấu chân mà chưa biết
+
+68
+00:08:09,857 --> 00:08:18,715
+ai để lại. Bạn có thể chờ người đó đi
+ngang lần nữa. Hoặc đi dọc lối mòn
+
+69
+00:08:18,715 --> 00:08:27,572
+để tìm một dấu khác cùng hình dạng.
+Nhóm Sheikh quay lại dữ liệu cũ để
+
+70
+00:08:27,572 --> 00:08:36,429
+tìm dấu chân thứ hai trong phổ vô tuyến.
+
+71
+00:08:40,000 --> 00:08:47,429
+Họ tìm được 36 vệt đổi độ dốc gần
+giống BLC1. Rồi thêm 27 vệt biến đổi
+
+72
+00:08:47,429 --> 00:08:54,857
+theo hướng ngược lại. Vệt gốc cong về
+một phía, những vệt này cong về
+
+73
+00:08:54,857 --> 00:09:02,286
+phía kia. Đặt chúng cạnh nhau, bạn sẽ
+thấy vì sao khó tin đó chỉ là ngẫu
+
+74
+00:09:02,286 --> 00:09:09,714
+nhiên.
+
+75
+00:09:17,000 --> 00:09:26,143
+Điều khiến những vệt kia có giá trị là
+chúng hiện lên khi kính nhìn lệch
+
+76
+00:09:26,143 --> 00:09:35,286
+khỏi Proxima. Đó là lý do phép tìm
+ban đầu loại chúng. Những vệt trượt
+
+77
+00:09:35,286 --> 00:09:44,429
+bài kiểm tra hóa ra lại giúp nhóm
+hiểu vệt duy nhất đã vượt qua.
+
+78
+00:09:52,000 --> 00:09:57,486
+Tần số của chúng hé lộ thêm một manh
+mối. Một số vệt cách nhau những
+
+79
+00:09:57,486 --> 00:10:02,972
+khoảng gần bằng bội số của hai
+megahertz. Kiểu sắp xếp này có thể xuất
+
+80
+00:10:02,972 --> 00:10:08,457
+hiện khi tín hiệu liên quan đến xung
+nhịp trong thiết bị điện tử trộn vào
+
+81
+00:10:08,457 --> 00:10:13,943
+nhau. Trong mạch thật, nhiều tần số có
+thể tương tác và tạo ra một tần số
+
+82
+00:10:13,943 --> 00:10:19,429
+mới.
+
+83
+00:10:23,000 --> 00:10:30,286
+Có thể hình dung bằng ampli guitar.
+Đưa hai nốt qua một mạch bị đẩy đủ
+
+84
+00:10:30,286 --> 00:10:37,572
+mạnh, bạn có thể tạo ra âm mới mà dây
+đàn chưa từng phát. Mạch vô tuyến
+
+85
+00:10:37,572 --> 00:10:44,857
+cũng có thể làm điều tương tự. Tần số
+mới có thể tới kính thiên văn dù
+
+86
+00:10:44,857 --> 00:10:52,143
+chẳng ai định phát trên tần số đó.
+
+87
+00:10:56,000 --> 00:11:02,629
+Nhóm còn tìm được các vệt tương tự
+gần tần số ban đầu trong những buổi
+
+88
+00:11:02,629 --> 00:11:09,257
+khác. Có vệt được ghi khi kính nhìn xa
+ngôi sao. Riêng BLC1 có thể tình
+
+89
+00:11:09,257 --> 00:11:15,886
+cờ đủ mạnh trong các lượt nhìn Proxima
+và quá yếu ở các lượt nhìn lệch.
+
+90
+00:11:15,886 --> 00:11:22,514
+Với nhịp như vậy, nhiễu có thể lọt qua
+phép thử vốn thường giúp phát hiện
+
+91
+00:11:22,514 --> 00:11:29,143
+nó.
+
+92
+00:11:33,000 --> 00:11:39,143
+Năm 2021, nhóm công bố kết luận. Bằng
+chứng phù hợp với nhiều tín hiệu
+
+93
+00:11:39,143 --> 00:11:45,286
+nhiễu từ công nghệ con người trộn
+vào nhau. Họ có thể giải thích nét
+
+94
+00:11:45,286 --> 00:11:51,428
+giống nhau của cả họ tín hiệu và vì
+sao bộ lọc bị đánh lừa. Thiết bị cụ
+
+95
+00:11:51,428 --> 00:11:57,571
+thể gây ra vệt ấy vẫn
+chưa được xác định.
+
+96
+00:12:01,000 --> 00:12:09,229
+Hãy trở lại vệt đầu tiên. Có lúc,
+hướng tín hiệu dường như là dữ kiện
+
+97
+00:12:09,229 --> 00:12:17,457
+mạnh nhất. Điều ta biết chắc là hướng
+kính đang nhìn. Khác biệt ấy chỉ rõ
+
+98
+00:12:17,457 --> 00:12:25,686
+ra khi các nhà khoa học xem lại những
+vệt đã bỏ sang một bên. Lần tới khi
+
+99
+00:12:25,686 --> 00:12:33,914
+ghi được điều lạ, dữ liệu bị loại có
+thể quan trọng chẳng kém vệt lên mặt
+
+100
+00:12:33,914 --> 00:12:42,143
+báo.
+
+101
+00:12:50,000 --> 00:12:55,714
+Kính thiên văn có thể bắt được một vệt
+mà chẳng ai định gửi. Cái khó là
+
+102
+00:12:55,714 --> 00:13:01,429
+nhận ra khi nào vũ trụ để lại manh mối,
+và khi nào ta chỉ đang nghe chính
+
+103
+00:13:01,429 --> 00:13:07,143
+mình.
+
+104
+00:13:11,000 --> 00:13:16,143
+Tập sau, một ngôi sao mất khoảng một
+phần năm ánh sáng. Thứ gì có thể đổ
+
+105
+00:13:16,143 --> 00:13:21,286
+một cái bóng lớn đến thế?

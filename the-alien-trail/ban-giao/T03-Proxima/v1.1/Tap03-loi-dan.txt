@@ -1,0 +1,85 @@
+[THE LINE THAT CAME BACK]
+The scariest thing about searching for extraterrestrial life might not be that the universe is silent.
+
+It might be that a signal actually shows up, and we can’t tell whether we’re hearing another world or just hearing ourselves.
+
+On April 29, 2019, the Parkes radio telescope in Australia picked up a strange trace from the direction of the closest star to the Sun.
+
+No voice. No greeting. Just a thin, bright line in the data.
+
+But there was something about it that made researchers stop and take a closer look.
+
+When the telescope pointed at the closest star to the Sun, the line appeared.
+
+When it pointed away, the line vanished.
+
+And when it pointed back, the line appeared again.
+
+The telescope recorded this pattern over a series of observations lasting about five hours.
+
+The signal seemed to drift slowly in frequency, like a trace left by a transmitter in motion.
+
+If it really came from that star system, light and radio waves would have had to travel more than four light-years to reach Earth.
+
+But that night, no one noticed anything unusual.
+
+More than a year later, a student found it among more than four million radio detections.
+
+And when scientists investigated, they found something even harder to believe than the signal itself.
+
+The crucial clue had been in the data all along. They’d just been looking in the wrong place.
+[BEAT]
+
+[A STAR FOUR LIGHT-YEARS AWAY]
+The star Parkes was watching is Proxima Centauri. The team had been tracking its flares to find out what those outbursts might do to planets nearby. One of those planets, Proxima b, orbits where liquid water could exist under the right conditions.
+
+Breakthrough Listen used the same observations to search for signs of technology. That search sifted through more than four million hits. To understand why one survived, we need to see what the team was filtering out.
+
+[FOUR MILLION DETECTIONS]
+A hit is a mark the software has picked out. One source can leave many of them. A satellite crosses the sky. A radar sends a pulse. Equipment nearby leaks a little energy. Before you can look for anything unusual, you need a way to stop all that familiar activity from filling the screen.
+
+Here was the test. Point the dish at Proxima. Then point it somewhere else. If a line turns up in both places, you have a reason to suspect interference. A line that shows up only on target gets a closer look. The team could use that pattern to cut the pile down to a size people could actually work through.
+
+After the first rounds of filtering, there were five thousand one hundred and sixty events to check. Shane Smith, a student working with the team, helped sort through them. One event survived every step. It had a name now. BLC One, the first candidate from Breakthrough Listen to warrant this level of investigation.
+
+[WHY BLC1 SURVIVED]
+Here it is again. The line sits near nine hundred and eighty-two megahertz. Across roughly five hours of observations, it turned up in five half-hour looks at Proxima. Those five looks add up to about two and a half hours. There are gaps in the recording. You can see them right here.
+[BEAT]
+
+Look at the slope. The frequency creeps upward. Think of the pitch of a siren changing as a vehicle moves past you. Relative motion can shift a radio frequency too. A very narrow line with that kind of drift is something a search for technology would want to catch. Now the team had to find out what else could make it.
+
+[THE USUAL SUSPECTS]
+Sofia Sheikh and the team checked the straightforward explanations first. The frequency fell in a band used for aircraft navigation. But no transmitter registered within a thousand kilometers matched the exact frequency. Aircraft and satellites also had trouble explaining how a line could keep showing up in that direction over those observations.
+
+Ruling out the usual suspects still left a lot of room for interference. A faint signal might be missed in a short look away from the target. A source might change strength. And if you check millions of detections, you have millions of chances for something to behave oddly. They needed a clue that would hold up outside those original scans.
+
+[THIRTY-NINE HOURS OF SILENCE]
+So they looked again. The follow-up campaigns added up to thirty-nine hours. The line never came back. That made a repeating transmission harder to argue for. It gave them little to work with, though. Their strongest lead still sat in five scans from one day in twenty nineteen.
+
+[THE DISCARDED SIGNALS]
+Then they changed what they were looking for. Imagine you have one footprint and no idea who left it. You can wait for somebody to walk past again. Or you can look along the rest of the path for another print with the same shape. Sheikh's team went back through the original data looking for the radio equivalent of that second footprint.
+
+They found thirty-six lines that changed slope in much the same way as BLC One. Then they found twenty-seven more that did it in reverse. Where the original curved one way, these curved the other. Put them side by side and you can see why a coincidence was getting harder to believe.
+[BEAT]
+
+Here's what made those other lines so valuable. They showed up when the telescope was looking away from Proxima. That's why the original search threw them out. The lines that failed the test turned out to be exactly what the team needed to understand the one that passed.
+[BEAT]
+
+[A SIGNAL NOBODY MEANT TO SEND]
+Their frequencies held another clue. Some of the lines were spaced at intervals close to multiples of two megahertz. Patterns like that can come from mixing signals tied to clocks inside electronics. In a real circuit, several frequencies can interact and produce an extra frequency of their own.
+
+A guitar amplifier offers a way to picture it. Play two notes through a circuit driven hard enough and you can get extra tones the strings never played. A radio system can do something similar. That new frequency can reach a telescope even though nobody set out to transmit on it.
+
+The team also found similar lines near the original frequency in other sessions. Some were recorded with the telescope facing away from the star. BLC One itself may have been unusually strong during those looks at Proxima and too weak during the looks away. With that timing, interference could slip through a test that usually helps expose it.
+
+In twenty twenty-one the team reported its conclusion. The evidence fit a mixture of interfering signals from human technology. They could explain the family resemblance and why the filter had been fooled. The exact piece of equipment that made the signal remained unidentified.
+
+[WHAT PARKES PICKED UP]
+Go back to the line we started with. For a while, the direction it came from seemed like the strongest fact in the case. It was really the direction the telescope was pointed. The difference only became clear when the scientists looked at the signals they had set aside. The next time we pick up something strange, those discarded records may matter just as much as the one that makes the headlines.
+[BEAT]
+
+A telescope can pick up a line no one meant to send. The hard part is learning when the universe has given us a clue, and when we've heard ourselves.
+[BEAT]
+
+[NEXT CASE]
+Next time, a star loses roughly a fifth of its light. What could cast a shadow that big?

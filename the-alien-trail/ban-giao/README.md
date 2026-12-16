@@ -2,7 +2,7 @@
 
 Bảng cue đã căn theo lời nằm trực tiếp trong từng ZIP. Dùng cột time_in và time_out làm mốc làm việc dự kiến. [Bộ ZIP v0.3 để đối chiếu](https://github.com/chutieuhamchoi/Nghiencuu/blob/4badcfd1453e45bb3bee7e59ae8a37ffa22e135d/the-alien-trail/ban-giao/README.md).
 
-T03 Proxima v1.0 gộp T03–T05 và khép Phần 1. Kế hoạch hiện có 18 video, giữ mã T06–T20 cho các hồ sơ đã bàn giao. [Rà soát v1.1 của các hồ sơ còn lại](../review/TAT-Review-V1.1-sau-cham-lai.md).
+T03 Proxima v1.1 dùng đoạn mở đã duyệt và mở Phần 2. Kế hoạch hiện có 18 video, giữ mã T06–T20 cho các hồ sơ đã bàn giao. [Rà soát v1.1 của các hồ sơ còn lại](../review/TAT-Review-V1.1-sau-cham-lai.md).
 
 18 ZIP hiện hành. Mỗi ZIP có tối thiểu kịch bản, lời thu, CSV, chapters, SRT tiếng Việt và README. Mốc được ước tính theo bản lời sửa ở 113 từ/phút, giữ các khoảng nghỉ cuối chương. Căn lại theo bản thu, khóa asset/credit trước khi xuất và đo master ở vòng dựng. Trạng thái “Sẵn sàng bàn giao sản xuất” là trạng thái bộ hồ sơ, chưa ghi nhận đã giao cho đối tác. 
 
@@ -12,7 +12,7 @@ T14 thêm phép thử khoáng–hữu cơ. T08, T11, T15, T19 giữ định dạ
 |---|---|---:|---:|---|---|
 | T01 | [The Wow! Signal](T01/v1.0/README.md) | 12:52 | 96 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T01/TAT-01-Video-v1.0.zip) |
 | T02 | [What Would an Alien Signal Look Like?](T02/v1.1/README.md) | 12:20 | 86 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T02/TAT-02-Video-v1.1.zip) |
-| T03 | [Did the Signal Really Come from Proxima Centauri?](T03-Proxima/v1.0/README.md) | 11:32 | 104 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T03-Proxima/TAT-03-Video-v1.0.zip) |
+| T03 | [BLC1: The Signal That Passed the Test](T03-Proxima/v1.1/README.md) | 13:40 | 105 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T03-Proxima/TAT-03-Video-v1.1.zip) |
 | T06 | [The Star That Kept Dimming](T06/v1.0/README.md) | 14:02 | 110 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T06/TAT-06-Video-v1.0.zip) |
 | T07 | [Where Would an Alien City Hide Its Heat?](T07/v1.1/README.md) | 12:30 | 101 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T07/TAT-07-Video-v1.1.zip) |
 | T08 | [Could We Detect Alien Industry?](T08/v1.1/README.md) | 09:33 · ngắn | 78 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T08/TAT-08-Video-v1.1.zip) |
