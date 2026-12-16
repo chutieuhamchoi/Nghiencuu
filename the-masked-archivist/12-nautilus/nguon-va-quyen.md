@@ -1,4 +1,4 @@
-# Sources and rights · Episode 12 · V1.0
+# Sources and rights · Episode 12 · V1.1
 
 | ID | Source | Claim and limit |
 |---|---|---|

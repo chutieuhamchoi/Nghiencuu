@@ -1,4 +1,4 @@
-# Episode 12 · Production brief · V1.0
+# Episode 12 · Production brief · V1.1
 
 **English title** · Why Did Nautilus Go Back Under the Ice?
 

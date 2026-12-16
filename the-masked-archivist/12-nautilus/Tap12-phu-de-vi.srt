@@ -53,256 +53,242 @@ khi vượt qua mép ấy, tàu có thể đi lên mà
 vẫn chưa thể nổi lên mặt biển.
 
 12
-00:01:18,270 --> 00:01:27,447
-Và con tàu đã mất các cánh lái lặn. Nhìn
-vào những cánh nhỏ trên sơ đồ. Khi tàu
+00:01:18,270 --> 00:01:27,837
+Tàu đã mất cánh lái lặn, những cánh nhỏ
+thường dùng để điều khiển tàu đi lên hoặc
 
 13
-00:01:27,447 --> 00:01:36,741
-chạy, chúng giúp điều khiển tàu đi lên
-hay đi xuống. Giờ bỏ chúng khỏi hình. Mép
+00:01:27,837 --> 00:01:37,286
+xuống. Thiếu chúng, Danenhower không thể
+cho tàu lặn theo cách thông thường. Mép
 
 14
-00:01:36,741 --> 00:01:45,105
-băng vẫn ở ngay phía trước, nhưng
-Danenhower đã mất cách thông thường để
+00:01:37,286 --> 00:01:39,884
+băng vẫn ở phía trước.
 
 15
-00:01:45,105 --> 00:01:47,313
-điều khiển tàu lặn.
+00:01:40,984 --> 00:01:49,877
+Danenhower vẫn còn một cách. Ông có thể
+chỉnh độ chúi để hạ mũi tàu. Nhờ vậy, tàu
 
 16
-00:01:48,413 --> 00:01:57,570
-Danenhower vẫn còn một cách. Ông có thể
-chỉnh tư thế con tàu trong nước. Hãy nhìn
+00:01:49,877 --> 00:01:54,598
+có thể tiến về mép băng với mũi chúc
+xuống.
 
 17
-00:01:57,570 --> 00:02:06,615
-mũi tàu. Nó hạ xuống thấp hơn đuôi một
-chút. Giờ tàu có thể tiến về mép băng với
-
-18
-00:02:06,615 --> 00:02:15,546
-mũi chúi xuống. Đó là thao tác được ghi
-trong hồ sơ. Đường đi chính xác của tàu
-
-19
-00:02:15,546 --> 00:02:18,598
-dưới băng khó dựng lại hơn.
-
-20
-00:02:20,698 --> 00:02:28,959
+00:01:56,698 --> 00:02:04,959
 Chúng biến mất bằng cách nào là câu hỏi
 riêng. Theo hồ sơ Wilkins tại Đại học
 
-21
-00:02:28,959 --> 00:02:37,756
+18
+00:02:04,959 --> 00:02:13,756
 Bang Ohio, ông nghi có thủy thủ phá hoại.
 Những bộ phận bị mất cho biết Danenhower
 
-22
-00:02:37,756 --> 00:02:46,232
+19
+00:02:13,756 --> 00:02:22,232
 phải xoay xở khi thiếu thứ gì. Chúng chưa
 chứng minh được nghi ngờ của Wilkins.
 
-23
-00:02:46,232 --> 00:02:53,741
+20
+00:02:22,232 --> 00:02:29,741
 Muốn hiểu lần lặn, hãy xem ghi chép về
 cách Danenhower điều khiển tàu.
 
-24
-00:02:54,841 --> 00:03:06,135
+21
+00:02:30,841 --> 00:02:42,135
 Giờ hãy nhìn nóc tàu. Vào được dưới băng
 rồi, thủy thủ đoàn còn một vấn đề. Họ lấy
 
-25
-00:03:06,135 --> 00:03:17,291
+22
+00:02:42,135 --> 00:02:53,291
 không khí từ đâu? Người thiết kế lắp một
 máy khoan để khoan từ dưới lên. Lỗ khoan
 
-26
-00:03:17,291 --> 00:03:28,447
+23
+00:02:53,291 --> 00:03:04,447
 được tính để lấy không khí và cho động cơ
 chạy để sạc pin. Tháng Tám năm đó, thủy
 
-27
-00:03:28,447 --> 00:03:35,884
+24
+00:03:04,447 --> 00:03:11,884
 thủ đoàn sắp thử kế hoạch này dưới một
 tảng băng thật.
 
-28
-00:03:37,984 --> 00:03:47,528
+25
+00:03:13,984 --> 00:03:23,528
 Ngày 31 tháng 8, Nautilus tiến dưới một
 tảng băng dày khoảng ba feet, tức gần một
 
-29
-00:03:47,528 --> 00:03:56,718
+26
+00:03:23,528 --> 00:03:32,718
 mét. Nhìn đường viền phía trên con tàu
 khi nó đi tới. Wilkins kể tiếng băng cọ
 
-30
-00:03:56,718 --> 00:04:06,261
+27
+00:03:32,718 --> 00:03:42,261
 phía trên dữ dội đến mức ông tưởng phần
 kết cấu trên đầu đang bị xé nát. Kiểm tra
 
-31
-00:04:06,261 --> 00:04:12,741
+28
+00:03:42,261 --> 00:03:48,741
 từ bên trong không thấy hư hại, và
 Danenhower tiếp tục.
 
-32
-00:04:14,841 --> 00:04:24,648
+29
+00:03:50,841 --> 00:04:00,648
 Rồi họ thử máy khoan. Hãy theo mũi tên từ
 nóc tàu lên vùng không khí trên tảng
 
-33
-00:04:24,648 --> 00:04:35,083
+30
+00:04:00,648 --> 00:04:11,083
 băng. Đó là đường người thiết kế muốn mở.
 Trục khoan hỏng. Xóa mũi tên ấy đi. Trong
 
-34
-00:04:35,083 --> 00:04:43,884
+31
+00:04:11,083 --> 00:04:19,884
 lần lặn này, đường thủy thủ đoàn còn có
 thể dùng nằm ngay phía sau họ.
 
-35
-00:04:44,984 --> 00:04:55,610
+32
+00:04:20,984 --> 00:04:31,610
 Danenhower cho tàu lùi ra khỏi tảng băng.
 Nhìn mép băng đi qua mũi tàu lần nữa. Vừa
 
-36
-00:04:55,610 --> 00:05:05,980
+33
+00:04:31,610 --> 00:04:41,980
 rồi, đó là lối vào. Giờ nó đánh dấu lối
 ra. Chuyện lặn dưới băng có thể đã dừng ở
 
-37
-00:05:05,980 --> 00:05:11,741
+34
+00:04:41,980 --> 00:04:47,741
 dòng ghi chép ấy. Hãy lật sang mốc tiếp
 theo.
 
-38
-00:05:13,841 --> 00:05:23,692
+35
+00:04:49,841 --> 00:04:59,692
 Ngày 4 tháng 9. Biên niên ghi một lần thử
 lặn nữa. Và ngay bên cạnh là mục đích
 
-39
-00:05:23,692 --> 00:05:33,667
+36
+00:04:59,692 --> 00:05:09,667
 được ghi lại. Họ muốn quay cảnh lặn. Hãy
 đặt hai mốc cạnh nhau. Ngày 31 tháng 8,
 
-40
-00:05:33,667 --> 00:05:43,642
+37
+00:05:09,667 --> 00:05:19,642
 thủy thủ đoàn thử cho tàu lặn và vận hành
 máy khoan. Ngày 4 tháng 9, họ muốn ghi
 
-41
-00:05:43,642 --> 00:05:46,884
+38
+00:05:19,642 --> 00:05:22,884
 lại lần thử bằng hình ảnh.
 
-42
-00:05:48,984 --> 00:05:56,625
+39
+00:05:24,984 --> 00:05:32,625
 Có một lý do thực tế để mang máy quay
 theo chuyến thám hiểm. Triển lãm của Đại
 
-43
-00:05:56,625 --> 00:06:04,461
+40
+00:05:32,625 --> 00:05:40,461
 học Ohio State ghi rằng việc quay phim có
 ý nghĩa đối với thỏa thuận của Wilkins
 
-44
-00:06:04,461 --> 00:06:12,003
+41
+00:05:40,461 --> 00:05:48,003
 với Hearst Enterprises. Biên niên cho
 biết họ thử lặn lần hai để làm gì. Thỏa
 
-45
-00:06:12,003 --> 00:06:19,742
+42
+00:05:48,003 --> 00:05:55,742
 thuận giúp ta hiểu vì sao hình ảnh có giá
 trị với chuyến đi. Hai nguồn chưa cho
 
-46
-00:06:19,742 --> 00:06:26,598
+43
+00:05:55,742 --> 00:06:02,598
 biết ai quyết định cuối cùng trên tàu hay
 họ đã bàn với nhau những gì.
 
-47
-00:06:27,698 --> 00:06:37,528
+44
+00:06:03,698 --> 00:06:13,528
 Kho lưu trữ có ảnh mặt dưới một tảng băng
 và ảnh Danenhower bên cửa khoang, với
 
-48
-00:06:37,528 --> 00:06:46,985
+45
+00:06:13,528 --> 00:06:22,985
 băng bám trên máy khoan. Hãy đọc chú
 thích trước khi nhìn ảnh. Chú thích cho
 
-49
-00:06:46,985 --> 00:06:57,064
+46
+00:06:22,985 --> 00:06:33,064
 ta biết trong ảnh có gì. Chừng đó chưa đủ
 để gắn hai ảnh với lần lặn ngày 4 tháng
 
-50
-00:06:57,064 --> 00:06:57,313
+47
+00:06:33,064 --> 00:06:33,313
 9.
 
-51
-00:06:58,413 --> 00:07:08,728
+48
+00:06:34,413 --> 00:06:44,728
 Quay phim là một phần của thử nghiệm lớn
 hơn. Các nhà khoa học trong đoàn đo nước
 
-52
-00:07:08,728 --> 00:07:19,298
+49
+00:06:44,728 --> 00:06:55,298
 và lấy mẫu, chẳng hạn sinh vật phù du. Họ
 dùng tàu để tìm hiểu một nơi khó tiếp cận
 
-53
-00:07:19,298 --> 00:07:29,359
+50
+00:06:55,298 --> 00:07:05,359
 từ phía trên. Vì thế, một chuyến ngắn
 dưới băng vẫn có ý nghĩa dù Bắc Cực còn ở
 
-54
-00:07:29,359 --> 00:07:29,741
+51
+00:07:05,359 --> 00:07:05,741
 xa.
 
-55
-00:07:30,841 --> 00:07:37,868
+52
+00:07:06,841 --> 00:07:13,868
 Ngày 6 tháng 9, khi thời tiết xấu đi
 khiến công việc khoa học khó tiếp tục,
 
-56
-00:07:37,868 --> 00:07:45,269
+53
+00:07:13,868 --> 00:07:21,269
 Wilkins kết thúc chuyến đi. Nautilus quay
 về phía nam. Cuối cùng, tàu được đánh
 
-57
-00:07:45,269 --> 00:07:52,764
+54
+00:07:21,269 --> 00:07:28,764
 chìm có chủ đích ngoài khơi Bergen, Na
 Uy. Bản đồ giờ có hai điểm kết khác nhau:
 
-58
-00:07:52,764 --> 00:07:59,884
+55
+00:07:28,764 --> 00:07:35,884
 Bắc Cực mà tàu không tới và vùng biển Na
 Uy nơi câu chuyện của tàu kết thúc.
 
-59
-00:08:00,984 --> 00:08:11,692
+56
+00:07:36,984 --> 00:07:47,692
 Hãy nhìn lại mép băng. Lần lặn đầu cho ta
 biết thủy thủ đoàn đã đưa tàu vào rồi lùi
 
-60
-00:08:11,692 --> 00:08:22,141
+57
+00:07:47,692 --> 00:07:58,141
 ra thế nào. Mốc thứ hai cho biết vì sao
 họ thử vượt qua mép băng lần nữa. Họ muốn
 
-61
-00:08:22,141 --> 00:08:32,075
+58
+00:07:58,141 --> 00:08:08,075
 ghi hình lần lặn. Hai ngày để lại hai
 phần khác nhau của câu chuyện. Còn hình
 
-62
-00:08:32,075 --> 00:08:39,170
+59
+00:08:08,075 --> 00:08:15,170
 nào xác định được ngày, hồ sơ lưu trữ vẫn
 phải trả lời.
 
-63
-00:08:41,270 --> 00:08:49,170
+60
+00:08:17,270 --> 00:08:25,170
 Muốn mở hồ sơ tiếp theo, hãy đăng ký. Kho
 lưu trữ vẫn còn nhiều chuyện.

@@ -1,8 +1,8 @@
-# Tập 12 · Nautilus · Hồ sơ bàn giao V1.0
+# Tập 12 · Nautilus · Hồ sơ bàn giao V1.1
 
 **Why Did Nautilus Go Back Under the Ice?** · Vì sao Nautilus lại lặn xuống dưới băng?
 
-900 từ tiếng Anh · **08:51 dự kiến** · 18 cue · 63 khối SRT Việt. V1.0 thay bản duyệt V0.2 và là bộ dùng để thu và dựng. Trạng thái trên trang: Đã bàn giao.
+858 từ tiếng Anh · **08:27 dự kiến** · 18 cue · 60 khối SRT Việt. V1.1 thay bản bàn giao V1.0 và là bộ dùng để thu và dựng. Trạng thái trên trang: Đã bàn giao.
 
 - [Kịch bản và cue](kich-ban.md) · [Bản duyệt tiếng Việt](Tap12-ban-duyet-VI.md) · [Lời thu](Tap12-loi-dan.txt)
 - [CSV dựng](Tap12-moc-dung.csv) · [Chapters](Tap12-chapters.txt) · [SRT Việt](Tap12-phu-de-vi.srt)
@@ -29,3 +29,5 @@ Khung đầu là mặt cắt tàu lùi ra; câu hỏi mở tại 00:00:14.000; n
 - Cảnh G5.1 dùng hai mốc từ biên niên. Ảnh ở cue 5.2 đứng riêng, ghi ngày lặn chưa xác minh. Thông tin thỏa thuận Hearst giải thích giá trị của ghi hình, không quy động cơ cá nhân cho lần lặn thứ hai.
 - Nếu ảnh nhận diện không truy cập được, dựng wordmark đã duyệt. Nếu chưa lấy được hoặc chưa xác minh quyền hai bài nhạc trong cue, dùng lời thu và room tone. Âm băng minh họa phải ghi rõ là tái tạo nếu sử dụng.
 - Kiểm so khớp bản dựng với câu neo, giữ nhận diện sau 00:30 và CTA sau câu kết. Căn mốc SRT, chapter và cue theo bản thu thực tế trước xuất bản.
+
+V1.1 rút lời ở cue 3.1 và 3.3. Sơ đồ tiếp tục thể hiện chuyển động của cánh lái và góc chúi. Giữ một câu chuyển duy nhất trước ngày 4/9.

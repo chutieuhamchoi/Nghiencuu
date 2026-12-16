@@ -1,8 +1,8 @@
 # Why Did Nautilus Go Back Under the Ice?
 
-The Masked Archivist · Episode 12 · V1.0 · Production handoff
+The Masked Archivist · Episode 12 · V1.1 · Production handoff
 
-900 spoken words · 08:51 provisional · [Sources](nguon-va-quyen.md)
+858 spoken words · 08:27 provisional · [Sources](nguon-va-quyen.md)
 
 ## 00:00 · They went back
 
@@ -54,40 +54,40 @@ In nineteen thirty-one, Hubert Wilkins took a retired American submarine north t
 - Picture + source: Use a route locator and original section of open water, ice edge and floe. Indicate the expedition goal as a separate destination. [3,4] https://library.osu.edu/under-the-north-pole/the-submarine | https://library.osu.edu/under-the-north-pole/purpose-of-the-expedition
 - Text: OPEN WATER / ICE ABOVE
 - Label: SOURCE-CITED SCHEMATIC / RECONSTRUCTION
-- Exit on: “And the boat was already missing its diving planes.”
+- Exit on: “And the boat was already missing its diving planes — the small surfaces that normally steer it up or down.”
 - Fallback: Use an original animated map or ice section keyed to [3,4]. Keep the source label and mark hypothesised geometry ILLUSTRATION.
-- Music: BGM-INV-001 · Evidence Board · On: “In nineteen thirty-one, Hubert Wilkins took a retired American submarine north to explore beneath Arctic ice.” · Exit: “And the boat was already missing its diving planes.” (fade before the cut). Keep below voice. Direct MP3: https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3. Fallback: Silence / room tone.
+- Music: BGM-INV-001 · Evidence Board · On: “In nineteen thirty-one, Hubert Wilkins took a retired American submarine north to explore beneath Arctic ice.” · Exit: “And the boat was already missing its diving planes — the small surfaces that normally steer it up or down.” (fade before the cut). Keep below voice. Direct MP3: https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3. Fallback: Silence / room tone.
 - [PAUSE 1s] During pause: Hold the current evidence frame for 1s, then clear the caption at the next anchor.
 
 ## 01:18 · The missing controls
 
-### 3.1 · 00:01:18.270–00:01:48.413
+### 3.1 · 00:01:18.270–00:01:40.984
 
-And the boat was already missing its diving planes. Look at the small surfaces on the drawing. As the boat moves, they help control whether it climbs or descends. Take those surfaces away. The ice edge is still ahead, but Danenhower has lost his normal way of guiding the boat down.
+And the boat was already missing its diving planes — the small surfaces that normally steer it up or down. Without them, Danenhower could no longer dive the boat the usual way. The ice edge was still ahead.
 
-- On: “And the boat was already missing its diving planes.”
+- On: “And the boat was already missing its diving planes — the small surfaces that normally steer it up or down.”
 - Picture + source: Use a generic control-surface diagram beside the documented submarine profile. Highlight absence without inventing damage marks. [1,2] https://www.amphilsoc.org/exhibits/nautilus/chronology.htm | https://library.osu.edu/under-the-north-pole/the-arctic-dive
 - Text: DIVING PLANES MISSING
 - Label: SOURCE-CITED SCHEMATIC / RECONSTRUCTION
-- Exit on: “Danenhower still had one adjustment he could make.”
+- Exit on: “Danenhower still had one option.”
 - Fallback: Use an original animated side section with separate labelled layers keyed to [1,2]. Keep the source label and mark hypothesised geometry ILLUSTRATION.
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 1s] During pause: Hold the current evidence frame for 1s, then clear the caption at the next anchor.
 
-### 3.3 · 00:01:48.413–00:02:20.698
+### 3.3 · 00:01:40.984–00:01:56.698
 
-Danenhower still had one adjustment he could make. He could change how the boat sat in the water. Watch the bow. It dips a little below the stern. Now the boat can approach the edge nose down. That’s the manoeuvre the record describes. The exact track under the floe is harder to reconstruct.
+Danenhower still had one option. He could adjust the boat’s trim to lower the bow. That let him approach the ice edge nose down.
 
-- On: “Danenhower still had one adjustment he could make.”
+- On: “Danenhower still had one option.”
 - Picture + source: Animate bow-low trim on the same section. Keep angle, track and clearances explicitly illustrative. [1,2] https://www.amphilsoc.org/exhibits/nautilus/chronology.htm | https://library.osu.edu/under-the-north-pole/the-arctic-dive
 - Text: BOW DOWN
 - Label: SOURCE-CITED SCHEMATIC / RECONSTRUCTION
 - Exit on: “How they went missing is a separate question.”
 - Fallback: Use an original animated side section with separate labelled layers keyed to [1,2]. Keep the source label and mark hypothesised geometry ILLUSTRATION.
-- Music: BGM-INV-001 · Evidence Board · On: “Danenhower still had one adjustment he could make.” · Exit: “How they went missing is a separate question.” (fade before the cut). Keep below voice. Direct MP3: https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3. Fallback: Silence / room tone.
+- Music: BGM-INV-001 · Evidence Board · On: “Danenhower still had one option.” · Exit: “How they went missing is a separate question.” (fade before the cut). Keep below voice. Direct MP3: https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3. Fallback: Silence / room tone.
 - [PAUSE 2s] During pause: Hold the current evidence frame for 2s, then clear the caption at the next anchor.
 
-### 3.2 · 00:02:20.698–00:02:54.841
+### 3.2 · 00:01:56.698–00:02:30.841
 
 How they went missing is a separate question. Ohio State’s account of Wilkins’s papers says he suspected sabotage by members of the crew. The missing parts tell us what Danenhower had to work without. They leave Wilkins’s suspicion unproven. For the dive itself, the next piece of evidence is a record of what Danenhower did with the boat.
 
@@ -100,7 +100,7 @@ How they went missing is a separate question. Ohio State’s account of Wilkins�
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 1s] During pause: Hold the current evidence frame for 1s, then clear the caption at the next anchor.
 
-### 2.2 · 00:02:54.841–00:03:37.984
+### 2.2 · 00:02:30.841–00:03:13.984
 
 Now look at the top of the boat. If it could get under the floe, the crew had a second problem. How would they reach the air? The designers had fitted a drill to cut upward through the ice. The opening was meant to let in fresh air and allow the engines to run so the batteries could recharge. In August, the crew was about to try that plan under real ice.
 
@@ -113,9 +113,9 @@ Now look at the top of the boat. If it could get under the floe, the crew had a 
 - Music: BGM-INV-001 · Evidence Board · On: “Now look at the top of the boat.” · Exit: “On August thirty-first, Nautilus went under a floe about three feet thick, just under a metre.” (fade before the cut). Keep below voice. Direct MP3: https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3. Fallback: Silence / room tone.
 - [PAUSE 2s] During pause: Hold the current evidence frame for 2s, then clear the caption at the next anchor.
 
-## 03:37 · Under the ice
+## 03:13 · Under the ice
 
-### 4.1 · 00:03:37.984–00:04:14.841
+### 4.1 · 00:03:13.984–00:03:50.841
 
 On August thirty-first, Nautilus went under a floe about three feet thick, just under a metre. Watch the upper outline of the boat as it moves forward. Wilkins later described the sound of ice scraping overhead as severe enough to make him think the structure above him was being torn apart. An inspection from inside found no damage, and Danenhower continued.
 
@@ -128,7 +128,7 @@ On August thirty-first, Nautilus went under a floe about three feet thick, just 
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 2s] During pause: Hold the current evidence frame for 2s, then clear the caption at the next anchor.
 
-### 4.2 · 00:04:14.841–00:04:44.984
+### 4.2 · 00:03:50.841–00:04:20.984
 
 Then they tried the drill. Follow the arrow from the top of the boat to the air above the floe. That’s the route the designers wanted to open. The drill shaft failed. Take that arrow away. On this dive, the route the crew could still use was the one behind them.
 
@@ -141,7 +141,7 @@ Then they tried the drill. Follow the arrow from the top of the boat to the air 
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 1s] During pause: Hold the current evidence frame for 1s, then clear the caption at the next anchor.
 
-### 4.3 · 00:04:44.984–00:05:13.841
+### 4.3 · 00:04:20.984–00:04:49.841
 
 Danenhower backed out from beneath the floe. Watch the edge pass over the bow again. A moment ago, it marked the way in. Now it marks the way out. That could have been the last entry about a dive under the ice. Turn to the next date.
 
@@ -154,9 +154,9 @@ Danenhower backed out from beneath the floe. Watch the edge pass over the bow ag
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 2s] During pause: Hold the current evidence frame for 2s, then clear the caption at the next anchor.
 
-## 05:13 · The second entry
+## 04:49 · The second entry
 
-### 5.1 · 00:05:13.841–00:05:48.984
+### 5.1 · 00:04:49.841–00:05:24.984
 
 September fourth. There’s a second attempt in the chronology. And right beside it is the reason recorded for going back. They were trying to film the dive. Set the two entries next to each other. On August thirty-first, the crew tried out the boat and the drill. On September fourth, they wanted a visual record of the attempt.
 
@@ -169,7 +169,7 @@ September fourth. There’s a second attempt in the chronology. And right beside
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 2s] During pause: Hold the current evidence frame for 2s, then clear the caption at the next anchor.
 
-### 5.2a · 00:05:48.984–00:06:27.698
+### 5.2a · 00:05:24.984–00:06:03.698
 
 There was a practical reason to bring a camera on the expedition. Ohio State’s exhibit says filming mattered to Wilkins’s agreement with Hearst Enterprises. The chronology gives us a purpose for the second dive. The agreement helps explain why a film record mattered to the expedition. The two sources stop short of telling us who made the final decision on deck, or exactly what they discussed.
 
@@ -182,7 +182,7 @@ There was a practical reason to bring a camera on the expedition. Ohio State’s
 - Music: Silence / room tone.
 - [PAUSE 1s] During pause: Hold the final comparison for one second.
 
-### 5.2 · 00:06:27.698–00:06:58.413
+### 5.2 · 00:06:03.698–00:06:34.413
 
 The archive does preserve a view beneath a floe and a photo of Danenhower at the hatch with ice on the drill. Look at the captions before you look at the pictures. They identify what we can see. They give us too little to tie those images to the September fourth dive.
 
@@ -195,7 +195,7 @@ The archive does preserve a view beneath a floe and a photo of Danenhower at the
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 1s] During pause: Hold the current evidence frame for 1s, then clear the caption at the next anchor.
 
-### 5.3 · 00:06:58.413–00:07:30.841
+### 5.3 · 00:06:34.413–00:07:06.841
 
 Filming was one part of a larger experiment. The expedition’s scientists took water measurements and collected material such as plankton. They were using the boat to learn about a place that was difficult to reach from above. That is why a short trip under the ice still mattered, even with the Pole far beyond it.
 
@@ -208,9 +208,9 @@ Filming was one part of a larger experiment. The expedition’s scientists took 
 - Music: BGM-INV-001 · Evidence Board · On: “Filming was one part of a larger experiment.” · Exit: “On September sixth, as the weather worsened and further scientific work became impractical, Wilkins ended the expedition.” (fade before the cut). Keep below voice. Direct MP3: https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3. Fallback: Silence / room tone.
 - [PAUSE 1s] During pause: Hold the current evidence frame for 1s, then clear the caption at the next anchor.
 
-## 07:30 · What the record tells us
+## 07:06 · What the record tells us
 
-### 6.1 · 00:07:30.841–00:08:00.984
+### 6.1 · 00:07:06.841–00:07:36.984
 
 On September sixth, as the weather worsened and further scientific work became impractical, Wilkins ended the expedition. Nautilus headed south. It was eventually deliberately sunk off Bergen, Norway. The chart can now show two different endpoints: the Arctic goal the boat never reached, and the Norwegian waters where its story ended.
 
@@ -223,7 +223,7 @@ On September sixth, as the weather worsened and further scientific work became i
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 1s] During pause: Hold the current evidence frame for 1s, then clear the caption at the next anchor.
 
-### 6.2 · 00:08:00.984–00:08:41.270
+### 6.2 · 00:07:36.984–00:08:17.270
 
 Look once more at the edge of the ice. The first dive tells us how the crew got a submarine in and back out. The second entry tells us why they tried to cross that edge again. They wanted to put the attempt on film. Two dates give us two different pieces of the story. The pictures we can date are a question for the archive itself.
 
@@ -236,7 +236,7 @@ Look once more at the edge of the ice. The first dive tells us how the crew got 
 - Music: Silence / dry narration. Any ice texture must be illustrative and carry no evidentiary meaning.
 - [PAUSE 2s] During pause: Hold the current evidence frame for 2s, then clear the caption at the next anchor.
 
-### 6.3 · 00:08:41.270–00:08:51.270
+### 6.3 · 00:08:17.270–00:08:27.270
 
 If you want the next file opened, subscribe. The archive is far from empty.
 
