@@ -1,234 +1,392 @@
 1
-00:00:00,000 --> 00:00:03,820
-Hai thành viên G20 vắng tên trong danh
-sách này.
+00:00:00,000 --> 00:00:03,850
+Một nước có thể là thành viên G20 mà vẫn
+bị đứng ngoài hội nghị.
 
 2
-00:00:04,000 --> 00:00:13,696
-Một năm trước, Nam Phi chủ trì G20. Khi
-hội nghị chuyển đến Miami, nước này không
+00:00:04,000 --> 00:00:12,342
+Nam Phi chủ trì G20 năm 2025. Một năm
+sau, Mỹ không mời Nam Phi đến Miami. Giờ
 
 3
-00:00:13,696 --> 00:00:23,271
-được mời. Brazil thì có mặt. Vậy vì sao
-cả hai cùng vắng tên trong danh sách ủng
+00:00:12,342 --> 00:00:20,363
+hãy nhìn trang cuối tuyên bố. Nam Phi
+vắng tên, và một thành viên khác cũng
 
 4
-00:00:23,271 --> 00:00:27,820
-hộ tuyên bố? Ai thực sự điều hành G20?
+00:00:20,363 --> 00:00:27,850
+vậy. Nước thứ hai ấy đã có mặt tại cuộc
+họp. Ai thực sự điều hành G20?
 
 5
-00:00:28,000 --> 00:00:34,820
+00:00:28,000 --> 00:00:34,850
 Câu trả lời bắt đầu từ một cuộc họp được
 lập ra sau khủng hoảng tài chính.
 
 6
-00:00:35,000 --> 00:00:43,166
+00:00:35,000 --> 00:00:43,189
 Tôi là The Masked Archivist. Kênh này mở
 những hồ sơ có thật về Trái Đất và khoa
 
 7
-00:00:43,166 --> 00:00:45,820
+00:00:43,189 --> 00:00:45,850
 học. Hãy mở hồ sơ hôm nay.
 
 8
-00:00:46,000 --> 00:00:53,874
+00:00:46,000 --> 00:00:53,883
 Năm 1999, sau khủng hoảng tài chính châu
 Á, một nhóm mới họp tại Berlin. Các bộ
 
 9
-00:00:53,874 --> 00:01:01,647
+00:00:53,883 --> 00:01:01,667
 trưởng tài chính và thống đốc ngân hàng
 trung ương có lý do để ngồi lại. Khủng
 
 10
-00:01:01,647 --> 00:01:09,521
+00:01:01,667 --> 00:01:09,551
 hoảng có thể lan qua biên giới nhanh hơn
 khả năng ứng phó của một chính phủ đơn
 
 11
-00:01:09,521 --> 00:01:09,820
+00:01:09,551 --> 00:01:09,850
 lẻ.
 
 12
-00:01:10,000 --> 00:01:17,366
+00:01:10,000 --> 00:01:17,359
+Hãy hình dung một nhà máy bán phần lớn
+hàng ra nước ngoài. Khách vẫn đặt hàng.
+
+13
+00:01:17,359 --> 00:01:25,001
+Nhưng nếu ngân hàng không cho vay đủ tiền
+mua nguyên liệu, nhà máy không thể giao
+
+14
+00:01:25,001 --> 00:01:32,454
+hàng. Rắc rối bắt đầu trên sổ sách ngân
+hàng. Giờ nó đã lan đến xưởng sản xuất,
+
+15
+00:01:32,454 --> 00:01:35,850
+và người mua có thể ở một nước khác.
+
+16
+00:01:36,000 --> 00:01:43,375
 Tháng 11 năm 2008, khi một cuộc khủng
 hoảng tài chính khác đang diễn ra, cuộc
 
-13
-00:01:17,366 --> 00:01:24,923
+17
+00:01:43,375 --> 00:01:50,942
 họp được nâng lên cấp lãnh đạo. Các tổng
 thống và thủ tướng họp tại Washington.
 
-14
-00:01:24,923 --> 00:01:32,289
+18
+00:01:50,942 --> 00:01:58,317
 Đến hội nghị Pittsburgh năm sau, họ xác
 định G20 là diễn đàn chính về hợp tác
 
-15
-00:01:32,289 --> 00:01:33,820
+19
+00:01:58,317 --> 00:01:59,850
 kinh tế quốc tế.
 
-16
-00:01:34,000 --> 00:01:43,295
+20
+00:02:00,000 --> 00:02:07,175
+Mở tuyên bố hội nghị London tháng 4 năm
+2009. Ngay trang đầu, các lãnh đạo nêu
+
+21
+00:02:07,175 --> 00:02:14,719
+quy mô chương trình hỗ trợ bổ sung mà họ
+đã thống nhất: 1,1 nghìn tỷ đô la. Con số
+
+22
+00:02:14,719 --> 00:02:22,262
+này gộp nhiều biện pháp. Một trong số đó
+là hỗ trợ tài chính thương mại, tức nguồn
+
+23
+00:02:22,262 --> 00:02:25,850
+vốn giúp một đơn hàng đi qua biên giới.
+
+24
+00:02:26,000 --> 00:02:33,170
+Hãy nhìn những tổ chức được nêu trong
+đoạn ấy. Có Quỹ Tiền tệ Quốc tế và các
+
+25
+00:02:33,170 --> 00:02:40,718
+ngân hàng phát triển. Các lãnh đạo thống
+nhất huy động nguồn lực qua nhiều kênh.
+
+26
+00:02:40,718 --> 00:02:48,265
+Đó là một lý do G20 có sức nặng: chính
+phủ có thể phối hợp tại bàn họp rồi triển
+
+27
+00:02:48,265 --> 00:02:51,850
+khai cam kết qua những định chế đã có.
+
+28
+00:02:52,000 --> 00:03:01,036
 Hãy nhìn dòng ghi nước chủ trì trong hồ
-sơ Miami. Đó là Mỹ. Lùi lại một kỳ, ta sẽ
+sơ Miami. Đó là Mỹ. Lùi lại một kỳ, ông
 
-17
-00:01:43,295 --> 00:01:52,246
-thấy Nam Phi. Việc thay đổi này nằm trong
-cách G20 vận hành. Ghế chủ tịch luân
+29
+00:03:01,036 --> 00:03:09,729
+sẽ thấy Nam Phi. Việc thay đổi này nằm
+trong cách G20 vận hành. Ghế chủ tịch
 
-18
-00:01:52,246 --> 00:01:59,820
-phiên, và nước chủ trì đặt ưu tiên, tổ
-chức hội nghị và mời khách.
+30
+00:03:09,729 --> 00:03:17,850
+luân phiên, và nước chủ trì đặt ưu tiên,
+tổ chức hội nghị và mời khách.
 
-19
-00:02:00,000 --> 00:02:08,271
+31
+00:03:18,000 --> 00:03:24,484
+Trước khi các lãnh đạo bước vào phòng,
+quan chức đã chuẩn bị nội dung trong
+
+32
+00:03:24,484 --> 00:03:31,141
+nhiều tháng. Nhánh tài chính có các bộ
+tài chính và ngân hàng trung ương. Một
+
+33
+00:03:31,141 --> 00:03:37,971
+nhánh khác quy tụ các đại diện gọi là
+sherpa. Họ là những người chuẩn bị trước,
+
+34
+00:03:37,971 --> 00:03:43,850
+làm việc về các ưu tiên và bất đồng từ
+trước khi máy quay xuất hiện.
+
+35
+00:03:44,000 --> 00:03:52,280
 Quyền đó có hệ quả cụ thể. Mỹ không mời
 Nam Phi đến Miami. Nam Phi vẫn có tên
 
-20
-00:02:08,271 --> 00:02:16,542
+36
+00:03:52,280 --> 00:04:00,559
 trong danh sách thành viên. Liên minh
 châu Phi có tư cách thành viên riêng và
 
-21
-00:02:16,542 --> 00:02:25,242
+37
+00:04:00,559 --> 00:04:09,269
 đã cử đại diện tham dự. Hãy nối mỗi tên
 trên bản đồ với dòng riêng của mình trước
 
-22
-00:02:25,242 --> 00:02:27,820
+38
+00:04:09,269 --> 00:04:11,850
 khi đối chiếu ai có mặt.
 
-23
-00:02:28,000 --> 00:02:35,621
+39
+00:04:12,000 --> 00:04:18,591
+Tây Ban Nha giúp ta thấy sự khác biệt.
+Nước này là khách mời thường xuyên, có
+
+40
+00:04:18,591 --> 00:04:25,524
+thể dự hội nghị dù được liệt kê riêng với
+các thành viên. Ở Miami, Nam Phi ở tình
+
+41
+00:04:25,524 --> 00:04:32,372
+huống ngược lại: vẫn là thành viên nhưng
+không có lời mời dự kỳ họp này. Tư cách
+
+42
+00:04:32,372 --> 00:04:37,850
+thành viên và lời mời dự một kỳ họp là
+hai hồ sơ cần kiểm riêng.
+
+43
+00:04:38,000 --> 00:04:45,635
 Vậy nước chủ trì có thể định hình ai ngồi
 vào bàn. Nước đó có thể quyết định cả
 
-24
-00:02:35,621 --> 00:02:43,145
+44
+00:04:45,635 --> 00:04:53,173
 những gì mọi người cùng đồng ý hay không?
 Hãy trở lại trang cuối. Lần này, tìm
 
-25
-00:02:43,145 --> 00:02:43,820
+45
+00:04:53,173 --> 00:04:53,850
 Brazil.
 
-26
-00:02:44,000 --> 00:02:52,183
+46
+00:04:54,000 --> 00:05:02,194
 Danh sách có những nước khách mời ủng hộ
 tuyên bố. Việt Nam có tên. Brazil dự họp
 
-27
-00:02:52,183 --> 00:03:00,466
+47
+00:05:02,194 --> 00:05:10,489
 với tư cách thành viên và vắng trong danh
 sách. Để biết lý do, hãy mở bản tổng kết
 
-28
-00:03:00,466 --> 00:03:05,820
+48
+00:05:10,489 --> 00:05:15,850
 hội nghị của Hội đồng châu Âu và nhìn
 dòng chú thích.
 
-29
-00:03:06,000 --> 00:03:14,316
+49
+00:05:16,000 --> 00:05:24,326
 Brazil thông báo tại hội nghị rằng họ sẽ
 không ủng hộ tuyên bố. Đây là điểm khác
 
-30
-00:03:14,316 --> 00:03:22,529
+50
+00:05:24,326 --> 00:05:32,547
 nhau. Trường hợp Nam Phi dẫn ta về quyết
 định mời ai. Trường hợp Brazil dẫn tới
 
-31
-00:03:22,529 --> 00:03:30,429
+51
+00:05:32,547 --> 00:05:40,456
 quyết định do chính Brazil đưa ra. Đặt
 hai hồ sơ cạnh nhau, ta thấy giới hạn
 
-32
-00:03:30,429 --> 00:03:32,820
+52
+00:05:40,456 --> 00:05:42,850
 quyền của nước chủ trì.
 
-33
-00:03:33,000 --> 00:03:41,322
+53
+00:05:43,000 --> 00:05:51,333
 Tuyên bố Doral mô tả G20 là diễn đàn hoạt
 động theo đồng thuận. Vì vậy, cần hỏi ai
 
-34
-00:03:41,322 --> 00:03:49,746
+54
+00:05:51,333 --> 00:05:59,769
 thực sự ủng hộ từng văn kiện. Tiêu đề cho
 biết đó là văn kiện nào. Danh sách ở cuối
 
-35
-00:03:49,746 --> 00:03:54,820
+55
+00:05:59,769 --> 00:06:04,850
 cho biết văn kiện ghi nhận sự ủng hộ của
 những ai.
 
-36
-00:03:55,000 --> 00:04:01,506
+56
+00:06:05,000 --> 00:06:11,503
+Hãy tưởng tượng sáng hôm sau ông đọc được
+một tiêu đề nói G20 đã đạt thỏa thuận.
+
+57
+00:06:11,503 --> 00:06:18,006
+Trước khi nhắc lại, hãy hỏi cụ thể hơn:
+ai đồng ý, và đồng ý với văn kiện nào? Ở
+
+58
+00:06:18,006 --> 00:06:24,266
+Doral, văn kiện được công bố và có các
+bên ủng hộ. Chính bản tổng kết của Hội
+
+59
+00:06:24,266 --> 00:06:30,850
+đồng châu Âu cũng ghi Brazil từ chối. Cả
+hai dữ kiện đều thuộc về câu chuyện này.
+
+60
+00:06:31,000 --> 00:06:37,513
 Có một dạng quyền lực khác mà sơ đồ chỗ
 ngồi không thể hiện. Tại Miami, Tổng
 
-37
-00:04:01,506 --> 00:04:08,354
+61
+00:06:37,513 --> 00:06:44,368
 thống Trump bảo vệ thuế quan như một cách
 thúc đẩy tăng trưởng. Chủ tịch Tập Cận
 
-38
-00:04:08,354 --> 00:04:14,945
+62
+00:06:44,368 --> 00:06:50,966
 Bình kêu gọi tăng hợp tác để xử lý mất
 cân bằng thương mại. Hai lập trường đã
 
-39
-00:04:14,945 --> 00:04:21,707
+63
+00:06:50,966 --> 00:06:57,736
 được công khai. Hồ sơ hiện có vẫn để ngỏ
 từng câu trong tuyên bố đã được thương
 
-40
-00:04:21,707 --> 00:04:22,820
+64
+00:06:57,736 --> 00:06:58,850
 lượng ra sao.
 
-41
-00:04:23,000 --> 00:04:31,273
+65
+00:06:59,000 --> 00:07:05,463
+Đây là chỗ những lời đồn về một bàn tay
+đứng sau thường đi xa hơn bằng chứng.
+
+66
+00:07:05,463 --> 00:07:11,757
+Thương lượng có thể diễn ra kín. Muốn
+chứng minh một chính phủ chi phối kết
+
+67
+00:07:11,757 --> 00:07:18,555
+quả, phải lần được đề xuất của họ qua đàm
+phán tới câu chữ cuối. Trang cuối trong
+
+68
+00:07:18,555 --> 00:07:24,850
+hồ sơ này cho biết ai ủng hộ văn kiện. Nó
+không cho biết ai viết từng dòng.
+
+69
+00:07:25,000 --> 00:07:33,283
 Và tuyên bố chỉ là một phần công việc. Ví
 dụ, một lời hứa sửa quy định. Sau hội
 
-42
-00:04:31,273 --> 00:04:39,651
+70
+00:07:33,283 --> 00:07:41,672
 nghị, chính phủ và cơ quan có thẩm quyền
 vẫn phải hành động. G20 có thể giúp các
 
-43
-00:04:39,651 --> 00:04:47,820
+71
+00:07:41,672 --> 00:07:49,850
 bên phối hợp cam kết. Để thực hiện, mỗi
 bên còn phải ra quyết định trong nước.
 
-44
-00:04:48,000 --> 00:04:56,783
+72
+00:07:50,000 --> 00:07:56,463
+Điều đó đưa ta trở lại London. Các lãnh
+đạo có thể công bố hỗ trợ cho vay quốc
+
+73
+00:07:56,463 --> 00:08:02,759
+tế. Nguồn tiền vẫn phải đi qua các định
+chế và công cụ nêu trong tuyên bố. Ở
+
+74
+00:08:02,759 --> 00:08:09,388
+Miami, chủ đề đã khác, nhưng cách phân
+biệt đó vẫn hữu ích: đưa việc gì vào nghị
+
+75
+00:08:09,388 --> 00:08:15,850
+trình, thuyết phục bên khác ủng hộ và
+thực hiện cam kết là ba công việc riêng.
+
+76
+00:08:16,000 --> 00:08:24,792
 Vậy ai điều hành G20 ở Miami? Mỹ chủ trì
 cuộc họp. Các chính phủ quyết định họ có
 
-45
-00:04:56,783 --> 00:05:05,241
+77
+00:08:24,792 --> 00:08:33,259
 thể ủng hộ những cam kết nào. Và mỗi
 chính phủ trở về với những quyết định của
 
-46
-00:05:05,241 --> 00:05:14,025
+78
+00:08:33,259 --> 00:08:42,051
 riêng mình. Lần tới khi thấy tiêu đề nói
 G20 đã đồng ý, hãy lật trang cuối. Trang
 
-47
-00:05:14,025 --> 00:05:17,820
+79
+00:08:42,051 --> 00:08:45,850
 ấy ghi nhận sự đồng ý của những ai?
 
-48
-00:05:18,000 --> 00:05:29,388
+80
+00:08:46,000 --> 00:08:57,416
 Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký
 kênh. Kho lưu trữ vẫn còn rất nhiều hồ
 
-49
-00:05:29,388 --> 00:05:29,820
+81
+00:08:57,416 --> 00:08:57,850
 sơ.

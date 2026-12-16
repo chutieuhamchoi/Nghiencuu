@@ -1,4 +1,4 @@
-# Nguồn và quyền · G20 V0.1
+# Nguồn và quyền · G20 V0.2
 
 | ID | Tài liệu và phần đối chiếu | Dùng trong bản dựng |
 |---|---|---|
@@ -11,6 +11,8 @@
 | S7 | [The-Masked-Archivist-Official.png](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk), ảnh chuẩn theo hồ sơ nhận diện. | Tệp kênh cần tải và kiểm tra quyền truy cập của dựng. |
 | S8 | [African Union](https://www.youtube.com/watch?v=PHVRKL0IVX4), mô tả video chính thức về sự tham dự tại Miami. | Xác nhận đại diện AU. Footage đang chờ quyền. |
 | S9 | [Reuters](https://www.reuters.com/world/china/g20-leaders-chart-different-course-trump-key-issues-2026-12-15/), các phần phát biểu về thương mại của Trump và Tập. | Diễn giải có nguồn. Footage và ảnh báo chí đang chờ quyền. |
+| S10 | [Tuyên bố London 2009](https://www.fsb.org/uploads/g20_leaders_declaration_london_2009.pdf), trang 1, đoạn 5. Chương trình hỗ trợ bổ sung 1,1 nghìn tỷ USD gồm nhiều biện pháp. | Tên tải g20_leaders_declaration_london_2009.pdf. Đồ họa tóm lược nguồn là bản cơ sở, bản chụp chờ quyền. |
+| S11 | [Bộ Tài chính Brazil](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2023/dezembro/1a-reuniao-de-sherpas-e-1a-reuniao-de-vice-ministros-de-financas-e-vice-presidentes-de-bancos-centrais-do-g20), cuộc họp sherpa và nhánh tài chính. | Sơ đồ quy trình tự dựng. |
 
 **Đối chiếu video tham khảo:** Reuters, [G20 leaders meet in Florida for second day of summit](https://www.youtube.com/watch?v=ipETbCMWdDY). Đã xác minh đây là luồng tin trực tiếp ngày 15/12, chưa phát kiểm tra 0–30 giây. Không dùng làm footage. Khi rà dựng, lấy đoạn mở của tập đối chiếu trực tiếp với quy tắc 3–15–30.
 
