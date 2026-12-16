@@ -61,7 +61,7 @@
 <section class="card" id="ho-so-ban-giao" aria-labelledby="production-status-title">
 <h3 id="production-status-title">Hồ sơ bàn giao 18 tập · phiên bản hiện hành</h3>
 <ul>
-<li><strong>18 tập hiện hành · Sẵn sàng bàn giao sản xuất.</strong> Lời chưa thu, nên mốc CSV, chapters và phụ đề tiếng Việt là dự kiến, căn lại sau khi thu giọng. Tư liệu chờ quyền dùng fallback trong cue. T03 Proxima v1.0 gộp ba kịch bản cũ T03–T05 và khép Phần 1. <a href="ban-giao/README.md">Danh mục bàn giao</a>. Tải ZIP: <a href="ban-giao/T01/TAT-01-Video-v1.0.zip" download>T01</a> · <a href="ban-giao/T02/TAT-02-Video-v1.1.zip" download>T02</a> · <a href="ban-giao/T03-Proxima/TAT-03-Video-v1.0.zip" download>T03</a> · <a href="ban-giao/T06/TAT-06-Video-v1.0.zip" download>T06</a> · <a href="ban-giao/T07/TAT-07-Video-v1.1.zip" download>T07</a> · <a href="ban-giao/T08/TAT-08-Video-v1.1.zip" download>T08</a> · <a href="ban-giao/T09/TAT-09-Video-v1.0.zip" download>T09</a> · <a href="ban-giao/T10/TAT-10-Video-v1.1.zip" download>T10</a> · <a href="ban-giao/T11/TAT-11-Video-v1.1.zip" download>T11</a> · <a href="ban-giao/T12/TAT-12-Video-v1.1.zip" download>T12</a> · <a href="ban-giao/T13/TAT-13-Video-v1.1.zip" download>T13</a> · <a href="ban-giao/T14/TAT-14-Video-v1.1.zip" download>T14</a> · <a href="ban-giao/T15/TAT-15-Video-v1.1.zip" download>T15</a> · <a href="ban-giao/T16/TAT-16-Video-v1.1.zip" download>T16</a> · <a href="ban-giao/T17/TAT-17-Video-v1.1.zip" download>T17</a> · <a href="ban-giao/T18/TAT-18-Video-v1.0.zip" download>T18</a> · <a href="ban-giao/T19/TAT-19-Video-v1.0.zip" download>T19</a> · <a href="ban-giao/T20/TAT-20-Video-v1.1.zip" download>T20</a>.</li>
+<li><strong>18 tập hiện hành · Sẵn sàng bàn giao sản xuất.</strong> Lời chưa thu, nên mốc CSV, chapters và phụ đề tiếng Việt là dự kiến, căn lại sau khi thu giọng. Tư liệu chờ quyền dùng fallback trong cue. T03 Proxima có hồ sơ v1.1, 13:40 dự kiến. ZIP công khai hiện là v1.0. <a href="ban-giao/README.md">Danh mục bàn giao</a>. Tải ZIP: <a href="ban-giao/T01/TAT-01-Video-v1.0.zip" download>T01</a> · <a href="ban-giao/T02/TAT-02-Video-v1.1.zip" download>T02</a> · <a href="ban-giao/T03-Proxima/TAT-03-Video-v1.0.zip" download>T03 (ZIP v1.0)</a> · <a href="ban-giao/T06/TAT-06-Video-v1.0.zip" download>T06</a> · <a href="ban-giao/T07/TAT-07-Video-v1.1.zip" download>T07</a> · <a href="ban-giao/T08/TAT-08-Video-v1.1.zip" download>T08</a> · <a href="ban-giao/T09/TAT-09-Video-v1.0.zip" download>T09</a> · <a href="ban-giao/T10/TAT-10-Video-v1.1.zip" download>T10</a> · <a href="ban-giao/T11/TAT-11-Video-v1.1.zip" download>T11</a> · <a href="ban-giao/T12/TAT-12-Video-v1.1.zip" download>T12</a> · <a href="ban-giao/T13/TAT-13-Video-v1.1.zip" download>T13</a> · <a href="ban-giao/T14/TAT-14-Video-v1.1.zip" download>T14</a> · <a href="ban-giao/T15/TAT-15-Video-v1.1.zip" download>T15</a> · <a href="ban-giao/T16/TAT-16-Video-v1.1.zip" download>T16</a> · <a href="ban-giao/T17/TAT-17-Video-v1.1.zip" download>T17</a> · <a href="ban-giao/T18/TAT-18-Video-v1.0.zip" download>T18</a> · <a href="ban-giao/T19/TAT-19-Video-v1.0.zip" download>T19</a> · <a href="ban-giao/T20/TAT-20-Video-v1.1.zip" download>T20</a>.</li>
 <li><strong>T20 · Đã chốt mix pilot v3.</strong> Vòng thu thật cần kiểm phát âm, room tone, điểm nối clip giọng và áp automation M1–M4. <a href="pilot/T20/mix-v3.html">Nghe bản pilot v3</a>.</li>
 <li><strong>Short AI · Lên kế hoạch.</strong> Theo dõi riêng theo từng tập.</li>
 </ul>
@@ -2485,13 +2485,13 @@ function buildEpisode(ep){
       const episodeCode = pad(n);
       const packagePath = n === 3 ? 'ban-giao/T03-Proxima' : `ban-giao/T${episodeCode}`;
       const handoffVersion = n === 3 ? 'v1.0' : UPDATED_HANDOFF_EPISODES.has(n) ? 'v1.1' : 'v1.0';
-      const details = n === 3 ? ' · bản gộp T03–T05 · 11:32 dự kiến' : '';
+      const details = n === 3 ? ' · BLC1 · 13:40 dự kiến' : '';
       box.append(
-        el('p',{class:'plan',text:'Hồ sơ '+handoffVersion+details}),
+        el('p',{class:'plan',text:'Hồ sơ '+(n === 3 ? 'v1.1' : handoffVersion)+details}),
         el('p',{class:'plan'},
-          el('a',{class:'btn',href:`${packagePath}/TAT-${episodeCode}-Video-${handoffVersion}.zip`,download:'',text:`Tải hồ sơ bàn giao T${episodeCode} (ZIP)`}),
+          el('a',{class:'btn',href:`${packagePath}/TAT-${episodeCode}-Video-${handoffVersion}.zip`,download:'',text:n === 3 ? 'Tải ZIP T03 v1.0' : `Tải hồ sơ bàn giao T${episodeCode} (ZIP)`}),
           ' · ',
-          el('a',{href:`https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/${packagePath}/${handoffVersion}/README.md`,text:'Đọc hồ sơ'})
+          el('a',{href:`https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/${packagePath}/${handoffVersion}/README.md`,text:n === 3 ? 'Đọc hồ sơ v1.0' : 'Đọc hồ sơ'})
         )
       );
     }
