@@ -1,6 +1,6 @@
 # Tập 12 · Vì sao Nautilus lại lặn xuống dưới băng?
 
-Bản duyệt V0.2 · 16/12/2026 · Mốc dự kiến.
+Bản lời dẫn tiếng Việt V1.0 · 16/12/2026 · Mốc dự kiến.
 
 ## 00:00 · Họ quay lại
 

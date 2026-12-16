@@ -1,4 +1,4 @@
-# Sources and rights · Episode 12 · V0.2
+# Sources and rights · Episode 12 · V1.0
 
 | ID | Source | Claim and limit |
 |---|---|---|
@@ -20,3 +20,7 @@
 - The official PNG is linked in cue 1.3. Request access internally if the link denies the editor, or use the documented wordmark fallback for rough cut.
 - BGM-INV-001 · [Evidence Board](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3). BGM-RES-001 · [Return to the Window](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-RES-001_return-to-the-window.mp3). Paths match the project music catalogue. Verify playback and applicable rights before export. If unavailable, use dry narration and room tone as indicated.
 - No original under-ice audio has been verified. Any sound texture is editorial.
+
+## Phương án bàn giao 1.0
+
+Đồ họa tự dựng là phương án chính. Chỉ thay bằng ảnh hoặc phim lưu trữ khi xác nhận quyền và chú thích. Nếu link nhạc không mở hoặc quyền chưa rõ, dùng phương án lời thu và room tone trong từng cue.

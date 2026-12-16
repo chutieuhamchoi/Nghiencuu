@@ -1,8 +1,8 @@
-# Tập 12 · Nautilus · Hồ sơ duyệt V0.2
+# Tập 12 · Nautilus · Hồ sơ bàn giao V1.0
 
 **Why Did Nautilus Go Back Under the Ice?** · Vì sao Nautilus lại lặn xuống dưới băng?
 
-900 từ tiếng Anh · **08:51 dự kiến** · 18 cue · 63 khối SRT Việt. V0.2 thay bản duyệt V0.1. Giữ trạng thái Viết kịch bản để đọc thử trước khi khóa thu.
+900 từ tiếng Anh · **08:51 dự kiến** · 18 cue · 63 khối SRT Việt. V1.0 thay bản duyệt V0.2 và là bộ dùng để thu và dựng. Trạng thái trên trang: Đã bàn giao.
 
 - [Kịch bản và cue](kich-ban.md) · [Bản duyệt tiếng Việt](Tap12-ban-duyet-VI.md) · [Lời thu](Tap12-loi-dan.txt)
 - [CSV dựng](Tap12-moc-dung.csv) · [Chapters](Tap12-chapters.txt) · [SRT Việt](Tap12-phu-de-vi.srt)
@@ -23,4 +23,9 @@ Khung đầu là mặt cắt tàu lùi ra; câu hỏi mở tại 00:00:14.000; n
 | Tổng thể | 8,5 |
 | Điểm TB | **8,4** |
 
-Prompt cho Tèo: Rà V0.2, kiểm xem hook đã giữ kín mục đích quay phim, và đoạn cánh lái → chúi mũi → thử khoan có dễ hiểu khi nghe không. Đối chiếu hai mốc 31/8 và 4/9, phạm vi chứng cứ Hearst, ảnh và các cue mới. Chỉ rõ lỗi chặn thu/dựng với câu thay cụ thể. Chấm lại theo 10 mục.
+## Dựng và nghiệm thu
+
+- Dùng mặt cắt tự dựng và đồ họa đối chiếu nguồn cho bản cơ sở. Cảnh chỉ chữ dự kiến 0 giây. Khi dùng ảnh tư liệu thật, xác nhận điều khoản và credit cho từng tệp, rồi đo lại tỉ lệ hình sau dựng.
+- Cảnh G5.1 dùng hai mốc từ biên niên. Ảnh ở cue 5.2 đứng riêng, ghi ngày lặn chưa xác minh. Thông tin thỏa thuận Hearst giải thích giá trị của ghi hình, không quy động cơ cá nhân cho lần lặn thứ hai.
+- Nếu ảnh nhận diện không truy cập được, dựng wordmark đã duyệt. Nếu chưa lấy được hoặc chưa xác minh quyền hai bài nhạc trong cue, dùng lời thu và room tone. Âm băng minh họa phải ghi rõ là tái tạo nếu sử dụng.
+- Kiểm so khớp bản dựng với câu neo, giữ nhận diện sau 00:30 và CTA sau câu kết. Căn mốc SRT, chapter và cue theo bản thu thực tế trước xuất bản.

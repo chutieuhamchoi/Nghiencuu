@@ -1,6 +1,6 @@
 # Why Did Nautilus Go Back Under the Ice?
 
-The Masked Archivist · Episode 12 · V0.2 · Review handoff
+The Masked Archivist · Episode 12 · V1.0 · Production handoff
 
 900 spoken words · 08:51 provisional · [Sources](nguon-va-quyen.md)
 

@@ -460,7 +460,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 
 <section class="catalogue" aria-labelledby="cat">
   <div class="section-head"><h2 id="cat">Danh mục <span id="total">53</span> đề tài</h2><p>Rà soát ngày 15/12/2026 · 11 tập đã xuất bản hoặc bàn giao, 1 tập đang viết kịch bản và 41 đề tài chờ nghiên cứu.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã có hồ sơ bàn giao V1.1. <a href="#tap-12">Tập 12 · Nautilus</a> đã có hồ sơ duyệt kịch bản Anh–Việt V0.2. <a href="#tap-13">Tập 13 · G20</a> có hồ sơ duyệt Anh–Việt V0.2, cập nhật 16/12/2026. Kho chờ dùng mã K01–K41. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã có hồ sơ bàn giao V1.1. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.0, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> có hồ sơ duyệt Anh–Việt V0.2, cập nhật 16/12/2026. Kho chờ dùng mã K01–K41. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -666,7 +666,7 @@ const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c'
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
   'g20-13': {href:'13-g20/Masked-Archivist-Tap13-V0.2-Handoff.zip', label:'Hồ sơ duyệt Anh–Việt V0.2 · ZIP'},
-  'nautilus-12': {href:'12-nautilus/Masked-Archivist-Tap12-V0.2-Handoff.zip', label:'Hồ sơ duyệt Anh–Việt V0.2 · ZIP'},
+  'nautilus-12': {href:'12-nautilus/Masked-Archivist-Tap12-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'titanic-11': {href:'11-titanic/Masked-Archivist-Tap11-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'archive-31': {href:'10-namibia/Masked-Archivist-Tap10-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'archive-11': {href:'09-baychimo/Masked-Archivist-Tap09-V1.2-Handoff.zip', label:'Hồ sơ bàn giao V1.2 · ZIP'},
@@ -803,10 +803,10 @@ const initialTopics = [
   {
     "id": "nautilus-12",
     "title": "Why Did Nautilus Go Back Under the Ice?",
-    "stage": "Viết kịch bản",
+    "stage": "Đã bàn giao",
     "source": "https://www.amphilsoc.org/exhibits/nautilus/chronology.htm",
     "due": "",
-    "notes": "Hồ sơ duyệt V0.2 · 08:51 dự kiến · 18 cue và 63 khối phụ đề Việt. Bản Anh để đọc thử, bản Việt để duyệt.\n\nGợi ý minh họa: Hai lần lặn 31/8 và 4/9, mặt cắt tàu và bộ khoan. Kiểm ngày và quyền của ảnh lưu trữ."
+    "notes": "Hồ sơ bàn giao V1.0 · 08:51 dự kiến · 18 cue và 63 khối phụ đề Việt. Bản Anh dùng để thu, bản Việt để đối chiếu.\n\nGợi ý minh họa: Hai lần lặn 31/8 và 4/9, mặt cắt tàu và bộ khoan. Kiểm ngày và quyền của ảnh lưu trữ."
   },
   {
     "id": "g20-13",
@@ -1402,7 +1402,7 @@ const catalogueReviews = {
   "nautilus-12": {
     "vi": "Vì sao Nautilus lại lặn xuống dưới băng?",
     "summary": "Tàu ngầm Nautilus tiến xuống dưới băng Bắc Cực dù đã mất cánh lái lặn. Khi máy khoan hỏng, đoàn lùi tàu ra. Bốn ngày sau, họ thử lặn lần nữa để quay phim.",
-    "rank": "Tập 12 · Bản duyệt Anh–Việt V0.2",
+    "rank": "Tập 12 · Hồ sơ bàn giao V1.0",
     "check": "Kiểm tra ngày, nguồn và quyền của tư liệu hình trước khi dùng. Phân biệt mục đích quay phim với những gì thực sự ghi được. Nghi vấn phá hoại chỉ có thể kể như nghi ngờ của Wilkins."
   }
 };
