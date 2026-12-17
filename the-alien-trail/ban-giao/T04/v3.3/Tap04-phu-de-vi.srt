@@ -1,0 +1,622 @@
+1
+00:00:00,000 --> 00:00:07,108
+Nếu một ngày chúng ta phát hiện ra một
+nền văn minh khác, có lẽ thứ đầu tiên ta
+
+2
+00:00:07,148 --> 00:00:14,346
+nhìn thấy sẽ là một cái bóng. Cách Trái
+Đất hơn một nghìn năm ánh sáng, một ngôi
+
+3
+00:00:14,386 --> 00:00:18,960
+sao có tên Tabby từng mất đi một phần năm
+ánh sáng.
+
+4
+00:00:19,000 --> 00:00:26,320
+Ngay cả một hành tinh lớn bằng Sao Mộc
+cũng chỉ tạo ra một cái bóng nhỏ hơn thế
+
+5
+00:00:26,360 --> 00:00:33,960
+rất nhiều. Rồi ánh sáng trở lại. Khi ngôi
+sao mờ đi lần nữa, cái bóng đã đổi hình.
+
+6
+00:00:34,000 --> 00:00:38,960
+Liệu có ai đó đã xây nên một công trình
+lớn đến thế?
+
+7
+00:00:39,000 --> 00:00:45,917
+Nhiều năm sau, các nhà thiên văn tìm thấy
+một manh mối trong màu sắc của một cái
+
+8
+00:00:45,957 --> 00:00:52,960
+bóng. Nhưng cái bóng ấy lại nhỏ hơn rất
+nhiều so với cái bóng họ muốn giải thích.
+
+9
+00:00:53,000 --> 00:00:58,709
+Suốt nhiều thập kỷ, chúng ta đã lắng nghe
+để tìm dấu hiệu của những nền văn minh
+
+10
+00:00:58,749 --> 00:01:01,440
+khác. Nhưng làm sao ta nhận ra một nền
+
+11
+00:01:01,480 --> 00:01:04,961
+văn minh chưa từng có ý định trò chuyện
+với mình?
+
+12
+00:01:05,000 --> 00:01:11,542
+Hãy hình dung một con tàu đang tiến về
+phía bờ biển lúc chạng vạng. Một gian bếp
+
+13
+00:01:11,582 --> 00:01:17,960
+sáng đèn. Rồi thêm một gian nữa. Dần dần,
+cả thành phố hiện ra trong bóng tối.
+
+14
+00:01:18,000 --> 00:01:24,866
+Chẳng ai trên bờ gửi cho bạn một thông
+điệp nào. Vậy mà bạn vẫn biết nơi ấy có
+
+15
+00:01:24,906 --> 00:01:28,319
+người ở. Giữa những vì sao, một nền văn
+
+16
+00:01:28,359 --> 00:01:34,960
+minh có thể vô tình để lộ mình khi làm
+cho mặt trời của họ tối đi một chút.
+
+17
+00:01:38,000 --> 00:01:45,518
+Suốt bốn năm, kính thiên văn không gian
+Kepler của NASA dõi theo cùng một vùng
+
+18
+00:01:45,558 --> 00:01:53,076
+trời. Với phần lớn những ngôi sao trong
+vùng ấy, cứ khoảng nửa giờ, Kepler lại
+
+19
+00:01:53,116 --> 00:01:56,952
+ghi độ sáng một lần. Đặt những con số ấy
+
+20
+00:01:56,992 --> 00:02:02,960
+cạnh nhau, ta có thể nhìn bốn năm trôi
+qua chỉ trong vài giây.
+
+21
+00:02:03,000 --> 00:02:09,397
+Qua dự án Planet Hunters, bất kỳ ai có
+kết nối Internet cũng có thể tham gia.
+
+22
+00:02:09,437 --> 00:02:16,085
+Mỗi lần, màn hình hiện ra khoảng ba mươi
+ngày trong cuộc đời một ngôi sao. Người
+
+23
+00:02:16,125 --> 00:02:22,606
+xem có thể đánh dấu nơi mình nghĩ có một
+hành tinh vừa đi qua, rồi chuyển sang
+
+24
+00:02:22,646 --> 00:02:28,960
+ngôi sao kế tiếp. Hoặc ở lại, kể cho
+những người khác nghe mình vừa thấy gì.
+
+25
+00:02:29,000 --> 00:02:36,316
+Trên diễn đàn của dự án, có một ngôi sao
+khiến người ta cứ trở lại bàn luận. Đó
+
+26
+00:02:36,356 --> 00:02:43,765
+chính là ngôi sao Tabby. Ngay trong mấy
+tháng quan sát đầu tiên, nó đã mờ đi nửa
+
+27
+00:02:43,805 --> 00:02:47,583
+phần trăm trong khoảng bốn ngày. Có người
+
+28
+00:02:47,623 --> 00:02:51,960
+hình dung vừa có một vật khổng lồ đi
+ngang qua.
+
+29
+00:02:52,000 --> 00:02:58,651
+Lần giảm sáng kéo dài bốn ngày. Còn cuộc
+trò chuyện về nó kéo dài nhiều năm. Mỗi
+
+30
+00:02:58,691 --> 00:03:05,342
+khi Kepler công bố thêm dữ liệu, các tình
+nguyện viên lại có dịp tìm về ngôi sao
+
+31
+00:03:05,382 --> 00:03:08,437
+cũ, chờ xem vật thể ấy có trở lại hay
+
+32
+00:03:08,477 --> 00:03:14,961
+không. Đến những tháng cuối của nhiệm vụ,
+cuộc thảo luận bỗng sôi nổi hẳn lên.
+
+33
+00:03:18,000 --> 00:03:25,241
+Một hành tinh lớn bằng Sao Mộc khi đi qua
+trước một ngôi sao cỡ Mặt Trời sẽ che
+
+34
+00:03:25,281 --> 00:03:32,522
+khoảng một phần trăm ánh sáng. Còn trong
+những lần mờ đi sâu nhất mà Kepler ghi
+
+35
+00:03:32,562 --> 00:03:37,960
+được ở đây, khoảng hai mươi phần trăm ánh
+sáng đã biến mất.
+
+36
+00:03:38,000 --> 00:03:46,922
+Một hành tinh còn cho ta một điều quý giá
+chẳng kém cái bóng của nó. Một ngày hẹn.
+
+37
+00:03:46,962 --> 00:03:51,075
+Biết nó mất bao lâu để đi hết một vòng
+
+38
+00:03:51,115 --> 00:03:57,960
+quanh ngôi sao, ta có thể đánh dấu lên
+lịch ngày nó sẽ trở lại.
+
+39
+00:03:58,000 --> 00:04:05,050
+Nhưng với ngôi sao này, ta sẽ hẹn vào
+ngày nào? Một quãng dài bình yên. Một lần
+
+40
+00:04:05,090 --> 00:04:11,781
+ánh sáng đột ngột giảm sâu. Lại một
+khoảng lặng. Rồi hàng loạt cái bóng nối
+
+41
+00:04:11,821 --> 00:04:18,960
+nhau đi qua, có lúc gần đến mức ngôi sao
+chưa kịp sáng trở lại đã mờ đi lần nữa.
+
+42
+00:04:19,000 --> 00:04:25,335
+Nhà thiên văn Tabetha Boyajian và các
+cộng sự kiểm tra từ hoạt động của con tàu
+
+43
+00:04:25,375 --> 00:04:31,791
+đến cách xử lý số liệu. Những lần giảm
+sáng ấy là có thật. Còn bản thân ngôi sao
+
+44
+00:04:31,831 --> 00:04:38,086
+trông khá bình thường, lớn hơn và nóng
+hơn Mặt Trời đôi chút. Về sau, người ta
+
+45
+00:04:38,126 --> 00:04:41,960
+gọi nó bằng tên thân mật của bà. Ngôi sao
+Tabby.
+
+46
+00:04:45,000 --> 00:04:53,160
+Trong một giả thuyết mà nhóm Boyajian xem
+xét, một sao chổi lớn đã vỡ ra. Dọc theo
+
+47
+00:04:53,200 --> 00:05:00,960
+quỹ đạo cũ, có những mảnh nằm gần nhau,
+có những mảnh cách nhau một khoảng rất
+
+48
+00:05:01,000 --> 00:05:07,960
+xa. Nhìn từ Trái Đất, ta sẽ thấy chúng
+lần lượt đi ngang qua ngôi sao.
+
+49
+00:05:08,000 --> 00:05:16,050
+Vật chất thoát ra từ một sao chổi có thể
+trải rộng trên một vùng lớn hơn rất nhiều
+
+50
+00:05:16,090 --> 00:05:23,646
+so với phần nhân rắn bên trong. Ngay cả
+khi đám vật chất ấy chưa đi qua trước
+
+51
+00:05:23,686 --> 00:05:29,960
+ngôi sao, người ta vẫn có một cách để tìm
+nó. Tìm hơi ấm của nó.
+
+52
+00:05:30,000 --> 00:05:36,235
+Vật chất hấp thụ ánh sao sẽ nóng lên và
+phát ra bức xạ hồng ngoại. Nhưng ở những
+
+53
+00:05:36,275 --> 00:05:42,510
+bước sóng kính Spitzer quan sát, lượng
+bức xạ ấy không cao hơn rõ rệt so với mức
+
+54
+00:05:42,550 --> 00:05:48,706
+người ta chờ đợi từ bản thân ngôi sao.
+Nếu có rất nhiều vật chất ấm ở gần, thật
+
+55
+00:05:48,746 --> 00:05:53,961
+khó giải thích vì sao. Một đám mây chỉ đi
+ngang qua thì vẫn có thể.
+
+56
+00:05:54,000 --> 00:06:00,809
+Hai nhà thiên văn Jason Wright và Steinn
+Sigurdsson còn xem xét một khả năng khác
+
+57
+00:06:00,849 --> 00:06:07,574
+thường hơn. Giả sử một nền văn minh đã
+biết cách thu năng lượng ngay trong không
+
+58
+00:06:07,614 --> 00:06:10,787
+gian. Những tấm thu đầu tiên có lẽ quá
+
+59
+00:06:10,827 --> 00:06:16,960
+nhỏ để chúng ta nhận ra. Nhưng sau một
+nghìn năm xây dựng, ta sẽ thấy gì?
+
+60
+00:06:17,000 --> 00:06:23,086
+Hãy thử hình dung một buổi bình minh trên
+thế giới ấy. Trên nền sáng của mặt trời,
+
+61
+00:06:23,126 --> 00:06:28,839
+có lẽ người ta sẽ nhìn thấy những công
+trình mà bao thế hệ trước đã dựng nên.
+
+62
+00:06:28,879 --> 00:06:34,816
+Còn từ Trái Đất, tất cả có thể hòa thành
+một cái bóng liên tục đổi hình. Đó cũng
+
+63
+00:06:34,856 --> 00:06:37,655
+là chỗ khó của giả thuyết này. Chỉ cần
+
+64
+00:06:37,695 --> 00:06:42,960
+được tự do tưởng tượng, ta có thể tạo ra
+bất cứ cái bóng nào mình muốn.
+
+65
+00:06:43,000 --> 00:06:49,710
+Muốn kiểm tra, hãy thử với thiết kế đơn
+giản nhất. Những tấm chắn đặc mà ánh sáng
+
+66
+00:06:49,750 --> 00:06:56,293
+không thể xuyên qua. Giả sử một đám mây
+đi ngang qua cũng tạo ra cái bóng giống
+
+67
+00:06:56,333 --> 00:07:02,960
+hệt. Cách xa hơn một nghìn năm ánh sáng,
+làm sao phân biệt được hai cái bóng ấy?
+
+68
+00:07:06,000 --> 00:07:13,234
+Sau bao năm dõi theo ngôi sao, Kepler để
+lại một bản ghi có một hạn chế mà đến lúc
+
+69
+00:07:13,274 --> 00:07:20,242
+này người ta mới thấy tiếc. Ở mỗi thời
+điểm, ánh sáng của nhiều màu đã được gộp
+
+70
+00:07:20,282 --> 00:07:23,613
+vào một con số duy nhất. Giờ đây, điều
+
+71
+00:07:23,653 --> 00:07:27,960
+các nhà thiên văn cần lại là từng màu
+riêng biệt.
+
+72
+00:07:28,000 --> 00:07:35,503
+Những tia sáng của lần ngôi sao mờ đi
+nhiều nhất đã đến Trái Đất từ nhiều năm
+
+73
+00:07:35,543 --> 00:07:43,144
+trước. Không còn cách nào tách lại màu
+của chúng từ con số ấy. Muốn có câu trả
+
+74
+00:07:43,184 --> 00:07:46,768
+lời, phải có người đang nhìn đúng lúc
+
+75
+00:07:46,808 --> 00:07:51,960
+ngôi sao mờ đi lần nữa. Và chẳng ai biết
+đến bao giờ.
+
+76
+00:07:52,000 --> 00:07:58,093
+Nhiều người khắp nơi trên thế giới cùng
+góp tiền để các nhà thiên văn có thêm
+
+77
+00:07:58,133 --> 00:08:04,146
+thời gian sử dụng mạng lưới kính Las
+Cumbres. Có thể số tiền ấy chỉ đổi được
+
+78
+00:08:04,186 --> 00:08:09,960
+một đêm mà ngôi sao vẫn sáng như thường
+lệ. Rồi thêm một đêm như thế nữa.
+
+79
+00:08:10,000 --> 00:08:16,354
+Tháng Năm năm 2017, ánh sáng bắt đầu
+giảm. Rất nhanh. Khoảng ngày 19 tháng 5,
+
+80
+00:08:16,394 --> 00:08:23,164
+nó xuống đến mức thấp nhất. Rồi khi ngôi
+sao sáng dần trở lại, có một thoáng đường
+
+81
+00:08:23,204 --> 00:08:29,558
+biểu diễn như ngập ngừng. Từ đầu đến
+cuối, tất cả chỉ kéo dài chừng năm ngày.
+
+82
+00:08:29,598 --> 00:08:33,959
+Người ta đặt cho lần giảm sáng ấy một cái
+tên. Elsie.
+
+83
+00:08:34,000 --> 00:08:42,771
+Vài tuần sau là Celeste. Rồi Skara Brae.
+Rồi Angkor. Bốn lần, lượng ánh sáng mất
+
+84
+00:08:42,811 --> 00:08:51,361
+đi chỉ khoảng 1% đến 2,5%. Ngay cả lần
+sâu nhất cũng rất nhỏ so với lần Kepler
+
+85
+00:08:51,401 --> 00:08:58,960
+từng ghi lại. Nhưng lần này, họ đã kịp
+giữ lại từng màu của ánh sáng.
+
+86
+00:09:02,000 --> 00:09:09,276
+Khi cái bóng đi qua, người ta đo ánh sao
+qua nhiều kính lọc. Có những phép đo dõi
+
+87
+00:09:09,316 --> 00:09:15,960
+theo phần ánh sáng xanh lam. Những phép
+đo khác dõi theo phần ánh sáng đỏ.
+
+88
+00:09:16,000 --> 00:09:24,188
+Đặt một đồng xu trước ngọn đèn trắng,
+phần bị đồng xu che khuất sẽ tối đi. Ánh
+
+89
+00:09:24,228 --> 00:09:32,416
+sáng xanh và đỏ đều bị chặn lại. Theo
+cách hình dung đơn giản ấy, một tấm chắn
+
+90
+00:09:32,456 --> 00:09:40,960
+đặc đi qua trước ngôi sao sẽ làm hai màu
+ánh sáng giảm đi với tỷ lệ gần như nhau.
+
+91
+00:09:41,000 --> 00:09:48,986
+Còn lúc hoàng hôn, trên đường đi dài hơn
+qua bầu khí quyển, phần lớn ánh sáng xanh
+
+92
+00:09:49,026 --> 00:09:56,620
+bị tán xạ. Mặt Trời trước mắt ta vì thế
+có màu đỏ đậm hơn. Một đám hạt rất nhỏ
+
+93
+00:09:56,660 --> 00:10:03,960
+trong không gian cũng có thể để ánh sáng
+đỏ đi qua nhiều hơn ánh sáng xanh.
+
+94
+00:10:04,000 --> 00:10:10,642
+Khi đặt hai đường biểu diễn cạnh nhau,
+người ta thấy cả hai cùng đi xuống. Có
+
+95
+00:10:10,682 --> 00:10:17,584
+một đường xuống sâu hơn. Đường màu xanh
+lam. Cả bốn lần, lượng ánh sáng biến mất
+
+96
+00:10:17,624 --> 00:10:20,795
+đều phụ thuộc vào màu của nó. Một tấm
+
+97
+00:10:20,835 --> 00:10:24,960
+chắn đặc đơn giản không giải thích được
+điều ấy.
+
+98
+00:10:25,000 --> 00:10:34,399
+Từ khoảng cách hơn một nghìn năm ánh
+sáng, qua những cái bóng ấy, con người đã
+
+99
+00:10:34,439 --> 00:10:43,960
+nhận ra dấu vết của những hạt vật chất
+nhỏ hơn một phần nghìn milimét. Bụi mịn.
+
+100
+00:10:47,000 --> 00:10:54,290
+Đến đây, có lẽ ta muốn trở lại biểu đồ
+của Kepler, tìm chỗ ngôi sao mờ đi nhiều
+
+101
+00:10:54,330 --> 00:10:58,094
+nhất và viết bên cạnh một chữ. Bụi. Nhưng
+
+102
+00:10:58,134 --> 00:11:04,960
+đó lại chính là cái bóng mà chúng ta chưa
+từng đo riêng từng màu ánh sáng.
+
+103
+00:11:05,000 --> 00:11:13,734
+Kepler còn ghi nhận ngôi sao mờ dần qua
+nhiều năm. Liệu cùng một loại bụi có thể
+
+104
+00:11:13,774 --> 00:11:21,960
+giải thích cả vài đêm giảm sáng lẫn những
+năm dài ấy? Và bụi ấy từ đâu đến?
+
+105
+00:11:25,000 --> 00:11:30,037
+Tháng Bảy năm 2026, các nhà thiên văn
+công bố một manh mối mới. Một kính thiên
+
+106
+00:11:30,077 --> 00:11:32,641
+văn không gian khác, TESS, từng ghi nhận
+
+107
+00:11:32,681 --> 00:11:35,961
+ngôi sao Tabby mờ đi trong khoảng hai
+mươi mốt giờ.
+
+108
+00:11:36,000 --> 00:11:41,207
+Cái bóng lần này có đường nét khá đều,
+gần như đối xứng. Đó là hình dạng ta
+
+109
+00:11:41,247 --> 00:11:46,664
+thường thấy khi một hành tinh đi qua.
+Những thay đổi rất nhỏ trong chuyển động
+
+110
+00:11:46,704 --> 00:11:49,252
+của ngôi sao gợi ý rằng có thể có một
+
+111
+00:11:49,292 --> 00:11:52,960
+thiên thể đồng hành nặng gấp khoảng chín
+lần Sao Mộc.
+
+112
+00:11:53,000 --> 00:11:57,978
+Vẫn cần thêm quan sát để xác nhận. Nếu
+thiên thể ấy tồn tại, sức hút của nó có
+
+113
+00:11:58,018 --> 00:12:00,358
+thể đẩy những vật thể nhỏ hơn về phía
+
+114
+00:12:00,398 --> 00:12:03,960
+ngôi sao. Đến gần ngôi sao, chúng có thể
+giải phóng bụi.
+
+115
+00:12:04,000 --> 00:12:10,721
+Nhưng hãy nhìn lại cái bóng ấy. TESS ghi
+nhận lượng ánh sáng giảm chỉ khoảng một
+
+116
+00:12:10,761 --> 00:12:15,960
+phần trăm. Kepler từng chứng kiến hai
+mươi phần trăm biến mất.
+
+117
+00:12:19,000 --> 00:12:25,460
+Chúng ta bắt đầu bằng việc tìm dấu vết
+một công trình mà một nền văn minh khác
+
+118
+00:12:25,500 --> 00:12:32,043
+có thể đã xây nên. Trong bốn cái bóng nhỏ
+năm 2017, ta tìm thấy dấu vết của bụi
+
+119
+00:12:32,083 --> 00:12:36,960
+mịn. Giờ đây, ta có thêm một manh mối về
+nguồn gốc của bụi.
+
+120
+00:12:37,000 --> 00:12:43,184
+Chúng ta vẫn chưa có bằng chứng cho thấy
+ai đó đã xây dựng một công trình quanh
+
+121
+00:12:43,224 --> 00:12:46,178
+ngôi sao Tabby. Và đâu đó trong kho dữ
+
+122
+00:12:46,218 --> 00:12:49,960
+liệu của Kepler, cái bóng sâu nhất vẫn
+còn ở đó.
+
+123
+00:12:50,000 --> 00:12:57,602
+Ta biết nó đến lúc nào. Ở lại bao lâu. Đã
+lấy đi bao nhiêu ánh sáng. Nhưng có một
+
+124
+00:12:57,642 --> 00:13:04,960
+câu hỏi mà đường cong ấy sẽ không bao giờ
+trả lời được. Cái bóng ấy có màu gì?
+
+125
+00:13:08,000 --> 00:13:14,788
+Năm 1967, trên một con đường ở Manitoba,
+Canada, một người đàn ông vẫy tay gọi xe
+
+126
+00:13:14,828 --> 00:13:21,110
+cảnh sát. Nhưng khi viên cảnh sát đến
+gần, chính ông lại yêu cầu giữ khoảng
+
+127
+00:13:21,150 --> 00:13:24,482
+cách. Chuyện gì đã xảy ra trong khu rừng
+
+128
+00:13:24,522 --> 00:13:29,961
+gần hồ Falcon? Mời bạn đón xem tập tiếp
+theo của The Alien Trail.
