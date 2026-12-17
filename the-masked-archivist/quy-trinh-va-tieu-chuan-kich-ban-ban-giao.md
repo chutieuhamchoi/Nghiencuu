@@ -100,6 +100,8 @@ Khi người duyệt chốt, dùng phiên bản bàn giao chính thức, ví d�
 
 ## 6. Checklist trước khi bàn giao
 
+- [ ] Đã điền [phiếu rà nhịp điều tra](./quy-trinh-kich-ban.md#rà-nhịp-điều-tra-trước-khi-bàn-giao) theo chương, nêu ba điểm dễ mất người xem kèm cách sửa và kiểm lại. Nếu chấm lại, giải thích từng thay đổi điểm theo bằng chứng.
+
 - [ ] Đủ lời giới thiệu tiếng Anh sau giây 30, cue ảnh nhận diện có tên và link, cùng lời mời đăng ký sau câu kết hồ sơ.
 - [ ] Đã tự chấm theo bảng 10 mục của kênh. Điểm TB trên 7/10 và các điểm yếu chính đã được rà lại.
 - [ ] Mọi cue có tư liệu hoặc phương án dựng được. Nhạc dùng trong cue có mã, điểm vào/ra và tệp hoặc link tải đã kiểm theo quyền truy cập.
