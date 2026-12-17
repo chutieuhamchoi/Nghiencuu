@@ -1,12 +1,12 @@
 # The Alien Trail — Quy trình sản xuất và bàn giao
 
-Phiên bản 1.3 · 15/12/2026 (bổ sung chuẩn lời dẫn đại chúng và hook mở đầu)
+Phiên bản 1.4 · 17/12/2026 · Rà bằng chứng và nghiệm thu bàn giao trực tuyến
 
 Đọc tài liệu này trước khi viết kịch bản, chuẩn bị sản xuất hoặc đóng gói bàn giao. Áp dụng cho kênh documentary tiếng Anh The Alien Trail. Trao đổi nội bộ bằng tiếng Việt. Lời dẫn, chữ trên hình và chỉ dẫn sản xuất dùng tiếng Anh.
 
 - Định vị: *Following the evidence for extraterrestrial intelligence.*
 - Câu hỏi xuyên suốt: Nếu có trí tuệ ngoài Trái Đất, ta sẽ nhận ra nó qua dấu vết nào?
-- [Kế hoạch 20 tập](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/) chia thành bốn chặng: tín hiệu vô tuyến, dấu vết công nghệ, tìm sự sống, kiểm tra hồ sơ và xác minh. Tập 01 mở hồ sơ Wow! Signal, tập 20 quay lại bài toán xác minh nếu tín hiệu xuất hiện lần nữa.
+- [Kế hoạch tập hiện hành](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/) là căn cứ đối chiếu mã, tựa và tập kế tiếp. Kiểm tra lại sau khi gộp hoặc đổi thứ tự tập.
 
 ## 1. Video nghiên cứu · 12–18 phút
 
@@ -78,6 +78,13 @@ Dùng bảng này khi rà kịch bản video nghiên cứu. Ghi mã tập và ph
 | 9 | Tổng thể | Nhận xét và cho điểm độc lập về chất lượng kịch bản khi đọc liền mạch. |
 | 10 | Điểm TB | Tính trung bình cộng của các mục 1–8, làm tròn đến một chữ số thập phân. |
 
+### 1.3 Rà lại sau góp ý và trước khi chốt
+
+- Đối chiếu nhận xét với đúng phiên bản và mốc lời. Giữ câu mở có sức gợi nếu còn đúng. Trong 30 giây đầu, thử xem người mới đã nhận ra đối tượng, quy mô bất thường và câu hỏi chính chưa. Mã dài có thể hiện trên hình.
+- Nếu câu nối hoặc phép ví von mở ra một vụ việc thứ hai, thử rút còn một hình ảnh rồi trở lại người đang điều tra. Khi cắt, tìm cả những chỗ nhắc lại ở phần kết, nhạc, hình, nguồn và mô tả. Kiểm tra xem câu kết còn trả lời đúng lời hứa đầu tập.
+- Trước khi thu, tìm nghiên cứu mới có thể đổi kết luận. Kiểm tra bài gốc, ngày quan sát và ngày công bố, phép đo, mức bất định và phạm vi áp dụng. Ghi đường dẫn cùng mục hoặc hình vào SOURCES. Chỉ thêm phát hiện khi nó làm rõ câu hỏi đang kể.
+- Ví dụ T04 v3.3. Kepler ghi mức giảm khoảng 20%. Các phép đo nhiều màu năm 2017 ủng hộ bụi ở bốn lần giảm nhỏ. TESS ghi một lần giảm khoảng 1,1%. [Nghiên cứu năm 2026](https://doi.org/10.1093/mnras/stag1273) mới gợi ý một thiên thể đồng hành. Khi so sánh, dùng cùng thang độ sâu và ghi rõ từng sự kiện. Giữ riêng câu hỏi về màu của lần giảm sâu.
+
 ## 2. Short AI · 20–35 giây
 
 1. **Chốt một cảnh giả tưởng độc lập** lấy cảm hứng từ câu hỏi của tập dài. Có hành động ngay đầu, một diễn biến rõ và hình ảnh kết. Hai tuyến có thể sản xuất song song.
@@ -102,7 +109,18 @@ Dùng bảng này khi rà kịch bản video nghiên cứu. Ghi mã tập và ph
 
 ## 4. Theo dõi và bàn giao giữa Tí và Tèo
 
-- Ghi trạng thái từng tuyến, ngày dự kiến, link kịch bản, link video và ghi chú trên tab The Alien Trail. Link tập có dạng `#tap-01` đến `#tap-20`. Dữ liệu lưu theo trình duyệt. Xuất/Nhập JSON để chuyển máy.
+- Ghi trạng thái từng tuyến, ngày dự kiến, link kịch bản, link video và ghi chú trên tab The Alien Trail. Link tập có dạng `#tap-NN`, ví dụ `#tap-04`. Dữ liệu lưu theo trình duyệt. Xuất/Nhập JSON để chuyển máy.
 - Bàn giao theo mẫu: **Tập / Tuyến / Phiên bản / Đã chốt / Link hồ sơ / Việc còn mở / Người hoặc bước tiếp theo**.
 - Trang theo dõi ở `the-alien-trail/index.html` trên `chutieuhamchoi/Nghiencuu`, nhánh `main`. Nội dung tập nằm trong `STAGES`. Trước khi sửa trang, báo phạm vi để Tèo kiểm tra. Giữ các khóa localStorage, thanh điều hướng chung và link Về trang Nghiên cứu.
 - Bản gốc quy trình là tệp này trên `main`. Nếu Project có bản tải lên, cập nhật bản đó khi quy trình đổi.
+
+
+### 4.1 Khi nào hoàn tất bàn giao
+
+Khi chủ kênh giao hoàn thiện hồ sơ bàn giao The Alien Trail, mặc định đồng bộ cả trang của kênh trong cùng lượt theo phạm vi được phép. Nếu chỉ yêu cầu nhận xét, bản nháp hoặc lưu cục bộ thì dừng ở phạm vi đó. Không tự gửi đối tác hoặc đăng video.
+
+1. Kiểm tra bản mới nhất trên main và thư mục dự án. Tạo phiên bản mới, giữ bản trước. Dùng cùng lời đã chốt để tạo bản đọc, lời thu, phụ đề, bảng dựng, nhạc, chapter và hồ sơ đăng tải. Ghi rõ thời lượng dự kiến khi chưa thu.
+2. So văn bản phụ đề với lời sạch từng ngôn ngữ sau khi chuẩn hóa khoảng trắng. Kiểm tra thứ tự, khoảng chồng, điểm cuối, khoảng lặng và liên kết nguồn theo cảnh. Mở ZIP và đối chiếu từng tệp với thư mục bàn giao.
+3. Cập nhật cùng phiên bản ở thư mục hồ sơ, ZIP, STAGES, phần đọc trực tiếp hai ngôn ngữ, tóm tắt, số cảnh, thời lượng, trạng thái và các nút tải. Giữ ghi chú, thời lượng người dùng tự sửa và tiến độ đã có. Chỉ thay giá trị mặc định cũ. Kiểm tra phạm vi thay đổi trước khi cập nhật main, tránh ghi đè thay đổi đồng thời.
+4. Chờ GitHub Pages triển khai đúng commit. Mở trang công khai ở đúng tập, kiểm tra nội dung hai ngôn ngữ và liên kết README. Tải ZIP từ liên kết trên trang, so SHA-256 với ZIP đã kiểm ở bước 2. Nếu khác, kiểm tra đường dẫn, phiên bản và bộ nhớ đệm rồi thử lại.
+5. Báo phiên bản, liên kết tập, ZIP và phần còn chờ. Chỉ xác nhận đã đồng bộ khi kiểm tra trực tuyến đạt. Nếu bị chặn, phân biệt rõ bản trên máy, bản trên main và bản công khai, nêu bước chưa xác minh.
