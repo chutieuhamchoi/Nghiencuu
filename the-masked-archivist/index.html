@@ -460,7 +460,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 
 <section class="catalogue" aria-labelledby="cat">
   <div class="section-head"><h2 id="cat">Danh mục <span id="total">54</span> đề tài</h2><p>Rà soát ngày 16/12/2026 · 10 tập đã xuất bản, 3 tập đã bàn giao và 41 đề tài chờ nghiên cứu.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. <a href="#tap-14">Tập 14 · MH370</a> đã bàn giao V1.1 ngày 17/12/2026. Kho chờ dùng mã K01–K40. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. <a href="#tap-14">Tập 14 · MH370</a> đã bàn giao V1.1 ngày 17/12/2026. <a href="#tap-15">Tập 15 · Hiệu ứng Mandela</a> đã bàn giao V1.0. Kho chờ dùng mã K01–K40. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -665,6 +665,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'mandela-15': {href:'15-mandela/Masked-Archivist-Tap15-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'mh370': {href:'14-mh370/Masked-Archivist-Tap14-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'g20-13': {href:'13-g20/Masked-Archivist-Tap13-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'nautilus-12': {href:'12-nautilus/Masked-Archivist-Tap12-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
@@ -681,6 +682,7 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+  'mandela-15': {path:'15-mandela/kich-ban.md?v=1.0'},
   'mh370': {path:'14-mh370/kich-ban.md?v=1.1'},
   'g20-13': {path:'13-g20/kich-ban.md'},
   'nautilus-12': {path:'12-nautilus/kich-ban.md'},
@@ -1140,6 +1142,14 @@ const initialTopics = [
     "notes": "Vì sao ảnh vệ tinh khiến một đỉnh ở dãy Ellsworth trông giống công trình nhân tạo?\n\nGợi ý minh họa: Hai góc nhìn cùng tỷ lệ tại 79°58′39.25″S, 81°57′32.21″W. Có thể dùng mặt cắt địa hình và đối chứng Matterhorn."
   },
   {
+    "id": "mandela-15",
+    "title": "The Mandela Effect: What Color Was Britney’s Skirt?",
+    "stage": "Đã bàn giao",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36219739/",
+    "due": "",
+    "notes": "Tập 15 · Đã bàn giao V1.0 · 16:28 dự kiến · 8 chương · 130 cue · 249 khối phụ đề Việt. Căn lại theo bản thu trước khi phát hành."
+},
+  {
     "id": "mh370",
     "title": "Where Did MH370’s 2:35 a.m. Coordinates Come From?",
     "stage": "Đã bàn giao",
@@ -1149,6 +1159,7 @@ const initialTopics = [
 }
 ];
 const catalogueReviews = {
+  "mandela-15": {"vi":"Hiệu ứng Mandela · Bạn nhớ chiếc váy của Britney màu gì?","summary":"Hai bức vẽ cách nhau một câu chuyện. Vì sao nhiều người cùng nhớ sai một chi tiết?","rank":"Đã bàn giao · V1.0 · 16:28","check":"Căn phụ đề theo bản thu và kiểm tra quyền hình, nhạc."},
   "g20-13": {"vi":"Ai thực sự điều hành G20?","summary":"Nam Phi từng chủ trì G20 rồi không được mời tới Miami. Brazil dự hội nghị nhưng từ chối ủng hộ Tuyên bố Doral. Tập lần theo hai hồ sơ này và lịch sử G20 để phân biệt quyền chủ trì, quyền đồng thuận và việc thực thi cam kết.","rank":"Tập 13 · Hồ sơ bàn giao V1.0","check":"Căn mốc theo bản thu và xác minh quyền trước khi chèn ảnh hoặc bản chụp."},
   "archive-6": {
     "en": "Where Did the Three Flannan Lighthouse Keepers Go?",
@@ -1566,7 +1577,7 @@ function el(tag, text, cls) {
   if (cls) node.className = cls;
   return node;
 }
-const episodeNumbers = new Map(Object.entries({"archive-1":"01","archive-2":"02","archive-3":"03","solar-04":"04","mariana-05":"05","ocean-06":"06","whale-07":"07","blue-hole-08":"08","archive-11":"09","archive-31":"10","titanic-11":"11","nautilus-12":"12","g20-13":"13","mh370":"14"}));
+const episodeNumbers = new Map(Object.entries({"archive-1":"01","archive-2":"02","archive-3":"03","solar-04":"04","mariana-05":"05","ocean-06":"06","whale-07":"07","blue-hole-08":"08","archive-11":"09","archive-31":"10","titanic-11":"11","nautilus-12":"12","g20-13":"13","mh370":"14","mandela-15":"15"}));
 const topicCodes = new Map(Object.entries({"archive-6":"K01","archive-9":"K02","archive-13":"K03","archive-14":"K04","archive-15":"K05","archive-16":"K06","archive-17":"K07","archive-18":"K08","mystery-01":"K09","mystery-02":"K10","mystery-03":"K11","mystery-04":"K12","mystery-05":"K13","mystery-06":"K14","mystery-07":"K15","mystery-08":"K16","mystery-09":"K17","mystery-10":"K18","mystery-11":"K19","mystery-12":"K20","mystery-13":"K21","mystery-14":"K22","mystery-15":"K23","mystery-16":"K24","mystery-17":"K25","mystery-18":"K26","mystery-19":"K27","mystery-20":"K28","archive-4":"K29","archive-8":"K30","archive-12":"K31","archive-27":"K32","archive-28":"K33","archive-29":"K34","archive-36":"K35","archive-45":"K36","archive-46":"K37","archive-47":"K38","archive-48":"K39","antarctica-pyramid":"K40"}));
 function numberOf(item) {
   return episodeNumbers.get(item.id) || '';
@@ -1577,6 +1588,7 @@ function catalogueCode(item) {
 function catalogueAnchor(item) {
   if (item.id === 'titanic-11') return 'tap-11';
   if (item.id === 'nautilus-12') return 'tap-12';
+  if (item.id === 'mandela-15') return 'tap-15';
   if (item.id === 'mh370') return 'tap-14';
   if (item.id === 'g20-13') return 'tap-13';
   if (item.id === 'solar-04') return 'tap-04';
