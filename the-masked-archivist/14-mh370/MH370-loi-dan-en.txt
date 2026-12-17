@@ -1,0 +1,387 @@
+[00:00 An address at sea]
+
+At two thirty-five in the morning, more than an hour has passed since anyone last heard a voice from the cockpit of Flight MH370.
+
+And yet the airline’s operations center can give air traffic control a latitude and a longitude.
+
+Plot those numbers on a map and you get a point in the sea, east of Vietnam.
+
+Who put that dot on the map? What had they received from MH370 that told them where to put it?
+
+There’s an entry in an air traffic control logbook that helps answer that question. The supervisor on duty made it nearly an hour after the coordinates came in.
+
+I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
+
+Elsewhere in the investigation file, there’s another map. On that one, a radar track investigators identified as MH370 crosses the Malay Peninsula, heads out to sea and disappears on the other side.
+
+Put those two maps side by side. Imagine you’re in Kuala Lumpur that night and you’re about to go looking for the plane. Even on a question as basic as whether to head toward the sunrise or the sunset, the maps give you opposite answers.
+
+We have one advantage over the people taking those calls. We get to put the records from all sides in order and play the night back.
+
+And the first report we’re going to hear puts the plane somewhere else entirely.
+
+Over Cambodia.
+
+[01:37 The call that should have come next]
+
+To see why the mention of Cambodia prompted a check of the route, let’s open the flight plan.
+
+Malaysia Airlines Flight 370 is a Boeing 777 bound for Beijing from Kuala Lumpur, with 227 passengers and twelve crew on board. It takes off shortly before one in the morning. The first leg takes it across the Malay Peninsula and out over the South China Sea.
+
+Off the coast, there’s a point called IGARI. You could sail right across it and see nothing to mark the spot. For the controllers following this flight in two different countries, it marks the point where one team is about to hand the flight over to the other.
+
+At one nineteen, a controller in Kuala Lumpur gives the crew the frequency for Ho Chi Minh Area Control Center and wishes them good night.
+
+Thirty seconds past one nineteen, a voice from the cockpit replies.
+
+“Good night Malaysian Three Seven Zero.”
+
+On an ordinary night, that might well be the last Kuala Lumpur hears from this crew. The pilots switch frequencies, check in with the next controller and carry on to Beijing.
+
+So to hear what’s unusual about the next few minutes, we have to listen in on the Vietnamese side.
+
+A controller there is waiting for a call that will begin with the flight’s call sign. It never comes.
+
+Meanwhile, something has changed on the radar display in Kuala Lumpur.
+
+At one twenty and thirty-one seconds, the plane passes IGARI. Five seconds later, an identification symbol disappears. At one twenty-one and thirteen seconds, the last symbol marking MH370’s position drops off the secondary radar display in Kuala Lumpur.
+
+Keep that word “secondary” in mind. The difference between two kinds of radar will let us follow the flight for about another hour.
+
+For now, watch the clock.
+
+At one thirty-nine, Ho Chi Minh calls Kuala Lumpur to ask where MH370 is.
+
+Nearly eighteen minutes have passed since that last position symbol disappeared in Kuala Lumpur.
+
+Now both teams know that the flight Malaysia just handed over has yet to make contact on the Vietnamese frequency.
+
+They start looking for someone else who might have heard from it.
+
+[04:02 Word from the airline]
+
+Controllers try the old frequency again. Other aircraft are asked to call. Ho Chi Minh checks with Hong Kong and Phnom Penh. Kuala Lumpur gets in touch with the airline itself.
+
+There’s good reason to hope the airline might know something.
+
+As passengers, we hear from the pilots whenever they make an announcement over the cabin speakers. All the while, messages can travel between the aircraft and the ground without anyone in the cabin hearing a thing.
+
+One system that carries those messages goes by the initials ACARS. Among the things an airline can receive through it are reports of the aircraft’s position.
+
+MH370 sent just such a report that night. The investigation file gives us the time down to the second.
+
+One oh seven and twenty-nine seconds.
+
+The crew were still in regular contact with Kuala Lumpur. The good night call was twelve minutes away.
+
+Now move the clock forward to two oh four.
+
+A controller in Kuala Lumpur tells Ho Chi Minh that according to Malaysia Airlines, the plane is still flying, somewhere over Cambodia.
+
+Let’s follow that lead the way the two control centers did.
+
+First, if MH370 was on course for Beijing, should it have entered Cambodian airspace on this part of the trip?
+
+Ho Chi Minh checks. On this stretch, the flight plan takes the aircraft through Vietnamese airspace only.
+
+What about the controllers responsible for the skies over Cambodia? Has the crew called them? Do they have any information on the flight?
+
+Vietnam has already asked. Cambodia has had no contact with the plane and has no information on it either.
+
+If we were keeping a log of our own, we’d have to write that first report out in full. Kuala Lumpur has heard from the airline that the plane is somewhere over Cambodia.
+
+It’s easy to shorten that to “MH370 flew over Cambodia.”
+
+And that’s precisely what those phone calls have yet to establish.
+
+About half an hour later, the airline’s operations center offers something much more specific. This time the person taking the call can open a map and put a finger on a spot.
+
+[06:24 Fifty-four minutes between entries]
+
+Two thirty-five and fifty-two seconds.
+
+Malaysia Airlines’ operations center gives a set of coordinates. The investigation report places them east of Vietnam. Kuala Lumpur passes them on to Ho Chi Minh.
+
+We’re back at the call that opened this story.
+
+Lay two slips of paper next to each other. On one, write the time the airline gave those coordinates. On the other, write the time MH370 sent its last position report through ACARS.
+
+Two thirty-five. One oh seven.
+
+Almost an hour and a half apart.
+
+In that time, a passenger jet can travel over a thousand kilometers. How do you work out where it is when the last report you have is that old?
+
+Say you’re on a train this morning. At eight, you text home to say you’ve just left the station. Your family knows the line you’re on and when the train is due at each stop. By nine, they can pull out the timetable and make a pretty good guess at where you are.
+
+They might even be able to point to the bridge you should be crossing just about now.
+
+But suppose your train came to a stop between stations at a quarter past eight. How would anyone at home know?
+
+They’d need another message from you.
+
+At three thirty in the morning, according to the duty supervisor’s log in Kuala Lumpur, the airline’s operations center calls back. The position on its flight tracker was a projection. It couldn’t be relied on to locate the aircraft or to guide a search.
+
+The investigators’ table lists no voice recording for this call. What we have is the entry in the supervisor’s log.
+
+That’s where the dot east of Vietnam came from. The tracker had supplied an estimate. There’s no fresh ACARS position report from MH370 in the record to confirm the aircraft ever reached that spot.
+
+The log entry doesn’t tell us exactly what went into the software or how it arrived at those particular numbers. The train example simply shows how an estimate can keep moving long after the news stops coming in.
+
+There’s one detail here worth pausing over.
+
+About fifty-four minutes separate the report of the coordinates and the entry explaining them. We can measure that interval. How much search time did those coordinates cost? Those two entries alone can’t tell us.
+
+To see where the plane actually went, we have to go back to one twenty-one. And this time, let’s take the flight number off the screen.
+
+[09:11 The track to the west]
+
+Take away the label with the flight number. What can you still see on radar?
+
+That depends on how the radar sees the plane in the first place.
+
+With secondary radar, the kind we heard about earlier, a station on the ground sends out a question. A device aboard the aircraft answers. That reply can tell the controller things like the aircraft’s identification code and altitude.
+
+Primary radar can pick up radio waves that bounce off the object itself. Even if the equipment aboard a Boeing never answers, the wings and fuselage can still reflect a signal back to the station.
+
+The catch is that when a blip moves across the screen, you don’t immediately know which flight you’re looking at.
+
+This is where investigators had to piece together what several stations recorded.
+
+Start near IGARI, over the water where we just lost MH370 on secondary radar. From that area, a target changes course and heads back toward the Malay Peninsula.
+
+Leave the original flight plan on the map. You can see the planned route leading up toward Vietnam. The target we’re following is heading toward the Malaysian coast, near the city of Kota Bharu.
+
+It crosses the peninsula. On the far side, the track curves around to the south of Penang Island, then heads northwest along the Strait of Malacca.
+
+Imagine being able to replay each station’s recording as often as you like. A track ends here. A little later, another one appears over there. If that’s the same plane, could it have covered the distance in the time between the two sightings? Would its heading have taken it to the place where the next track begins?
+
+That gives you an idea of how the pieces fit together. After comparing the radar records, investigators identified the aircraft on that westbound track as MH370.
+
+At two twenty-two and twelve seconds, Malaysian military radar records its last return, about ten nautical miles beyond a waypoint called MEKAR.
+
+Now let’s put the two timelines side by side.
+
+West of the peninsula, the radar track has just ended.
+
+A little over thirteen minutes later, Kuala Lumpur receives those coordinates east of Vietnam.
+
+Now we can see why those two maps looked so different.
+
+And if we were working from the radar file alone, two twenty-two would be the moment to fold the map away.
+
+Give it another three minutes and fifteen seconds.
+
+In Perth, Western Australia, a ground station receives a request to log on to a satellite network.
+
+The request comes from equipment aboard MH370.
+
+[12:02 Two unanswered calls]
+
+It’s two twenty-five in the morning in Malaysia. In Perth, it’s two twenty-five as well.
+
+The aircraft’s equipment logs back on to the Inmarsat network through a satellite over the Indian Ocean. The ground station records the brief exchange.
+
+About fourteen minutes later, the airline tries to reach the plane by satellite phone.
+
+No one answers.
+
+At seven thirteen that morning, the airline tries again. That call goes unanswered too.
+
+If you saw two entries like that in the call history on your phone, you’d probably scroll right past them. Between them, they add up to zero seconds of conversation.
+
+But before anyone can pick up a call on an airplane, the equipment at either end has to exchange signals. And in Perth, the system logged technical details of those signals.
+
+Between the calls, the network on the ground periodically checked whether the equipment on the plane was still connected. The equipment answered automatically. In the records of MH370, you’ll often see these brief exchanges called handshakes.
+
+To see how the next six hours changed the search, let’s reopen the supervisor’s log in Kuala Lumpur.
+
+At three thirty, the supervisor records the explanation for the projected coordinates.
+
+At three forty-one, the station in Perth still gets a response from equipment aboard MH370.
+
+At five thirty, the aeronautical rescue coordination center in Kuala Lumpur is activated.
+
+Eleven minutes later, another exchange with the plane.
+
+Day breaks. The airline makes that second unanswered call. At eight ten, the two systems exchange signals again.
+
+At eight nineteen, the equipment on the plane begins another log-on. The last signals Perth ever receives from MH370 come in that minute.
+
+Almost six hours after the radar track ended.
+
+We can now say something the people looking for MH370 at two thirty-five desperately needed to know. The evidence indicates the aircraft kept flying for hours.
+
+Who was in the cockpit during those hours? Could they hear the calls? Were they able to answer? An automatic reply tells us nothing about any of that.
+
+And none of those handshakes came with a latitude and longitude.
+
+Yet somehow, from those rows of numbers in Perth, people drew a long curve across the Indian Ocean.
+
+[14:28 Drawing a map with a clock]
+
+Imagine you’re standing on a dock in thick fog. A friend calls from a boat offshore and tells you they’re exactly ten kilometers from the lighthouse. Then the call cuts out.
+
+You open a chart, find the lighthouse and draw a circle around it with a radius of ten kilometers.
+
+If your friend measured correctly, the boat is somewhere on that circle. Cross out the parts that run over dry land. What’s left out on the water is where you need to look.
+
+The engineers faced a similar problem. Except they also had to work out the equivalent of those ten kilometers for themselves.
+
+They found it in the time it took a signal to make a round trip.
+
+The station in Perth knew when it sent a signal. The system also recorded how early or late the reply arrived relative to its assigned time. Radio waves travel at a known speed. The farther they have to go, the longer the trip takes.
+
+One part of that journey was already well understood. They knew how far the signal traveled on the links between Perth and the satellite. The engineers also had to account for delays inside the equipment.
+
+After those corrections, the time left over gave them a way to estimate the distance between the airplane and the satellite.
+
+How could they tell whether the timing was good enough to send a search crew out into the ocean?
+
+Fortunately, early in the flight, there were moments when they had both a record of satellite communications and a known position for MH370. They could go back to those points and check their calculations.
+
+Now we can start drawing.
+
+The first exchange after the radar track ends gives us a distance. A whole ring of places on the surface of the Earth fits that distance.
+
+But just minutes earlier, radar had picked up the Boeing near MEKAR. Only a tiny part of that ring was within reach.
+
+Between later exchanges, the plane might have a full hour to move. The stretch it could reach grew longer. And so a series of arcs began to appear on the map.
+
+You may be tempted to do what I wanted to do when I first saw that map. Lay all the circles on top of one another, find where they cross and put a big red mark there.
+
+That might help if we were looking for a boat at anchor, taking measurements from several lighthouses at once.
+
+Here, the plane could travel hundreds of kilometers between measurements. We need a flight path that crosses each arc in turn, at the time that goes with it.
+
+And there were two very different directions to consider. North toward mainland Asia. Or south, over the vast expanse of ocean west of Australia.
+
+To choose between them, the engineers went back to the same rows of data in Perth. This time, they read a different column.
+
+[17:43 A satellite that wouldn’t quite sit still]
+
+Listen to an ambulance passing you on the street. The siren sounds higher as it approaches. As it moves away, the pitch drops.
+
+Something similar happens with radio waves. Motion between a transmitter and a receiver can shift the frequency that reaches the other end.
+
+Aboard MH370, the communications equipment was designed to compensate for some of that shift automatically. If everything had matched the assumptions built into the equipment, the investigators might have had a much harder job.
+
+But high above the Earth, something was moving.
+
+From the ground, the satellite covering the Indian Ocean appeared to hang in one spot in the sky. In fact, its position varied slightly over the course of a day. Part of that motion took it north and south.
+
+The aircraft’s equipment did its calculations using a fixed reference position for the satellite. Engineers on the ground had the data to work out where the satellite actually was and how it was moving at each point that night.
+
+That small difference left a trace in the frequencies recorded in Perth.
+
+Now imagine sending two planes out from the area where radar contact ended. One heads north. The other flies south. Both have to cross the distance arcs on time.
+
+For each plane, we can calculate the frequency shift we’d expect Perth to record at every exchange if the plane really flew that route.
+
+Then we can compare those predictions with the numbers in the log.
+
+The routes to the south were a better fit. Analysts also tested the method against data from other flights whose routes were known.
+
+That’s one of the main reasons the search moved to the southern Indian Ocean.
+
+You may be thinking back to those coordinates at two thirty-five. A few minutes ago, we set aside a position calculated by a computer. Now we’re about to send ships out into the ocean on the strength of another set of calculations.
+
+Why put more faith in these?
+
+Try changing the course of the plane on the map.
+
+In our train example, your family could keep following the timetable long after the train had stopped. Here, every time we turn our imaginary plane in a different direction, we have to work out all over again when the signals would reach Perth and at what frequency.
+
+The Perth log gives us something to test each prediction against. If our route can’t explain what the station picked up, we have to change it.
+
+The trouble is, even after all those tests, more than one route still works.
+
+And every one of them leaves us with a question about time. After the signal at eight nineteen, how much farther could the plane have traveled?
+
+[20:43 The anchor]
+
+Nine fifteen in the morning. The ground station tries to make contact again. This time, the equipment aboard MH370 doesn’t answer.
+
+Between eight nineteen and nine fifteen, we get no further distance measurement to draw another arc.
+
+So when you hear people talk about the seventh arc in the search for MH370, picture the line we could draw from that final log-on. The aircraft was somewhere close to that line while its equipment was still transmitting.
+
+If the plane went on gliding, it could have covered some distance before it reached the water. If it was already descending very rapidly, it might have traveled a much shorter distance.
+
+Analysts estimated how much fuel would have been left under different flight scenarios. They also explored whether a change in electrical power as the fuel ran out could have caused the satellite equipment to restart. That might explain why it tried to log on again just minutes after the exchange at eight ten.
+
+The last two frequency readings were also consistent with a rapid descent. Together, those clues gave search crews a reason to concentrate on the water near the seventh arc.
+
+And here the work passes from people measuring signals in the sky to people listening for echoes from the ocean floor.
+
+There’s a sequence of images in the Australian search report I’d like to show you. The first looks as though somebody scattered a handful of bright grains across a sheet of dark paper.
+
+A sonar instrument towed behind a ship made this image. On a fairly even stretch of seabed, a cluster of objects was sending back unusually strong echoes.
+
+The team sent an autonomous underwater vehicle down for a closer look.
+
+On the next scan, individual shapes began to emerge. Then an underwater camera picked out a long shaft with two arms spreading out at one end.
+
+A ship’s anchor.
+
+In the report, the photograph of the anchor sits right beside its sonar image. You can look from one to the other and follow the same outlines.
+
+Those bright specks belonged to a shipwreck.
+
+That pair of pictures tells you a great deal about the job facing the search team. Get the equipment close enough and they could make out a single anchor on the ocean floor.
+
+The hard part was getting it over the right patch of seabed.
+
+While crews searched strip by strip west of Australia, a piece of MH370 washed ashore on the far side of the Indian Ocean.
+
+[23:29 A piece of the wing]
+
+July twenty-ninth, twenty fifteen. On Réunion Island, east of Madagascar, a piece of the trailing edge of an airplane wing turns up on a beach.
+
+It’s called a flaperon. In flight, this movable part helps the plane bank into a turn and can also help the wing generate lift.
+
+Investigators examined it and confirmed it came from the right wing of the very Boeing that flew as MH370.
+
+Nearly seventeen months on, here was something you could touch. We knew which aircraft it belonged to. We knew the beach where it was found.
+
+What we were missing this time was the route it had taken to get there.
+
+Drop a sealed water bottle and a wooden plank into the sea at the same spot. The current carries both along. But different amounts of each stick up above the surface to catch the wind. Each passing wave can push them along in slightly different ways.
+
+Now let them drift for nearly a year and a half.
+
+That’s why Australian scientists wanted to know how this particular piece of wing would drift. After testing replicas, they got hold of a real flaperon from another Boeing 777. They altered it to match the damage on the piece found on Réunion, then put it in the water.
+
+The results helped explain how a flaperon drifting from the part of the southern Indian Ocean favored by their model could have reached Réunion around the time it was found.
+
+But stand on that beach and run the clock backward, and any number of journeys could have brought the flaperon to your feet.
+
+We’re back to the problem we faced in Perth. Only this time, instead of trying out flight paths in the sky, scientists released virtual pieces of wreckage at different points in the ocean to see where the water would carry them.
+
+[25:32 Two dots]
+
+Before we close the file, I’d like to open that first map again.
+
+East of Vietnam, there’s a dot with a latitude and a longitude. If I could rewrite the caption underneath it, I’d add a few words.
+
+Two thirty-five in the morning. The time the airline reported the coordinates.
+
+Because if all you saw was a time and a flight number, you could easily think someone had just seen MH370 there.
+
+Now move across the map to Réunion. Put a second dot on the beach.
+
+July twenty-ninth. The place where part of the right wing was found.
+
+This time we know for certain that a piece of MH370 reached that spot. By the day someone saw it on the shore, almost seventeen months had passed since the night the plane disappeared.
+
+At one dot, we know when someone reported a position, but we can’t confirm the plane ever passed through it. At the other, we know where a piece of the plane ended up, but we can’t trace its journey across the sea.
+
+Somewhere between those two dots lies a moment that years of searching have tried to reach.
+
+The moment that piece of wing began to drift.
+
+On a beach in Réunion, someone found the end of that journey.
+
+Knowing where it began could narrow the search on the ocean floor.
+
+If you want the next file opened, subscribe. The archive is far from empty.

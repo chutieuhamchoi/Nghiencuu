@@ -460,7 +460,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 
 <section class="catalogue" aria-labelledby="cat">
   <div class="section-head"><h2 id="cat">Danh mục <span id="total">54</span> đề tài</h2><p>Rà soát ngày 16/12/2026 · 10 tập đã xuất bản, 3 tập đã bàn giao và 41 đề tài chờ nghiên cứu.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. Kho chờ dùng mã K01–K41. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. <a href="#tap-14">Tập 14 · MH370</a> đã bàn giao V1.0 ngày 17/12/2026. Kho chờ dùng mã K01–K40. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -665,6 +665,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+  'mh370': {href:'14-mh370/Masked-Archivist-Tap14-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'g20-13': {href:'13-g20/Masked-Archivist-Tap13-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'nautilus-12': {href:'12-nautilus/Masked-Archivist-Tap12-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'titanic-11': {href:'11-titanic/Masked-Archivist-Tap11-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
@@ -680,6 +681,7 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+  'mh370': {path:'14-mh370/kich-ban.md'},
   'g20-13': {path:'13-g20/kich-ban.md'},
   'nautilus-12': {path:'12-nautilus/kich-ban.md'},
   'titanic-11': {path:'11-titanic/kich-ban.md'},
@@ -1139,12 +1141,12 @@ const initialTopics = [
   },
   {
     "id": "mh370",
-    "title": "MH370: The Position That Wasn’t Real",
-    "stage": "Chờ nghiên cứu",
+    "title": "Where Did MH370’s 2:35 a.m. Coordinates Come From?",
+    "stage": "Đã bàn giao",
     "source": "https://www.mot.gov.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport.pdf#page=288",
     "due": "",
-    "notes": "Vì sao kiểm soát không lưu nhận được vị trí của MH370 sau khi đã mất liên lạc với máy bay?\n\nGợi ý minh họa: Hai phòng kiểm soát, đồng hồ giờ Malaysia và hai lớp bản đồ. Dùng báo cáo chính thức để lần theo thông báo 02:04, 02:35 và phần đính chính 03:30."
-  }
+    "notes": "Hồ sơ bàn giao V1.0 · 27:06 dự kiến · 11 chương · 83 cue · 394 khối phụ đề Việt. Căn lại theo bản thu trước khi phát hành."
+}
 ];
 const catalogueReviews = {
   "g20-13": {"vi":"Ai thực sự điều hành G20?","summary":"Nam Phi từng chủ trì G20 rồi không được mời tới Miami. Brazil dự hội nghị nhưng từ chối ủng hộ Tuyên bố Doral. Tập lần theo hai hồ sơ này và lịch sử G20 để phân biệt quyền chủ trì, quyền đồng thuận và việc thực thi cam kết.","rank":"Tập 13 · Hồ sơ bàn giao V1.0","check":"Căn mốc theo bản thu và xác minh quyền trước khi chèn ảnh hoặc bản chụp."},
@@ -1395,9 +1397,9 @@ const catalogueReviews = {
     "check": "Dựng thử 20 giây với đúng tọa độ. Xác minh nguồn ảnh, quyền và cơ sở đo chiều cao. Nếu hai góc chưa cho thấy khác biệt, thử mặt cắt địa hình."
   },
   "mh370": {
-    "vi": "MH370: Tọa độ chưa từng được xác nhận",
-    "summary": "Sau khi mất liên lạc với MH370, kiểm soát không lưu nhận tin máy bay ở gần Campuchia, rồi nhận một tọa độ khác ở phía đông Việt Nam. Hồ sơ điều tra chỉ ra rằng thông tin vị trí của hãng đến từ phần mềm dự phóng theo kế hoạch bay. Tập lần theo cách thông tin được chuyển giữa các đầu mối và đối chiếu với dữ liệu radar.",
-    "rank": "Chờ nghiên cứu · tọa độ dự phóng",
+    "vi": "MH370 · Tọa độ lúc 2 giờ 35 đến từ đâu?",
+    "summary": "Từ tọa độ dự phóng lúc 02:35 đến tín hiệu vệ tinh ở Perth và mảnh cánh trên đảo Réunion, mỗi dấu vết cho biết điều gì về đường bay MH370?",
+    "rank": "Đã bàn giao · V1.0 · 27:06",
     "check": "Tách vị trí được báo, vị trí dự phóng và dấu vết radar. Dùng giờ Malaysia nhất quán. Rà cập nhật tìm kiếm trước khi khóa lời thu."
   },
   "nautilus-12": {
@@ -1485,6 +1487,14 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
+    if (item.id === 'mh370' && savedItem) {
+      const previous = {"id":"mh370","title":"MH370: The Position That Wasn’t Real","stage":"Chờ nghiên cứu","source":"https://www.mot.gov.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport.pdf#page=288","due":"","notes":"Vì sao kiểm soát không lưu nhận được vị trí của MH370 sau khi đã mất liên lạc với máy bay?\n\nGợi ý minh họa: Hai phòng kiểm soát, đồng hồ giờ Malaysia và hai lớp bản đồ. Dùng báo cáo chính thức để lần theo thông báo 02:04, 02:35 và phần đính chính 03:30."};
+      const merged = {...savedItem};
+      for (const field of ['title','notes','stage']) {
+        if (!merged[field] || merged[field] === previous[field] || (field === 'stage' && stages.indexOf(merged.stage) < stages.indexOf(item.stage))) merged[field] = item[field];
+      }
+      return merged;
+    }
     if (item.id === 'titanic-11' && savedItem) {
       const migrated = {...savedItem, youtube: item.youtube, stage: item.stage};
       for (const [field, previousValue] of Object.entries({"title":"Titanic: The Signals That Night","stage":"Chờ nghiên cứu","notes":"Gợi ý minh họa: Bản đồ Titanic–Californian, giờ phát cảnh báo băng và điện cầu cứu, lời khai về pháo sáng, ảnh hai phần xác tàu.\n\nĐề cương 13–15 phút. Mở trên boong Californian, lùi lại các cảnh báo băng, lần theo điện cầu cứu rồi trở lại cảnh nhìn thấy pháo sáng. Kết ngắn bằng phát hiện hai phần xác tàu năm 1985.\n\nHook 15 giây: Thủy thủ trên một tàu khác thấy pháo sáng giữa đêm và báo thuyền trưởng. Con tàu vẫn đứng yên. Trong đêm đó, Titanic đang phát điện cầu cứu.","source":"https://www.gov.uk/maib-reports/actions-taken-by-steamship-ss-californian-during-the-sinking-of-passenger-cruise-ship-rms-titanic"})) {
@@ -1555,8 +1565,8 @@ function el(tag, text, cls) {
   if (cls) node.className = cls;
   return node;
 }
-const episodeNumbers = new Map(Object.entries({"archive-1":"01","archive-2":"02","archive-3":"03","solar-04":"04","mariana-05":"05","ocean-06":"06","whale-07":"07","blue-hole-08":"08","archive-11":"09","archive-31":"10","titanic-11":"11","nautilus-12":"12","g20-13":"13"}));
-const topicCodes = new Map(Object.entries({"archive-6":"K01","archive-9":"K02","archive-13":"K03","archive-14":"K04","archive-15":"K05","archive-16":"K06","archive-17":"K07","archive-18":"K08","mystery-01":"K09","mystery-02":"K10","mystery-03":"K11","mystery-04":"K12","mystery-05":"K13","mystery-06":"K14","mystery-07":"K15","mystery-08":"K16","mystery-09":"K17","mystery-10":"K18","mystery-11":"K19","mystery-12":"K20","mystery-13":"K21","mystery-14":"K22","mystery-15":"K23","mystery-16":"K24","mystery-17":"K25","mystery-18":"K26","mystery-19":"K27","mystery-20":"K28","archive-4":"K29","archive-8":"K30","archive-12":"K31","archive-27":"K32","archive-28":"K33","archive-29":"K34","archive-36":"K35","archive-45":"K36","archive-46":"K37","archive-47":"K38","archive-48":"K39","antarctica-pyramid":"K40","mh370":"K41"}));
+const episodeNumbers = new Map(Object.entries({"archive-1":"01","archive-2":"02","archive-3":"03","solar-04":"04","mariana-05":"05","ocean-06":"06","whale-07":"07","blue-hole-08":"08","archive-11":"09","archive-31":"10","titanic-11":"11","nautilus-12":"12","g20-13":"13","mh370":"14"}));
+const topicCodes = new Map(Object.entries({"archive-6":"K01","archive-9":"K02","archive-13":"K03","archive-14":"K04","archive-15":"K05","archive-16":"K06","archive-17":"K07","archive-18":"K08","mystery-01":"K09","mystery-02":"K10","mystery-03":"K11","mystery-04":"K12","mystery-05":"K13","mystery-06":"K14","mystery-07":"K15","mystery-08":"K16","mystery-09":"K17","mystery-10":"K18","mystery-11":"K19","mystery-12":"K20","mystery-13":"K21","mystery-14":"K22","mystery-15":"K23","mystery-16":"K24","mystery-17":"K25","mystery-18":"K26","mystery-19":"K27","mystery-20":"K28","archive-4":"K29","archive-8":"K30","archive-12":"K31","archive-27":"K32","archive-28":"K33","archive-29":"K34","archive-36":"K35","archive-45":"K36","archive-46":"K37","archive-47":"K38","archive-48":"K39","antarctica-pyramid":"K40"}));
 function numberOf(item) {
   return episodeNumbers.get(item.id) || '';
 }
@@ -1566,6 +1576,7 @@ function catalogueCode(item) {
 function catalogueAnchor(item) {
   if (item.id === 'titanic-11') return 'tap-11';
   if (item.id === 'nautilus-12') return 'tap-12';
+  if (item.id === 'mh370') return 'tap-14';
   if (item.id === 'g20-13') return 'tap-13';
   if (item.id === 'solar-04') return 'tap-04';
   if (item.id === 'mariana-05') return 'tap-05-mariana';
@@ -1739,7 +1750,7 @@ function fact(label, text) {
 const topicTypes = ["Hiện tượng tự nhiên và dấu vết khoa học","Tín hiệu, tàu thăm dò và bí ẩn vũ trụ","Hồ sơ bí ẩn trên Trái Đất"];
 const openingTopicTypes = [0,1,2,1,0,2,1,0,2,1];
 function topicType(item) {
-  if (item.id === 'nautilus-12' || item.id === 'g20-13') return topicTypes[2];
+  if (item.id === 'nautilus-12' || item.id === 'g20-13' || item.id === 'mh370') return topicTypes[2];
   if (item.id === 'antarctica-pyramid') return topicTypes[0];
   if (item.id === 'titanic-11' || item.id.startsWith('mystery-')) return topicTypes[2];
   if (item.id === 'solar-04' || item.id === 'mariana-05' || ['ocean-06', 'whale-07', 'blue-hole-08'].includes(item.id)) return topicTypes[0];
