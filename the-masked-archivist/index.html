@@ -460,7 +460,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 
 <section class="catalogue" aria-labelledby="cat">
   <div class="section-head"><h2 id="cat">Danh mục <span id="total">54</span> đề tài</h2><p>Rà soát ngày 16/12/2026 · 10 tập đã xuất bản, 3 tập đã bàn giao và 41 đề tài chờ nghiên cứu.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. <a href="#tap-14">Tập 14 · MH370</a> đã bàn giao V1.0 ngày 17/12/2026. Kho chờ dùng mã K01–K40. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã bàn giao V1.0, cập nhật 16/12/2026. <a href="#tap-14">Tập 14 · MH370</a> đã bàn giao V1.1 ngày 17/12/2026. Kho chờ dùng mã K01–K40. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -665,7 +665,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
-  'mh370': {href:'14-mh370/Masked-Archivist-Tap14-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
+  'mh370': {href:'14-mh370/Masked-Archivist-Tap14-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'g20-13': {href:'13-g20/Masked-Archivist-Tap13-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'nautilus-12': {href:'12-nautilus/Masked-Archivist-Tap12-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'titanic-11': {href:'11-titanic/Masked-Archivist-Tap11-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
@@ -681,7 +681,7 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
-  'mh370': {path:'14-mh370/kich-ban.md'},
+  'mh370': {path:'14-mh370/kich-ban.md?v=1.1'},
   'g20-13': {path:'13-g20/kich-ban.md'},
   'nautilus-12': {path:'12-nautilus/kich-ban.md'},
   'titanic-11': {path:'11-titanic/kich-ban.md'},
@@ -1145,7 +1145,7 @@ const initialTopics = [
     "stage": "Đã bàn giao",
     "source": "https://www.mot.gov.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport.pdf#page=288",
     "due": "",
-    "notes": "Hồ sơ bàn giao V1.0 · 27:06 dự kiến · 11 chương · 83 cue · 394 khối phụ đề Việt. Căn lại theo bản thu trước khi phát hành."
+    "notes": "Hồ sơ bàn giao V1.1 · 22:37 dự kiến · 11 chương · 77 cue · 327 khối phụ đề Việt. Căn lại theo bản thu trước khi phát hành."
 }
 ];
 const catalogueReviews = {
@@ -1399,7 +1399,7 @@ const catalogueReviews = {
   "mh370": {
     "vi": "MH370 · Tọa độ lúc 2 giờ 35 đến từ đâu?",
     "summary": "Từ tọa độ dự phóng lúc 02:35 đến tín hiệu vệ tinh ở Perth và mảnh cánh trên đảo Réunion, mỗi dấu vết cho biết điều gì về đường bay MH370?",
-    "rank": "Đã bàn giao · V1.0 · 27:06",
+    "rank": "Đã bàn giao · V1.1 · 22:37",
     "check": "Tách vị trí được báo, vị trí dự phóng và dấu vết radar. Dùng giờ Malaysia nhất quán. Rà cập nhật tìm kiếm trước khi khóa lời thu."
   },
   "nautilus-12": {
@@ -1488,6 +1488,7 @@ try {
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
     if (item.id === 'mh370' && savedItem) {
+      if (savedItem.notes === "Hồ sơ bàn giao V1.0 · 27:06 dự kiến · 11 chương · 83 cue · 394 khối phụ đề Việt. Căn lại theo bản thu trước khi phát hành.") savedItem.notes = item.notes;
       const previous = {"id":"mh370","title":"MH370: The Position That Wasn’t Real","stage":"Chờ nghiên cứu","source":"https://www.mot.gov.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport.pdf#page=288","due":"","notes":"Vì sao kiểm soát không lưu nhận được vị trí của MH370 sau khi đã mất liên lạc với máy bay?\n\nGợi ý minh họa: Hai phòng kiểm soát, đồng hồ giờ Malaysia và hai lớp bản đồ. Dùng báo cáo chính thức để lần theo thông báo 02:04, 02:35 và phần đính chính 03:30."};
       const merged = {...savedItem};
       for (const field of ['title','notes','stage']) {

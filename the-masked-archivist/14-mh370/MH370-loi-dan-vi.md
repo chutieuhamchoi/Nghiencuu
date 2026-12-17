@@ -1,30 +1,26 @@
-# Tập 14 · V1.0 · 27:06 dự kiến · 4053 từ EN · 83 cue · 394 khối phụ đề Việt
+# Tập 14 · V1.1 · 22:37 dự kiến · 3350 từ EN · 77 cue · 327 khối phụ đề Việt
 
 ## 00:00 · Một địa chỉ giữa biển
 
-Hai giờ ba mươi lăm phút sáng. Đã hơn một tiếng kể từ lần cuối người ta nghe thấy giọng nói từ buồng lái MH370.
+Hai giờ ba mươi lăm sáng. Hãng có tọa độ của MH370. Dấu radar cuối cùng lại dẫn về hướng ngược lại.
 
-Vậy mà lúc này, trung tâm điều hành của hãng hàng không lại có thể cho kiểm soát viên biết cả vĩ độ lẫn kinh độ.
+Một bản đồ chỉ ra phía đông Việt Nam. Bản kia chỉ về phía tây bán đảo Mã Lai.
 
-Đem cặp số ấy đặt lên bản đồ, ta sẽ có một dấu chấm ở phía đông Việt Nam.
+Trên máy bay có 239 người. Nếu có sẵn một máy bay cứu nạn, bạn sẽ cho nó bay về hướng nào?
 
-Ai đã đặt dấu chấm ấy lên bản đồ? Họ vừa nhận được gì từ MH370 để biết nên đặt nó ở đâu?
+Cặp tọa độ ấy đến từ đâu? Và vì sao tàu tìm kiếm cuối cùng lại đến vùng biển cách cả hai dấu chấm hàng nghìn dặm?
 
-Trong hồ sơ điều tra, có một dòng ghi chép giúp chúng ta trả lời câu hỏi này. Người trực ca ghi nó vào sổ gần một tiếng sau khi tọa độ được báo về.
+Một câu trả lời nằm trong sổ trực. Câu còn lại bắt đầu từ hai cuộc gọi chẳng ai nghe máy.
 
 Tôi là Người Lưu Trữ Đeo Mặt Nạ. Kênh này mở lại những hồ sơ có thật về Trái Đất và khoa học. Cùng mở hồ sơ hôm nay nhé.
 
-Cũng trong hồ sơ ấy, có một bản đồ khác. Trên đó, dấu vết mà các nhà điều tra tin là của MH370 đã đi qua gần hết chiều ngang bán đảo Mã Lai, ra biển, rồi mất hút ở phía bên kia.
+Hôm nay ta có thể đặt các hồ sơ cạnh nhau. Đêm đó, những người ở hai đầu điện thoại vẫn đang tìm xem ai vừa liên lạc được với tổ lái.
 
-Đặt hai tấm bản đồ cạnh nhau, ta có thể hình dung được cái khó của đêm hôm ấy. Nếu đang ở Kuala Lumpur và muốn đi tìm chiếc máy bay, chỉ riêng chuyện nên đi về hướng mặt trời mọc hay hướng mặt trời lặn, hai tấm bản đồ đã cho ta hai câu trả lời khác nhau.
-
-Nhưng chúng ta có một lợi thế mà những người nghe điện thoại đêm ấy không có. Chúng ta được xem lại tất cả những gì các bên ghi nhận, theo đúng thứ tự thời gian.
-
-Và lời báo vị trí đầu tiên mà chúng ta sắp nghe còn đưa chiếc máy bay đến một nơi khác nữa.
+Manh mối đầu tiên đưa họ tới một đất nước mà theo kế hoạch, máy bay chẳng bay qua ở chặng ấy.
 
 Campuchia.
 
-## 01:37 · Cuộc gọi đáng lẽ phải đến
+## 01:01 · Cuộc gọi đáng lẽ phải đến
 
 Để hiểu vì sao cái tên Campuchia lại khiến người ta phải kiểm tra đường bay, chúng ta cùng mở tờ kế hoạch chuyến bay đêm ấy.
 
@@ -60,7 +56,7 @@ Bây giờ cả hai bên đều biết một việc. Chuyến bay mà phía Mala
 
 Họ bắt đầu tìm một người thứ ba có thể đã nghe thấy nó.
 
-## 04:02 · Tin từ hãng hàng không
+## 03:26 · Tin từ hãng hàng không
 
 Người ta thử gọi lại trên tần số cũ. Các máy bay khác cũng được nhờ gọi giúp. Phía Hồ Chí Minh liên hệ với cả Hồng Kông và Phnom Penh. Còn Kuala Lumpur tìm đến chính hãng hàng không đang khai thác chuyến bay.
 
@@ -98,7 +94,7 @@ Và đó là điều mà những cuộc điện thoại vừa rồi chưa xác n
 
 Khoảng nửa tiếng sau, trung tâm điều hành hãng cung cấp một thông tin cụ thể hơn nhiều. Lần này, người nhận cuộc gọi có thể mở bản đồ ra và chỉ tay vào một chỗ.
 
-## 06:24 · Năm mươi tư phút giữa hai dòng ghi chép
+## 05:48 · Hai mốc cách nhau bốn phút
 
 Hai giờ ba mươi lăm phút, năm mươi hai giây.
 
@@ -126,17 +122,17 @@ Ba giờ ba mươi sáng, theo sổ trực của giám sát viên ở Kuala Lump
 
 Không có bản ghi âm cuộc gọi này trong bảng tổng hợp của đoàn điều tra. Điều còn lại là dòng chữ người trực ca ghi vào sổ.
 
-Vậy là ta đã biết dấu chấm phía đông Việt Nam đến từ đâu. Công cụ theo dõi đưa ra một vị trí ước tính. Trong hồ sơ, không có bản tin vị trí mới nào từ MH370 qua ACARS xác nhận máy bay đã đến đó.
+Ta có thể gỡ dấu ghim phía đông Việt Nam. Giờ hãy nhìn thời điểm cuộc gọi đầu tiên không có người nghe. Hai giờ ba mươi chín.
 
-Còn phần mềm đã lấy những dữ liệu đầu vào nào, tính từng bước ra sao để cho ra đúng cặp số ấy, dòng ghi chép không nói rõ. Ví dụ chuyến tàu chỉ giúp ta hiểu cách một dự đoán có thể tiếp tục tiến về phía trước ngay cả khi tin tức đã ngừng về.
+Chỉ khoảng bốn phút sau khi hãng báo tọa độ, thiết bị ở Úc đã ghi lại tín hiệu trong lúc hãng cố gọi lên máy bay.
 
-Có một chi tiết khiến tôi muốn dừng lại ở đây thêm một chút.
+Liệu một cuộc gọi không có lấy một giây trò chuyện có thể cho ta biết nhiều hơn cả kinh độ lẫn vĩ độ?
 
-Từ lúc hãng báo tọa độ đến lúc lời giải thích được ghi nhận là khoảng năm mươi tư phút. Ta tính được khoảng thời gian ấy. Nhưng nếu hỏi có bao nhiêu phút tìm kiếm đã mất vì cặp tọa độ này, chỉ riêng hai dòng ghi chép không cho phép ta trả lời.
+Muốn đọc được dấu vết ấy, ta cần một điểm xuất phát. Đó là nơi cuối cùng radar còn thấy chiếc máy bay.
 
-Muốn biết chiếc máy bay thực sự đã đi đâu, ta phải quay lại lúc một giờ hai mươi mốt. Và lần này, hãy tạm bỏ số hiệu MH370 ra khỏi màn hình.
+Quay về một giờ hai mươi mốt. Lần này, hãy bỏ số hiệu chuyến bay khỏi màn hình.
 
-## 09:11 · Dấu vết đi về phía tây
+## 08:18 · Dấu vết đi về phía tây
 
 Nếu lấy đi chiếc nhãn có tên chuyến bay, trên màn hình radar còn lại gì?
 
@@ -178,7 +174,7 @@ Chờ thêm đúng ba phút mười lăm giây.
 
 Yêu cầu ấy đến từ thiết bị trên MH370.
 
-## 12:02 · Hai cuộc điện thoại không ai nghe máy
+## 11:09 · Hai cuộc điện thoại không ai nghe máy
 
 Hai giờ hai mươi lăm phút sáng theo giờ Malaysia. Tại Perth cũng là hai giờ hai mươi lăm.
 
@@ -190,7 +186,7 @@ Không ai trả lời.
 
 Đến bảy giờ mười ba phút sáng, hãng thử một lần nữa. Cuộc gọi thứ hai cũng không có người nghe.
 
-Nếu mở danh sách cuộc gọi trên điện thoại của mình, có lẽ bạn sẽ lướt qua hai dòng như thế. Chẳng có lấy một giây trò chuyện để nghe lại.
+Hãy thử hình dung lúc ấy, chỉ cần nghe được một tiếng người từ trên máy bay thôi cũng quý đến chừng nào. Qua cả hai cuộc gọi, chẳng có lấy một lời đáp.
 
 Nhưng để một cuộc gọi có thể đến được máy bay, các thiết bị phải trao đổi tín hiệu với nhau trước cả khi có người nhấc máy. Và ở Perth, hệ thống đã ghi lại thông tin kỹ thuật về những tín hiệu ấy.
 
@@ -220,87 +216,35 @@ Nó cũng chẳng gửi kèm một cặp tọa độ nào trong những cái b�
 
 Vậy mà từ những dòng số ở Perth, người ta lại vẽ được một đường cong dài giữa Ấn Độ Dương.
 
-## 14:28 · Vẽ bản đồ bằng một chiếc đồng hồ
+## 13:40 · Vẽ bản đồ bằng một chiếc đồng hồ
 
-Thử tưởng tượng bạn đang đứng trên một bến cảng trong sương mù. Một người bạn ở ngoài khơi gọi về và nói thuyền của họ cách ngọn hải đăng đúng mười cây số. Rồi điện thoại mất sóng.
+Nếu ở trên con tàu tìm kiếm đầu tiên rời cảng, bạn sẽ cần biết nên đi hướng nào. Sổ ghi ở Perth giúp tính khoảng cách. Còn hướng đi thì vẫn phải tìm.
 
-Bạn mở bản đồ, tìm ngọn hải đăng, lấy nó làm tâm, vẽ một vòng tròn bán kính mười cây số.
+Hãy hình dung một chiếc thuyền gọi về trong sương mù. Thuyền trưởng nói họ cách hải đăng mười dặm. Vẽ một vòng tròn bán kính mười dặm. Bạn hoàn toàn có thể đi nhầm sang phía bên kia hải đăng.
 
-Nếu người bạn đo đúng, thuyền sẽ ở đâu đó trên vòng tròn. Phần đi qua đất liền có thể gạch bỏ. Phần còn lại ngoài biển là nơi bạn cần tìm.
+Với MH370, các kỹ sư dùng thời gian tín hiệu đi qua vệ tinh. Họ kiểm tra phép tính bằng vị trí ghi nhận lúc đầu chuyến bay, khi mọi người còn biết rõ chiếc Boeing ở đâu.
 
-Các kỹ sư có trong tay một bài toán gần giống như vậy. Có điều, họ còn phải tự tìm ra con số mười cây số ban đầu.
+Khi thiết bị trên máy bay đăng nhập trở lại, dấu radar vừa biến mất. Chiếc máy bay chưa thể bay tới phần lớn vòng tròn đầu tiên.
 
-Họ tìm nó trong thời gian tín hiệu đi và về.
+Vài giờ sau, các đường bay khả dĩ đã cách nhau rất xa. Một nhóm hướng lên phía bắc về châu Á. Nhóm kia đưa chiếc máy bay ra xa giữa Ấn Độ Dương.
 
-Trạm ở Perth biết khi nào mình gửi tín hiệu. Hệ thống cũng ghi lại tín hiệu trả lời đến sớm hay muộn bao nhiêu so với thời điểm đã định. Sóng vô tuyến truyền đi với tốc độ đã biết. Đường càng xa, tín hiệu càng mất nhiều thời gian để đi hết quãng đường đó.
+Cho tàu đi về phía nam nghĩa là cả hành trình phụ thuộc vào một câu hỏi. Ta có thể loại hướng bắc đến mức nào?
 
-Trong hành trình này có một chặng mà các kỹ sư đã biết khá rõ. Đó là từ trạm ở Perth lên vệ tinh rồi trở về. Họ còn phải tính cả độ trễ do thiết bị tạo ra.
+## 14:48 · Một vệ tinh hơi lệch khỏi vị trí
 
-Sau khi hiệu chỉnh, phần thời gian còn lại giúp họ ước tính khoảng cách giữa máy bay và vệ tinh.
+Ở Perth, mỗi tín hiệu mang theo một manh mối nhỏ về chuyển động. Bạn từng nghe điều tương tự khi xe cứu thương chạy ngang và tiếng còi bỗng trầm xuống.
 
-Làm sao biết chiếc đồng hồ ấy có đủ chính xác để đem đi tìm một chiếc máy bay giữa đại dương?
+Thiết bị trên máy bay đã bù phần lớn hiệu ứng ấy. Nhưng bản thân vệ tinh cũng dịch chuyển đôi chút theo hướng bắc nam. Các kỹ sư có thể dựng lại chuyển động đó trong đêm bay.
 
-May là ở đầu chuyến bay, trước khi MH370 mất liên lạc, đã có những lúc người ta vừa biết máy bay ở đâu, vừa có dữ liệu liên lạc vệ tinh. Các kỹ sư có thể lấy những đoạn ấy ra để kiểm tra phép tính của mình.
+Họ thử hai đường bay trên giấy. Nếu máy bay đi về phía bắc, Perth sẽ thu được những tần số nào? Còn nếu đi về phía nam thì sao?
 
-Bây giờ ta thử vẽ.
+Các đường bay phía nam khớp hơn với tín hiệu đã ghi. Nhóm phân tích còn có thể kiểm tra phương pháp trên những chuyến bay đã biết hành trình và điểm đến.
 
-Ở lần trao đổi đầu tiên sau khi mất dấu radar, ta có một khoảng cách. Với khoảng cách ấy, trên bề mặt Trái Đất có cả một vòng những vị trí phù hợp.
+Bạn còn nhớ đoàn tàu dừng giữa đường chứ? Theo lịch trình, nó vẫn qua cầu đúng giờ. Ở đây, các kỹ sư có thể sửa đường bay bao nhiêu lần tùy ý. Những gì Perth đã thu thì vẫn nằm nguyên trong sổ.
 
-Nhưng chiếc Boeing vừa xuất hiện trên radar gần MEKAR cách đó ít phút. Nó chỉ có thể đến được một phần rất nhỏ của vòng này.
+Giờ tàu tìm kiếm đã có hướng đi. Nhưng đến tám giờ mười chín, tín hiệu dừng lại. Qua khỏi cung cuối cùng bao xa thì đội tìm kiếm nên cho tàu quay đầu?
 
-Ở những lần sau, máy bay đã có thêm cả tiếng đồng hồ để di chuyển. Phần mà nó có thể bay tới cũng dài ra. Cứ thế, trên bản đồ xuất hiện một loạt cung tròn.
-
-Có lẽ bạn cũng đang muốn làm điều tôi đã muốn làm khi lần đầu nhìn thấy bản đồ ấy. Đặt các vòng tròn chồng lên nhau, tìm chỗ chúng cắt nhau, rồi khoanh bút đỏ vào đó.
-
-Cách này có thể giúp ích nếu ta đang tìm một con thuyền thả neo, đo từ nhiều ngọn hải đăng khác nhau vào cùng một lúc.
-
-Còn ở đây, giữa hai lần đo, chiếc máy bay đã đi thêm hàng trăm cây số. Ta phải tìm một đường bay có thể lần lượt đi qua từng cung, vào đúng giờ của cung ấy.
-
-Và có tới hai hướng rất xa nhau cần xem xét. Một hướng lên phía bắc, về phía châu Á. Hướng kia đi xuống phía nam, ra vùng biển rộng lớn ở phía tây nước Úc.
-
-Để chọn giữa hai hướng ấy, các kỹ sư mở lại chính những dòng dữ liệu ở Perth. Lần này, họ đọc một cột khác.
-
-## 17:43 · Một vệ tinh hơi lệch khỏi vị trí
-
-Khi một chiếc xe cứu thương chạy ngang qua, bạn nghe tiếng còi đổi giọng. Lúc xe tiến lại gần, tiếng còi nghe cao hơn. Khi xe đi xa, âm thanh trầm xuống.
-
-Sóng vô tuyến cũng có một hiệu ứng tương tự. Chuyển động giữa nơi phát và nơi thu có thể làm tần số nhận được chênh đi một chút.
-
-Trên MH370, thiết bị liên lạc đã được thiết kế để tự bù cho một phần thay đổi đó. Nếu mọi thứ khớp hoàn toàn với những gì thiết bị dự tính, phần việc của các nhà điều tra hẳn đã khó hơn nhiều.
-
-Nhưng trên cao có một chuyển động nhỏ.
-
-Từ mặt đất nhìn lên, vệ tinh phục vụ khu vực Ấn Độ Dương dường như đứng yên trên bầu trời. Trên thực tế, vị trí của nó thay đổi đôi chút trong ngày, trong đó có chuyển động theo hướng bắc nam.
-
-Thiết bị trên máy bay tính toán dựa trên một vị trí danh định của vệ tinh. Còn các kỹ sư dưới đất có dữ liệu để tính xem vào từng thời điểm đêm ấy, vệ tinh thực sự đang ở đâu và chuyển động thế nào.
-
-Sự khác biệt nhỏ ấy để lại dấu vết trong tần số mà trạm ở Perth thu được.
-
-Bây giờ ta cho hai chiếc máy bay giả định cùng khởi hành từ vùng mất dấu radar. Một chiếc đi lên phía bắc. Chiếc kia bay xuống phía nam. Cả hai đều phải đi qua các cung khoảng cách vào đúng giờ.
-
-Với từng chiếc, ta thử tính xem nếu nó thực sự bay như vậy, trạm ở Perth sẽ ghi được độ lệch tần số bao nhiêu ở mỗi lần trao đổi.
-
-Rồi đem hai dãy số dự đoán ấy so với dãy số đã ghi được đêm hôm đó.
-
-Các đường bay về phía nam phù hợp với dữ liệu hơn. Nhóm phân tích còn kiểm tra phương pháp bằng dữ liệu từ những chuyến bay khác mà hành trình đã biết.
-
-Đó là một trong những lý do quan trọng đưa cuộc tìm kiếm xuống nam Ấn Độ Dương.
-
-Đến đây, hẳn có người sẽ nhớ đến tọa độ lúc hai giờ ba mươi lăm. Khi ấy chúng ta vừa gạch đi một vị trí do máy tính ước lượng. Bây giờ, chúng ta lại chuẩn bị đưa cả tàu tìm kiếm ra đại dương dựa vào những phép tính khác.
-
-Vậy lần này, điều gì khiến ta tin hơn?
-
-Hãy thử cho chiếc máy bay trên bản đồ đổi hướng.
-
-Trong ví dụ chuyến tàu lúc nãy, dù tàu đã dừng lại, người ở nhà vẫn có thể tiếp tục dò theo lịch trình cũ. Còn ở đây, mỗi lần ta bẻ đường bay giả định sang hướng khác, ta phải tính lại xem tín hiệu sẽ về đến Perth lúc nào, với tần số bao nhiêu.
-
-Sổ ghi ở Perth đã có sẵn đáp án để đối chiếu. Nếu đường bay ta vẽ không giải thích được những gì trạm đã thu, ta phải sửa đường bay.
-
-Điều khó là sau từng ấy lần kiểm tra, vẫn còn nhiều đường bay vượt qua được.
-
-Và tất cả những đường ấy đều dẫn chúng ta tới một câu hỏi cuối cùng về thời gian. Sau tín hiệu lúc tám giờ mười chín, chiếc máy bay còn đi được bao xa?
-
-## 20:43 · Chiếc neo
+## 15:57 · Chiếc neo
 
 Chín giờ mười lăm phút sáng. Trạm mặt đất lại tìm cách liên lạc. Lần này, thiết bị trên MH370 không trả lời.
 
@@ -328,7 +272,7 @@ Một chiếc neo tàu.
 
 Trong báo cáo, người ta đặt ảnh chụp chiếc neo và hình ảnh của nó trên bản quét sóng âm ngay cạnh nhau. Bạn có thể nhìn từ tấm này sang tấm kia và nhận ra từng đường nét.
 
-Những đốm sáng ấy thuộc về một con tàu đắm.
+Một con tàu đắm. Với những gia đình chờ tin của 239 người trên MH370, những bức ảnh ấy vẫn chưa đem lại câu trả lời.
 
 Có lẽ đây là cách dễ nhất để hình dung công việc của đội tìm kiếm. Họ có thể nhận ra cả một chiếc neo dưới đáy đại dương, một khi thiết bị đã đến đủ gần.
 
@@ -336,7 +280,7 @@ Vấn đề là đưa nó đi qua đúng chỗ.
 
 Trong khi người ta rà từng dải đáy biển ở phía tây nước Úc, ở tận bên kia Ấn Độ Dương, một mảnh của MH370 đã tự dạt vào bờ.
 
-## 23:29 · Đường về của một mảnh cánh
+## 18:53 · Đường về của một mảnh cánh
 
 Ngày hai mươi chín tháng bảy năm hai nghìn không trăm mười lăm. Trên đảo Réunion, phía đông Madagascar, người ta tìm thấy một bộ phận thuộc mép sau cánh máy bay.
 
@@ -344,7 +288,7 @@ Nó có tên là flaperon. Khi còn trên cánh, bộ phận này có thể chuy
 
 Qua kiểm tra, các nhà điều tra xác nhận đây là một phần cánh phải của chính chiếc Boeing đã thực hiện chuyến bay MH370.
 
-Sau gần mười bảy tháng, ta có trong tay một vật có thể chạm vào được. Ta biết chắc nó thuộc về chiếc máy bay nào. Ta cũng biết chính xác bãi biển nơi nó được tìm thấy.
+Chiếc neo thuộc về một câu chuyện khác. Lần này, sau gần mười bảy tháng, người ta đã có thể đặt tay lên một phần của chiếc máy bay mà bao gia đình vẫn ngóng tin.
 
 Lần này, điều còn thiếu là đường đi của nó trước khi đến đó.
 
@@ -360,7 +304,7 @@ Nhưng nếu bạn đứng trên bãi biển ở Réunion và quay ngược đ�
 
 Ta lại gặp đúng bài toán ở Perth. Chỉ có điều lần này, thay vì thử từng đường bay trên trời, người ta thử thả những mảnh vỡ giả định xuống nhiều nơi trên biển, rồi xem đại dương đưa chúng đi đâu.
 
-## 25:32 · Hai dấu chấm
+## 21:00 · Hai dấu chấm
 
 Trước khi khép hồ sơ, tôi muốn mở lại tấm bản đồ đầu tiên.
 
