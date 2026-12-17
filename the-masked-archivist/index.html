@@ -1506,7 +1506,7 @@ try {
       for (const field of ['title','notes','stage']) {
         if (!merged[field] || merged[field] === previous[field] || (field === 'stage' && stages.indexOf(merged.stage) < stages.indexOf(item.stage))) merged[field] = item[field];
       }
-      return merged;
+      return {...merged, youtube: item.youtube};
     }
     if (item.id === 'titanic-11' && savedItem) {
       const migrated = {...savedItem, youtube: item.youtube, stage: item.stage};
