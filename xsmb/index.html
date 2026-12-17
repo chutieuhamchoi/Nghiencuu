@@ -520,7 +520,12 @@ dash.draw('nc3-active', (box) => {
   box.replaceChildren();
   if (d.status !== 'ok') { box.textContent = '—'; return; }
   const act = d.data.filter((r) => String(r.result).startsWith('Đang nuôi'));
-  if (!act.length) { const p = document.createElement('p'); p.className = 'muted'; p.textContent = 'Hiện không có cặp Cách 3 nào đang trong khung 3 ngày.'; box.appendChild(p); return; }
+  if (!act.length) {
+    const p = document.createElement('p'); p.className = 'muted';
+    const none = []; for (const r of d.data) { if (r.result === 'Không báo') none.push(ddmm(r.signal_date)); else break; }
+    p.textContent = 'Hiện không có cặp Cách 3 nào đang trong khung 3 ngày.' + (none.length ? ' Các kỳ ' + none.reverse().join(', ') + ' không có số dạng ABBXX nên chưa có cặp mới.' : '');
+    box.appendChild(p); return;
+  }
   act.forEach((r) => {
     const card = document.createElement('div'); card.className = 'pk';
     const pair = document.createElement('div'); pair.className = 'pair'; pair.textContent = r.pair; card.appendChild(pair);
@@ -536,7 +541,7 @@ dash.draw('nc3-sum', (tb) => {
   tb.replaceChildren();
   if (d.status !== 'ok') return;
   ['Theo dõi mới', 'Chạy thử'].forEach((ph) => {
-    const rs = d.data.filter((r) => r.phase === ph && !String(r.result).startsWith('Đang nuôi'));
+    const rs = d.data.filter((r) => r.phase === ph && r.result !== 'Không báo' && !String(r.result).startsWith('Đang nuôi'));
     const c = (s) => rs.filter((r) => r.result === s).length;
     const h1 = c('Trúng ngày 1'), h2 = c('Trúng ngày 2'), h3 = c('Trúng ngày 3'), m = c('Trượt cả khung');
     const n = rs.length, hit = h1 + h2 + h3, days = h1 + 2 * h2 + 3 * h3 + 3 * m;
@@ -561,8 +566,10 @@ dash.draw('nc3-rows', (tb) => {
       const td = document.createElement('td'); td.textContent = v;
       if (i === 1) td.style.fontWeight = '600';
       if (i === 2 || i === 6 || i === 8) td.style.textAlign = 'left';
-      if (i >= 3 && i <= 5) td.className = v === 'Về' ? 'good' : (v === '–' ? 'pending' : '');
-      if (i === 6) td.className = String(v).startsWith('Trúng') ? 'good' : (String(v).startsWith('Trượt') ? 'bad' : 'pending');
+      const nb = r.result === 'Không báo';
+      if (i >= 3 && i <= 5) td.className = v === 'Về' ? 'good' : (v === '–' && !nb ? 'pending' : '');
+      if (i === 6) td.className = String(v).startsWith('Trúng') ? 'good' : (String(v).startsWith('Trượt') ? 'bad' : (nb ? 'muted' : 'pending'));
+      if (nb && (i === 1 || i === 2)) { td.classList.add('muted'); td.style.fontWeight = ''; }
       tr.appendChild(td);
     });
     tb.appendChild(tr);

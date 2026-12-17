@@ -422,6 +422,13 @@ def main(src, outdir):
     nuoi = []
     for i, r in enumerate(rows):
         S0 = signals(r)
+        # Kỳ theo dõi mới không có số ABBXX nào: ghi một dòng "Không báo" để trang thấy rõ là do không có tín hiệu, không phải lỗi.
+        if not S0['C3'] and r['Ngay'] >= NUOI_START:
+            first_day = date.fromisoformat(r['Ngay']) + timedelta(days=1)
+            nuoi.append(dict(signal_date=r['Ngay'], from_date=first_day.isoformat(),
+                             to_date=(first_day + timedelta(days=NUOI_DAYS - 1)).isoformat(), pair='Không có',
+                             source='Kỳ này không có số ABBXX', d1='', d2='', d3='', result='Không báo', came='',
+                             phase='Theo dõi mới'))
         for k in sorted(S0['C3']):
             days, res_, came, state = [], '', '', ''
             for d in range(1, NUOI_DAYS + 1):
