@@ -1,367 +1,802 @@
 1
-00:00:00,000 --> 00:00:05,585
-Hãy hình dung một bồn nước nóng lớn đặt
-cạnh các đại dương của Trái Đất. Đó là
+00:00:00,000 --> 00:00:04,330
+Một người đàn ông vẫy
+xe cảnh sát ở Manitoba.
 
 2
-00:00:05,625 --> 00:00:11,523
-phần của cuộc tìm kiếm vô tuyến mà một
-nhóm ước tính ta đã quét qua, theo các giả
+00:00:04,370 --> 00:00:08,773
+Viên cảnh sát tiến đến.
+Người đàn ông lùi lại.
 
 3
-00:00:11,563 --> 00:00:17,773
-định của họ. Điều gì thật sự đã được tìm
-kiếm, và những máy phát khả dĩ nào có thể
+00:00:08,813 --> 00:00:14,960
+Ông nói mình bị bỏng. Viên cảnh sát
+thấy một vết cháy sém trên mũ ông.
 
 4
-00:00:17,813 --> 00:00:19,960
-đã lọt qua các quan sát đó?
+00:00:15,000 --> 00:00:19,650
+Tối hôm ấy, các bác sĩ điều
+trị vết bỏng ở bụng ông.
 
 5
-00:00:20,000 --> 00:00:27,449
-Một bản đồ bầu trời có thể trông dày đặc
-mà vẫn bỏ trống phần lớn cuộc tìm kiếm.
+00:00:19,690 --> 00:00:24,340
+Ông kể thứ làm mình bị thương
+đã đáp xuống khu rừng.
 
 6
-00:00:27,489 --> 00:00:34,938
-Hãy đặt một chấm mục tiêu lên hình. Chấm
-đó cho ta biết thiết bị đã nhìn vào đâu.
+00:00:24,380 --> 00:00:28,961
+Làm sao kiểm chứng khi lúc
+ấy chỉ có mình ông ở đó?
 
 7
-00:00:34,978 --> 00:00:42,427
-Nó không cho biết máy thu đã ghi những tần
-số phát nào, ngắm trong bao lâu, hay tín
+00:00:29,000 --> 00:00:33,759
+Hai thứ Stefan Michalak mang vào
+rừng sáng hôm ấy cho những người
 
 8
-00:00:42,467 --> 00:00:49,128
-hiệu mạnh cỡ nào mới đủ để thu lại được.
-Câu chuyện Project Phoenix nói về một
+00:00:33,799 --> 00:00:38,274
+điều tra cơ hội thử tìm câu trả
+lời. Một là chiếc áo lót ông
 
 9
-00:00:49,168 --> 00:00:57,011
-thiết bị thứ hai kiểm tra một sự kiện. Lần
-này hãy đếm những tổ hợp mà rất nhiều quan
+00:00:38,314 --> 00:00:42,960
+mặc trên người. Thứ còn lại là
+chiếc thước dây dài gần hai mét.
 
 10
-00:00:57,051 --> 00:01:04,894
-sát đã kiểm tra. Phép đếm đó cần một định
-nghĩa về những gì một máy phát khả dĩ được
+00:00:46,000 --> 00:00:50,450
+Michalak năm mươi tuổi, làm thợ
+cơ khí công nghiệp ở Winnipeg.
 
 11
-00:01:04,934 --> 00:01:12,383
-phép làm, và một hồ sơ cho biết các khảo
-sát đã phủ những phần nào của không gian
+00:00:50,490 --> 00:00:55,323
+Trong ký ức của Stan, cuộc đời cha
+mình gắn với hai miền đất rất khác
 
 12
-00:01:12,423 --> 00:01:19,872
-ấy. Năm 2018, Jason Wright và cộng sự đã
-lượng hóa một phiên bản của đống cỏ khô vũ
+00:00:55,363 --> 00:01:00,087
+nhau. Một bên là châu Âu, nơi Stefan
+đã trải qua Thế chiến thứ hai.
 
 13
-00:01:19,912 --> 00:01:26,967
-trụ. Mô hình xét tám chiều. Một số chiều
-mô tả vị trí và khoảng cách. Những chiều
+00:01:00,127 --> 00:01:04,960
+Bên kia là những vùng thiên nhiên
+hoang dã của Canada mà ông yêu mến.
 
 14
-00:01:27,007 --> 00:01:34,456
-khác mô tả tín hiệu và cách người quan sát
-thu nhận nó, gồm tần số, băng thông, độ
+00:01:05,000 --> 00:01:11,535
+Thứ Sáu, ông đi xe buýt đến hồ
+Falcon. Ông còn kể với cảnh sát người
 
 15
-00:01:34,496 --> 00:01:41,551
-nhạy, phân cực và tính lặp lại. Ranh giới
-chính xác rất quan trọng. Giả sử ta chỉ
+00:01:11,575 --> 00:01:16,822
+cuối cùng mình nhớ đã trò
+chuyện trước khi vào rừng.
 
 16
-00:01:41,591 --> 00:01:48,646
-xét một dải tần được chọn và một khoảng
-cường độ tín hiệu có giới hạn. Đổi một
+00:01:16,862 --> 00:01:23,960
+Đó là một nhân viên quán cà phê ở nhà
+nghỉ, lúc ông uống cà phê đêm hôm ấy.
 
 17
-00:01:48,686 --> 00:01:55,741
-trong hai giới hạn đó, tổng thể tích sẽ
-thay đổi, dù không kính thiên văn nào thực
+00:01:24,000 --> 00:01:28,634
+Sáng thứ Bảy, ông đi tìm thạch anh và bạc.
 
 18
-00:01:55,781 --> 00:02:03,624
-hiện quan sát mới. Vì thế bài báo công bố
-kết quả kèm định nghĩa về đống cỏ khô. Bồn
+00:01:28,674 --> 00:01:34,669
+Ông có một cặp kính bảo hộ để
+tránh những mảnh đá văng vào
 
 19
-00:02:03,664 --> 00:02:07,960
-nước nóng mô tả một tỷ lệ trong mô hình
-đó.
+00:01:34,709 --> 00:01:40,960
+mắt. Chỉ vài giờ sau, ông lại
+phải che mắt vì một lý do khác.
 
 20
-00:02:11,000 --> 00:02:19,862
-Wright và cộng sự ước tính một tỷ lệ cỡ 6
-× 10⁻¹⁸ cho các cuộc tìm kiếm vô tuyến họ
+00:01:44,000 --> 00:01:48,769
+Điều đầu tiên khiến ông
+chú ý là tiếng ngỗng kêu.
 
 21
-00:02:19,902 --> 00:02:27,916
-mô hình hóa. Phép so sánh là một bồn nước
-nóng lớn cạnh các đại dương của Trái Đất.
+00:01:48,809 --> 00:01:54,865
+Từ sáng ông đã nghe thấy chúng.
+Nhưng lần này, khi ông đang gõ vào
 
 22
-00:02:27,956 --> 00:02:36,394
-Con số là một ước tính, và độ lớn của nó
-khiến phép so sánh dễ nhớ hơn công thức.
+00:01:54,905 --> 00:02:00,961
+một mạch thạch anh, dường như có
+gì đó vừa khiến cả đàn hoảng hốt.
 
 23
-00:02:36,434 --> 00:02:44,024
-Để diễn giải, hãy quay lại bảng nguồn và
-chọn hai cuộc tìm kiếm có đặc điểm khác
+00:02:01,000 --> 00:02:06,880
+Trong câu chuyện ông công bố
+sau này, Michalak kể có hai vật
 
 24
-00:02:44,064 --> 00:02:51,654
-nhau. Một thí nghiệm có thể phủ khoảng tần
-số rộng hơn, thí nghiệm khác có thể bắt
+00:02:06,920 --> 00:02:11,996
+đỏ rực từ trên trời hạ
+xuống. Một vật lại bay lên.
 
 25
-00:02:51,694 --> 00:02:58,860
-được tín hiệu yếu hơn quanh các mục tiêu
-chọn lọc. Cộng hai danh sách mục tiêu
+00:02:12,036 --> 00:02:18,960
+Vật kia đáp xuống một mặt đá phẳng,
+cách chỗ ông đứng chừng năm mươi mét.
 
 26
-00:02:58,900 --> 00:03:05,642
-không thể tách được những đóng góp đó.
-Cộng hai lần những phần chồng lấn cũng
+00:02:19,000 --> 00:02:22,859
+Từ chỗ mình đứng, ông
+nhìn ánh đỏ nhạt dần.
 
 27
-00:03:05,682 --> 00:03:14,120
-khiến độ phủ trông lớn hơn thực tế. Đây là
-một cách tín hiệu có thể lọt qua. Đặt máy
+00:02:22,899 --> 00:02:27,279
+Ông kể bề mặt vật ấy dần
+ánh lên như thép không gỉ.
 
 28
-00:03:14,160 --> 00:03:22,174
-phát tại vị trí một ngôi sao trong danh
-sách và đặt tần số của nó hơi lệch ra
+00:02:27,319 --> 00:02:31,960
+Quanh phần vòm, ánh sáng tím
+rực hắt ra từ những ô nhỏ.
 
 29
-00:03:22,214 --> 00:03:29,804
-ngoài mép dải. Hướng ngắm hoàn hảo. Máy
-thu vẫn không có phép đo hữu ích nào về
+00:02:32,000 --> 00:02:37,658
+Ông kể từng luồng hơi ấm phả
+tới, có mùi như lưu huỳnh
 
 30
-00:03:29,844 --> 00:03:37,434
-nó. Đặt một máy phát khác vào trong dải,
-nhưng cho tín hiệu yếu hơn mức cuộc tìm
+00:02:37,698 --> 00:02:43,100
+và tiếng rít khe khẽ. Ông
+còn kịp phác họa vật thể.
 
 31
-00:03:37,474 --> 00:03:46,336
-kiếm có thể thu được ở khoảng cách đó. Dữ
-liệu phủ vị trí và tần số ấy trong khi bỏ
+00:02:43,140 --> 00:02:49,053
+Lúc ông vẽ, chỉ cần ngẩng lên
+khỏi trang giấy là vẫn thấy
 
 32
-00:03:46,376 --> 00:03:54,390
-trống một phần khác của mô hình. Kết quả
-là một giới hạn cho những máy phát cụ thể.
+00:02:49,093 --> 00:02:54,836
+nó ở đó, trên mặt đá. Theo
+ước tính của ông, sau khoảng
 
 33
-00:03:54,430 --> 00:04:02,868
-Nó càng có ý nghĩa khi ta biết rõ khoảng
-cách và công suất mà thiết bị thật sự nhạy
+00:02:54,876 --> 00:03:00,960
+mười lăm phút quan sát, ông
+nhận ra một cửa bên hông đã mở.
 
 34
-00:04:02,908 --> 00:04:10,921
-tới. Hãy dùng một hình ảnh khác cho khoảng
-cách. Một máy phát mạnh ở một ngôi sao gần
+00:03:01,000 --> 00:03:06,559
+Ánh sáng tràn qua ô cửa. Trong một
+lần kể lại, ông đã thử nhìn qua
 
 35
-00:04:10,961 --> 00:04:19,823
-có thể đến máy thu với đủ công suất để nổi
-bật. Đưa chính máy phát ấy ra xa hơn, công
+00:03:06,599 --> 00:03:12,362
+cặp kính tối màu dùng khi đập đá.
+Rốt cuộc ông nhìn thấy gì bên trong
 
 36
-00:04:19,863 --> 00:04:27,877
-suất thu được giảm xuống. Vì vậy một khảo
-sát có thể cho giới hạn chặt hơn với mục
+00:03:12,402 --> 00:03:17,961
+lại là một trong những chi tiết
+khiến người điều tra khó xác định.
 
 37
-00:04:27,917 --> 00:04:35,931
-tiêu này so với mục tiêu khác, dù cả hai
-được quan sát trong cùng một dải tần. Một
+00:03:21,000 --> 00:03:25,716
+Roy Craig điều tra các vụ nhìn
+thấy UFO trong một nghiên cứu do
 
 38
-00:04:35,971 --> 00:04:43,561
-số khảo sát trải công sức ra vùng rộng
-hơn, số khác dành thời gian lâu hơn cho
+00:03:25,756 --> 00:03:30,472
+Không quân Mỹ tài trợ tại Đại học
+Colorado. Theo hồ sơ của ông,
 
 39
-00:04:43,601 --> 00:04:51,615
-một nhóm nhỏ mục tiêu để nhìn sâu hơn.
-Đống cỏ khô tính đến sự đánh đổi này bằng
+00:03:30,512 --> 00:03:35,518
+sau này là một phần của báo cáo
+Condon, ánh sáng chói khiến Michalak
 
 40
-00:04:51,655 --> 00:04:59,245
-cách hỏi mỗi quan sát có thể thấy loại
-nguồn nào, theo các giả định độ nhạy riêng
+00:03:35,558 --> 00:03:40,390
+không nhìn rõ bên trong. Trong
+cuốn sách nhỏ ông xuất bản sau đó,
 
 41
-00:04:59,285 --> 00:05:06,451
-của nó. Bảng nguồn cho thấy vì sao phép
-tính đầy đủ quan trọng. Trong cùng mô
+00:03:40,430 --> 00:03:45,262
+ông lại mô tả những ánh đèn bên
+trong. Craig nhận ra sự khác biệt
 
 42
-00:05:06,491 --> 00:05:12,810
-hình, dòng của cuộc tìm kiếm bằng Allen
-Telescope Array nhắm các ngoại hành tinh
+00:03:45,302 --> 00:03:49,960
+ấy. Bên tảng đá, Michalak nán
+lại chờ xem có ai bước ra không.
 
 43
-00:05:12,850 --> 00:05:20,016
-trong vùng ở được đóng góp khoảng 2,5 ×
-10⁻²¹. Dòng của các mục tiêu ngoại hành
+00:03:50,000 --> 00:03:54,130
+Theo Michalak ước tính,
+thêm nửa giờ nữa trôi qua.
 
 44
-00:05:20,056 --> 00:05:27,646
-tinh khác của mạng kính đóng góp khoảng
-1,9 × 10⁻²⁰. Các con số mô tả thể tích
+00:03:54,170 --> 00:03:58,484
+Ông tiến lại gần. Lúc ấy,
+từ phía ô cửa, ông nghe như
 
 45
-00:05:27,686 --> 00:05:35,276
-trong mô hình, không phải số thế giới đã
-được tìm kiếm. Chúng so sánh được vì cùng
+00:03:58,524 --> 00:04:02,961
+có tiếng người trò chuyện.
+Ông nghĩ ai đang ở trong đó?
 
 46
-00:05:35,316 --> 00:05:43,754
-một bài báo đưa ra định nghĩa cho cả hai.
-Hãy đọc danh sách mục tiêu và các thông số
+00:04:03,000 --> 00:04:07,223
+Ông nghĩ có thể đây là một phương
+tiện của Mỹ. Nếu bên trong có
 
 47
-00:05:43,794 --> 00:05:50,960
-độ phủ trước khi coi giá trị lớn hơn là
-phán xét khảo sát nào tốt hơn.
+00:04:07,263 --> 00:04:11,435
+một phi hành đoàn người Mỹ, ông
+biết nên gọi họ bằng thứ tiếng
 
 48
-00:05:54,000 --> 00:06:00,902
-Khảo sát nào cho ta biết nhiều hơn về một
-máy phát yếu chỉ bật trong một phút? Câu
+00:04:11,475 --> 00:04:15,145
+nào. Ông lên tiếng bằng
+tiếng Anh. Không ai trả lời.
 
 49
-00:06:00,942 --> 00:06:07,845
-trả lời phụ thuộc vào thời điểm các máy
-thu lắng nghe. Một số lần lặp lại của khảo
+00:04:15,185 --> 00:04:19,960
+Ông thử tiếng Nga, rồi tiếng Đức, tiếng
+Ý, tiếng Pháp và cả tiếng Ukraina.
 
 50
-00:06:07,885 --> 00:06:14,787
-sát có thể rơi đúng vào cùng phần im lặng
-trong chu kỳ của nó. Một lịch quan sát
+00:04:20,000 --> 00:04:23,797
+Sáu thứ tiếng. Ông chẳng
+nhận được lời đáp nào.
 
 51
-00:06:14,827 --> 00:06:21,364
-khác có thể phủ những pha khác. Vì vậy
-cùng tổng thời gian, trải ra các cửa sổ
+00:04:23,837 --> 00:04:28,159
+Rồi ông kể những âm thanh
+giống tiếng người cũng im bặt.
 
 52
-00:06:21,404 --> 00:06:27,941
-khác nhau, có thể trả lời một câu hỏi
-khác. Nhật ký quan sát được công bố của
+00:04:28,199 --> 00:04:33,627
+Các tấm chắn trượt qua, khép kín cửa.
+Ông không còn nhìn được vào bên trong
 
 53
-00:06:27,981 --> 00:06:34,883
-nhóm tìm kiếm là một phần của kết quả khoa
-học, vì chúng cho phép các nhà nghiên cứu
+00:04:33,667 --> 00:04:34,960
+nữa.
 
 54
-00:06:34,923 --> 00:06:41,460
-khác tính được điều gì thật sự đã được
-kiểm tra. Ở chỗ nhật ký để lại khoảng
+00:04:35,000 --> 00:04:40,316
+Ông tả một bề mặt nhẵn bóng đến
+mức ánh mặt trời như tách thành
 
 55
-00:06:41,500 --> 00:06:48,037
-trống thời gian, hãy đánh dấu chúng. Một
-kết quả trông như âm tính vẫn có thể tồn
+00:04:40,356 --> 00:04:44,929
+nhiều màu trên đó. Ông chẳng
+thấy một đường nối nào.
 
 56
-00:06:48,077 --> 00:06:54,614
-tại song song với rất nhiều kiểu phát mà
-không thiết bị nào quan sát đúng lúc. Giờ
+00:04:44,969 --> 00:04:50,960
+Ông kể vừa chạm tay vào thì sức nóng
+đã làm hỏng chiếc găng ông đang đeo.
 
 57
-00:06:54,654 --> 00:07:01,191
-hãy gộp tất cả ví dụ lại. Đánh dấu những
-hướng, khoảng cách và kiểu phát mà một
+00:04:54,000 --> 00:04:58,530
+Ở một bên vật thể, ông để
+ý thấy một cụm lỗ nhỏ.
 
 58
-00:07:01,231 --> 00:07:07,768
-khảo sát có thể phát hiện. Làm tương tự
-cho khảo sát tiếp theo. Ở chỗ các dấu
+00:04:58,570 --> 00:05:03,100
+Theo lời ông, khi vật ấy
+bắt đầu xoay, một luồng
 
 59
-00:07:07,808 --> 00:07:14,710
-chồng lên nhau, khảo sát thứ hai vẫn có
-thể là một phép kiểm độc lập hữu ích hoặc
+00:05:03,140 --> 00:05:07,959
+hơi nóng phả vào bụng ông.
+Chiếc áo ông mặc bắt lửa.
 
 60
-00:07:14,750 --> 00:07:21,287
-lấy mẫu một thời điểm mới, nhưng các chiều
-chồng lấn không được nhân đôi. Ở chỗ khảo
+00:05:08,000 --> 00:05:13,877
+Ông giật áo ra, ném xuống
+đất rồi giẫm lên để dập lửa.
 
 61
-00:07:21,327 --> 00:07:28,229
-sát thứ hai nhìn xa hơn hoặc ghi một dải
-tần khác, một phần cuộc tìm kiếm thật sự
+00:05:13,917 --> 00:05:20,597
+Sau này, Stan, con trai ông, kể
+lại rằng đến lúc cha mình ngẩng
 
 62
-00:07:28,269 --> 00:07:35,172
-được mở rộng. Một thiết bị tương lai có
-thể dùng sự phân biệt đó để chọn giữa làm
+00:05:20,637 --> 00:05:26,960
+lên, vật thể đã bay lên cao.
+Chỉ vài giây sau, nó biến mất.
 
 63
-00:07:35,212 --> 00:07:42,845
-một kết quả có sẵn vững hơn và làm cho một
-phần mới của đống cỏ khô quan sát được. Cả
+00:05:27,000 --> 00:05:32,097
+Ông mặc hai lớp áo. Ông
+kể với cảnh sát chiếc áo
 
 64
-00:07:42,885 --> 00:07:47,960
-hai đều là lý do để quan sát, và nên được
-mô tả riêng.
+00:05:32,137 --> 00:05:36,898
+ngoài gần như đã cháy
+hết. Ông để nó lại đó.
 
 65
-00:07:51,000 --> 00:07:57,857
-Theo các giả định của mô hình đó, cuộc tìm
-kiếm vô tuyến đến nay mới là một bồn nước
+00:05:36,938 --> 00:05:42,960
+Ông dập lửa trên chiếc áo lót
+rồi cất phần còn lại vào cặp.
 
 66
-00:07:57,897 --> 00:08:04,408
-nóng so với các đại dương của Trái Đất.
-Một máy phát yếu, một máy phát lúc có lúc
+00:05:43,000 --> 00:05:48,492
+Ông đi về phía mặt đá. Theo
+lời ông, ở đó có một khoảng
 
 67
-00:08:04,448 --> 00:08:10,960
-không, hay một máy phát nằm ngoài các dải
-đã khảo sát đều có thể đã lọt qua. Cách
+00:05:48,532 --> 00:05:53,541
+trống trơ trụi, cành khô
+và đá vụn dồn quanh mép.
 
 68
-00:08:11,000 --> 00:08:17,857
-dùng con số hiệu quả nhất là hỏi một cuộc
-tìm kiếm cụ thể thật sự đã loại trừ được
+00:05:53,581 --> 00:05:59,960
+Rồi đầu ông bắt đầu đau. Ông thấy
+buồn nôn, người túa mồ hôi lạnh.
 
 69
-00:08:17,897 --> 00:08:24,753
-gì theo định nghĩa của nó. Một khảo sát đã
-hoàn tất có thể cho ta biết rất nhiều về
+00:06:00,000 --> 00:06:05,700
+Qua khỏi cánh rừng là đường lớn.
+Ông kể mình phải gắng sức bước
 
 70
-00:08:24,793 --> 00:08:31,650
-loại tín hiệu nó được thiết kế để thấy. Nó
-cũng có thể cho ta biết nên nhìn vào đâu
+00:06:05,740 --> 00:06:11,146
+đi, dọc đường cứ phải dừng lại
+vì nôn. Và giờ ta trở về nơi
 
 71
-00:08:31,690 --> 00:08:37,857
-tiếp theo. Manh mối tiếp theo đến từ một
-kính thiên văn được chế tạo để tìm hành
+00:06:11,186 --> 00:06:16,960
+câu chuyện bắt đầu. Bên đường,
+một người đàn ông giơ tay vẫy xe.
 
 72
-00:08:37,897 --> 00:08:44,408
-tinh. Kepler đo sự thay đổi của ánh sáng
-sao, và một ngôi sao đã phá vỡ khuôn mẫu
+00:06:20,000 --> 00:06:25,358
+Lúc đó khoảng ba giờ chiều. Solotki,
+thuộc lực lượng Kỵ cảnh Hoàng
 
 73
-00:08:44,448 --> 00:08:50,615
-thường gặp. Liệu những lần sụt sáng của nó
-có chỉ ra điều gì khác ngoài một hành
+00:06:25,398 --> 00:06:30,366
+gia Canada, thấy một người đàn
+ông mắt đỏ ngầu cứ lùi ra xa.
 
 74
-00:08:50,655 --> 00:08:50,960
-tinh?
+00:06:30,406 --> 00:06:35,960
+Anh tự hỏi Michalak có uống rượu
+không. Anh không ngửi thấy mùi rượu.
+
+75
+00:06:36,000 --> 00:06:42,468
+Solotki thấy mũ cháy sém. Anh
+không nhìn thấy dấu vết nào trên
+
+76
+00:06:42,508 --> 00:06:48,714
+đầu ông. Những vệt trên ngực
+trông như thể có người xoa tro
+
+77
+00:06:48,754 --> 00:06:54,960
+lên da. Michalak nói áo ở trong
+cặp. Ông không cho anh xem.
+
+78
+00:06:55,000 --> 00:06:59,875
+Ba ngày sau, Michalak giải thích
+vì sao ông giữ khoảng cách.
+
+79
+00:06:59,915 --> 00:07:04,981
+Ông sợ mình đã chạm vào một thứ
+có phóng xạ. Ông không muốn làm
+
+80
+00:07:05,021 --> 00:07:09,960
+người khác bị nhiễm. Đó là điều
+ông lo sợ khi đứng bên đường.
+
+81
+00:07:10,000 --> 00:07:15,432
+Solotki kể anh đề nghị chở ông
+đi chữa trị và Michalak từ chối.
+
+82
+00:07:15,472 --> 00:07:20,765
+Trong phiên bản Craig ghi lại,
+chính viên cảnh sát đã từ chối
+
+83
+00:07:20,805 --> 00:07:25,960
+giúp ông. Họ đứng gần nhau đến
+thế mà lời kể vẫn khác nhau.
+
+84
+00:07:29,000 --> 00:07:33,982
+Sau đó, Michalak đi xe buýt về
+Winnipeg. Con trai đón ông và
+
+85
+00:07:34,022 --> 00:07:39,004
+đưa đến bệnh viện. Báo cáo của
+nhóm Colorado mô tả những vết
+
+86
+00:07:39,044 --> 00:07:43,960
+bỏng ở bụng ông là bỏng nông.
+Ông được điều trị rồi về nhà.
+
+87
+00:07:44,000 --> 00:07:48,910
+Michalak kể với cảnh sát ông
+đã giải thích rất gọn với bác
+
+88
+00:07:48,950 --> 00:07:53,860
+sĩ thực tập. Khí phụt ra từ
+máy bay. Ông sợ bác sĩ sẽ nghĩ
+
+89
+00:07:53,900 --> 00:07:58,877
+gì nếu nghe hết câu chuyện.
+Chính ông từng cười những người
+
+90
+00:07:58,917 --> 00:08:03,960
+kể mình thấy vật thể lạ. Giờ
+ông cũng thành một trong số họ.
+
+91
+00:08:04,000 --> 00:08:08,714
+Giờ đây, người điều tra có thể đặt hai thứ
+
+92
+00:08:08,754 --> 00:08:13,381
+cạnh nhau. Bản mô tả thương tích và chiếc
+
+93
+00:08:13,421 --> 00:08:17,961
+áo Michalak nói mình đã mặc lúc bị bỏng.
+
+94
+00:08:18,000 --> 00:08:22,912
+Điều tra viên Roy Craig mô
+tả mặt trước chiếc áo lót.
+
+95
+00:08:22,952 --> 00:08:27,791
+Vải cháy và rách toạc. Nghe
+Michalak kể về luồng hơi
+
+96
+00:08:27,831 --> 00:08:32,961
+nóng, có lẽ ta cũng hình dung
+chiếc áo sẽ hỏng ở chỗ ấy.
+
+97
+00:08:35,000 --> 00:08:40,029
+Nhưng thử lật chiếc áo
+lại. Còn một vết cháy nữa.
+
+98
+00:08:40,069 --> 00:08:46,960
+Vết này có hoa văn. Và theo mô tả của
+Craig, nó nằm ở phía trên lưng áo.
+
+99
+00:08:47,000 --> 00:08:51,805
+Michalak nói hoa văn ấy khớp
+với những lỗ ông đã nhìn thấy.
+
+100
+00:08:51,845 --> 00:08:56,396
+Một sự trùng hợp đáng chú ý.
+Nhưng người mô tả những lỗ
+
+101
+00:08:56,436 --> 00:09:01,178
+ấy cũng chính là người giao
+chiếc áo. Craig có thể tìm đâu
+
+102
+00:09:01,218 --> 00:09:05,960
+ra một người khác từng nhìn
+thấy những lỗ đó để đối chiếu?
+
+103
+00:09:06,000 --> 00:09:10,877
+Và vì sao hoa văn ấy lại
+nằm cao trên lưng áo,
+
+104
+00:09:10,917 --> 00:09:15,960
+trong khi vết bỏng được
+điều trị ở bệnh viện nằm
+
+105
+00:09:16,000 --> 00:09:21,043
+ở bụng? Craig để ngỏ câu
+hỏi ấy. Vẫn còn một nơi
+
+106
+00:09:21,083 --> 00:09:25,960
+có thể lưu lại dấu vết
+mà chưa ai mang về nhà.
+
+107
+00:09:29,000 --> 00:09:34,715
+Ngày 25 tháng 5, đoàn tìm kiếm thấy
+một chiếc cưa cũ đúng nơi Michalak
+
+108
+00:09:34,755 --> 00:09:40,204
+kể đã đặt nó, trên một tảng đá dọc
+đường. Họ còn tìm được cả chiếc
+
+109
+00:09:40,244 --> 00:09:45,959
+túi đi chợ ông vứt lại. Riêng khoảng
+rừng trống thì họ không tìm thấy.
+
+110
+00:09:46,000 --> 00:09:51,108
+Sau đó Craig cùng Michalak
+vào rừng. Giữa đường lớn
+
+111
+00:09:51,148 --> 00:09:56,336
+và vùng họ tìm kiếm có một
+tháp canh lửa. Hôm xảy ra
+
+112
+00:09:56,376 --> 00:10:01,960
+sự việc, từ chín giờ sáng đã
+có người trực trên các tháp.
+
+113
+00:10:02,000 --> 00:10:08,267
+Theo các nhân viên kiểm lâm, người
+trực tháp thường phát hiện được
+
+114
+00:10:08,307 --> 00:10:14,416
+cả khói từ một đống lửa trại nhỏ.
+Michalak kể áo cháy đã bén vào
+
+115
+00:10:14,456 --> 00:10:20,960
+một mảng rêu. Còn cả vật thể mà ông
+ước tính rộng chừng mười hai mét.
+
+116
+00:10:21,000 --> 00:10:26,337
+Craig không tìm thấy báo cáo nào
+từ tháp ấy về chuyện bất thường.
+
+117
+00:10:26,377 --> 00:10:31,714
+Ta không biết người trực đang nhìn
+về hướng nào. Nhưng đây là một
+
+118
+00:10:31,754 --> 00:10:36,960
+người có thể quan sát khu rừng
+và có nhiệm vụ phải dõi theo nó.
+
+119
+00:10:40,000 --> 00:10:45,473
+Rồi sang tháng Sáu, Michalak trở
+lại cùng một người tên Hart.
+
+120
+00:10:45,513 --> 00:10:50,118
+Lần này hai người nói họ
+đã tìm được địa điểm ấy.
+
+121
+00:10:50,158 --> 00:10:56,644
+Cảnh sát từng dặn Michalak nếu tìm thấy
+thì cứ để nguyên mọi thứ và báo cho
+
+122
+00:10:56,684 --> 00:10:57,961
+họ.
+
+123
+00:10:58,000 --> 00:11:03,269
+Đến khi các điều tra viên có
+thể cùng ông tới tận nơi, một
+
+124
+00:11:03,309 --> 00:11:08,433
+số thứ đã được mang đi. Đất
+và rêu. Một chiếc thước dây.
+
+125
+00:11:08,473 --> 00:11:13,960
+Và cuối cùng, những mảnh của
+chiếc áo còn lại cũng xuất hiện.
+
+126
+00:11:17,000 --> 00:11:21,201
+Những thứ được mang ra khỏi
+rừng có một điểm chung.
+
+127
+00:11:21,241 --> 00:11:26,673
+Báo cáo ghi nhận nhiễm xạ ở mẫu đất,
+những mảnh vải và chiếc thước dây.
+
+128
+00:11:26,713 --> 00:11:31,960
+Còn lần kiểm tra chiếc áo lót trước
+đó lại không phát hiện nhiễm xạ.
+
+129
+00:11:32,000 --> 00:11:37,395
+Cuộc khảo sát phát hiện một
+vệt nhiễm xạ hẹp dọc theo khe
+
+130
+00:11:37,435 --> 00:11:42,297
+nứt trên đá. Một ít thực
+vật gần đó cũng nhiễm xạ.
+
+131
+00:11:42,337 --> 00:11:47,960
+Gộp cả lại, diện tích ấy nhiều
+nhất cũng chỉ cỡ một tờ giấy.
+
+132
+00:11:48,000 --> 00:11:53,436
+Chiếc thước dây còn khiến sự việc
+khó hiểu hơn. Theo báo cáo của nhóm
+
+133
+00:11:53,476 --> 00:11:59,103
+Colorado, lẽ ra nó nằm cách vòng tròn
+chừng năm mươi mét, ở nơi khảo sát
+
+134
+00:11:59,143 --> 00:12:04,960
+không phát hiện nhiễm xạ. Vậy chất phóng
+xạ đã bám lên thước bằng cách nào?
+
+135
+00:12:05,000 --> 00:12:09,362
+Khi xem lại hồ sơ Canada,
+Campagna cho biết Michalak đã cầm
+
+136
+00:12:09,402 --> 00:12:13,988
+mẫu bằng tay trần. Craig cân nhắc
+khả năng đất dính sang thước.
+
+137
+00:12:14,028 --> 00:12:18,614
+Theo thông tin ông nhận được, các
+vật được đựng trong túi riêng
+
+138
+00:12:18,654 --> 00:12:22,960
+nên khó có chuyện một lượng
+lớn chất phóng xạ truyền sang.
+
+139
+00:12:23,000 --> 00:12:28,668
+Ngay cả nếu thước nằm đúng nơi
+Michalak nhớ, chẳng ai đo nó ngay tại
+
+140
+00:12:28,708 --> 00:12:34,512
+đó. Chất phóng xạ có thể đã bám vào
+từ trước khi thước được đặt xuống,
+
+141
+00:12:34,552 --> 00:12:40,017
+lúc thu nhặt hoặc về sau. Chiếc
+thước không cho ta biết áo và đất
+
+142
+00:12:40,057 --> 00:12:45,658
+có nhiễm theo cùng một cách hay
+không. Và các phép đo ấy chưa chứng
+
+143
+00:12:45,698 --> 00:12:50,960
+minh được một con tàu của nền
+văn minh khác từng đáp xuống đó.
+
+144
+00:12:54,000 --> 00:12:58,832
+Một trong những người nhận xét
+tốt đẹp nhất về Stefan Michalak
+
+145
+00:12:58,872 --> 00:13:03,339
+lại là người rất nghi ngờ câu
+chuyện của ông. Roy Craig.
+
+146
+00:13:03,379 --> 00:13:08,028
+Khi ngồi trò chuyện với Michalak,
+Craig thấy ông có vẻ chân
+
+147
+00:13:08,068 --> 00:13:12,961
+thành. Cách ông kể chuyện khiến
+Craig cảm thấy rất thuyết phục.
+
+148
+00:13:13,000 --> 00:13:18,017
+Rồi Craig đối chiếu hướng bay mà
+Michalak mô tả với khoảng trống giữa
+
+149
+00:13:18,057 --> 00:13:23,074
+các tán cây ở nơi được cho là chỗ
+đáp. Theo Craig, hai hướng ấy không
+
+150
+00:13:23,114 --> 00:13:27,959
+khớp nhau. Cả hai nhận xét của ông
+cùng nằm trong một bản báo cáo.
+
+151
+00:13:31,000 --> 00:13:36,229
+Cảnh sát vẫn chưa giải thích
+được những vết bỏng và vòng
+
+152
+00:13:36,269 --> 00:13:41,349
+tròn. Còn ở nhà, Stan nhớ có
+lần điện thoại reo lúc ba
+
+153
+00:13:41,389 --> 00:13:45,948
+giờ sáng. Đó là cuộc gọi
+của đài BBC từ London.
+
+154
+00:13:45,988 --> 00:13:51,961
+Ngay cả giữa đêm, câu chuyện ấy
+vẫn theo gia đình ông vào tận nhà.
+
+155
+00:13:52,000 --> 00:13:56,666
+Stefan mất năm 1999. Stan nhớ
+cha mình vẫn giữ lời kể ấy.
+
+156
+00:13:56,706 --> 00:14:02,510
+Trên đường lớn, cả Solotki và Michalak
+đều có thể kể cho ta nghe chuyện xảy
+
+157
+00:14:02,550 --> 00:14:08,228
+ra. Trở vào rừng, đúng khoảnh khắc bàn
+tay đeo găng ấy đưa ra, ta chỉ còn
+
+158
+00:14:08,268 --> 00:14:09,961
+một người.
+
+159
+00:14:13,000 --> 00:14:18,162
+Nếu có hàng chục người cùng chứng
+kiến thì sao? Năm 1994, tại Zimbabwe,
+
+160
+00:14:18,202 --> 00:14:23,018
+học sinh trường Ariel trở về sau
+giờ ra chơi buổi sáng, mang theo
+
+161
+00:14:23,058 --> 00:14:28,047
+câu chuyện về một thứ ở bên kia sân
+trường. Làm sao để lắng nghe lời
+
+162
+00:14:28,087 --> 00:14:32,960
+kể riêng của từng em? Mời bạn đón
+xem tập sau của The Alien Trail.

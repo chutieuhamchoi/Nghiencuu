@@ -1,22 +1,13 @@
-# T05 · Hồ sơ bàn giao v0.3
+# The Alien Trail · T05 · Falcon Lake · v0.3
 
-T05 · How Much of the Sky Have We Really Searched? · Editorial script and cues · v0.2
+17/12/2026 · Bản duyệt video dài. Chưa khóa lời thu. 1831 từ Anh · 48 cảnh · 14:36 dự kiến ở 132 từ/phút, nghỉ 3 giây cuối mỗi phần.
 
-- [Kịch bản có lời sửa](kich-ban.md) · [Lời thu tiếng Anh](Tap05-loi-dan.txt) · [Hồ sơ v0.2](../v0.2/README.md)
+- [Đọc tiếng Việt](T05-Viet.html) · [English](T05-English.html) · [Kịch bản dựng](kich-ban.md)
+- [Lời thu Anh](Tap05-loi-dan.txt) · [Lời Việt](Tap05-loi-viet.txt)
+- [Mốc dựng](Tap05-moc-dung.csv) · [Nhạc](Tap05-nhac.csv) · [Nguồn và quyền](SOURCES.md)
+- [SRT Anh](Tap05-phu-de-en.srt) · [SRT Việt](Tap05-phu-de-vi.srt) · [Chương](Tap05-chapters.txt)
+- [Đăng tải](DANG-TAI.md) · [Rà soát](REVIEW.md)
 
-Thời lượng dự kiến **08:54**. CSV, chapters, SRT và kịch bản dùng chung timeline dự kiến; căn lại theo bản thu. Dùng định dạng tập ngắn có chủ đích để giữ mật độ nội dung. 
+165 khối phụ đề Anh · 162 khối Việt · 57 cue nhạc, chiếm 57.6% thời lượng. Căn lại theo bản thu. Kiểm tra phát âm Michalak, Solotki, và Winnipeg qua tập 53 của LAC.
 
-- [CSV cue dựng](Tap05-moc-dung.csv) · [Chapters](Tap05-chapters.txt) · [Phụ đề tiếng Việt](Tap05-phu-de-vi.srt)
-- Nguồn, credit, quyền và fallback nằm trong kịch bản/CSV. Lấy nhạc theo tên tệp đã ghi trong [kho nhạc](https://github.com/chutieuhamchoi/Nghiencuu/tree/main/nhac-nen). Chỉ dùng tài sản đã xác nhận quyền hoặc chuyển sang fallback được ghi trong cue.
-
-## Thay đổi lời dẫn
-
-- **Cũ:** What if a transmitter is active for a short interval and quiet for a longer one?
-  **Mới:** Which search tells us more about a weak transmitter that only switches on for a minute? The answer depends on when the receivers were listening.
-
-## Câu neo đã đồng bộ trong Markdown
-
-- ~05:54.2 · “Which search tells us more about a weak transmitter that only switches on for a minute?”
-- 4.1 · “Which search tells us more about a weak transmitter that only switches on for a minute?”
-
-Các offset và mốc chương vẫn cần kiểm theo bản đọc thử.
+v0.2 → v0.3 · Kiểm bản quét RCMP và Case 22. Đưa thương tích và hai vật chứng vào đầu, trả lời lý do giữ khoảng cách ở cảnh 24, thêm tháp canh và ký ức của Stan. Nghỉ thêm 2 giây sau cảnh 29. Chờ duyệt lời, kiểm quyền và nghiệm thu bản dựng. Không kèm bản thu, nhạc hay video.
