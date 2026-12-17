@@ -1,201 +1,475 @@
-# T05 · How Much of the Sky Have We Really Searched? · Editorial script and cues · v0.2
+# The Alien Trail · T05 · Falcon Lake · v0.2 · REVIEW DRAFT
 
-**Research video · production draft · 08:49 provisional**
+1556 English words · 14:27 at 113 wpm. Three seconds after each chapter. Hold two quiet seconds after scene 27 before the shirt turns. Music in absolute seconds. Keep other intervals dry. Original illustrations only. Label all retellings throughout. Never use a fabricated report or quote. See SOURCES.md for the evidence limits.
 
-**Provisional cue totals** — A 0 s · B 28 s · C 501 s · D 0 s · Total 529 s.
+## 00:00 · Keep your distance
 
-**Editorial timing** — 974 spoken words at 113 wpm; chapter holds retained. Timings are provisional until the recorded read.
+### 01 · 00:00–00:17 · VO ends 00:17
 
-**Chapters** — 00:00 Opening · 00:20 The denominator · 02:11 What the surveys cover · 05:54 The schedule is part of coverage · 07:46 Verdict and bridge
+A man waves down a police car on a highway in Manitoba. The officer stops. And every time he tries to come closer, the very man who flagged him down backs away.
 
-[Episode record](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-05)
+- Picture · Open on the raised hand by 3 s. Hold the widening gap in a wide shot.
+- Screen · Manitoba · May 20, 1967
+- Persistent label · DRAMATIZATION
+- Sound · DRY
+- Sources · A
 
-**Approved scope** — Phạm vi tìm kiếm theo hướng, dải tần và thời gian.
+### 02 · 00:17–00:31 · VO ends 00:31
 
-**Investigative question** — What does a null survey constrain once its coverage is defined?
+He says two objects came down in the woods. One flew away. The other stayed. What would you do if you were standing fifty yards from it?
 
-## Source file
+- Picture · Hold on an empty rock across the clearing. No craft reveal.
+- Screen · Falcon Lake · His account
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · DRY
+- Sources · A C
 
-- [1] [Wright et al., cosmic haystack](https://arxiv.org/abs/1809.07252)
+### 03 · 00:31–00:50 · VO ends 00:47
 
-- [2] [Breakthrough Listen observing backend](https://seti.berkeley.edu/bl_gbo.html)
+Stefan Michalak said he walked over and touched it. That evening he was treated for burns. To understand what followed, it helps to know what he carried into the woods.
 
-**Asset notes** — Authored diagrams are the default where a cited figure or photograph is not cleared. Source stills and figures retain credit and require rights confirmation before use. Rights-dependent alternatives are substitutions within the same time, not additional runtime.
+- Picture · Match hand to title after question, then close on a tool bag.
+- Screen · FALCON LAKE · May 20, 1967
+- Persistent label · DRAMATIZATION
+- Sound · M01 31.0–37.0s / T01 47.0–50.0s
+- Sources · A C
 
-## Scene script
+## 00:50 · The weekend prospector
 
-**Music plan · Season 1** — 271.0 s scored / 529 s total (51.2%; type B, band 50–58%; excludes trial E01). Dry protection takes precedence over the band. Start and end timing offsets are provisional at 113 wpm; the exact spoken phrase and visual cut control on the recorded read. Voice ~−16 LUFS. Beds −20 dB relative to voice (adjust within −18 to −22 dB); ducking 50 ms attack / 400 ms release. Final mix ~−14 LUFS integrated, ≤ −1 dBTP. No signal-like effects. Use only catalog files listed below and check license_note before monetized use.
+### 04 · 00:50–01:10 · VO ends 01:10
 
-**Music file references**
+Michalak was fifty years old. He lived in Winnipeg, and on weekends he liked to go prospecting. On Saturday, May twentieth, nineteen sixty-seven, he was up early. He was looking for quartz and silver near Falcon Lake.
 
-- [M01 BGM-THM-001 · 6 s](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/nhac-nen/mp3/BGM-THM-001_the-alien-trail-signature_6s.mp3)
+- Picture · Trace Winnipeg to Falcon Lake without marking a landing site.
+- Screen · Manitoba · Canada
+- Persistent label · DRAMATIZATION
+- Sound · B06 56.0–68.0s / T02 68.8–70.0s
+- Sources · A C
 
-- [B02 BGM-INV-003 · loop 1:19](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/nhac-nen/mp3/BGM-INV-003_tat-measure_loop.mp3)
+### 05 · 01:10–01:26 · VO ends 01:26
 
-- [T01 BGM-THM-001 · 3 s cut](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/nhac-nen/mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-3s.mp3)
+If you’ve ever split a rock open, you know the pleasure of finding a glint of something inside. One of the tools Michalak brought along was a six-foot measuring tape.
 
-- [B05 BGM-WON-002 · loop 1:59](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/nhac-nen/mp3/BGM-WON-002_tat-hypothetical_loop.mp3)
+- Picture · Show a generic tape beside quartz. Avoid implying how he used it.
+- Screen · A six-foot measuring tape
+- Persistent label · DRAMATIZATION
+- Sound · B01 76.0–84.0s
+- Sources · C
 
-- [T02 BGM-INV-002 · 1.2 s drop](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/nhac-nen/mp3/BGM-INV-002_tat-investigate_t02-drop.mp3)
+### 06 · 01:26–01:47 · VO ends 01:44
 
-- [B04 BGM-RES-002 · 60 s back-timed cut](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/nhac-nen/mp3/BGM-RES-002_tat-verdict_60s.mp3)
+It’s the sort of thing you could put down beside a rock and forget all about. Weeks later, investigators would have good reason to wish somebody had seen exactly where he’d left it.
 
-**Picture and audio assembly** — A = text-led, B = identifiable source evidence (including playing the original clip), C = authored image/diagram, D = unplanned image. Rights, replacement time and source verification are separate from the selected cut. Treat every source credit as required and every unchecked clearance as pending. For source recalls, retain the original citation and label; an authored substitute uses ILLUSTRATION or REDRAWN FROM as specified. Audio: NO MUSIC for the full 4 s recall. Resume with 1 s fade only if the next shot keeps the same bed. Otherwise enter the next bed on its next cue anchor. No T02 for recalls.
+- Picture · Keep the tape in frame briefly. No placement on a map.
+- Screen · Falcon Lake · That morning
+- Persistent label · DRAMATIZATION
+- Sound · B01 87.0–102.0s / T01 104.0–107.0s
+- Sources · C
 
-### 00:00–00:20 · Opening
+## 01:47 · Two shapes in the sky
 
-**Narration**
+### 07 · 01:47–02:07 · VO ends 02:07
 
-Picture one large hot tub beside Earth's oceans. That's the fraction of the radio search one team estimated we had covered, under its assumptions. What has really been searched, and which possible transmitters could have escaped those observations?
+The first thing that caught his attention was the noise the geese were making. He’d heard them earlier that morning. This time, as he chipped away at a vein of quartz, something seemed to have startled them.
 
-**Audio:** NO MUSIC · in on “Picture one large hot tub beside Earth's oceans. That's” · music −∞ dB · out on chapter cut (voice stays; source audio only if verified and intended) · ~00:00.0–00:20.2.
+- Picture · Follow quartz into the trees. Keep the account label throughout the sequence.
+- Screen · Near Falcon Lake · Prospecting
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B06 113.0–125.0s
+- Sources · A
 
-**Evidence / test** — Opening. Reference: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Keep the chapter’s cited source panel distinct from explanatory drawings.
+### 08 · 02:07–02:28 · VO ends 02:28
 
-**Cue 1.1 · ~00:00** — On: “Picture one large hot tub beside Earth's oceans.” | Picture + source: Asset: Wright et al. model-result passage before Table 1 (PDF p. 11) [1]. Open on an authored hot tub and the Earth ocean comparison, with “MODEL ANALOGY” visible from frame one. [1] | Text: HOT TUB VS. OCEANS · MODEL ANALOGY | Label: ILLUSTRATION · authored sequence | Exit on: “A sky map can look busy and still leave most of a search untouched.” | Fallback: Use an authored static panel for “HOT TUB VS. OCEANS · MODEL ANALOGY”. Show only the comparison or operation named here: Someone tried to measure how much of the radio search has been done. Label it ILLUSTRATION; cite Wright et al. model-result passage before Table 1 (PDF p. 11) [1]. | A 0 s · B 0 s · C 20 s · D 0 s | Rights: PENDING · verify reuse terms and delivery asset; retain named credit | Replacement seconds: 0 s within cue | Verification: SOURCE LOCATOR IDENTIFIED · asset/credit check before export
+In the account he later published, Michalak described two bright red shapes coming down out of the sky. One climbed away again. The other settled on a flat rock about a hundred and sixty feet from where he stood.
 
-### 00:20–02:11 · The denominator
+- Picture · Use two pencil marks on an unscaled landscape. Avoid photoreal craft.
+- Screen · Reported distance · About 160 ft
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B01 128.0–146.0s / T02 146.8–148.0s
+- Sources · A
 
-**Narration**
+### 09 · 02:28–02:43 · VO ends 02:43
 
-A sky map can look busy and still leave most of a search untouched. Put a target dot on the picture. That dot tells us where an instrument looked. It cannot tell us which transmitter frequencies the receiver recorded, how long it stayed, or what signal would have been strong enough to recover. The Project Phoenix story was about a second instrument checking one event. This time count the combinations that many observations have already tested. That count needs a definition of what a possible transmitter is allowed to do and a record of which parts of that space the surveys cover.
+From there, he watched the red glow fade. In its place he described a sheen like stainless steel, with a brilliant purple light coming from openings around a dome.
 
-In twenty eighteen Jason Wright and colleagues put numbers on a version of the cosmic haystack. The model considers eight dimensions. Some describe position and distance. Others describe a signal and how an observer receives it, including frequency, bandwidth, sensitivity, polarization and repetition. The exact boundaries matter. Suppose we decide to consider only a selected band and a bounded range of signal strengths. Change either limit and the total volume changes, even if no telescope makes a new observation. That is why the paper reports the result with a definition of the haystack. The hot tub describes a fraction in that model.
+- Picture · Color a pencil study gradually. Leave the shape incomplete.
+- Screen · Reported distance · About 160 ft
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B06 154.0–161.0s
+- Sources · C
 
-**Audio:** M01 (BGM-THM-001, 6 s) · in on “A sky map can look busy and still leave” · −20 dB under voice · out on “A sky map can look busy and still leave” +6.0 s (provisional) (use original opening and natural tail, with ≤1 s trim fade if picture changes) · ~00:20.2–00:26.2 · file: mp3/BGM-THM-001_the-alien-trail-signature_6s.mp3.
+### 10 · 02:43–03:03 · VO ends 03:03
 
-**Audio:** B02 (BGM-INV-003, loop 1:19) · in on “A sky map can look busy and still leave” +6.0 s (provisional) · −20 dB under voice · out on “That count needs a definition of what a possible” +10.5 s (provisional) (1 s fade in; 2 s fade out; use published loop join only if needed) · ~00:26.2–01:11.0 · file: mp3/BGM-INV-003_tat-measure_loop.mp3.
+Think of how little time you usually have to look at something strange in the sky. By the time you point it out to somebody, it’s gone. Michalak had time to sit there and draw what he saw.
 
-**Audio:** NO MUSIC · in on “of which parts of that space the surveys cover.” +1.4 s (provisional) · music −∞ dB · out on after the final spoken word (voice stays; source audio only if verified and intended) · ~01:11.0–02:08.2.
+- Picture · Hold on pencil moving over paper. Never present the sketch as original.
+- Screen · Time to sketch
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B01 164.0–181.0s / T02 181.8–183.0s
+- Sources · A C
 
-**Audio:** T01 (BGM-THM-001, 3 s cut) · in on after the chapter’s final spoken word · −20 dB under voice · out on chapter cut into “Wright and colleagues estimated a fraction on the order” (natural decay over hold; no cut mid-beat) · ~02:08.2–02:11.2 · file: mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-3s.mp3.
+### 11 · 03:03–03:24 · VO ends 03:21
 
-**Evidence / test** — The denominator. Reference: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Keep the chapter’s cited source panel distinct from explanatory drawings.
+Then, about fifteen minutes into his watch, he noticed an opening in the side. He tried to see inside. The light coming through was so bright, he said, that he couldn’t make anything out.
 
-**[PAUSE]** — 3 s after narration. During pause: hold the final evidence frame and continue the cue's audio state.
+- Picture · Bloom the edge of the sketch into white. No figures.
+- Screen · An opening in the side
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B03 189.0–199.0s / T01 201.0–204.0s
+- Sources · C
 
-**Cue 2.1 · ~00:20** — On: “A sky map can look busy and still leave most of a search untouched.” | Picture + source: Start with a sky map. Raise separate band, time and sensitivity dimensions out of one target dot. [1] | Text: A POINTING IS ONE PART OF A SEARCH | Label: ILLUSTRATION · based on [1] | Exit on: “The Project Phoenix story was about a second instrument checking one event.” | Fallback: Use an authored static panel for “A POINTING IS ONE PART OF A SEARCH”. Show only the comparison or operation named here: A sky map can look busy and still leave most of a search untouched. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 28 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+## 03:24 · A voice inside?
 
-**Cue 2.1-s2 · ~00:48** — On: “The Project Phoenix story was about a second instrument checking one event.” | Picture + source: Continue the same comparison from cue 2.1. At “The Project Phoenix story was about a second instrument checking one event.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Use the authored panel for this step; cite [1]. | Text: A POINTING IS ONE PART OF A SEARCH | Label: ILLUSTRATION · based on [1] | Exit on: “In twenty eighteen Jason Wright and colleagues put numbers on a version of the cosmic haystack.” | Fallback: Use an authored static panel for “A POINTING IS ONE PART OF A SEARCH”. Show only the comparison or operation named here: The Project Phoenix story was about a second instrument checking one event. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 26 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+### 12 · 03:24–03:39 · VO ends 03:39
 
-**Cue 2.2 · ~01:14** — On: “In twenty eighteen Jason Wright and colleagues put numbers on a version of the cosmic haystack.” | Picture + source: Build the dimensions in small groups rather than an eight-axis chart. Keep bounded ranges symbolic until source figure appears. [1] | Text: WRIGHT ET AL. · AN EIGHT-DIMENSIONAL SEARCH | Label: ILLUSTRATION · based on [1] | Exit on: “Suppose we decide to consider only a selected band and a bounded range of signal strengths.” | Fallback: Use an authored static panel for “WRIGHT ET AL. · AN EIGHT-DIMENSIONAL SEARCH”. Show only the comparison or operation named here: In twenty eighteen Jason Wright and colleagues put numbers on a version of the cosmic haystack. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 25 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+He waited for somebody to come out. In the account recorded by the University of Colorado, another half hour went by before Michalak approached. The opening was still there.
 
-**Cue 2.2-s2 · ~01:39** — On: “Suppose we decide to consider only a selected band and a bounded range of signal strengths.” | Picture + source: Recall for 4 s: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Use a separately labeled source card, then resume. Continue the same comparison from cue 2.2. At “Suppose we decide to consider only a selected band and a bounded range of signal strengths.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Keep the identified original source panel visible for its allocated seconds. Read/inspect window 32 s: retain this figure or comparison only while its stated explanation is read; change caption when the next cue begins. | Text: WRIGHT ET AL. · AN EIGHT-DIMENSIONAL SEARCH | Label: PUBLISHED EVIDENCE · attributed recall + ILLUSTRATION · separate panel | Exit on: after the 3 s chapter-end hold, on “Wright and colleagues estimated a fraction on the order of six times ten to the minus eighteen for the radio searches they modeled.” | Fallback: Transcribe only the two ATA rows, keep survey labels and model fractions, and put units beside the values. Then resume the diagram for the current line. | A 0 s · B 4 s · C 28 s · D 0 s | Rights: PENDING · verify reuse terms and delivery asset; retain named credit | Replacement seconds: 4 s within cue | Verification: SOURCE LOCATOR IDENTIFIED · asset/credit check before export
+- Picture · Keep the camera at the edge of the clearing, then move forward.
+- Screen · Approximate times from his account
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B06 205.0–217.0s / T02 217.8–219.0s
+- Sources · C
 
-### 02:11–05:54 · What the surveys cover
+### 13 · 03:39–03:52 · VO ends 03:52
 
-**Narration**
+As he came closer, he heard what sounded to him like people talking. Who did Michalak think was on the other side of that wall?
 
-Wright and colleagues estimated a fraction on the order of six times ten to the minus eighteen for the radio searches they modeled. The analogy is a large hot tub beside Earth's oceans. The number is an estimate, and its size makes the analogy easier to remember than the formula. To interpret it, return to the source table and pick two searches with different characteristics. One experiment can cover a broader frequency interval and another can reach fainter signals near selected targets. Adding two target lists cannot tell those contributions apart. Adding overlapping pieces twice would also make the coverage look larger than it is.
+- Picture · Stay outside. Do not add whispers or voices.
+- Screen · Reported voices
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · DRY
+- Sources · C
 
-Here is one way a signal slips through. Put the emitter at the location of a star on the list and place its frequency a little outside the band's edge. The pointing is perfect. The receiver still has no useful measurement of it. Put a different emitter inside the band, but make its signal weaker than the search could recover at that distance. The data cover that location and frequency while leaving another part of the model untouched. The result is a limit on particular transmitters. It becomes more revealing as we learn the range of distances and powers to which the instrument was actually sensitive.
+### 14 · 03:52–04:12 · VO ends 04:12
 
-Use a different picture for distance. A powerful transmitter at a nearby star can reach the receiver with enough power to stand out. Move the same transmitter farther away and the received power falls. A survey can therefore give a stronger limit for one target than for another even when both were observed in the same frequency band. Some surveys spread their effort across a wider region while others spend longer on a small set of targets to look deeper. The haystack accounts for this trade by asking which class of sources each observation could have seen, under its particular sensitivity assumptions.
+He thought it might be American. If there was an American crew inside, he knew how to get their attention. He called out in English. When nobody answered, he tried Russian. Then German, Italian, French and Ukrainian.
 
-The source table shows why the full computation matters. Under the same model, its row for the Allen Telescope Array search of habitable-zone exoplanet targets contributes about two point five times ten to the minus twenty-one. Its row for the array's other exoplanet targets contributes about one point nine times ten to the minus twenty. The numbers describe volumes in the model, not the number of worlds searched. They can be compared because the same paper supplies the definition for both. Read the target lists and coverage parameters before treating the larger value as a judgement about which survey was better.
+- Picture · Bring up languages one at a time. No invented dialogue.
+- Screen · Six languages · His recollection
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B01 238.0–250.0s
+- Sources · C
 
-**Audio:** NO MUSIC · in on “Wright and colleagues estimated a fraction on the order” · music −∞ dB · out on “it is. Here is one way a signal slips” +1.3 s (provisional) (voice stays; source audio only if verified and intended) · ~02:11.2–03:07.2.
+### 15 · 04:12–04:30 · VO ends 04:30
 
-**Audio:** B01 (BGM-INV-002, loop 2:05) · in on “Here is one way a signal slips” · −20 dB under voice · out on “Put a different emitter inside the band,” (1 s fade in; 1 s fade out) · ~03:07.2–03:30.0 · file: mp3/BGM-INV-002_tat-investigate_loop.mp3.
+Six languages. He got no reply in any of them. And now, he said, the voices had stopped. Panels slid across the opening. Whatever he hoped to see inside was hidden from him.
 
-**Audio:** B01 (BGM-INV-002, loop 2:05) · in on “Put a different emitter inside the band,” · −20 dB under voice · out on “sensitive. Use a different picture for distance.” (1 s fade in; 1 s fade out) · ~03:30.0–04:03.0 · file: mp3/BGM-INV-002_tat-investigate_loop.mp3.
+- Picture · Close the light with a pencil stroke. Hold silence.
+- Screen · The opening closes
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · DRY
+- Sources · C
 
-**Audio:** B01 (BGM-INV-002, loop 2:05) · in on “sensitive. Use a different picture for distance.” · −20 dB under voice · out on “band. Some surveys spread their effort across” (1 s fade in; 1 s fade out) · ~04:03.0–04:34.0 · file: mp3/BGM-INV-002_tat-investigate_loop.mp3.
+### 16 · 04:30–04:52 · VO ends 04:49
 
-**Audio:** B01 (BGM-INV-002, loop 2:05) · in on “band. Some surveys spread their effort across” · −20 dB under voice · out on “accounts for this trade by asking which” (1 s fade in; 1 s fade out) · ~04:34.0–04:47.2 · file: mp3/BGM-INV-002_tat-investigate_loop.mp3.
+He described a surface so highly polished that the sunlight seemed to break into colors across it. He couldn’t find a seam. When he touched it, he said, the heat damaged the glove he was wearing.
 
-**Audio:** NO MUSIC · in on “The haystack accounts for this trade by asking which” +1.5 s (provisional) · music −∞ dB · out on “under its particular sensitivity assumptions. The source table shows” +1.3 s (provisional) (voice stays; source audio only if verified and intended) · ~04:47.2–04:56.0.
+- Picture · Use a reflection on neutral metal and a glove in separate frames.
+- Screen · Michalak’s description
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B01 276.0–287.0s / T01 289.0–292.0s
+- Sources · A C
 
-**Audio:** T02 (BGM-INV-002, 1.2 s drop) · in on “The haystack accounts for this trade by asking which” +10.3 s (provisional) · −20 dB under voice · out on “The source table shows why the full computation matters” (enter at current bed level; decay to silence at evidence onset; keep dry ≥4 s) · ~04:56.0–04:57.2 · file: mp3/BGM-INV-002_tat-investigate_t02-drop.mp3.
+## 04:52 · The walk back
 
-**Audio:** NO MUSIC · in on “particular sensitivity assumptions. The source table shows why the” +1.4 s (provisional) · music −∞ dB · out on after the final spoken word (voice stays; source audio only if verified and intended) · ~04:57.2–05:51.2.
+### 17 · 04:52–05:08 · VO ends 05:08
 
-**Audio:** T01 (BGM-THM-001, 3 s cut) · in on after the chapter’s final spoken word · −20 dB under voice · out on chapter cut into “What if a transmitter is active for a short interval and quiet for a longer one?” (natural decay over hold; no cut mid-beat) · ~05:51.2–05:54.2 · file: mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-3s.mp3.
+Along one side he’d noticed a group of openings. As the object began to turn, he said, a blast of hot air hit him in the stomach. His shirt caught fire.
 
-**Evidence / test** — What the surveys cover. Reference: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Keep the chapter’s cited source panel distinct from explanatory drawings.
+- Picture · Suggest motion with a sketch edge only. Do not invent the spacing of openings.
+- Screen · Reported heat blast
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B03 293.0–306.0s
+- Sources · C
 
-**[PAUSE]** — 3 s after narration. During pause: hold the final evidence frame and continue the cue's audio state.
+### 18 · 05:08–05:30 · VO ends 05:30
 
-**Cue 3.1 · ~02:11** — On: “Wright and colleagues estimated a fraction on the order of six times ten to the minus eighteen for the radio searches they modeled.” | Picture + source: Show the source comparison and reveal distinct and overlapping slices on symbolic axes. Attribute the estimated fraction directly to Wright et al. [1] | Text: MODEL ESTIMATE · ~6 × 10⁻¹⁸ | Label: ILLUSTRATION · based on [1] | Exit on: “To interpret it, return to the source table and pick two searches with different characteristics.” | Fallback: Use an authored static panel for “MODEL ESTIMATE · ~6 × 10⁻¹⁸”. Show only the comparison or operation named here: Wright and colleagues estimated a fraction on the order of six times ten to the minus eighteen for the radio searches they modeled. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 27 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+He tore off his shirts, threw them down and stamped out the flames. His son Stan would later tell the story this way. By the time his father looked up again, the object was already rising. In seconds it was gone.
 
-**Cue 3.1-s2 · ~02:38** — On: “To interpret it, return to the source table and pick two searches with different characteristics.” | Picture + source: Continue the same comparison from cue 3.1. At “To interpret it, return to the source table and pick two searches with different characteristics.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Use the authored panel for this step; cite [1]. | Text: MODEL ESTIMATE · ~6 × 10⁻¹⁸ | Label: ILLUSTRATION · based on [1] | Exit on: “Here is one way a signal slips through.” | Fallback: Use an authored static panel for “MODEL ESTIMATE · ~6 × 10⁻¹⁸”. Show only the comparison or operation named here: To interpret it, return to the source table and pick two searches with different characteristics. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 29 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+- Picture · Frame boots and cloth. Identify Stan as retelling, absent from scene.
+- Screen · Stan Michalak · Later retelling
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B03 309.0–328.0s / T02 328.8–330.0s
+- Sources · A C
 
-**Cue 3.2 · ~03:07** — On: “Here is one way a signal slips through.” | Picture + source: Recall for 4 s: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Use a separately labeled source card, then resume. Use the same target marker in two scenarios: outside the band and below the detection threshold. Show why the map alone looks identical. | Text: OUTSIDE THE BAND · BELOW THE LIMIT | Label: PUBLISHED EVIDENCE · attributed recall + ILLUSTRATION · separate panel | Exit on: “Put a different emitter inside the band, but make its signal weaker than the search could recover at that distance.” | Fallback: Transcribe only the two ATA rows, keep survey labels and model fractions, and put units beside the values. Then resume the diagram for the current line. | A 0 s · B 4 s · C 19 s · D 0 s | Rights: PENDING · verify reuse terms and delivery asset; retain named credit | Replacement seconds: 4 s within cue | Verification: SOURCE LOCATOR IDENTIFIED · asset/credit check before export
+### 19 · 05:30–05:51 · VO ends 05:51
 
-**Cue 3.2-s2 · ~03:30** — On: “Put a different emitter inside the band, but make its signal weaker than the search could recover at that distance.” | Picture + source: Continue the same comparison from cue 3.2. At “Put a different emitter inside the band, but make its signal weaker than the search could recover at that distance.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Use the authored panel for this step; cite Wright et al. Table 1 (PDF p. 12), search coverage [1]. Read/inspect window 33 s: retain this figure or comparison only while its stated explanation is read; change caption when the next cue begins. | Text: OUTSIDE THE BAND · BELOW THE LIMIT | Label: ILLUSTRATION · based on Wright et al. Table 1 (PDF p. 12), search coverage [1] | Exit on: “Use a different picture for distance.” | Fallback: Use an authored static panel for “OUTSIDE THE BAND · BELOW THE LIMIT”. Show only the comparison or operation named here: Put a different emitter inside the band, but make its signal weaker than the search could recover at that distance. Label it ILLUSTRATION; cite Wright et al. Table 1 (PDF p. 12), search coverage [1]. | A 0 s · B 0 s · C 33 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+There were two layers to keep track of. An outer shirt and an undershirt. In the version recorded by a University of Colorado investigator, Michalak put what was left of the undershirt into the bag he used for prospecting.
 
-**Cue 3.3 · ~04:03** — On: “Use a different picture for distance.” | Picture + source: Animate a source moving farther away at fixed power against a receiver threshold. Keep the dimensional axes labeled. [1] Read/inspect window 31 s: retain this figure or comparison only while its stated explanation is read; change caption when the next cue begins. | Text: SAME TRANSMITTER · DIFFERENT RECEIVED POWER | Label: ILLUSTRATION · based on [1] | Exit on: “Some surveys spread their effort across a wider region while others spend longer on a small set of targets to look deeper.” | Fallback: Use an authored static panel for “SAME TRANSMITTER · DIFFERENT RECEIVED POWER”. Show only the comparison or operation named here: Use a different picture for distance. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 31 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+- Picture · Fork the diagram here. Follow the inner layer into the bag. Keep the outer layer on a separate track.
+- Screen · Undershirt → bag / Outer shirt → woods
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B02 336.0–349.0s
+- Sources · C
 
-**Cue 3.3-s2 · ~04:34** — On: “Some surveys spread their effort across a wider region while others spend longer on a small set of targets to look deeper.” | Picture + source: Recall for 4 s: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Use a separately labeled source card, then resume. Continue the same comparison from cue 3.3. At “Some surveys spread their effort across a wider region while others spend longer on a small set of targets to look deeper.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Keep the identified original source panel visible for its allocated seconds. | Text: SAME TRANSMITTER · DIFFERENT RECEIVED POWER | Label: PUBLISHED EVIDENCE · attributed recall + ILLUSTRATION · separate panel | Exit on: “The source table shows why the full computation matters.” | Fallback: Transcribe only the two ATA rows, keep survey labels and model fractions, and put units beside the values. Then resume the diagram for the current line. | A 0 s · B 4 s · C 19 s · D 0 s | Rights: PENDING · verify reuse terms and delivery asset; retain named credit | Replacement seconds: 4 s within cue | Verification: SOURCE LOCATOR IDENTIFIED · asset/credit check before export
+### 20 · 05:51–06:11 · VO ends 06:11
 
-**Cue 3.4 · ~04:57** — On: “The source table shows why the full computation matters.” | Picture + source: Asset: Wright et al. Table 1, PDF p. 12 [1]. Excerpt the two rows from Wright et al. Table 1 (PDF p. 12) and immediately transition to two labeled bars on a logarithmic axis. [1] Allocation: source panel 6 s first; authored comparison 23 s after. | Text: TWO ATA SURVEYS · ONE HAYSTACK DEFINITION | Label: PUBLISHED EVIDENCE · retain source credit + ILLUSTRATION · separate panel | Exit on: “The numbers describe volumes in the model, not the number of worlds searched.” | Fallback: Use an authored static panel for “TWO ATA SURVEYS · ONE HAYSTACK DEFINITION”. Show only the comparison or operation named here: The source table shows why the full computation matters. Label it ILLUSTRATION; cite Wright et al. Table 1, PDF p. 12 [1]. | A 0 s · B 6 s · C 23 s · D 0 s | Rights: PENDING · verify reuse terms and delivery asset; retain named credit | Replacement seconds: 6 s within cue | Verification: SOURCE LOCATOR IDENTIFIED · asset/credit check before export
+He went over to the rock. He described a bare patch with twigs and loose stones piled around the edge. Then came the headache. He felt sick to his stomach and broke out in a cold sweat.
 
-**Cue 3.4-s2 · ~05:26** — On: “The numbers describe volumes in the model, not the number of worlds searched.” | Picture + source: Continue the same comparison from cue 3.4. At “The numbers describe volumes in the model, not the number of worlds searched.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Use the authored panel for this step; cite Wright et al. Table 1, PDF p. 12 [1]. | Text: TWO ATA SURVEYS · ONE HAYSTACK DEFINITION | Label: ILLUSTRATION · based on Wright et al. Table 1, PDF p. 12 [1] | Exit on: after the 3 s chapter-end hold, on “What if a transmitter is active for a short interval and quiet for a longer one?” | Fallback: Use an authored static panel for “TWO ATA SURVEYS · ONE HAYSTACK DEFINITION”. Show only the comparison or operation named here: The numbers describe volumes in the model, not the number of worlds searched. Label it ILLUSTRATION; cite Wright et al. Table 1, PDF p. 12 [1]. | A 0 s · B 0 s · C 28 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+- Picture · Sketch the ring as described. Avoid medical interpretation.
+- Screen · Michalak’s description
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B06 352.0–369.0s
+- Sources · A
 
-### 05:54–07:46 · The schedule is part of coverage
+### 21 · 06:11–06:34 · VO ends 06:31
 
-**Narration**
+Somewhere beyond the trees was the highway. He described struggling back to it, stopping to be sick along the way. And now we’re back where we started. A man at the side of the road raises his hand.
 
-What if a transmitter is active for a short interval and quiet for a longer one? Some repetitions of a survey might land in the same quiet part of its cycle. Another observing schedule could cover different phases. The same total time spread across different windows could therefore answer a different question. A search team's published observing logs are part of the scientific result because they let other investigators compute what was actually tested. Where the logs leave time gaps, label them. An apparent negative result can coexist with a large set of emission patterns no instrument observed at the right instant.
+- Picture · Match the exact opening frame.
+- Screen · Back on the highway
+- Persistent label · RECONSTRUCTION · MICHALAK’S ACCOUNT
+- Sound · B01 372.0–389.0s / T01 391.0–394.0s
+- Sources · C A
 
-Now combine all the examples. Mark which directions, ranges and kinds of transmission a survey could detect. Do the same for the next survey. Where the marks overlap, a second survey might still provide a useful independent check or sample a new time, but the dimensions that overlap have not doubled. Where the second survey looks farther or records a different band, part of the search genuinely expands. A future instrument can use that distinction to choose between making an existing result more robust and making a new part of the haystack observable. Both are reasons to observe, and they should be described separately.
+## 06:34 · Two versions of a ride
 
-**Audio:** B05 (BGM-WON-002, loop 1:59) · in on “What if a transmitter is active for a short interval and quiet for a longer one?” · −20 dB under voice · out on “Now combine all the examples” (1 s fade in; 2 s fade out; use published loop join only if needed) · ~05:54.2–06:48.2 · file: mp3/BGM-WON-002_tat-hypothetical_loop.mp3.
+### 22 · 06:34–06:48 · VO ends 06:48
 
-**Audio:** NO MUSIC · in on “the right instant. Now combine all the examples. Mark” +1.4 s (provisional) · music −∞ dB · out on after the final spoken word (voice stays; source audio only if verified and intended) · ~06:48.2–07:43.2.
+The officer who stopped was Constable Solotki of the Royal Canadian Mounted Police. Michalak’s eyes were bloodshot. He seemed confused. Solotki wondered if he’d been drinking.
 
-**Audio:** T01 (BGM-THM-001, 3 s cut) · in on after the chapter’s final spoken word · −20 dB under voice · out on chapter cut into “By that model's assumptions, the radio search so far” (natural decay over hold; no cut mid-beat) · ~07:43.2–07:46.2 · file: mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-3s.mp3.
+- Picture · Identify each man on opposite sides. Use no intoxication effects.
+- Screen · Stefan Michalak / Constable G. A. Solotki
+- Persistent label · DRAMATIZATION
+- Sound · B06 400.0–406.0s
+- Sources · A
 
-**Evidence / test** — The schedule is part of coverage. Reference: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Keep the chapter’s cited source panel distinct from explanatory drawings.
+### 23 · 06:48–07:09 · VO ends 07:09
 
-**[PAUSE]** — 3 s after narration. During pause: hold the final evidence frame and continue the cue's audio state.
+There’s a detail in his report that’s easy to lose when the story gets retold. Solotki couldn’t smell alcohol. And he had a practical suggestion. He could drive Michalak to Falcon Beach and arrange for somebody to treat him.
 
-**Cue 4.1 · ~05:54** — On: “What if a transmitter is active for a short interval and quiet for a longer one?” | Picture + source: Place two schedules with the same total duration under one hypothetical intermittent transmitter. Reveal which windows sample the active phase. | Text: SAME TOTAL TIME · DIFFERENT COVERAGE | Label: ILLUSTRATION · based on Wright et al. Table 1 (PDF p. 12), search coverage [1] | Exit on: “A search team's published observing logs are part of the scientific result because they let other investigators compute what was actually tested.” | Fallback: Use an authored static panel for “SAME TOTAL TIME · DIFFERENT COVERAGE”. Show only the comparison or operation named here: Imagine a transmitter that is active for a short interval and quiet for a longer one. Label it ILLUSTRATION; cite Wright et al. Table 1 (PDF p. 12), search coverage [1]. | A 0 s · B 0 s · C 28 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+- Picture · Type a paraphrase beside an outline of the patrol car. No faux scan.
+- Screen · Officer’s account · Offer of help
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B06 409.0–427.0s
+- Sources · A
 
-**Cue 4.1-s2 · ~06:22** — On: “A search team's published observing logs are part of the scientific result because they let other investigators compute what was actually tested.” | Picture + source: Recall for 4 s: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Use a separately labeled source card, then resume. Continue the same comparison from cue 4.1. At “A search team's published observing logs are part of the scientific result because they let other investigators compute what was actually tested.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Keep the identified original source panel visible for its allocated seconds. | Text: SAME TOTAL TIME · DIFFERENT COVERAGE | Label: PUBLISHED EVIDENCE · attributed recall + ILLUSTRATION · separate panel | Exit on: “Now combine all the examples.” | Fallback: Transcribe only the two ATA rows, keep survey labels and model fractions, and put units beside the values. Then resume the diagram for the current line. | A 0 s · B 4 s · C 22 s · D 0 s | Rights: PENDING · verify reuse terms and delivery asset; retain named credit | Replacement seconds: 4 s within cue | Verification: SOURCE LOCATOR IDENTIFIED · asset/credit check before export
+### 24 · 07:09–07:28 · VO ends 07:28
 
-**Cue 4.2 · ~06:48** — On: “Now combine all the examples.” | Picture + source: Animate the union of two labeled survey volumes. Do not add overlapping geometric slices twice. [1] | Text: REPEAT A TEST · OR TEST NEW SPACE | Label: ILLUSTRATION · based on [1] | Exit on: “Where the second survey looks farther or records a different band, part of the search genuinely expands.” | Fallback: Use an authored static panel for “REPEAT A TEST · OR TEST NEW SPACE”. Show only the comparison or operation named here: Now combine all the examples. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 27 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+Solotki said Michalak turned him down. Yet the account summarized in the Colorado report has it the other way around. In that version, the officer decided Michalak had been drinking and refused to help him.
 
-**Cue 4.2-s2 · ~07:15** — On: “Where the second survey looks farther or records a different band, part of the search genuinely expands.” | Picture + source: Continue the same comparison from cue 4.2. At “Where the second survey looks farther or records a different band, part of the search genuinely expands.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Use the authored panel for this step; cite [1]. Read/inspect window 31 s: retain this figure or comparison only while its stated explanation is read; change caption when the next cue begins. | Text: REPEAT A TEST · OR TEST NEW SPACE | Label: ILLUSTRATION · based on [1] | Exit on: after the 3 s chapter-end hold, on “By that model's assumptions, the radio search so far is a hot tub against Earth's oceans.” | Fallback: Use an authored static panel for “REPEAT A TEST · OR TEST NEW SPACE”. Show only the comparison or operation named here: Where the second survey looks farther or records a different band, part of the search genuinely expands. Label it ILLUSTRATION; cite [1]. | A 0 s · B 0 s · C 31 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+- Picture · Keep both accounts equally weighted. No verdict.
+- Screen · Whose decision was it?
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · T02 446.8–448.0s
+- Sources · A C
 
-### 07:46–08:49 · Verdict and bridge
+### 25 · 07:28–07:49 · VO ends 07:46
 
-**Narration**
+Later, Michalak took a bus back to Winnipeg. His son met him and took him to hospital. The Colorado report describes the burns on his abdomen as superficial. He was treated and went home.
 
-By that model's assumptions, the radio search so far is a hot tub against Earth's oceans. A faint transmitter, an intermittent one, or one outside the surveyed bands could all have slipped past. The strongest use of the number is to ask what a particular search has actually ruled out under its definition. A completed survey can tell us a great deal about the signal it was built to see. It can also tell us where to look next. The next clue came from a telescope built to find planets. Kepler measured changes in starlight, and one star broke the usual pattern. Could its dips point to something other than a planet?
+- Picture · Trace route to Winnipeg. Use a clothed outline without graphic detail.
+- Screen · Winnipeg · Abdominal burns
+- Persistent label · DRAMATIZATION
+- Sound · B06 454.0–464.0s / T01 466.0–469.0s
+- Sources · A C
 
-**Audio:** NO MUSIC · in on “By that model's assumptions, the radio search so far” · music −∞ dB · out on “radio search so far is a hot tub against” +1.3 s (provisional) (voice stays; source audio only if verified and intended) · ~07:46.2–07:50.2.
+## 07:49 · Turn the shirt around
 
-**Audio:** B04 (BGM-RES-002, 60 s back-timed cut) · in on “radio search so far is a hot tub against” +1.3 s (provisional) · −22 dB under voice · out on after the final spoken word (trim to the dry window; resume with 1 s fade if applicable) · ~07:50.2–08:46.2 · file: mp3/BGM-RES-002_tat-verdict_60s.mp3.
+### 26 · 07:49–08:05 · VO ends 08:05
 
-**Audio:** NO MUSIC · in on after the final spoken word · music −∞ dB · out on Episode cut (voice stays; source audio only if verified and intended) · ~08:46.2–08:49.2.
+Now there were two things an investigator could put side by side. A description of the injury and a piece of clothing Michalak said he’d been wearing when it happened.
 
-**Evidence / test** — Verdict and bridge. Reference: Wright et al. Table 1 (PDF p. 12), search coverage [1]. Keep the chapter’s cited source panel distinct from explanatory drawings.
+- Picture · Bring the bag icon back. Hold the shirt reveal until the next cut.
+- Screen · The undershirt
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B01 470.0–483.0s / T02 483.8–485.0s
+- Sources · C
 
-**[PAUSE]** — 3 s after narration. During pause: hold the final evidence frame and continue the cue's audio state.
+### 27 · 08:05–08:25 · VO ends 08:23
 
-**Cue 5.1 · ~07:46** — On: “By that model's assumptions, the radio search so far is a hot tub against Earth's oceans.” | Picture + source: Close the survey model and reveal the separately credited measured Kepler light curve at the bridge. Allocation: source panel 6 s first; authored comparison 22 s after. | Text: NEXT · TABBY’S STAR | Label: PUBLISHED EVIDENCE · retain source credit + ILLUSTRATION · separate panel | Exit on: “A completed survey can tell us a great deal about the signal it was built to see.” | Fallback: Use an authored static panel for “NEXT · TABBY’S STAR”. Show only the comparison or operation named here: By that model's assumptions, the radio search so far is a hot tub against Earth's oceans. Label it ILLUSTRATION; cite Wright et al. Table 1 (PDF p. 12), search coverage [1]. | A 0 s · B 6 s · C 22 s · D 0 s | Rights: PENDING · verify reuse terms and delivery asset; retain named credit | Replacement seconds: 6 s within cue | Verification: SOURCE LOCATOR IDENTIFIED · asset/credit check before export
+The investigator, Roy Craig, described the front of the undershirt. The fabric was burned and torn open. So far, that’s about where you’d expect to find damage after hearing Michalak describe the blast.
 
-**Cue 5.1-s2 · ~08:14** — On: “A completed survey can tell us a great deal about the signal it was built to see.” | Picture + source: Continue the same comparison from cue 5.1. At “A completed survey can tell us a great deal about the signal it was built to see.” shift attention to the newly named measurement, object or alternative; clear the previous highlight first. Keep the existing axes or geometry and credit. Use the authored panel for this step; cite Wright et al. Table 1 (PDF p. 12), search coverage [1]. Read/inspect window 35 s: retain this figure or comparison only while its stated explanation is read; change caption when the next cue begins. | Text: NEXT · TABBY’S STAR | Label: ILLUSTRATION · based on Wright et al. Table 1 (PDF p. 12), search coverage [1] | Exit on: Episode cut | Fallback: Use an authored static panel for “NEXT · TABBY’S STAR”. Show only the comparison or operation named here: A completed survey can tell us a great deal about the signal it was built to see. Label it ILLUSTRATION; cite Wright et al. Table 1 (PDF p. 12), search coverage [1]. | A 0 s · B 0 s · C 35 s · D 0 s | Rights: N/A for authored graphic · verify any imported element before use | Replacement seconds: 0 s within cue | Verification: AUTHORED PLAN · render and source-label check pending
+- Picture · Reveal a flat front outline with a broad shaded zone. Avoid exact dimensions.
+- Screen · Front · Burned and torn
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · DRY
+- Sources · C
 
-## Picture cue audio cross-reference
+### 28 · 08:25–08:39 · VO ends 08:39
 
-- Cue 1.1 · 00:00–00:20 · NO MUSIC
-- Cue 2.1 · 00:20–00:48 · M01 (BGM-THM-001, 6 s) / B02 (BGM-INV-003, loop 1:19)
-- Cue 2.1-s2 · 00:48–01:14 · B02 (BGM-INV-003, loop 1:19) / NO MUSIC
-- Cue 2.2 · 01:14–01:39 · NO MUSIC
-- Cue 2.2-s2 · 01:39–02:11 · NO MUSIC / T01 (BGM-THM-001, 3 s cut)
-- Cue 3.1 · 02:11–02:38 · NO MUSIC
-- Cue 3.1-s2 · 02:38–03:07 · NO MUSIC
-- Cue 3.2 · 03:07–03:30 · NO MUSIC / B01 (BGM-INV-002, loop 2:05)
-- Cue 3.2-s2 · 03:30–04:03 · B01 (BGM-INV-002, loop 2:05)
-- Cue 3.3 · 04:03–04:34 · B01 (BGM-INV-002, loop 2:05)
-- Cue 3.3-s2 · 04:34–04:57 · B01 (BGM-INV-002, loop 2:05) / NO MUSIC / T02 (BGM-INV-002, 1.2 s drop)
-- Cue 3.4 · 04:57–05:26 · T02 (BGM-INV-002, 1.2 s drop) / NO MUSIC
-- Cue 3.4-s2 · 05:26–05:54 · NO MUSIC / T01 (BGM-THM-001, 3 s cut)
-- Cue 4.1 · 05:54–06:22 · B05 (BGM-WON-002, loop 1:59)
-- Cue 4.1-s2 · 06:22–06:48 · B05 (BGM-WON-002, loop 1:59)
-- Cue 4.2 · 06:48–07:15 · B05 (BGM-WON-002, loop 1:59) / NO MUSIC
-- Cue 4.2-s2 · 07:15–07:46 · NO MUSIC / T01 (BGM-THM-001, 3 s cut)
-- Cue 5.1 · 07:46–08:14 · NO MUSIC / B04 (BGM-RES-002, 60 s back-timed cut)
-- Cue 5.1-s2 · 08:14–08:49 · B04 (BGM-RES-002, 60 s back-timed cut) / NO MUSIC
+But turn the shirt around. There was another burn. This one had a pattern. And Craig placed it high up on the back of the undershirt.
+
+- Picture · Turn the outline. Highlight the upper back only. No invented grid.
+- Screen · Back · Patterned burn
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · DRY
+- Sources · C
+
+### 29 · 08:39–09:01 · VO ends 09:01
+
+Michalak said the pattern matched the openings he’d seen. It’s a striking comparison. But the person describing the openings was also the person who supplied the shirt. Where could Craig get an independent look at the other half of that comparison?
+
+- Picture · Place a question mark beside the witness description. Never superimpose a matching grille.
+- Screen · The proposed match came from Michalak
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B02 525.0–539.0s
+- Sources · C
+
+### 30 · 09:01–09:27 · VO ends 09:24
+
+And why was that pattern so high on the back when the injury the hospital treated was on his abdomen? Craig left that question open. There was still a place where the encounter might have left a trace that nobody had carried home.
+
+- Picture · Hold front and back labels apart. Dissolve to rock texture.
+- Screen · What remained in the woods?
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B03 542.0–562.0s / T01 564.0–567.0s
+- Sources · C
+
+## 09:27 · Finding the clearing
+
+### 31 · 09:27–09:41 · VO ends 09:41
+
+Could Michalak find that ring of twigs and stones again? Searches by air and on foot had already failed when Craig interviewed Michalak nearly two weeks later.
+
+- Picture · Pull out from one clearing to many. Show no invented coordinates.
+- Screen · Early searches · Location unknown
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B01 573.0–579.0s
+- Sources · C
+
+### 32 · 09:41–09:52 · VO ends 09:52
+
+Craig joined Michalak in the woods. After hours of doubling back through thick vegetation, the search party came out empty-handed.
+
+- Picture · Stay at walking height. Reveal the tower above the trees.
+- Screen · Search with Craig
+- Persistent label · DRAMATIZATION
+- Sound · B01 582.0–590.0s
+- Sources · C
+
+### 33 · 09:52–10:13 · VO ends 10:13
+
+Then, in June, Michalak went back with a man named Hart. This time, the two men said they’d found the place. The police had asked Michalak to leave everything where it was and call them if he found it.
+
+- Picture · Move to June on the time track. Identify the pair only.
+- Screen · June 1967 · Michalak and Hart
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B06 598.0–611.0s
+- Sources · B C
+
+### 34 · 10:13–10:35 · VO ends 10:32
+
+By the time investigators could walk over the ground with him, several things had already been taken away. Soil and moss. A measuring tape. And here, at last, are the pieces of the other shirt.
+
+- Picture · Bring back the outer layer icon from the fork. Allow a clean pause before the reveal.
+- Screen · Outer shirt · Recovered later
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B01 614.0–630.0s / T02 630.8–632.0s / T01 632.0–635.0s
+- Sources · B C
+
+## 10:35 · The measuring tape
+
+### 35 · 10:35–10:53 · VO ends 10:53
+
+The material brought out of the woods had something in common. Radioactive contamination was reported on the soil samples, the cloth and the tape. The undershirt examined earlier had shown no such contamination.
+
+- Picture · Separate the earlier test from the later set. No detector sounds or numbers.
+- Screen · Earlier undershirt / Later samples
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B02 641.0–651.0s
+- Sources · C
+
+### 36 · 10:53–11:12 · VO ends 11:12
+
+The survey turned up a narrow streak along a crack in the rock. Some nearby plants were affected too. Altogether, the contaminated patch covered an area about the size of a sheet of paper at most.
+
+- Picture · Show one sheet beside a shaded patch for area only.
+- Screen · A small patch near a crack
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B02 659.0–670.0s / T02 670.8–672.0s
+- Sources · C
+
+### 37 · 11:12–11:32 · VO ends 11:32
+
+The measuring tape made things harder still. According to the Colorado report, it should have been left about a hundred and sixty feet away, in an area that tested clean. How did radioactive material get onto the tape?
+
+- Picture · Extend the distance line from the circle. Use a dashed endpoint.
+- Screen · Tape · Expected location, not verified
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B03 678.0–690.0s
+- Sources · C
+
+### 38 · 11:32–11:50 · VO ends 11:50
+
+One possibility was that soil had rubbed off on the tape on the way home. Craig learned the items had reportedly traveled in separate bags. That made a large transfer seem less likely.
+
+- Picture · Space individual bag symbols apart. Avoid a sealed evidence tag.
+- Screen · Separate bags reported
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B02 693.0–708.0s
+- Sources · C
+
+### 39 · 11:50–12:16 · VO ends 12:13
+
+Now you can see why it matters where he put that tape down. By the time anyone could test it, the tape had already made the journey out of the woods. The one reading Craig needed was the one nobody had taken there.
+
+- Picture · Return to the morning tape image. Leave the location blank.
+- Screen · Original position unverified
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B01 711.0–731.0s / T02 731.8–733.0s / T01 733.0–736.0s
+- Sources · B C
+
+## 12:16 · Back on the highway
+
+### 40 · 12:16–12:38 · VO ends 12:38
+
+One of the most generous descriptions of Stefan Michalak comes from a man who had serious doubts about his story. Roy Craig. When he sat down with Michalak, Craig found him sincere. He came away impressed by how convincing he was.
+
+- Picture · Identify the interview assessment as Craig’s impression.
+- Screen · Roy Craig · Interview impression
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B06 742.0–756.0s
+- Sources · C
+
+### 41 · 12:38–12:56 · VO ends 12:56
+
+Then Craig compared the direction Michalak said the object had flown with the opening in the trees at the site. To him, they pointed different ways. Both impressions made it into the same report.
+
+- Picture · Show two separated directions on an unscaled sketch.
+- Screen · Craig · Direction discrepancy
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B03 764.0–774.0s
+- Sources · C
+
+### 42 · 12:56–13:20 · VO ends 13:20
+
+You can sit across from someone and believe they’re telling you exactly what they remember. How do you get back to that afternoon and see what they saw? A photograph might help. A measurement taken at the right moment. Or somebody else standing beside them.
+
+- Picture · Empty clearing and the two timelines. No fabricated photograph.
+- Screen · An independent witness?
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B01 777.0–798.0s
+- Sources · A C
+
+### 43 · 13:20–13:38 · VO ends 13:38
+
+We have evidence that Stefan Michalak was hurt. We have his account of how it happened. Nothing in the material we’ve followed establishes that a craft from another civilization landed at Falcon Lake.
+
+- Picture · Return the clothing diagram to the folder. No craft silhouette.
+- Screen · Cause of injury unresolved
+- Persistent label · ILLUSTRATION · SOURCE SUMMARY
+- Sound · B04 801.0–816.0s
+- Sources · A B C
+
+### 44 · 13:38–14:01 · VO ends 13:58
+
+On that highway in Manitoba, two people could tell us what happened when the police car stopped. Follow the story back through the trees, to the moment a gloved hand reached out, and we’re down to one.
+
+- Picture · Match raised palm to glove. Hold for three silent seconds.
+- Screen · Falcon Lake · 1967
+- Persistent label · DRAMATIZATION
+- Sound · DRY
+- Sources · A C
+
+## 14:01 · Next time · Ariel School
+
+### 45 · 14:01–14:27 · VO ends 14:24
+
+What changes when there are dozens of witnesses? In Zimbabwe in 1994, children at Ariel School came back from morning break with a story about something beyond the playground. How do you listen to each child’s account? Next time on The Alien Trail.
+
+- Picture · Empty schoolyard only. Avoid identifying children or depicting a visitor.
+- Screen · NEXT · ARIEL SCHOOL · Zimbabwe, 1994
+- Persistent label · SERIES PREVIEW
+- Sound · DRY
+- Sources · Z
