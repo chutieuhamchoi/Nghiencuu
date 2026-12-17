@@ -2114,6 +2114,11 @@ byId('import').onchange = async event => {
   } catch { feedback.textContent = 'Không đọc được bản sao JSON của hồ sơ.'; }
   finally { input.value = ''; }
 };
+const defaultStatus = 'Đã bàn giao';
+filter.value = defaultStatus;
+if (!location.hash.startsWith('#ho-so-')) {
+  featuredStatus.add(new Option(defaultStatus, defaultStatus, true, true));
+}
 render();
 openFromHash();
 </script></body></html>
