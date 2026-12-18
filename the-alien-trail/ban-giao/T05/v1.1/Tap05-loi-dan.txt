@@ -1,37 +1,95 @@
-00:00 Opening
+If you came face to face with visitors from another world, what language would you speak? In Canada in nineteen sixty-seven, Stefan Michalak said he tried six.
 
-Picture one large hot tub beside Earth's oceans. That's the fraction of the radio search one team estimated we had covered, under its assumptions. What has really been searched, and which possible transmitters could have escaped those observations?
+English. Russian. German. Italian. French. And Ukrainian. Nobody answered. But other people could see what he brought back from the woods. Burns on his abdomen. Scorched clothing.
 
-00:20 The denominator
+Weeks later, investigators found radioactive material on items reportedly recovered from the woods. But why try six languages? Before he ever spoke, Michalak thought he heard people talking inside the object on the rock.
 
-A sky map can look busy and still leave most of a search untouched. Put a target dot on the picture. That dot tells us where an instrument looked. It cannot tell us which transmitter frequencies the receiver recorded, how long it stayed, or what signal would have been strong enough to recover. The Project Phoenix story was about a second instrument checking one event. This time count the combinations that many observations have already tested. That count needs a definition of what a possible transmitter is allowed to do and a record of which parts of that space the surveys cover.
+Michalak told police he used to laugh at people who said they’d seen flying saucers.
 
-In twenty eighteen Jason Wright and colleagues put numbers on a version of the cosmic haystack. The model considers eight dimensions. Some describe position and distance. Others describe a signal and how an observer receives it, including frequency, bandwidth, sensitivity, polarization and repetition. The exact boundaries matter. Suppose we decide to consider only a selected band and a bounded range of signal strengths. Change either limit and the total volume changes, even if no telescope makes a new observation. That is why the paper reports the result with a definition of the haystack. The hot tub describes a fraction in that model.
+On May twentieth, the fifty-year-old Winnipeg mechanic was alone near Falcon Lake, looking for quartz and silver.
 
-[PAUSE 3 s]
+He’d brought goggles to shield his eyes from flying rock. Among his tools was a six-foot measuring tape.
 
-02:11 What the surveys cover
+The first thing that caught his attention was the noise the geese were making. He’d heard them earlier that morning. This time, as he chipped away at a vein of quartz, something seemed to have startled them.
 
-Wright and colleagues estimated a fraction on the order of six times ten to the minus eighteen for the radio searches they modeled. The analogy is a large hot tub beside Earth's oceans. That fraction changes when you change what counts as a search. To interpret it, return to the source table and pick two searches with different characteristics. One experiment can cover a broader frequency interval and another can reach fainter signals near selected targets. Adding two target lists cannot tell those contributions apart. Adding overlapping pieces twice would also make the coverage look larger than it is.
+In the account he later published, Michalak described two bright red shapes coming down out of the sky. One climbed away again. The other settled on a flat rock about a hundred and sixty feet from where he stood.
 
-Here is one way a signal slips through. Put the emitter at the location of a star on the list and place its frequency a little outside the band's edge. The pointing is perfect. The receiver still has no useful measurement of it. Put a different emitter inside the band, but make its signal weaker than the search could recover at that distance. The data cover that location and frequency while leaving another part of the model untouched. The result is a limit on particular transmitters. It becomes more revealing as we learn the range of distances and powers to which the instrument was actually sensitive.
+The red faded to a metallic sheen. He described a brilliant purple light around the dome.
 
-Use a different picture for distance. A powerful transmitter at a nearby star can reach the receiver with enough power to stand out. Move the same transmitter farther away and the received power falls. A survey can therefore give a stronger limit for one target than for another even when both were observed in the same frequency band. Some surveys spread their effort across a wider region while others spend longer on a small set of targets to look deeper. The haystack accounts for this trade by asking which class of sources each observation could have seen, under its particular sensitivity assumptions.
+He smelled sulfur and felt waves of warm air. He could hear a hiss. He sketched what he saw.
 
-The source table shows why the full computation matters. Under the same model, its row for the Allen Telescope Array search of habitable-zone exoplanet targets contributes about two point five times ten to the minus twenty-one. Its row for the array's other exoplanet targets contributes about one point nine times ten to the minus twenty. The numbers describe volumes in the model, not the number of worlds searched. They can be compared because the same paper supplies the definition for both. Read the target lists and coverage parameters before treating the larger value as a judgement about which survey was better.
+About fifteen minutes in, he noticed something had changed. A hatch on the side was open. Light poured through it. In one account, he tried looking through the goggles he’d brought to protect his eyes from flying rock.
 
-[PAUSE 3 s]
+He waited for someone to step out. The doorway stayed open. Nobody came.
 
-05:54 The schedule is part of coverage
+By Michalak’s estimate, another half hour passed. Finally, he crossed the distance himself. As he drew closer to the opening, he heard what sounded like people talking. Who did he think was in there?
 
-Which search tells us more about a weak transmitter that only switches on for a minute? The answer depends on when the receivers were listening. Some repetitions of a survey might land in the same quiet part of its cycle. Another observing schedule could cover different phases. The same total time spread across different windows could therefore answer a different question. A search team's published observing logs are part of the scientific result because they let other investigators compute what was actually tested. Where the logs leave time gaps, label them. An apparent negative result can coexist with a large set of emission patterns no instrument observed at the right instant.
+An American crew. Michalak thought the craft might have come from the United States. That’s why the first language he tried was English. When that got him nowhere, he worked his way through five more.
 
-Now combine all the examples. Mark which directions, ranges and kinds of transmission a survey could detect. Do the same for the next survey. Where the marks overlap, a second survey might still provide a useful independent check or sample a new time, but the dimensions that overlap have not doubled. Where the second survey looks farther or records a different band, part of the search genuinely expands. A future instrument can use that distinction to choose between making an existing result more robust and making a new part of the haystack observable. Both are reasons to observe, and they should be described separately.
+The voices stopped, he said. Panels slid across the opening, cutting off the light.
 
-[PAUSE 3 s]
+He described a surface so highly polished that the sunlight seemed to break into colors across it. He couldn’t find a seam. When he touched it, he said, the heat damaged the glove he was wearing.
 
-07:51 Verdict and bridge
+Along one side he’d noticed a group of openings. As the object began to turn, he said, a blast of hot air hit him in the stomach. His shirt caught fire.
 
-By that model's assumptions, the radio search so far is a hot tub against Earth's oceans. A faint transmitter, an intermittent one, or one outside the surveyed bands could all have slipped past. The strongest use of the number is to ask what a particular search has actually ruled out under its definition. A completed survey can tell us a great deal about the signal it was built to see. It can also tell us where to look next. The next clue came from a telescope built to find planets. Kepler measured changes in starlight, and one star broke the usual pattern. Could its dips point to something other than a planet?
+He tore off his shirts, threw them down and stamped out the flames. His son Stan would later tell the story this way. By the time his father looked up again, the object was already rising. In seconds it was gone.
 
-[PAUSE 3 s]
+He’d been wearing two shirts. He told police the outer one was almost gone. He left it there. He put out the fire on his undershirt and packed what was left of it in his case.
+
+He went over to the rock. He described a bare patch with twigs and loose stones piled around the edge. Then came the headache. He felt sick to his stomach and broke out in a cold sweat.
+
+Somewhere beyond the trees was the highway. Michalak described struggling back to it, stopping to be sick along the way. When he finally reached the road, he saw a police car and waved for it to stop.
+
+It was about three in the afternoon. Constable Solotki of the Royal Canadian Mounted Police stopped and got out. Each time he tried to get closer, the man who’d flagged him down backed away. Michalak’s eyes were bloodshot. He wondered if Michalak had been drinking. He couldn’t smell alcohol.
+
+Solotki saw a burn on the cap. He couldn’t see a mark on the man’s head. The marks on his chest looked to him like ash rubbed on skin. Michalak said the shirt was in his case. He wouldn’t show it.
+
+Three days later, Michalak told police why he’d kept his distance. He was afraid he’d touched something radioactive. He didn’t want to contaminate anyone else.
+
+Solotki recalled offering to drive Michalak to Falcon Beach for treatment. He said Michalak declined. Roy Craig, who investigated UFO reports for a U.S. Air Force study at the University of Colorado, recorded a very different account. In that version, the officer refused to help.
+
+Later, Michalak took a bus back to Winnipeg. His son met him and took him to the hospital. Craig’s report describes the burns on his abdomen as superficial. He was treated and went home.
+
+At the hospital, how much of the story was he willing to tell? He later told police he’d given the intern a much shorter explanation. Aircraft exhaust. He was afraid that if he described what he’d seen, the doctor would think he’d lost his mind.
+
+Now there were two things an investigator could put side by side. A description of the injury and a piece of clothing Michalak said he’d been wearing when it happened.
+
+The investigator, Roy Craig, described the front of the undershirt. The fabric was burned and torn open. So far, that’s about where you’d expect to find damage after hearing Michalak describe the blast.
+
+But turn the shirt around. There was another burn. This one had a pattern. And Craig placed it high up on the back of the undershirt.
+
+Michalak said the pattern matched the openings he’d seen. It’s a striking comparison. But the person describing the openings was also the person who supplied the shirt. Where could Craig get an independent look at the other half of that comparison?
+
+And why was that pattern so high on the back when the injury the hospital treated was on his abdomen? Craig left that question open. There was still a place where the encounter might have left a trace that nobody had carried home.
+
+On May twenty-fifth, a search party found an old saw exactly where Michalak said he’d put it, on a rock along his route. They even found a shopping bag he’d thrown away. They couldn’t find the clearing.
+
+Later, Craig went in with Michalak. Between the highway and the area they searched stood a fire lookout tower. On the day of the sighting, the towers had been staffed from nine in the morning.
+
+The rangers told Craig a lookout could usually spot smoke from a small campfire. Michalak said his burning shirt had set fire to a patch of moss. And then there was the object itself, by his estimate about forty feet across.
+
+Craig found no report of anything unusual from that tower. We don’t know which way the lookout was facing. But here was someone with a view of the woods and a reason to be watching.
+
+Then, in June, Michalak went back with a man named Hart. This time, the two men said they’d found the place. The police had asked Michalak to leave everything where it was and call them if he found it.
+
+By the time investigators could walk over the ground with him, several things had already been taken away. Soil and moss. A measuring tape. And here, at last, are the pieces of the other shirt.
+
+The undershirt had tested clean. Now investigators reported radioactive material on the soil samples, the pieces of the outer shirt and the measuring tape.
+
+On the rock, a survey found contamination along a crack and on a little vegetation nearby. The whole patch covered about the area of a sheet of paper at most.
+
+The measuring tape made things harder still. According to Craig’s report, it should have been left about a hundred and sixty feet away, in an area that tested clean. How did radioactive material get onto the tape?
+
+Could soil have rubbed off on the tape? Craig heard the items traveled in separate bags. That made a large transfer less likely. Nobody had tested the tape where it lay.
+
+The test could tell them what was on the tape. It couldn’t tell them when it got there. Before that Saturday? In the clearing? On the way home? Nothing in those results established that a craft from another world had landed at Falcon Lake.
+
+One of the most generous descriptions of Stefan Michalak comes from a man who had serious doubts about his story. Roy Craig. When he sat down with Michalak, Craig found him sincere. He came away impressed by how convincing he was.
+
+Then Craig compared the direction Michalak said the object had flown with the opening in the trees at the site. To him, they pointed different ways. Both impressions made it into the same report.
+
+In the woods, Stefan Michalak had tried six languages to get an answer. He said he never got one. Once he was home, it was his turn to answer questions. From the police. From scientists. From strangers who knew his name.
+
+His son Stan remembers the phone ringing at three in the morning. It was the BBC calling from London. Stefan died in 1999. Stan says his father stuck to his story. For all the people who asked him about that day, only one could tell us what it was like to stand at that open hatch.
+
+What changes when there are dozens of witnesses? In Zimbabwe in 1994, children at Ariel School came back from morning break with a story about something beyond the playground. How do you listen to each child’s account? Next time on The Alien Trail.
