@@ -1,4 +1,4 @@
-# The Alien Trail · 14 tập chính · 18/12/2026
+# The Alien Trail · 14 tập chính · 19/12/2026
 
 [Trang theo dõi](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#ke-hoach-20-tap) · [Kho tạm theo mã cũ](kho-tam-2026-12-17.md) · [Tra kịch bản cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html)
 
@@ -22,7 +22,7 @@ T01–T05 có gói bàn giao. Từ T06 trở đi, không suy ra đường dẫn 
 ## 2 · Những cuộc chạm trán
 
 - [T05 · Falcon Lake](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-05) · Bàn giao v1.1 · 13:10
-- [T06 · Ariel School](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-06) · Lên kế hoạch
+- [T06 · What If UFOs Are Alive?](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-06) · v1.0 · 14:06
 - [T07 · The Tic Tac Encounter](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-07) · Lên kế hoạch · [Tham khảo T16 cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html#tap-16)
 - [T08 · Betty and Barney Hill](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#tap-08) · Lên kế hoạch
 
