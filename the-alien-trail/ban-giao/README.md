@@ -2,7 +2,7 @@
 
 [Trang theo dõi](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/#ke-hoach-20-tap) · [Kho tạm theo mã cũ](kho-tam-2026-12-17.md) · [Tra kịch bản cũ](https://chutieuhamchoi.github.io/Nghiencuu/the-alien-trail/kho-tam-2026-12-17.html)
 
-T01–T05 có gói bàn giao. Từ T06 trở đi, không suy ra đường dẫn tệp từ mã phát mới. Các thư mục sản xuất cũ giữ nguyên để bảo toàn liên kết.
+T01–T06 có gói bàn giao. Từ T07 trở đi, không suy ra đường dẫn tệp từ mã phát mới. Các thư mục sản xuất cũ giữ nguyên để bảo toàn liên kết.
 
 | Tập | Hồ sơ | Thời lượng dự kiến | SRT tiếng Việt | Trạng thái | ZIP |
 |---|---|---:|---:|---|---|
@@ -11,6 +11,7 @@ T01–T05 có gói bàn giao. Từ T06 trở đi, không suy ra đường dẫn 
 | T03 | [BLC1: The Signal That Passed the Test](T03-Proxima/v1.1/README.md) | 13:40 | 105 khối | Sẵn sàng bàn giao sản xuất | [Tải ZIP](T03-Proxima/TAT-03-Video-v1.1.zip) |
 | T04 | [The Star That Kept Dimming](T04/v3.3/README.md) | 13:33 | 128 khối | Bàn giao | [Tải ZIP](T04/TAT-04-Video-v3.3.zip) |
 | T05 | [Falcon Lake](T05/v1.1/README.md) | 13:10 | 146 khối | Bàn giao | [Tải ZIP](T05/TAT-05-Video-v1.1.zip) |
+| T06 | [What If UFOs Are Alive?](T06-White-Egg/v1.0/README.md) | 14:06 | 155 khối | Bàn giao | [Tải ZIP](T06-White-Egg/TAT-06-Video-v1.0.zip) |
 
 ## 1 · Từ tín hiệu đến cái bóng
 
