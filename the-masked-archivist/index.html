@@ -1792,7 +1792,7 @@ function fact(label, text) {
 const topicTypes = ["Hiện tượng tự nhiên và dấu vết khoa học","Tín hiệu, tàu thăm dò và bí ẩn vũ trụ","Hồ sơ bí ẩn trên Trái Đất"];
 const openingTopicTypes = [0,1,2,1,0,2,1,0,2,1];
 function topicType(item) {
-  if (item.id === 'nautilus-12' || item.id === 'g20-13' || item.id === 'mh370') return topicTypes[2];
+  if (['nautilus-12', 'g20-13', 'mh370', 'sodder-16', 'ran-17'].includes(item.id)) return topicTypes[2];
   if (item.id === 'antarctica-pyramid') return topicTypes[0];
   if (item.id === 'titanic-11' || item.id.startsWith('mystery-')) return topicTypes[2];
   if (item.id === 'solar-04' || item.id === 'mariana-05' || ['ocean-06', 'whale-07', 'blue-hole-08'].includes(item.id)) return topicTypes[0];
