@@ -116,37 +116,37 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C014 shot 20
 
-Slide a closed equipment case into view • editorial archive table, period props • soft directional light, restrained contrast
+Reveal a hand-cranked camera beside a reel on a period worktable • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
 ## C014 shot 21
 
-Slide a closed equipment case into view • editorial archive table, period props • soft directional light, restrained contrast
+Reveal a hand-cranked camera beside a reel on a period worktable • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
 ## C015 shot 22
 
-Track a latch still shut on the case • editorial archive table, period props • soft directional light, restrained contrast
+Show an empty row of theater seats viewed from the screen • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
 ## C015 shot 23
 
-Track a latch still shut on the case • editorial archive table, period props • soft directional light, restrained contrast
+Show an empty row of theater seats viewed from the screen • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
 ## C016 shot 24
 
-Observe distant floe from shore level • Arctic waters, 1931 • overcast exterior, natural gray light
+Look from the back row toward a blank cinema screen • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
 ## C016 shot 25
 
-Observe distant floe from shore level • Arctic waters, 1931 • overcast exterior, natural gray light
+Look from the back row toward a blank cinema screen • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -396,9 +396,9 @@ Orbit the edge from just above water toward a vacant spot for a tripod • Arcti
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C034 shot 67
+## C033 shot 67
 
-Fold a New York paper across a blank image slot • editorial archive table, period props • soft directional light, restrained contrast
+Orbit the edge from just above water toward a vacant spot for a tripod • Arctic waters, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -408,9 +408,9 @@ Fold a New York paper across a blank image slot • editorial archive table, per
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C035 shot 69
+## C034 shot 69
 
-Radio operator adjusts a dial, message unseen • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Fold a New York paper across a blank image slot • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -420,9 +420,9 @@ Radio operator adjusts a dial, message unseen • tight riveted O-12 interior, a
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C036 shot 71
+## C035 shot 71
 
-Headphones resting beside receiver • isolated period detail, shallow focus • soft directional light, restrained contrast
+Radio operator adjusts a dial, message unseen • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -432,9 +432,9 @@ Headphones resting beside receiver • isolated period detail, shallow focus •
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C037 shot 73
+## C036 shot 73
 
-Morse key moves in short bursts • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Headphones resting beside receiver • isolated period detail, shallow focus • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -444,15 +444,15 @@ Morse key moves in short bursts • tight riveted O-12 interior, analog instrume
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C038 shot 75
+## C037 shot 75
 
-Hawser draws taut at sea • North Atlantic swell, 1931 • overcast exterior, natural gray light
+Morse key moves in short bursts • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C039 shot 76
+## C038 shot 76
 
-Engineer wipes oil from a stopped piston housing • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Hawser draws taut at sea • North Atlantic swell, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -468,9 +468,9 @@ Engineer wipes oil from a stopped piston housing • tight riveted O-12 interior
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C040 shot 79
+## C039 shot 79
 
-Distant battleship tows a low dark hull • North Atlantic tow, 1931 • overcast exterior, natural gray light
+Engineer wipes oil from a stopped piston housing • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -480,9 +480,9 @@ Distant battleship tows a low dark hull • North Atlantic tow, 1931 • overcas
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C041 shot 81
+## C040 shot 81
 
-The deck rolls and one Atlantic swell swamps the empty bridge • North Atlantic swell, 1931 • overcast exterior, natural gray light
+Distant battleship tows a low dark hull • North Atlantic tow, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -494,25 +494,25 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C041 shot 83
 
+The deck rolls and one Atlantic swell swamps the empty bridge • North Atlantic swell, 1931 • overcast exterior, natural gray light
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C041 shot 84
+
 Spray sweeps across empty bridge rail in heavy swell • North Atlantic swell, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C042 shot 84
+## C042 shot 85
 
 Wave recedes from a wet steel handhold • North Atlantic swell, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C043 shot 85
+## C043 shot 86
 
 Two sets of wet sleeves grip steel at water level • North Atlantic swell, 1931 • overcast exterior, natural gray light
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C044 shot 86
-
-At water level two wet sailors grip the hull lip, pull their shoulders over it and hold • North Atlantic swell, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -524,13 +524,13 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C044 shot 88
 
-Two sailors haul their torsos onto wet plating • North Atlantic swell, 1931 • overcast exterior, natural gray light
+At water level two wet sailors grip the hull lip, pull their shoulders over it and hold • North Atlantic swell, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C045 shot 89
+## C044 shot 89
 
-Return to S5 • crop hatch rim • licensed archival plate • soft directional light, restrained contrast
+Two sailors haul their torsos onto wet plating • North Atlantic swell, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -540,9 +540,9 @@ Return to S5 • crop hatch rim • licensed archival plate • soft directional
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C046 shot 91
+## C045 shot 91
 
-Track fingers across the steel rim to deck • North Atlantic swell, 1931 • overcast exterior, natural gray light
+Return to S5 • crop hatch rim • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -552,9 +552,9 @@ Track fingers across the steel rim to deck • North Atlantic swell, 1931 • ov
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C047 shot 93
+## C046 shot 93
 
-Step through Ireland, England, Norway without precise track • matte slate diagram canvas • soft directional light, restrained contrast
+Track fingers across the steel rim to deck • North Atlantic swell, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -564,9 +564,9 @@ Step through Ireland, England, Norway without precise track • matte slate diag
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C048 shot 95
+## C047 shot 95
 
-Mechanic checks a stationary fuel valve • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Step through Ireland, England, Norway without precise track • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -582,15 +582,15 @@ Mechanic checks a stationary fuel valve • tight riveted O-12 interior, analog 
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C049 shot 98
+## C048 shot 98
 
-Pack emerges on the horizon • Arctic waters, 1931 • overcast exterior, natural gray light
+Mechanic checks a stationary fuel valve • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C050 shot 99
+## C049 shot 99
 
-OSU S2 • crew walking on floe • licensed archival plate • soft directional light, restrained contrast
+Pack emerges on the horizon • Arctic waters, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -600,9 +600,9 @@ OSU S2 • crew walking on floe • licensed archival plate • soft directional
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C051 shot 101
+## C050 shot 101
 
-Two pairs of period leather boots crunch through powder and leave fresh prints • Arctic waters, 1931 • overcast exterior, natural gray light
+OSU S2 • crew walking on floe • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -614,7 +614,7 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C051 shot 103
 
-Boots leave tracks across the floe • Arctic waters, 1931 • overcast exterior, natural gray light
+Two pairs of period leather boots crunch through powder and leave fresh prints • Arctic waters, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -624,9 +624,9 @@ Boots leave tracks across the floe • Arctic waters, 1931 • overcast exterior
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C052 shot 105
+## C051 shot 105
 
-Reframe the walkers against open space • S2 • licensed archival plate • soft directional light, restrained contrast
+Boots leave tracks across the floe • Arctic waters, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -636,9 +636,9 @@ Reframe the walkers against open space • S2 • licensed archival plate • so
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C053 shot 107
+## C052 shot 107
 
-Mechanic lays tools out on cramped bench • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Reframe the walkers against open space • S2 • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -648,9 +648,9 @@ Mechanic lays tools out on cramped bench • tight riveted O-12 interior, analog
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C054 shot 109
+## C053 shot 109
 
-Hands pause over empty mounting space • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Mechanic lays tools out on cramped bench • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -660,15 +660,15 @@ Hands pause over empty mounting space • tight riveted O-12 interior, analog in
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C055 shot 111
+## C054 shot 111
 
-Ghost the absent diving planes at the stern • matte slate diagram canvas • soft directional light, restrained contrast
+Hands pause over empty mounting space • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C056 shot 112
+## C055 shot 112
 
-Hand angles into running water for analogy • simple demonstration against dark field • soft directional light, restrained contrast
+Ghost the absent diving planes at the stern • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -678,9 +678,9 @@ Hand angles into running water for analogy • simple demonstration against dark
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C057 shot 114
+## C056 shot 114
 
-Compare level and tilted planes in profile • matte slate diagram canvas • soft directional light, restrained contrast
+Hand angles into running water for analogy • simple demonstration against dark field • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -696,9 +696,9 @@ Compare level and tilted planes in profile • matte slate diagram canvas • so
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C058 shot 117
+## C057 shot 117
 
-Unoccupied workbench, no suspect • isolated period detail, shallow focus • soft directional light, restrained contrast
+Compare level and tilted planes in profile • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -714,9 +714,9 @@ Unoccupied workbench, no suspect • isolated period detail, shallow focus • s
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C059 shot 120
+## C058 shot 120
 
-Keep suspicion in separate column from observed loss • matte slate diagram canvas • soft directional light, restrained contrast
+Unoccupied workbench, no suspect • isolated period detail, shallow focus • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -726,15 +726,15 @@ Keep suspicion in separate column from observed loss • matte slate diagram can
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C060 shot 122
+## C059 shot 122
 
-Anonymous men pass one another in a tight passage • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Keep suspicion in separate column from observed loss • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C061 shot 123
+## C060 shot 123
 
-Follow boots down ladder to small compartment • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Anonymous men pass one another in a tight passage • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -744,9 +744,9 @@ Follow boots down ladder to small compartment • tight riveted O-12 interior, a
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C062 shot 125
+## C061 shot 125
 
-A wool sleeve enters frame • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Follow boots down ladder to small compartment • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -758,19 +758,19 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C062 shot 127
 
+A wool sleeve enters frame • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C062 shot 128
+
 Hand hesitates at hatch rim • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C063 shot 128
+## C063 shot 129
 
 Watch crew return to deck near ice • Arctic waters, 1931 • overcast exterior, natural gray light
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C064 shot 129
-
-Crew frames floe edge with period camera • 1931 Arctic ice margin, expedition camera team • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -780,9 +780,9 @@ Crew frames floe edge with period camera • 1931 Arctic ice margin, expedition 
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C065 shot 131
+## C064 shot 131
 
-Inside the sampling chamber a narrow corer rises, water runs off the tube, a dark sediment plug appears in the lower end • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Crew frames floe edge with period camera • 1931 Arctic ice margin, expedition camera team • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -794,7 +794,7 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C065 shot 133
 
-Sample tube rises into chamber with dark sediment • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Inside the sampling chamber a narrow corer rises, water runs off the tube, a dark sediment plug appears in the lower end • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -804,27 +804,27 @@ Sample tube rises into chamber with dark sediment • tight riveted O-12 interio
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C066 shot 135
+## C065 shot 135
+
+Sample tube rises into chamber with dark sediment • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C066 shot 136
 
 Fingers leave one frame slot empty • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C067 shot 136
+## C067 shot 137
 
 Look up at pale texture through dark water • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C068 shot 137
+## C068 shot 138
 
 Reveal August 31 on a clean date strip • matte slate diagram canvas • soft directional light, restrained contrast
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C069 shot 138
-
-Lower bow slightly then animate forward travel • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -840,9 +840,9 @@ Lower bow slightly then animate forward travel • matte slate diagram canvas �
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C070 shot 141
+## C069 shot 141
 
-Track a barely inclined deck seam past boots • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Lower bow slightly then animate forward travel • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -852,15 +852,15 @@ Track a barely inclined deck seam past boots • tight riveted O-12 interior, an
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C071 shot 143
+## C070 shot 143
 
-Bow moves ahead at shallow pitch • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
+Track a barely inclined deck seam past boots • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C072 shot 144
+## C071 shot 144
 
-1931 first dive • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
+Bow moves ahead at shallow pitch • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -870,9 +870,9 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C073 shot 146
+## C072 shot 146
 
-Pan from flecks of snow trapped in ice to confined water gap • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
+1931 first dive • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -882,9 +882,9 @@ Pan from flecks of snow trapped in ice to confined water gap • under a broken 
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C074 shot 148
+## C073 shot 148
 
-In the narrow compartment two men glance upward together as overhead fittings tremble • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Pan from flecks of snow trapped in ice to confined water gap • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -896,7 +896,7 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C074 shot 150
 
-Track overhead fittings as steel shudders lightly • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+In the narrow compartment two men glance upward together as overhead fittings tremble • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -906,15 +906,15 @@ Track overhead fittings as steel shudders lightly • tight riveted O-12 interio
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C075 shot 152
+## C074 shot 152
 
-Tight portrait of a listening ear under knit cap • isolated period detail, shallow focus • soft directional light, restrained contrast
+Track overhead fittings as steel shudders lightly • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C076 shot 153
+## C075 shot 153
 
-Lamp beam moves along intact seams • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Tight portrait of a listening ear under knit cap • isolated period detail, shallow focus • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -924,21 +924,21 @@ Lamp beam moves along intact seams • tight riveted O-12 interior, analog instr
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C077 shot 155
+## C076 shot 155
+
+Lamp beam moves along intact seams • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C077 shot 156
 
 Bow angles slightly deeper • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C078 shot 156
+## C078 shot 157
 
 Hold forward drift beneath a continuous floe • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C079 shot 157
-
-Compare voyage arc with vertical three foot bracket • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -948,33 +948,33 @@ Compare voyage arc with vertical three foot bracket • matte slate diagram canv
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C080 shot 159
+## C079 shot 159
+
+Compare voyage arc with vertical three foot bracket • matte slate diagram canvas • soft directional light, restrained contrast
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C080 shot 160
 
 Drive shaft starts to turn • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C081 shot 160
+## C081 shot 161
 
 Rotation stops without sparks • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C082 shot 161
+## C082 shot 162
 
 A crew member looks from the stopped drill shaft to a second silhouette • 1931 O-12 cramped riveted drill compartment • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C082 shot 162
+## C082 shot 163
 
 Crew look up at motionless drive • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C083 shot 163
-
-Trace brighter open water beyond the floe • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -984,21 +984,21 @@ Trace brighter open water beyond the floe • under a broken Arctic floe, cold s
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C084 shot 165
+## C083 shot 165
+
+Trace brighter open water beyond the floe • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C084 shot 166
 
 Reveal stern nearest open water • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C085 shot 166
+## C085 shot 167
 
 Follow slow reverse toward clear water • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
-
-## C086 shot 167
-
-Stern crosses floe edge while hatch remains under ice • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
 
@@ -1020,9 +1020,9 @@ Stern crosses floe edge while hatch remains under ice • matte slate diagram ca
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
 
-## C087 shot 171
+## C086 shot 171
 
-Follow bow moving backward below rough ice • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
+Stern crosses floe edge while hatch remains under ice • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
 
@@ -1032,9 +1032,9 @@ Follow bow moving backward below rough ice • under a broken Arctic floe, cold 
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
 
-## C088 shot 173
+## C087 shot 173
 
-Match the first dive side view exactly • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
+Follow bow moving backward below rough ice • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
 
@@ -1046,15 +1046,15 @@ Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonym
 
 ## C088 shot 175
 
-Sunlit edge passes over the bow in reverse • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
+Match the first dive side view exactly • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
 
-## C089 shot 176
+## C088 shot 176
 
-Pull back from a boat beside a floe • Arctic waters, 1931 • overcast exterior, natural gray light
+Sunlit edge passes over the bow in reverse • under a broken Arctic floe, cold seawater • dim diffuse blue at surface, dark below
 
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown. Stern leads to frame left.
 
 ## C089 shot 177
 
@@ -1068,9 +1068,9 @@ Pull back from a boat beside a floe • Arctic waters, 1931 • overcast exterio
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C090 shot 179
+## C089 shot 179
 
-Newspaper unfolds to reveal an editorial silhouette beside ice • editorial archive table, period props • soft directional light, restrained contrast
+Pull back from a boat beside a floe • Arctic waters, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1080,9 +1080,9 @@ Newspaper unfolds to reveal an editorial silhouette beside ice • editorial arc
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C091 shot 181
+## C090 shot 181
 
-Finger traces the blank space beneath the printed waterline • editorial archive table, period props • soft directional light, restrained contrast
+Newspaper unfolds to reveal an editorial silhouette beside ice • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1092,15 +1092,15 @@ Finger traces the blank space beneath the printed waterline • editorial archiv
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C092 shot 183
+## C091 shot 183
 
-Advance August 31 to September 4 • matte slate diagram canvas • soft directional light, restrained contrast
+Finger traces the blank space beneath the printed waterline • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C093 shot 184
+## C092 shot 184
 
-APS S1 • focus on September 4 chronology entry • licensed archival plate • soft directional light, restrained contrast
+Advance August 31 to September 4 • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1110,9 +1110,9 @@ APS S1 • focus on September 4 chronology entry • licensed archival plate •
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C094 shot 186
+## C093 shot 186
 
-Lift one still beside a run of unexposed film • editorial archive table, period props • soft directional light, restrained contrast
+APS S1 • focus on September 4 chronology entry • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1170,9 +1170,9 @@ Leave film inventory slot open beside two undated frames • matte slate diagram
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C098 shot 196
+## C099 shot 196
 
-Leave film inventory slot open beside two undated frames • matte slate diagram canvas • soft directional light, restrained contrast
+Morning paper slides across newsroom desk • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1182,21 +1182,21 @@ Morning paper slides across newsroom desk • editorial archive table, period pr
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C099 shot 198
-
-Morning paper slides across newsroom desk • editorial archive table, period props • soft directional light, restrained contrast
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C100 shot 199
+## C100 shot 198
 
 Unprinted publisher desk nameplate for overlay • isolated period detail, shallow focus • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C101 shot 200
+## C101 shot 199
 
 APS S1 • September 5 entry • licensed archival plate • soft directional light, restrained contrast
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C102 shot 200
+
+Radio operator removes headset, no forged cable • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1206,15 +1206,15 @@ Radio operator removes headset, no forged cable • tight riveted O-12 interior,
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C102 shot 202
+## C103 shot 202
 
-Radio operator removes headset, no forged cable • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Align attempt and message one day apart • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C103 shot 203
+## C104 shot 203
 
-Align attempt and message one day apart • matte slate diagram canvas • soft directional light, restrained contrast
+Track from newspaper edge to camera body • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1224,9 +1224,9 @@ Track from newspaper edge to camera body • editorial archive table, period pro
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C104 shot 205
+## C105 shot 205
 
-Track from newspaper edge to camera body • editorial archive table, period props • soft directional light, restrained contrast
+Beside the same brass lens as the first camera shot, fingers rotate the crank in an even circle • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1236,9 +1236,9 @@ Beside the same brass lens as the first camera shot, fingers rotate the crank in
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C105 shot 207
+## C106 shot 207
 
-Beside the same brass lens as the first camera shot, fingers rotate the crank in an even circle • editorial archive table, period props • soft directional light, restrained contrast
+Return to a listening crew member under overhead ribs • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1248,9 +1248,9 @@ Return to a listening crew member under overhead ribs • tight riveted O-12 int
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C106 shot 209
+## C107 shot 209
 
-Return to a listening crew member under overhead ribs • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+Wind pushes low cloud over retreating ship • Return voyage towards Norway, North Atlantic, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1260,27 +1260,27 @@ Wind pushes low cloud over retreating ship • Return voyage towards Norway, Nor
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C107 shot 211
-
-Wind pushes low cloud over retreating ship • Return voyage towards Norway, North Atlantic, 1931 • overcast exterior, natural gray light
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C108 shot 212
+## C108 shot 211
 
 On the return voyage, salt spray clears from the already bare radio mast footing as the deck rolls • North Atlantic on return from the Arctic in 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C108 shot 213
+## C108 shot 212
 
 Storm spray obscures bare mast footing • Return voyage towards Norway, North Atlantic, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C109 shot 214
+## C109 shot 213
 
 Navigator steadies chart against roll • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
+
+Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C110 shot 214
+
+Drift past a low hull near Bergen cliffs • Bergen coastal waters, 1931 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
@@ -1296,29 +1296,29 @@ Drift past a low hull near Bergen cliffs • Bergen coastal waters, 1931 • ove
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C110 shot 217
-
-Drift past a low hull near Bergen cliffs • Bergen coastal waters, 1931 • overcast exterior, natural gray light
-
-Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
-
-## C111 shot 218
+## C111 shot 217
 
 Close view of a crewman turning a sea valve by hand during deliberate scuttling preparations off Bergen • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C111 shot 219
+## C111 shot 218
 
 Hand opens valve wheel slowly • tight riveted O-12 interior, analog instruments, 1931 • warm practical lamps, falloff into shadow
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
 
-## C112 shot 220
+## C112 shot 219
 
 Unmanned dark hull settles toward seabed off Bergen, no ice • Deep cold seawater off Bergen, bare seafloor without ice • dim diffuse blue at surface, dark below
 
 Maintain screen direction and scale. 1931 O-12 low hull, no nuclear sail. Anonymous adults in wool when shown.
+
+## C113 shot 220
+
+Turn an album page to a later decade • editorial archive table, period props • soft directional light, restrained contrast
+
+Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
 ## C113 shot 221
 
@@ -1326,21 +1326,21 @@ Turn an album page to a later decade • editorial archive table, period props �
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C113 shot 222
-
-Turn an album page to a later decade • editorial archive table, period props • soft directional light, restrained contrast
-
-Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
-
-## C114 shot 223
+## C114 shot 222
 
 Draw a transit beneath the Pole, no surfacing • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C115 shot 224
+## C115 shot 223
 
 Replace O-12 silhouette with SSN-571 • matte slate diagram canvas • soft directional light, restrained contrast
+
+Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
+
+## C116 shot 224
+
+Separate the two namesakes on different date tracks • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
@@ -1350,15 +1350,15 @@ Separate the two namesakes on different date tracks • matte slate diagram canv
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C116 shot 226
+## C117 shot 226
 
-Separate the two namesakes on different date tracks • matte slate diagram canvas • soft directional light, restrained contrast
+Folded 1958 newspaper and wire spectacles • isolated period detail, shallow focus • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C117 shot 227
+## C118 shot 227
 
-Folded 1958 newspaper and wire spectacles • isolated period detail, shallow focus • soft directional light, restrained contrast
+OSU S7 • Wilkins with James Calvert • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
@@ -1368,27 +1368,27 @@ OSU S7 • Wilkins with James Calvert • licensed archival plate • soft direc
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C118 shot 229
-
-OSU S7 • Wilkins with James Calvert • licensed archival plate • soft directional light, restrained contrast
-
-Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
-
-## C119 shot 230
+## C119 shot 229
 
 S7 • show catalog caption separately • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C120 shot 231
+## C120 shot 230
 
 Reveal USS Skate on its own track • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C121 shot 232
+## C121 shot 231
 
 Light falls across empty chair • isolated period detail, shallow focus • soft directional light, restrained contrast
+
+Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
+
+## C122 shot 232
+
+Lift a page to a second photograph slot • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
@@ -1404,9 +1404,9 @@ Lift a page to a second photograph slot • editorial archive table, period prop
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C122 shot 235
+## C123 shot 235
 
-Lift a page to a second photograph slot • editorial archive table, period props • soft directional light, restrained contrast
+OSU S7 • crew memorial photograph • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
@@ -1416,15 +1416,15 @@ OSU S7 • crew memorial photograph • licensed archival plate • soft directi
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C123 shot 237
+## C124 shot 237
 
-OSU S7 • crew memorial photograph • licensed archival plate • soft directional light, restrained contrast
+Place March 17 1959 beneath second frame • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C124 shot 238
+## C125 shot 238
 
-Place March 17 1959 beneath second frame • matte slate diagram canvas • soft directional light, restrained contrast
+Drift over fractured polar ice under low sky, no hull • Arctic waters, 1959 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
@@ -1434,21 +1434,21 @@ Drift over fractured polar ice under low sky, no hull • Arctic waters, 1959 �
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C125 shot 240
-
-Drift over fractured polar ice under low sky, no hull • Arctic waters, 1959 • overcast exterior, natural gray light
-
-Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
-
-## C126 shot 241
+## C126 shot 240
 
 Match both Skate labels • matte slate diagram canvas • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C127 shot 242
+## C127 shot 241
 
 S7 • hold on assembled crew • licensed archival plate • soft directional light, restrained contrast
+
+Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
+
+## C128 shot 242
+
+Wind lifts a veil of loose snow over empty polar ice, briefly revealing the horizon • Arctic waters, 1959 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
@@ -1460,35 +1460,29 @@ Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No i
 
 ## C128 shot 244
 
-Wind lifts a veil of loose snow over empty polar ice, briefly revealing the horizon • Arctic waters, 1959 • overcast exterior, natural gray light
-
-Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
-
-## C128 shot 245
-
 Wind lifts snow across an unoccupied stretch of polar ice • Arctic waters, 1959 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C129 shot 246
+## C129 shot 245
 
 Close the empty film can • editorial archive table, period props • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C130 shot 247
+## C130 shot 246
 
 Return to OSU S7 memorial group • licensed archival plate • soft directional light, restrained contrast
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C131 shot 248
+## C131 shot 247
 
 Recede from windblown snow into pale horizon • Arctic waters, 1959 • overcast exterior, natural gray light
 
 Maintain screen direction and scale. Keep O-12, SSN-571 and Skate distinct. No invented portraits.
 
-## C132 shot 249
+## C132 shot 248
 
 Hold approved portrait and subscription line • channel end matte • soft directional light, restrained contrast
 

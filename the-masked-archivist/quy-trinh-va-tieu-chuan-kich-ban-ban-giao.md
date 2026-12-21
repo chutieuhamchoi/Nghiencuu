@@ -154,3 +154,12 @@ Soạn Visual-Input.json với trường shots là mảng cảnh theo thứ tự
 2. Đối chiếu từng shot với lời, loại hình, số giây, trạng thái tệp và quyền. Xem lại hành động có thực sự chuyển động, prompt có nêu chủ thể, động tác, bối cảnh, máy, ánh sáng và tính liên tục. Bảng dựng cũ ghi loại khác phải cập nhật cho khớp. Dựng thử mở đầu, cú lật, kết. Phân biệt dự toán với hình đã xem. Hỏi liệu người dựng có thể thực hiện chỉ bằng hồ sơ này.
 3. Chạy `node visual-gate.cjs check DIR` độc lập trước khi đóng gói, sau giải nén và trước khi đồng bộ. Dùng [pack-visual.ps1](pack-visual.ps1) để tạo ZIP sau khi rà thủ công. FAIL hoặc chưa kiểm tra thì dừng bàn giao, không chuyển trạng thái hay đưa lên web. PASS tự động chỉ xác nhận cấu trúc và tỷ lệ. Mọi thay đổi cần kiểm lại.
 4. Ngoại lệ chỉ áp dụng cho tỷ lệ từng loại đã được chủ kênh duyệt. Ghi approval ở cấp gốc JSON với approved bằng true, types là mảng mã loại, by, reason và reference dẫn tới phê duyệt thật. Kiểm chứng thủ công và tránh công khai dữ liệu riêng. Không tự duyệt. Không miễn lỗi thiếu trường, toàn đồ họa, sai thời lượng hoặc thiếu báo cáo.
+
+
+## Khi nào trả lời câu hỏi của tiêu đề?
+
+Với tiêu đề Why, ghi câu hỏi chính, câu trả lời hẹp nhất có căn cứ và mốc người nghe nhận được câu trả lời ấy. Nếu nguồn cho phép, cho biết ít nhất một phần lý do trong 10–15% đầu hoặc sớm hơn khi tự nhiên. Đây là mốc biên tập tham khảo. Không tính một vật gợi ý là lời giải. Nếu chưa biết nguyên nhân, nói rõ giới hạn và điều có thể kiểm chứng.
+
+Sau mỗi câu trả lời lớn, đọc tiếp hai câu. Người nghe còn muốn biết điều gì, và câu chuyện có trả được điều đó bằng chi tiết mới, hệ quả hoặc chuyển biến cảm xúc không? Chuyển từ mục đích sang cái giá, trải nghiệm hoặc kết quả. Tránh hứa tìm ra thủ phạm, người ra quyết định hay động cơ khi hồ sơ không xác định được. Chỉ trì hoãn câu trả lời nếu có lý do kể chuyện cụ thể. Khi chuyển lời giải lên sớm, bỏ các đoạn giả vờ chưa biết, sửa câu nối và cho lần nhắc sau một chức năng mới. Ghi mốc kiểm tra sau lời giải, tách dự báo khỏi dữ liệu retention thật.
+
+Trong phiếu TMA, ghi theo từng mốc: câu hỏi trên tiêu đề, câu trả lời sớm, nguồn và giới hạn, lý do nghe tiếp, đoạn giải đáp sau. Ví dụ Nautilus V2.6: muốn ghi hình → máy quay trên băng và trong tàu thấy hai điều khác nhau → có xác định được cuộn phim của lần thử ấy không? Phân biệt mục tiêu, kết quả và người đề xuất. Khi sửa lời, đồng bộ Anh–Việt, cue, phụ đề, nhạc, chương, ảnh, nhật ký clip, trang đọc và ZIP. Giữ ngân sách 100 giây.

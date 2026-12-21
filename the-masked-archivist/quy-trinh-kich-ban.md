@@ -119,3 +119,12 @@ Ghi loại hình dự kiến và số giây cho mỗi cảnh. Bám hành động
 Dùng ảnh AI chân thực cho phần còn lại cùng tư liệu, đồ họa và nhận diện. Không giới hạn tỷ lệ ảnh. Mỗi ảnh có mã P, prompt tiếng Anh, negative prompt, góc máy, ánh sáng, bối cảnh, nhân vật, khoảng trống cắt hình và phương án thay thế. Mô tả điểm đầu, cuối, hướng, tốc độ và chủ thể cần nhấn khi zoom, pan, đổi nét hoặc tách lớp trong phần mềm dựng. Đổi góc hay thêm chi tiết khi ảnh bị giữ quá lâu. Khung cuối giữ tĩnh tính riêng vào AI_STILL. Image-to-video và chuyển động do mô hình sinh tính vào AI_VIDEO.
 
 Kiểm hai trần riêng biệt, đều 100 giây. Cộng chính xác thời lượng AI_VIDEO trên timeline và tổng giây tính phí kể cả làm tròn theo gói, biến thể, kéo dài và lượt lỗi. Trước mỗi lượt, cộng chi phí đã phát sinh với phần dự kiến còn lại. Nếu vượt, thay cảnh ít quan trọng bằng ảnh hoặc tư liệu trước khi tạo. Không tự tạo lại. Không dùng phê duyệt tỷ lệ để vượt trần. Khi thay hồ sơ đã duyệt, sao lưu riêng và so SHA-256 trước khi sửa, tăng phiên bản, giữ ZIP cũ.
+
+
+## Khi nào trả lời câu hỏi của tiêu đề?
+
+Với tiêu đề Why, ghi câu hỏi chính, câu trả lời hẹp nhất có căn cứ và mốc người nghe nhận được câu trả lời ấy. Nếu nguồn cho phép, cho biết ít nhất một phần lý do trong 10–15% đầu hoặc sớm hơn khi tự nhiên. Đây là mốc biên tập tham khảo. Không tính một vật gợi ý là lời giải. Nếu chưa biết nguyên nhân, nói rõ giới hạn và điều có thể kiểm chứng.
+
+Sau mỗi câu trả lời lớn, đọc tiếp hai câu. Người nghe còn muốn biết điều gì, và câu chuyện có trả được điều đó bằng chi tiết mới, hệ quả hoặc chuyển biến cảm xúc không? Chuyển từ mục đích sang cái giá, trải nghiệm hoặc kết quả. Tránh hứa tìm ra thủ phạm, người ra quyết định hay động cơ khi hồ sơ không xác định được. Chỉ trì hoãn câu trả lời nếu có lý do kể chuyện cụ thể. Khi chuyển lời giải lên sớm, bỏ các đoạn giả vờ chưa biết, sửa câu nối và cho lần nhắc sau một chức năng mới. Ghi mốc kiểm tra sau lời giải, tách dự báo khỏi dữ liệu retention thật.
+
+Trong phiếu TMA, ghi theo từng mốc: câu hỏi trên tiêu đề, câu trả lời sớm, nguồn và giới hạn, lý do nghe tiếp, đoạn giải đáp sau. Ví dụ Nautilus V2.6: muốn ghi hình → máy quay trên băng và trong tàu thấy hai điều khác nhau → có xác định được cuộn phim của lần thử ấy không? Phân biệt mục tiêu, kết quả và người đề xuất. Khi sửa lời, đồng bộ Anh–Việt, cue, phụ đề, nhạc, chương, ảnh, nhật ký clip, trang đọc và ZIP. Giữ ngân sách 100 giây.
