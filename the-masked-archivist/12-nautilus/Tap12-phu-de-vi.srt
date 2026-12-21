@@ -1,294 +1,1371 @@
 1
-00:00:00,000 --> 00:00:07,844
-Máy khoan hỏng. Dưới lớp băng Bắc Cực,
-Nautilus chỉ còn một lối thoát. Lùi theo
+00:00:00,000 --> 00:00:02,545
+Những người bên trong tàu Nautilus có thể
 
 2
-00:00:07,844 --> 00:00:13,900
-đường vừa vào. Bốn ngày sau, thủy thủ
-đoàn lại thử lặn xuống.
+00:00:02,545 --> 00:00:05,333
+nghe thấy cả Bắc Cực
+đang nghiến lên nóc tàu.
 
 3
-00:00:14,000 --> 00:00:21,058
-Vì sao họ quay lại nơi vừa buộc họ rút
-lui? Biên niên của chuyến thám hiểm ghi
+00:00:05,333 --> 00:00:08,444
+Gần một mét băng ngay trên đầu họ.
 
 4
-00:00:21,058 --> 00:00:28,026
-hai mốc. Hãy bắt đầu với mốc đầu tiên.
-Khi lớp băng còn chưa ở ngay trên đầu,
+00:00:09,444 --> 00:00:12,297
+Máy khoan băng đã hỏng. Từ trước đó, họ
 
 5
-00:00:28,026 --> 00:00:33,456
-thủy thủ đoàn đã mất một bộ phận dùng để
-điều khiển tàu lặn.
+00:00:12,297 --> 00:00:15,222
+đã không thể lặn theo cách thông thường.
 
 6
-00:00:34,556 --> 00:00:42,243
-Tôi là Người Lưu Trữ Đeo Mặt Nạ. Kênh mở
-những hồ sơ có thật về Trái Đất và khoa
+00:00:15,222 --> 00:00:18,333
+Từng chút một, họ cho tàu
+lùi ra vùng nước thoáng.
 
 7
-00:00:42,243 --> 00:00:44,741
-học. Hãy mở hồ sơ lần này.
+00:00:18,333 --> 00:00:21,000
+Họ đã ra khỏi lớp băng.
 
 8
-00:00:45,841 --> 00:00:53,799
-Năm 1931, Hubert Wilkins đưa một tàu ngầm
-Mỹ đã ngừng phục vụ lên phương bắc để
+00:00:22,000 --> 00:00:26,000
+Bốn ngày sau, họ lại
+tìm cách lặn xuống đó.
 
 9
-00:00:53,799 --> 00:01:01,657
-thám hiểm dưới băng Bắc Cực. Hãy hình
-dung con tàu ở sát mép băng. Phía sau là
+00:00:27,000 --> 00:00:31,000
+Rốt cuộc, điều gì đáng để họ phải
+nghe lại âm thanh ấy một lần nữa?
 
 10
-00:01:01,657 --> 00:01:09,917
-vùng nước trống. Phía trước, nước vẫn kéo
-dài nhưng có một mái băng phía trên. Một
+00:00:32,000 --> 00:00:36,500
+Tôi là The Masked Archivist.
+Kênh này mở những hồ sơ có
 
 11
-00:01:09,917 --> 00:01:17,170
-khi vượt qua mép ấy, tàu có thể đi lên mà
-vẫn chưa thể nổi lên mặt biển.
+00:00:36,500 --> 00:00:41,000
+thật về Trái Đất và khoa học.
+Ta cùng mở hồ sơ này nhé.
 
 12
-00:01:18,270 --> 00:01:27,837
-Tàu đã mất cánh lái lặn, những cánh nhỏ
-thường dùng để điều khiển tàu đi lên hoặc
+00:00:41,000 --> 00:00:45,554
+Có bức ảnh chụp thuyền
+trưởng Sloan Danenhower
 
 13
-00:01:27,837 --> 00:01:37,286
-xuống. Thiếu chúng, Danenhower không thể
-cho tàu lặn theo cách thông thường. Mép
+00:00:45,554 --> 00:00:49,333
+mở nắp cửa tàu Nautilus. Ngay bên cạnh
 
 14
-00:01:37,286 --> 00:01:39,884
-băng vẫn ở phía trước.
+00:00:49,333 --> 00:00:53,500
+ông, một khối băng lớn
+mắc trên mũi khoan.
 
 15
-00:01:40,984 --> 00:01:49,877
-Danenhower vẫn còn một cách. Ông có thể
-chỉnh độ chúi để hạ mũi tàu. Nhờ vậy, tàu
+00:00:53,500 --> 00:00:58,433
+Một bức khác được chụp từ
+bên dưới một tảng băng. Bạn
 
 16
-00:01:49,877 --> 00:01:54,598
-có thể tiến về mép băng với mũi chúc
-xuống.
+00:00:58,433 --> 00:01:03,000
+có thể thấy mặt dưới của
+nó phẳng đến nhường nào.
 
 17
-00:01:56,698 --> 00:02:04,959
-Chúng biến mất bằng cách nào là câu hỏi
-riêng. Theo hồ sơ Wilkins tại Đại học
+00:01:03,000 --> 00:01:07,397
+Có một thoáng, hai bức
+ảnh ấy ăn khớp đến lạ.
 
 18
-00:02:04,959 --> 00:02:13,756
-Bang Ohio, ông nghi có thủy thủ phá hoại.
-Những bộ phận bị mất cho biết Danenhower
+00:01:07,397 --> 00:01:11,507
+Đầu tiên là trần băng.
+Rồi nắp cửa bật mở,
 
 19
-00:02:13,756 --> 00:02:22,232
-phải xoay xở khi thiếu thứ gì. Chúng chưa
-chứng minh được nghi ngờ của Wilkins.
+00:01:11,507 --> 00:01:16,000
+Danenhower lại hiện ra
+giữa ánh sáng ban ngày.
 
 20
-00:02:22,232 --> 00:02:29,741
-Muốn hiểu lần lặn, hãy xem ghi chép về
-cách Danenhower điều khiển tàu.
+00:01:16,000 --> 00:01:20,500
+Liệu hai bức ảnh ấy có được chụp
+trong cùng một chuyến lặn không?
 
 21
-00:02:30,841 --> 00:02:42,135
-Giờ hãy nhìn nóc tàu. Vào được dưới băng
-rồi, thủy thủ đoàn còn một vấn đề. Họ lấy
+00:01:22,500 --> 00:01:27,250
+Chú thích ảnh không cho
+biết. Mà có một ngày tôi đặc
 
 22
-00:02:42,135 --> 00:02:53,291
-không khí từ đâu? Người thiết kế lắp một
-máy khoan để khoan từ dưới lên. Lỗ khoan
+00:01:27,250 --> 00:01:32,000
+biệt muốn tìm thấy trên đó.
+Ngày 4 tháng 9 năm 1931.
 
 23
-00:02:53,291 --> 00:03:04,447
-được tính để lấy không khí và cho động cơ
-chạy để sạc pin. Tháng Tám năm đó, thủy
+00:01:32,000 --> 00:01:35,964
+Đó là ngày họ thử lặn trở lại. Trong
 
 24
-00:03:04,447 --> 00:03:11,884
-thủ đoàn sắp thử kế hoạch này dưới một
-tảng băng thật.
+00:01:35,964 --> 00:01:40,250
+tất cả những gì họ mang lên phương Bắc,
 
 25
-00:03:13,984 --> 00:03:23,528
-Ngày 31 tháng 8, Nautilus tiến dưới một
-tảng băng dày khoảng ba feet, tức gần một
+00:01:40,250 --> 00:01:44,000
+có một món đồ giúp ta hiểu vì sao.
 
 26
-00:03:23,528 --> 00:03:32,718
-mét. Nhìn đường viền phía trên con tàu
-khi nó đi tới. Wilkins kể tiếng băng cọ
+00:01:44,000 --> 00:01:48,737
+Nó chẳng lái được tàu.
+Chẳng giúp họ có thêm
 
 27
-00:03:32,718 --> 00:03:42,261
-phía trên dữ dội đến mức ông tưởng phần
-kết cấu trên đầu đang bị xé nát. Kiểm tra
+00:01:48,737 --> 00:01:53,368
+dù chỉ một hơi thở. Và
+phần lớn những người
 
 28
-00:03:42,261 --> 00:03:48,741
-từ bên trong không thấy hư hại, và
-Danenhower tiếp tục.
+00:01:53,368 --> 00:01:58,000
+mà nó phục vụ lại ở
+cách xa hàng nghìn dặm.
 
 29
-00:03:50,841 --> 00:04:00,648
-Rồi họ thử máy khoan. Hãy theo mũi tên từ
-nóc tàu lên vùng không khí trên tảng
+00:01:58,000 --> 00:02:02,035
+Thử đặt mình vào vị trí của họ. Bạn phải
 
 30
-00:04:00,648 --> 00:04:11,083
-băng. Đó là đường người thiết kế muốn mở.
-Trục khoan hỏng. Xóa mũi tên ấy đi. Trong
+00:02:02,035 --> 00:02:06,268
+thấy điều gì mới tin
+rằng có người thật sự
 
 31
-00:04:11,083 --> 00:04:19,884
-lần lặn này, đường thủy thủ đoàn còn có
-thể dùng nằm ngay phía sau họ.
+00:02:06,268 --> 00:02:10,500
+đưa được tàu ngầm xuống
+dưới băng Bắc Cực?
 
 32
-00:04:20,984 --> 00:04:31,610
-Danenhower cho tàu lùi ra khỏi tảng băng.
-Nhìn mép băng đi qua mũi tàu lần nữa. Vừa
+00:02:10,500 --> 00:02:16,349
+Đến tháng Chín, thủy thủ đoàn đã
+biết biển cả có thể làm gì với
 
 33
-00:04:31,610 --> 00:04:41,980
-rồi, đó là lối vào. Giờ nó đánh dấu lối
-ra. Chuyện lặn dưới băng có thể đã dừng ở
+00:02:16,349 --> 00:02:22,108
+một người trên con tàu ấy. Họ đã
+mất một đồng đội. Và suýt mất
 
 34
-00:04:41,980 --> 00:04:47,741
-dòng ghi chép ấy. Hãy lật sang mốc tiếp
-theo.
+00:02:22,108 --> 00:02:27,500
+thêm hai người nữa nếu hai
+người ấy không kịp bám lấy tàu.
 
 35
-00:04:49,841 --> 00:04:59,692
-Ngày 4 tháng 9. Biên niên ghi một lần thử
-lặn nữa. Và ngay bên cạnh là mục đích
+00:02:27,500 --> 00:02:31,000
+Người đầu tiên họ mất là Willard Grimmer.
 
 36
-00:04:59,692 --> 00:05:09,667
-được ghi lại. Họ muốn quay cảnh lặn. Hãy
-đặt hai mốc cạnh nhau. Ngày 31 tháng 8,
+00:02:31,000 --> 00:02:35,626
+Ông là hạ sĩ quan hàng
+hải. Grimmer bị cuốn khỏi
 
 37
-00:05:09,667 --> 00:05:19,642
-thủy thủ đoàn thử cho tàu lặn và vận hành
-máy khoan. Ngày 4 tháng 9, họ muốn ghi
+00:02:35,626 --> 00:02:40,346
+boong ở cảng New York và
+chết đuối. Lúc ấy, người
 
 38
-00:05:19,642 --> 00:05:22,884
-lại lần thử bằng hình ảnh.
+00:02:40,346 --> 00:02:44,500
+ta còn chưa làm lễ đặt
+tên mới cho con tàu.
 
 39
-00:05:24,984 --> 00:05:32,625
-Có một lý do thực tế để mang máy quay
-theo chuyến thám hiểm. Triển lãm của Đại
+00:02:44,500 --> 00:02:49,476
+Ngày 24 tháng 3 năm 1931,
+hơn tám trăm người tập trung
 
 40
-00:05:32,625 --> 00:05:40,461
-học Ohio State ghi rằng việc quay phim có
-ý nghĩa đối với thỏa thuận của Wilkins
+00:02:49,476 --> 00:02:54,000
+tại xưởng hải quân Brooklyn
+để dự lễ đặt tên tàu.
 
 41
-00:05:40,461 --> 00:05:48,003
-với Hearst Enterprises. Biên niên cho
-biết họ thử lặn lần hai để làm gì. Thỏa
+00:02:54,000 --> 00:02:59,163
+Đó là thời nước Mỹ cấm rượu.
+Thay cho chai sâm banh mà bạn
 
 42
-00:05:48,003 --> 00:05:55,742
-thuận giúp ta hiểu vì sao hình ảnh có giá
-trị với chuyến đi. Hai nguồn chưa cho
+00:02:59,163 --> 00:03:04,500
+vẫn hình dung, người ta mang ra
+một chiếc xô bạc đầy đá vụn.
 
 43
-00:05:55,742 --> 00:06:02,598
-biết ai quyết định cuối cùng trên tàu hay
-họ đã bàn với nhau những gì.
+00:03:04,500 --> 00:03:09,587
+Trước buổi lễ, người ta
+biết chiếc tàu bằng một
 
 44
-00:06:03,698 --> 00:06:13,528
-Kho lưu trữ có ảnh mặt dưới một tảng băng
-và ảnh Danenhower bên cửa khoang, với
+00:03:09,587 --> 00:03:14,356
+chữ cái và một con số.
+O-12. Nó từng phục vụ
 
 45
-00:06:13,528 --> 00:06:22,985
-băng bám trên máy khoan. Hãy đọc chú
-thích trước khi nhìn ảnh. Chú thích cho
+00:03:14,356 --> 00:03:19,443
+trong Hải quân Mỹ. Giờ
+đây, nhà thám hiểm người
 
 46
-00:06:22,985 --> 00:06:33,064
-ta biết trong ảnh có gì. Chừng đó chưa đủ
-để gắn hai ảnh với lần lặn ngày 4 tháng
+00:03:19,443 --> 00:03:24,000
+Úc Hubert Wilkins muốn
+đưa nó tới Bắc Cực.
 
 47
-00:06:33,064 --> 00:06:33,313
-9.
+00:03:24,000 --> 00:03:29,362
+Ở Bắc Cực, gió có thể đẩy cả
+những vùng băng mênh mông
 
 48
-00:06:34,413 --> 00:06:44,728
-Quay phim là một phần của thử nghiệm lớn
-hơn. Các nhà khoa học trong đoàn đo nước
+00:03:29,362 --> 00:03:34,528
+đi nơi khác. Một con tàu có
+thể mất hàng giờ tìm lối
 
 49
-00:06:44,728 --> 00:06:55,298
-và lấy mẫu, chẳng hạn sinh vật phù du. Họ
-dùng tàu để tìm hiểu một nơi khó tiếp cận
+00:03:34,528 --> 00:03:39,500
+qua, để rồi khe hở khép
+lại trước khi tàu kịp tới.
 
 50
-00:06:55,298 --> 00:07:05,359
-từ phía trên. Vì thế, một chuyến ngắn
-dưới băng vẫn có ý nghĩa dù Bắc Cực còn ở
+00:03:39,500 --> 00:03:43,898
+Trong khi ấy, ngay bên
+dưới chân bạn, nước
 
 51
-00:07:05,359 --> 00:07:05,741
-xa.
+00:03:43,898 --> 00:03:48,500
+biển vẫn trải dài đúng
+về hướng bạn muốn đi.
 
 52
-00:07:06,841 --> 00:07:13,868
-Ngày 6 tháng 9, khi thời tiết xấu đi
-khiến công việc khoa học khó tiếp tục,
+00:03:48,500 --> 00:03:51,000
+Sao không đi đường ấy?
 
 53
-00:07:13,868 --> 00:07:21,269
-Wilkins kết thúc chuyến đi. Nautilus quay
-về phía nam. Cuối cùng, tàu được đánh
+00:03:51,000 --> 00:03:56,500
+Cứ cho là bạn đã đi đường ấy.
+Nhưng trong lúc bạn còn ở dưới,
 
 54
-00:07:21,269 --> 00:07:28,764
-chìm có chủ đích ngoài khơi Bergen, Na
-Uy. Bản đồ giờ có hai điểm kết khác nhau:
+00:03:56,500 --> 00:04:02,000
+băng lại trôi đến che kín đúng
+nơi bạn định ngoi lên thì sao?
 
 55
-00:07:28,764 --> 00:07:35,884
-Bắc Cực mà tàu không tới và vùng biển Na
-Uy nơi câu chuyện của tàu kết thúc.
+00:04:02,000 --> 00:04:06,250
+Khi lặn, O-12 chạy bằng
+ắc quy. Sớm muộn gì động
 
 56
-00:07:36,984 --> 00:07:47,692
-Hãy nhìn lại mép băng. Lần lặn đầu cho ta
-biết thủy thủ đoàn đã đưa tàu vào rồi lùi
+00:04:06,250 --> 00:04:10,500
+cơ cũng cần không khí để
+chạy và sạc lại ắc quy.
 
 57
-00:07:47,692 --> 00:07:58,141
-ra thế nào. Mốc thứ hai cho biết vì sao
-họ thử vượt qua mép băng lần nữa. Họ muốn
+00:04:10,500 --> 00:04:15,471
+Nếu tàu không phá được
+băng để trồi lên, máy
 
 58
-00:07:58,141 --> 00:08:08,075
-ghi hình lần lặn. Hai ngày để lại hai
-phần khác nhau của câu chuyện. Còn hình
+00:04:15,471 --> 00:04:20,331
+khoan sẽ mở một lỗ thông
+lên mặt băng. Theo
 
 59
-00:08:08,075 --> 00:08:15,170
-nào xác định được ngày, hồ sơ lưu trữ vẫn
-phải trả lời.
+00:04:20,331 --> 00:04:24,971
+dự tính, họ có thể lấy không khí cho thủy
 
 60
-00:08:17,270 --> 00:08:25,170
-Muốn mở hồ sơ tiếp theo, hãy đăng ký. Kho
-lưu trữ vẫn còn nhiều chuyện.
+00:04:24,971 --> 00:04:29,500
+thủ đoàn và chạy động cơ ngay dưới băng.
+
+61
+00:04:29,500 --> 00:04:33,846
+Ở Brooklyn, đám đông nhìn
+rõ từng tấc thân tàu
+
+62
+00:04:33,846 --> 00:04:38,284
+phía trên mặt nước. Nhưng
+một khi Wilkins thành
+
+63
+00:04:38,284 --> 00:04:43,000
+công, trước mắt mọi người
+sẽ chẳng còn gì để thấy.
+
+64
+00:04:43,000 --> 00:04:47,735
+Wilkins hiểu rất rõ chuyện
+ấy. Từ lâu trước khi
+
+65
+00:04:47,735 --> 00:04:52,667
+đưa tàu ngầm lên phương
+Bắc, nghề của ông là mang
+
+66
+00:04:52,667 --> 00:04:57,500
+hình ảnh về từ những nơi
+khán giả không thể tới.
+
+67
+00:04:57,500 --> 00:05:02,100
+Ông từng quay phim chiến
+tranh ở vùng Balkan,
+
+68
+00:05:02,100 --> 00:05:06,400
+từng làm nhiếp ảnh gia
+ở Bắc Cực. Và trong
+
+69
+00:05:06,400 --> 00:05:10,600
+câu chuyện về lần thử thứ hai có một dụng
+
+70
+00:05:10,600 --> 00:05:15,000
+cụ mà ông thành thạo
+chẳng kém ai trên tàu.
+
+71
+00:05:15,000 --> 00:05:16,500
+Một chiếc máy quay phim.
+
+72
+00:05:17,500 --> 00:05:23,196
+Bạn sẽ bố trí người quay phim
+ở đâu? Để anh trên băng thì
+
+73
+00:05:23,196 --> 00:05:28,500
+anh có thể quay cảnh con tàu
+khuất dần. Đưa anh xuống
+
+74
+00:05:28,500 --> 00:05:34,000
+cùng thì anh lại có thể cho
+bạn thấy con tàu đã đi đâu.
+
+75
+00:05:34,000 --> 00:05:38,654
+Ở Mỹ, độc giả tờ New York
+American đang chờ tin độc
+
+76
+00:05:38,654 --> 00:05:43,846
+quyền từ Wilkins. Theo thỏa
+thuận với Hearst Enterprises,
+
+77
+00:05:43,846 --> 00:05:48,500
+việc ghi hình chuyến thám
+hiểm cũng rất quan trọng.
+
+78
+00:05:48,500 --> 00:05:52,796
+Một ngày sau lần họ thử
+lặn trở lại dưới băng,
+
+79
+00:05:52,796 --> 00:05:57,000
+William Randolph Hearst
+gửi điện cho Wilkins.
+
+80
+00:05:57,000 --> 00:06:01,046
+Khi những thước phim
+ấy quan trọng đến thế,
+
+81
+00:06:01,046 --> 00:06:05,000
+bạn đoán Hearst đã đề
+nghị Wilkins làm gì?
+
+82
+00:06:07,000 --> 00:06:11,602
+Tin lớn đầu tiên đến vào tháng
+
+83
+00:06:11,602 --> 00:06:16,500
+Sáu, khi Bắc Cực vẫn còn xa lắm.
+
+84
+00:06:16,500 --> 00:06:18,500
+Nautilus cần được kéo đi.
+
+85
+00:06:18,500 --> 00:06:23,866
+Ngoài Đại Tây Dương, một
+động cơ bị nứt xi lanh. Động
+
+86
+00:06:23,866 --> 00:06:29,233
+cơ còn lại hỏng vì quá tải.
+Ngày 14 tháng 6, Nautilus
+
+87
+00:06:29,233 --> 00:06:34,500
+phát tín hiệu cấp cứu. Chiến
+hạm Mỹ Wyoming đáp lời.
+
+88
+00:06:34,500 --> 00:06:39,127
+Có một quãng thời gian, chiếc tàu được
+
+89
+00:06:39,127 --> 00:06:43,992
+kỳ vọng mở lối mới qua đỉnh thế giới còn
+
+90
+00:06:43,992 --> 00:06:48,500
+chẳng thể tự mình vượt Đại Tây Dương.
+
+91
+00:06:48,500 --> 00:06:53,065
+Bốn ngày sau khi phát tín hiệu
+cấp cứu, thời tiết xấu thêm.
+
+92
+00:06:53,065 --> 00:06:57,630
+Sóng cuốn phăng đài chỉ huy
+trên boong. Hai người rơi xuống
+
+93
+00:06:57,630 --> 00:07:02,500
+biển. Hạ sĩ quan hàng hải Edward
+Clark và kỹ sư Raymond Drakio.
+
+94
+00:07:02,500 --> 00:07:07,500
+Hồi ở New York, biển đã
+cướp đi Willard Grimmer.
+
+95
+00:07:07,500 --> 00:07:11,000
+Clark và Drakio vẫn bám được vào tàu.
+
+96
+00:07:11,000 --> 00:07:16,320
+Họ bò được trở lại boong. Rồi họ chui
+
+97
+00:07:16,320 --> 00:07:21,500
+xuống qua cửa trên nóc tháp chỉ huy.
+
+98
+00:07:21,500 --> 00:07:26,221
+Tôi đã nhắc đến bức ảnh Danenhower mở nắp
+
+99
+00:07:26,221 --> 00:07:30,942
+cửa ấy, bên cạnh mũi khoan đóng băng. Giờ
+
+100
+00:07:30,942 --> 00:07:36,000
+nhìn độ rộng của cái
+cửa, tôi thấy khác hẳn.
+
+101
+00:07:36,000 --> 00:07:40,964
+Giữa Đại Tây Dương, hai
+người đã phải vật lộn
+
+102
+00:07:40,964 --> 00:07:46,144
+để chui vào qua đó. Vài
+tuần sau, câu hỏi sẽ là
+
+103
+00:07:46,144 --> 00:07:51,000
+liệu có ai mở được nó
+để ra ngoài hay không.
+
+104
+00:07:51,000 --> 00:07:55,634
+Họ đưa được tàu đến
+Ireland. Tàu được sửa chữa
+
+105
+00:07:55,634 --> 00:08:00,366
+ở Anh. Đến tháng Tám,
+Nautilus đang men theo bờ
+
+106
+00:08:00,366 --> 00:08:05,000
+biển Na Uy, vẫn còn trục
+trặc với một động cơ.
+
+107
+00:08:05,000 --> 00:08:10,638
+Có lần tàu vừa rời Tromsø
+được vỏn vẹn bảy dặm thì
+
+108
+00:08:10,638 --> 00:08:16,387
+một van nhiên liệu gặp trục
+trặc khiến nó phải dừng
+
+109
+00:08:16,387 --> 00:08:21,804
+lại. Bảy dặm. Một buổi
+chiều dễ nản lòng nếu bạn
+
+110
+00:08:21,804 --> 00:08:27,000
+đang tính xem còn bao xa
+mới tới được cực Bắc.
+
+111
+00:08:27,000 --> 00:08:30,516
+Vậy mà tối 19 tháng 8, cuối cùng
+
+112
+00:08:30,516 --> 00:08:33,500
+họ cũng đã thấy. Biển băng.
+
+113
+00:08:33,500 --> 00:08:38,770
+Một bức ảnh của chuyến đi cho thấy vài
+
+114
+00:08:38,770 --> 00:08:43,905
+người trong đoàn đã làm gì khi có dịp
+
+115
+00:08:43,905 --> 00:08:48,500
+bước ra một tảng băng. Họ đi dạo.
+
+116
+00:08:48,500 --> 00:08:53,267
+Nghe như một niềm vui
+nhỏ bé. Muốn đi hướng
+
+117
+00:08:53,267 --> 00:08:58,358
+nào thì cứ bước về hướng
+ấy. Cứ thế đi tiếp mà
+
+118
+00:08:58,358 --> 00:09:03,125
+chẳng phải nghiêng người
+nhường lối cho ai.
+
+119
+00:09:03,125 --> 00:09:08,000
+Đứng thẳng lưng và dang
+hai cánh tay hết cỡ.
+
+120
+00:09:08,000 --> 00:09:13,086
+Trong những bức ảnh về
+con người thám hiểm Bắc
+
+121
+00:09:13,086 --> 00:09:17,955
+Cực, chính bức này lại
+giúp tôi hình dung rõ
+
+122
+00:09:17,955 --> 00:09:22,500
+nhất cảm giác chật chội trong con tàu ấy.
+
+123
+00:09:22,500 --> 00:09:26,387
+Cho đến lúc ấy, khi có
+thứ gì trục trặc, thủy
+
+124
+00:09:26,387 --> 00:09:30,528
+thủ đoàn thường còn có
+thể lấy cờ lê ra sửa. Rồi
+
+125
+00:09:30,528 --> 00:09:34,500
+Danenhower ra lệnh kiểm
+tra tàu trước khi lặn.
+
+126
+00:09:34,500 --> 00:09:38,608
+Bạn sửa một bộ phận của tàu ngầm bằng
+
+127
+00:09:38,608 --> 00:09:42,500
+cách nào khi chẳng tìm thấy nó đâu?
+
+128
+00:09:42,500 --> 00:09:45,000
+Những cánh lái độ sâu đã biến mất.
+
+129
+00:09:45,000 --> 00:09:49,000
+Thử đặt bàn tay nằm ngang trong dòng nước
+
+130
+00:09:49,000 --> 00:09:53,095
+đang chảy. Hơi chếch
+đầu ngón tay lên, bạn
+
+131
+00:09:53,095 --> 00:09:57,000
+sẽ thấy dòng nước nâng bàn tay mình lên.
+
+132
+00:09:57,000 --> 00:10:02,533
+Những cánh lái nhỏ ấy cũng
+hoạt động gần như vậy trong
+
+133
+00:10:02,533 --> 00:10:08,065
+nước. Giờ thuyền trưởng vẫn
+có thể cho tàu tiến, nhưng
+
+134
+00:10:08,065 --> 00:10:14,000
+việc điều khiển mũi tàu hướng
+lên hay xuống khó hơn nhiều.
+
+135
+00:10:14,000 --> 00:10:19,780
+Wilkins có một nghi ngờ. Theo
+tư liệu của Đại học Bang
+
+136
+00:10:19,780 --> 00:10:24,930
+Ohio, nơi lưu giữ hồ sơ
+của ông, Wilkins nghi có
+
+137
+00:10:24,930 --> 00:10:30,500
+người trong chính thủy thủ
+đoàn đã phá hoại con tàu.
+
+138
+00:10:30,500 --> 00:10:34,710
+Một bộ phận biến mất và mối
+nghi ngờ của một người.
+
+139
+00:10:34,710 --> 00:10:39,000
+Những chứng cứ tôi tìm được
+chỉ đưa chúng ta đến đó.
+
+140
+00:10:39,000 --> 00:10:41,372
+Nhưng thử nghĩ xem, mang theo mối nghi
+
+141
+00:10:41,372 --> 00:10:43,500
+ấy xuống dưới băng thì sẽ thế nào.
+
+142
+00:10:43,500 --> 00:10:48,165
+Giả sử bạn đã đoán đúng.
+Giả sử một người trên
+
+143
+00:10:48,165 --> 00:10:52,632
+tàu muốn giữ nó trên
+mặt nước đến mức đã làm
+
+144
+00:10:52,632 --> 00:10:57,000
+mất thứ giúp nó lặn
+theo cách thông thường.
+
+145
+00:10:57,000 --> 00:11:01,778
+Liệu bạn vẫn muốn ở
+trong con tàu đóng kín
+
+146
+00:11:01,778 --> 00:11:06,444
+ấy, bên dưới một tảng băng, trông cậy vào
+
+147
+00:11:06,444 --> 00:11:11,000
+chính những người ở cùng mình để trở ra?
+
+148
+00:11:11,000 --> 00:11:14,101
+Wilkins vẫn sẵn sàng đi tiếp. Việc
+
+149
+00:11:14,101 --> 00:11:18,000
+Danenhower phải giải
+quyết là làm cách nào.
+
+150
+00:11:18,000 --> 00:11:22,795
+Sáng 26 tháng 8, biển lặng. Các tảng băng
+
+151
+00:11:22,795 --> 00:11:27,591
+nằm sát nhau. Thủy thủ đoàn dành một phần
+
+152
+00:11:27,591 --> 00:11:32,500
+buổi sáng hôm ấy để
+chụp ảnh gần mép băng.
+
+153
+00:11:32,500 --> 00:11:37,473
+Họ đã có ảnh Bắc Cực để mang về. Các nhà
+
+154
+00:11:37,473 --> 00:11:42,447
+khoa học thậm chí còn có cách đem về một
+
+155
+00:11:42,447 --> 00:11:47,784
+phần Bắc Cực. Qua một
+khoang đặc biệt trong
+
+156
+00:11:47,784 --> 00:11:53,000
+tàu ngầm, họ lấy được
+mẫu vật từ đáy biển.
+
+157
+00:11:53,000 --> 00:11:56,791
+Nhưng vẫn còn một bức
+ảnh mà chưa ai trên con
+
+158
+00:11:56,791 --> 00:12:00,500
+tàu ấy có thể chụp được
+trong chuyến đi này.
+
+159
+00:12:00,500 --> 00:12:03,540
+Cảnh nhìn từ trong Nautilus,
+
+160
+00:12:03,540 --> 00:12:07,000
+ngước lên mặt dưới của lớp băng.
+
+161
+00:12:07,000 --> 00:12:08,000
+Ngày 31 tháng 8.
+
+162
+00:12:08,000 --> 00:12:13,647
+Danenhower tìm ra cách khiến
+con tàu chúi về phía trước.
+
+163
+00:12:13,647 --> 00:12:19,097
+Ông có thể thay đổi cách phân
+bố trọng lượng bên trong
+
+164
+00:12:19,097 --> 00:12:24,447
+tàu. Chỉ cần mũi tàu hơi
+chúc xuống, khi chân vịt đẩy
+
+165
+00:12:24,447 --> 00:12:29,500
+tàu tiến tới, phần mũi sẽ
+dẫn cả con tàu đi xuống.
+
+166
+00:12:29,500 --> 00:12:34,941
+Rất nhẹ thôi. Nếu đứng
+trên boong một con tàu
+
+167
+00:12:34,941 --> 00:12:40,500
+nghiêng ở góc ấy, có lẽ
+bạn còn chẳng nhận ra.
+
+168
+00:12:40,500 --> 00:12:42,000
+Vậy mà đủ.
+
+169
+00:12:42,000 --> 00:12:46,000
+Mũi tàu luồn xuống dưới mép một tảng
+
+170
+00:12:46,000 --> 00:12:50,000
+băng trôi. Lớp băng dày gần một mét.
+
+171
+00:12:50,000 --> 00:12:54,884
+Bạn còn nhớ những người
+ra ngoài đi dạo chứ?
+
+172
+00:12:54,884 --> 00:12:59,550
+Có lúc, mặt băng cho
+họ cả một khoảng trời
+
+173
+00:12:59,550 --> 00:13:04,000
+rộng rãi. Còn giờ, băng lại là trần nhà.
+
+174
+00:13:04,000 --> 00:13:09,367
+Wilkins mất bao tháng trời
+mới tới được đây. Rồi ông
+
+175
+00:13:09,367 --> 00:13:14,633
+nghe tiếng cào. Và nghe âm
+thanh ấy, ông tưởng toàn
+
+176
+00:13:14,633 --> 00:13:20,000
+bộ phần kết cấu trên nóc
+tàu đang bung ra từng mảnh.
+
+177
+00:13:20,000 --> 00:13:22,500
+Ông dùng từ “kinh hoàng”.
+
+178
+00:13:24,500 --> 00:13:29,295
+Thủy thủ đoàn kiểm tra những
+chỗ họ có thể nhìn thấy
+
+179
+00:13:29,295 --> 00:13:34,000
+từ bên trong tàu. Họ chưa
+thấy dấu hiệu hư hại nào.
+
+180
+00:13:34,000 --> 00:13:38,000
+Danenhower cho mũi tàu
+chúc xuống thêm một chút.
+
+181
+00:13:38,000 --> 00:13:39,500
+Rồi đi tiếp.
+
+182
+00:13:40,500 --> 00:13:45,316
+Sau khi vượt đại dương
+rồi men dọc bờ biển
+
+183
+00:13:45,316 --> 00:13:50,244
+Na Uy, họ đã tới chặng
+ngắn nhất của chuyến
+
+184
+00:13:50,244 --> 00:13:54,500
+đi. Chưa đầy một mét. Thẳng lên trên.
+
+185
+00:13:54,500 --> 00:13:56,500
+Họ cho máy khoan hoạt động.
+
+186
+00:13:56,500 --> 00:13:58,000
+Trục khoan hỏng.
+
+187
+00:13:59,000 --> 00:14:03,865
+Thuyền trưởng đã đưa tàu lặn
+xuống dù thiếu cánh lái.
+
+188
+00:14:03,865 --> 00:14:09,000
+Giờ không có máy khoan, ông
+có thể đưa họ ra được không?
+
+189
+00:14:09,000 --> 00:14:14,208
+Còn nhớ khoảng nước trống
+mà ta lo sẽ bị băng che
+
+190
+00:14:14,208 --> 00:14:19,313
+mất khi tàu lặn xuống chứ?
+Có một chỗ Danenhower
+
+191
+00:14:19,313 --> 00:14:24,000
+biết cách đó ít lâu mặt
+biển vẫn còn thoáng.
+
+192
+00:14:24,000 --> 00:14:25,500
+Ngay sau lưng ông.
+
+193
+00:14:26,500 --> 00:14:30,500
+Danenhower cho Nautilus
+chạy lùi ra khỏi gầm băng.
+
+194
+00:14:30,500 --> 00:14:35,534
+Thoát ra theo cách ấy
+có một điều lạ. Phần
+
+195
+00:14:35,534 --> 00:14:40,567
+ra khỏi gầm băng đầu
+tiên hẳn là đuôi tàu.
+
+196
+00:14:40,567 --> 00:14:45,835
+Còn cửa tháp chỉ huy ở
+xa hơn về phía trước.
+
+197
+00:14:45,835 --> 00:14:50,635
+Sẽ có một thoáng, phía trên một phần con
+
+198
+00:14:50,635 --> 00:14:55,200
+tàu đã là bầu trời, còn nếu ai đó trèo
+
+199
+00:14:55,200 --> 00:15:00,000
+lên qua cửa ấy thì trên đầu vẫn là băng.
+
+200
+00:15:00,000 --> 00:15:04,966
+Còn mũi tàu, phần mà họ
+đã chật vật đưa xuống
+
+201
+00:15:04,966 --> 00:15:09,500
+dưới băng, lại là phần thoát ra sau cùng.
+
+202
+00:15:09,500 --> 00:15:14,156
+Mép băng lại lướt qua mũi tàu. Lần
+
+203
+00:15:14,156 --> 00:15:19,078
+đầu, nó báo rằng họ đã làm được. Lần
+
+204
+00:15:19,078 --> 00:15:24,000
+thứ hai, nó báo rằng họ đã thoát ra.
+
+205
+00:15:24,000 --> 00:15:29,134
+Giờ đây thủy thủ đoàn có
+thể kể cho bạn nghe âm
+
+206
+00:15:29,134 --> 00:15:34,160
+thanh dưới băng. Danenhower
+có thể chỉ cho bạn
+
+207
+00:15:34,160 --> 00:15:38,866
+cách xuống đó. Còn ảnh
+chụp con tàu bên mép
+
+208
+00:15:38,866 --> 00:15:44,000
+băng thì họ đã có thể
+chụp từ nhiều ngày trước.
+
+209
+00:15:44,000 --> 00:15:49,615
+Nhưng hãy thử hình dung
+bạn mở tờ báo ở New York
+
+210
+00:15:49,615 --> 00:15:55,000
+ra và thấy ảnh Nautilus
+nổi bên một tảng băng.
+
+211
+00:15:55,000 --> 00:15:59,089
+Cần thêm điều gì để bạn
+tin rằng chỉ vài phút
+
+212
+00:15:59,089 --> 00:16:03,000
+trước đó, nó còn nằm
+bên dưới tảng băng ấy?
+
+213
+00:16:03,000 --> 00:16:08,000
+Bốn ngày sau, ngày 4 tháng 9, đoàn
+thám hiểm lại thử một lần nữa.
+
+214
+00:16:08,000 --> 00:16:12,655
+Niên biểu của Hội Triết
+học Hoa Kỳ ghi rõ một lý
+
+215
+00:16:12,655 --> 00:16:17,500
+do khiến họ quay lại. Họ
+muốn ghi hình chuyến lặn.
+
+216
+00:16:17,500 --> 00:16:21,822
+Một bức ảnh cho bạn một khoảnh khắc. Với
+
+217
+00:16:21,822 --> 00:16:26,039
+máy quay, bạn có thể giữ mép băng trong
+
+218
+00:16:26,039 --> 00:16:30,361
+khuôn hình và để khán giả nhìn những mét
+
+219
+00:16:30,361 --> 00:16:35,000
+cuối cùng của chiếc tàu
+khuất dần bên dưới.
+
+220
+00:16:35,000 --> 00:16:39,896
+Hãy hình dung bạn ngồi
+trong rạp tối. Bạn thấy
+
+221
+00:16:39,896 --> 00:16:44,896
+mũi tàu lặn xuống. Giờ
+thì đuôi tàu cũng khuất.
+
+222
+00:16:44,896 --> 00:16:50,000
+Trong chốc lát, cả màn
+ảnh chỉ còn băng và nước.
+
+223
+00:16:50,000 --> 00:16:53,064
+Bao lâu thì bạn bắt đầu
+
+224
+00:16:53,064 --> 00:16:56,000
+ngóng con tàu trở lên?
+
+225
+00:16:56,000 --> 00:16:59,500
+Đó là cảnh tôi rất muốn được xem. Tôi
+
+226
+00:16:59,500 --> 00:17:03,000
+chưa thể nói họ đã quay được cảnh ấy.
+
+227
+00:17:03,000 --> 00:17:08,770
+Hồ sơ ghi nhận một lần thử.
+Họ đi được bao xa thì không
+
+228
+00:17:08,770 --> 00:17:14,436
+thấy ghi. Và sau hai bức ảnh
+lúc đầu, tôi vẫn đang tìm
+
+229
+00:17:14,436 --> 00:17:20,000
+một cuộn phim có thể xác
+định là quay ngày 4 tháng 9.
+
+230
+00:17:20,000 --> 00:17:25,500
+Vậy ai muốn có cảnh quay ấy đến
+mức sẵn sàng thử lại? Người
+
+231
+00:17:25,500 --> 00:17:31,000
+đầu tiên tôi nghĩ tới là ông
+chủ tờ báo sẽ đăng câu chuyện.
+
+232
+00:17:31,000 --> 00:17:32,500
+William Randolph Hearst.
+
+233
+00:17:34,500 --> 00:17:38,500
+Rồi tôi đọc đến mục ngày 5 tháng 9.
+
+234
+00:17:39,500 --> 00:17:43,540
+Hearst gửi điện cho Wilkins.
+Mùa thám hiểm Bắc Cực
+
+235
+00:17:43,540 --> 00:17:47,500
+đang trôi qua rất nhanh.
+Ông giục Wilkins trở về.
+
+236
+00:17:47,500 --> 00:17:50,811
+Đó là ngày ngay sau khi họ
+
+237
+00:17:50,811 --> 00:17:54,000
+thử quay phim chuyến lặn.
+
+238
+00:17:54,000 --> 00:17:58,213
+Tôi cứ mải nghĩ đến người chờ cuộn
+
+239
+00:17:58,213 --> 00:18:02,787
+phim ở New York mà quên mất một người
+
+240
+00:18:02,787 --> 00:18:07,000
+ngay ở đầu bên kia của câu chuyện.
+
+241
+00:18:07,000 --> 00:18:10,053
+Và trên tàu còn ai từng kiếm
+
+242
+00:18:10,053 --> 00:18:13,000
+sống sau ống kính máy quay?
+
+243
+00:18:13,000 --> 00:18:17,333
+Hubert Wilkins. Ta không
+biết ai là người đầu tiên
+
+244
+00:18:17,333 --> 00:18:21,667
+đề nghị thử lặn lần nữa.
+Nhưng trong hai người ấy,
+
+245
+00:18:21,667 --> 00:18:26,000
+chỉ Wilkins từng nghe tiếng
+băng cào trên nóc tàu.
+
+246
+00:18:26,000 --> 00:18:31,612
+Ngày 6 tháng 9, thời tiết khiến
+việc tiếp tục nghiên cứu trở
+
+247
+00:18:31,612 --> 00:18:37,500
+nên quá khó khăn. Wilkins quyết
+định kết thúc chuyến thám hiểm.
+
+248
+00:18:37,500 --> 00:18:42,452
+Ngày hôm sau lại có thêm
+một mẩu tin từ phương Bắc.
+
+249
+00:18:42,452 --> 00:18:47,500
+Một cơn bão đã cuốn mất cột
+ăng ten vô tuyến của họ.
+
+250
+00:18:47,500 --> 00:18:52,000
+Ngay cả trên đường về, con tàu
+vẫn cứ mất dần từng bộ phận.
+
+251
+00:18:52,000 --> 00:18:56,776
+Họ về đến Bergen, Na Uy. Thủy thủ đoàn
+
+252
+00:18:56,776 --> 00:19:01,184
+mỗi người một ngả. Cuối năm ấy, một
+
+253
+00:19:01,184 --> 00:19:05,714
+đoàn tàu đi cùng Nautilus đến nơi nó
+
+254
+00:19:05,714 --> 00:19:10,000
+sẽ thực hiện chuyến lặn cuối cùng.
+
+255
+00:19:10,000 --> 00:19:14,713
+Lần này, chẳng còn khó khăn gì để đưa nó
+
+256
+00:19:14,713 --> 00:19:20,000
+xuống sâu. Người ta mở
+van cho nước tràn vào.
+
+257
+00:19:20,000 --> 00:19:23,000
+Họ để nó nằm lại dưới đáy biển.
+
+258
+00:19:23,000 --> 00:19:28,327
+Hai mươi bảy năm sau ngày
+đám đông tụ họp ở Brooklyn,
+
+259
+00:19:28,327 --> 00:19:32,963
+một tin từ Bắc Cực truyền
+về. Với những ai còn
+
+260
+00:19:32,963 --> 00:19:37,500
+nhớ con tàu cũ, tin ấy
+hẳn nghe thật khó tin.
+
+261
+00:19:37,500 --> 00:19:42,000
+Một chiếc tàu ngầm đã đi
+qua ngay dưới điểm cực Bắc.
+
+262
+00:19:42,000 --> 00:19:44,000
+Tên nó là Nautilus.
+
+263
+00:19:45,000 --> 00:19:49,761
+Một con tàu khác. Một thủy thủ đoàn
+khác. Chiếc này chạy bằng năng
+
+264
+00:19:49,761 --> 00:19:54,310
+lượng hạt nhân. Ngày 3 tháng 8
+năm 1958, chiếc Nautilus đời sau
+
+265
+00:19:54,310 --> 00:19:59,000
+đã làm được điều Wilkins từng mong
+thực hiện với con tàu của ông.
+
+266
+00:19:59,000 --> 00:20:02,500
+Wilkins vẫn còn sống khi điều ấy xảy ra.
+
+267
+00:20:02,500 --> 00:20:06,547
+Thậm chí còn có một bức ảnh
+chụp ông vào mùa thu năm ấy.
+
+268
+00:20:06,547 --> 00:20:10,595
+Ngày 18 tháng 10 năm 1958.
+Ông ở trên một chiếc tàu ngầm
+
+269
+00:20:10,595 --> 00:20:14,500
+hạt nhân khác, bên cạnh chỉ
+huy của nó, James Calvert.
+
+270
+00:20:14,500 --> 00:20:18,053
+Lần này, khi đọc chú thích
+
+271
+00:20:18,053 --> 00:20:22,000
+ảnh, tôi ghi lại tên con tàu.
+
+272
+00:20:22,000 --> 00:20:22,500
+Skate.
+
+273
+00:20:23,500 --> 00:20:27,198
+Hơn sáu tuần sau, Hubert Wilkins
+
+274
+00:20:27,198 --> 00:20:30,000
+qua đời ở tuổi bảy mươi.
+
+275
+00:20:30,000 --> 00:20:34,224
+Lần đầu tiên trong câu chuyện này, tôi có
+
+276
+00:20:34,224 --> 00:20:38,851
+được điều mình tìm từ
+đầu. Hai bức ảnh có thể
+
+277
+00:20:38,851 --> 00:20:43,376
+xếp theo thứ tự. Mỗi
+bức có một ngày cụ thể.
+
+278
+00:20:43,376 --> 00:20:47,500
+Và một cái tên nối hai bức ảnh với nhau.
+
+279
+00:20:47,500 --> 00:20:52,285
+Trong bộ sưu tập của Đại học
+Bang Ohio còn có một bức
+
+280
+00:20:52,285 --> 00:20:56,892
+ảnh khác. Một thủy thủ đoàn
+đang tụ họp làm lễ. Hai
+
+281
+00:20:56,892 --> 00:21:01,500
+bức ảnh được chụp cách nhau
+gần như đúng năm tháng.
+
+282
+00:21:01,500 --> 00:21:03,500
+Ngày 17 tháng 3 năm 1959.
+
+283
+00:21:03,500 --> 00:21:07,500
+Chiếc tàu ngầm vừa trồi lên xuyên qua
+
+284
+00:21:07,500 --> 00:21:11,605
+lớp băng ở điểm cực Bắc. Và trong dòng
+
+285
+00:21:11,605 --> 00:21:15,500
+chú thích là cái tên tôi đã ghi lại.
+
+286
+00:21:15,500 --> 00:21:16,000
+Skate.
+
+287
+00:21:17,000 --> 00:21:20,000
+Họ đang làm lễ tưởng niệm.
+
+288
+00:21:23,000 --> 00:21:28,795
+Chính con tàu Wilkins đã lên thăm
+hồi tháng Mười đã đưa tro cốt
+
+289
+00:21:28,795 --> 00:21:34,500
+ông tới điểm cực Bắc. Thủy thủ
+đoàn rải tro ông trên mặt băng.
+
+290
+00:21:34,500 --> 00:21:37,750
+Tôi đi tìm hình ảnh một chiếc
+
+291
+00:21:37,750 --> 00:21:41,000
+tàu ngầm lặn xuống dưới băng.
+
+292
+00:21:41,000 --> 00:21:44,362
+Bức ảnh đọng lại trong
+tôi là hình ảnh những
+
+293
+00:21:44,362 --> 00:21:47,500
+người đã xuyên qua lớp băng ấy để đi lên.
+
+294
+00:21:47,500 --> 00:21:51,500
+Họ đã đưa Wilkins đi nốt
+quãng đường còn lại.
+
+295
+00:21:53,500 --> 00:21:57,197
+Nếu muốn mở hồ sơ tiếp
+theo, hãy đăng ký kênh.
+
+296
+00:21:57,197 --> 00:22:00,500
+Kho lưu trữ vẫn còn rất nhiều câu chuyện.

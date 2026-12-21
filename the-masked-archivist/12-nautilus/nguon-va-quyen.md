@@ -1,4 +1,4 @@
-# Sources and rights · Episode 12 · V1.1
+# Sources and rights · Episode 12 · V2.4
 
 | ID | Source | Claim and limit |
 |---|---|---|
@@ -9,18 +9,6 @@
 | S5 | [Ohio State University Libraries · Danenhower at the hatch](https://library.osu.edu/site/nautilus/arctic-dive/nggallery/image/wilkins33_13_1-2/) | Image 8 of 9. Caption confirms ice on the drill. The asset is not assigned to August 31 or September 4. |
 | S6 | [The-Masked-Archivist-Official.png](https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk) | Approved identity asset. Use at first identification and end card. |
 | S7 | [Ohio State University Libraries · Afterwards](https://library.osu.edu/under-the-north-pole/afterwards) | Deliberate scuttling off Bergen. OSU dates it November 30 while the APS photo-collection description gives November 20. VO uses neither exact date. |
+| S8 | [OSU • Hero or Fool](https://library.osu.edu/site/nautilus/hero-or-fool/) | Hearst news rights. Do not infer an order to dive. |
 
-## Comparison with existing video coverage
-
-[Mustard](https://www.youtube.com/watch?v=8AbtCE-sePc) and [AeroFan](https://www.youtube.com/watch?v=UJMiSKSezz0) package the case as a broad history of the expedition. Comparison here covers titles and descriptions. Opening frames and full VO unverified. Both videos are reference-only assets. Neither video supplies the historical claims in this draft.
-
-## Asset and audio status
-
-- Source photographs and archival film are reference-only until individual terms, resolution and attribution are checked. The opening, dive and drill use original labelled diagrams. Do not date the hatch image from the chapter in which it appears.
-- The official PNG is linked in cue 1.3. Request access internally if the link denies the editor, or use the documented wordmark fallback for rough cut.
-- BGM-INV-001 · [Evidence Board](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-INV-001_evidence-board.mp3). BGM-RES-001 · [Return to the Window](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-RES-001_return-to-the-window.mp3). Paths match the project music catalogue. Verify playback and applicable rights before export. If unavailable, use dry narration and room tone as indicated.
-- No original under-ice audio has been verified. Any sound texture is editorial.
-
-## Phương án bàn giao 1.0
-
-Đồ họa tự dựng là phương án chính. Chỉ thay bằng ảnh hoặc phim lưu trữ khi xác nhận quyền và chú thích. Nếu link nhạc không mở hoặc quyền chưa rõ, dùng phương án lời thu và room tone trong từng cue.
+S1 covers Atlantic incidents and dates. S2 gallery also indexes the floe and crew. S7 covers Skate. Verify each catalog caption, file and license before use. Never give the two opening images a dive date. Keep the 1931 dive separate from the September 4 filming attempt. Recreate no fake primary documents. Treat all added sounds as designed. See Music.md for owner declaration.
