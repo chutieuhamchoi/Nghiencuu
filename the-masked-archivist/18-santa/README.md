@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 18 • v1.1
+# The Masked Archivist • Tập 18 • v1.2
 
 Why Did We All Agree to Pretend Santa Is Real?
 
@@ -33,9 +33,9 @@ BGM-RES-001 • Return to the Window • https://chutieuhamchoi.github.io/Nghien
 - Chương 9. [Nghiên cứu 1994](https://pubmed.ncbi.nlm.nih.gov/7842832/) và [Mills và cộng sự](https://pubmed.ncbi.nlm.nih.gov/37956037/) — dựa trên tóm tắt. Không khái quát cho mọi gia đình. Câu chuyện người mẹ muốn có thêm một năm là góc nhìn sáng tạo.
 - Chương 10. Giữ 2 giây sau “So you switch the pen to your other hand.” Để im 2 giây sau “And become him.” trước CTA. Không cần lời giải thích thêm. Chưa thu âm, chưa kiểm quyền hình.
 
-## Hồ sơ dựng hình V1.1
+## Hồ sơ dựng hình V1.2
 
-Mở Review.html ngoại tuyến để chạy thử bằng chữ. Visual-Plan.csv chia 69 cue thành 209 cảnh theo mili giây. AI-Video-Prompts.md và AI-Still-Prompts.md dùng cùng mã cue. Character-Consistency.md khóa bối cảnh. Visual-Audit.md thống kê dự kiến, Visual-Input.json dùng khi kiểm lại. Chưa tạo 144 clip hoặc 34 ảnh AI. Hình nhận diện có sẵn. Không sử dụng ảnh tư liệu bên ngoài vì chưa có tệp xác nhận quyền.
+Mở Review.html ngoại tuyến để chạy thử bằng chữ. Visual-Plan.csv chia 69 cue thành 229 cảnh theo mili giây. AI-Video-Prompts.md và AI-Still-Prompts.md dùng cùng mã cue. Character-Consistency.md khóa bối cảnh. Visual-Audit.md thống kê dự kiến, Visual-Input.json dùng khi kiểm lại. Chưa tạo 20 clip hoặc 158 ảnh AI. Hình nhận diện có sẵn. Không sử dụng ảnh tư liệu bên ngoài vì chưa có tệp xác nhận quyền.
 
 ## Ba đoạn cần xem trước khi dựng
 
@@ -46,3 +46,7 @@ Mở Review.html ngoại tuyến để chạy thử bằng chữ. Visual-Plan.cs
 ## Rà nhịp
 
 C22–29 chuyển sớm sang câu hỏi của Virginia, hạn chế thời gian đọc báo. C38 vào truyền thuyết bằng câu hỏi giấu tên, giữ nhãn Myra. C56–57 tránh đọc số liệu như báo cáo, cho hình quay lại chữ S. Khi có Analytics đối chiếu các điểm này. Chưa duyệt hình render, giấy phép đầu ra AI hoặc bản thu. Quyền Suno theo thông tin chủ kênh cung cấp. Khóa lại sau khi dựng thật.
+
+## Ngân sách V1.2
+
+Đọc Budget.md trước khi tạo 20 clip × 5 giây. Ghi cả phí tạo lỗi vào Render-Log.csv. Dùng Motion-Map.csv để dựng ảnh bằng keyframe, không dùng image-to-video. V19 đổi tay đúng một lần, giữ khung cuối rồi nối V20 bằng tay trái. Lời dẫn, mốc âm thanh và phụ đề giữ nguyên V1.1.
