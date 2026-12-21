@@ -128,13 +128,21 @@ Từ đề cương, chọn phương tiện kể cho từng hành động. Dùng 
 
 | Loại | Mục tiêu | Giới hạn |
 |---|---:|---:|
-| AI_VIDEO • video AI chân thực | 60% | ít nhất 50% |
-| AI_STILL • ảnh AI có chuyển động máy | 15% | tối đa 20% |
+| AI_VIDEO • video AI chân thực | theo nhu cầu | 3–5 giây mỗi clip, tối đa 100 giây mỗi tập |
+| AI_STILL • ảnh AI có chuyển động máy | theo nhu cầu | linh hoạt |
 | ARCHIVE • tư liệu thật | 10% | linh hoạt |
 | GRAPHIC • đồ họa và sơ đồ | 12% | tối đa 20% |
 | TEXT_BRAND • chữ riêng và nhận diện | 3% | tối đa 5% |
 
 Tính theo thời lượng, không làm tròn trước khi so ngưỡng. Chia cue ghép thành các cảnh liên tiếp. Chọn một lớp hình chính khi chồng chữ. Không cộng phương án dự phòng. Tách kế hoạch và tệp có thật. Gắn nhãn Reconstruction cho tái dựng sự kiện, Illustration cho cảnh giả định. Không tạo chứng cứ giả.
+
+**TMA · tối đa 100 giây video AI mỗi tập.** Không có tỷ lệ tối thiểu và không cần dùng hết. Mỗi clip 3–5 giây. 20 × 5 giây chỉ là ví dụ. Chọn cảnh mà hành động thực sự thay đổi câu chuyện như cú va chạm, phản ứng, khoảnh khắc quyết định hoặc hình ảnh trở lại với ý nghĩa khác. Ghi lý do, câu neo và mốc vào ra. Xen kẽ từ mở đầu đến kết, tránh xếp dồn hoặc chia đều máy móc. Giữ nguyên lời thu, nhạc, phụ đề và độ dài nếu chỉ đổi hình.
+
+Dùng ảnh AI chân thực cho phần còn lại cùng tư liệu, đồ họa và nhận diện. Không giới hạn tỷ lệ ảnh. Mỗi ảnh có mã P, prompt tiếng Anh, negative prompt, góc máy, ánh sáng, bối cảnh, nhân vật, khoảng trống cắt hình và phương án thay thế. Mô tả điểm đầu, cuối, hướng, tốc độ và chủ thể cần nhấn khi zoom, pan, đổi nét hoặc tách lớp trong phần mềm dựng. Đổi góc hay thêm chi tiết khi ảnh bị giữ quá lâu. Khung cuối giữ tĩnh tính riêng vào AI_STILL. Image-to-video và chuyển động do mô hình sinh tính vào AI_VIDEO.
+
+Kiểm hai trần riêng biệt, đều 100 giây. Cộng chính xác thời lượng AI_VIDEO trên timeline và tổng giây tính phí kể cả làm tròn theo gói, biến thể, kéo dài và lượt lỗi. Trước mỗi lượt, cộng chi phí đã phát sinh với phần dự kiến còn lại. Nếu vượt, thay cảnh ít quan trọng bằng ảnh hoặc tư liệu trước khi tạo. Không tự tạo lại. Không dùng phê duyệt tỷ lệ để vượt trần. Khi thay hồ sơ đã duyệt, sao lưu riêng và so SHA-256 trước khi sửa, tăng phiên bản, giữ ZIP cũ.
+
+Bàn giao thêm Budget.md (lý do và thứ tự ưu tiên), AI-Still-Prompts.md khi dùng ảnh gốc, Motion-Map.csv và Render-Log.csv. Mỗi cảnh một dòng Motion-Map.csv theo thứ tự shots với ID,Cue,Start,End,Seconds,Source,Type,Edit,On. Mốc mm:ss.mmm. Clip có ID V01, V02… riêng. Render-Log.csv gồm Clip,Cue,Planned seconds,Actual billed seconds incl errors,Status,Asset. Ghi một dòng mỗi clip, Planned seconds là giây tính phí dự kiến còn lại, ít nhất bằng độ dài clip chưa tạo. Cập nhật lũy kế giây đã tính phí, kể cả khi đổi sang ảnh. Đặt READY khi đã có tệp, FALLBACK khi bỏ clip (giữ dòng chi phí, bỏ video khỏi timeline), cả hai ghi 0 giây còn lại. PLANNED khi chưa xong. Hồ sơ không dùng video vẫn giữ tiêu đề sổ và các khoản đã mất. Rà thủ công hóa đơn, quyền và tính chân thực. Ví dụ cũ chỉ tham khảo nội dung.
 
 ### Tạo hồ sơ trong thư mục nháp riêng
 

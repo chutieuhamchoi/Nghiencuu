@@ -111,3 +111,11 @@ Mục 9 là nhận định tổng thể. Mục 10 bằng tổng mục 1–9 chia
 ## Chọn hình ngay từ đề cương
 
 Ghi loại hình dự kiến và số giây cho mỗi cảnh. Bám hành động và cảm xúc, dùng sơ đồ cho điều cần giải thích. Trước khi khóa, theo [quy trình kiểm tra hình ảnh](quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md#nghiệm-thu-hình-ảnh-trước-bàn-giao). Không xuất hồ sơ chính thức nếu thiếu kiểm tra tự động hoặc rà thủ công.
+
+## Ngân sách từ đề cương
+
+**TMA · tối đa 100 giây video AI mỗi tập.** Không có tỷ lệ tối thiểu và không cần dùng hết. Mỗi clip 3–5 giây. 20 × 5 giây chỉ là ví dụ. Chọn cảnh mà hành động thực sự thay đổi câu chuyện như cú va chạm, phản ứng, khoảnh khắc quyết định hoặc hình ảnh trở lại với ý nghĩa khác. Ghi lý do, câu neo và mốc vào ra. Xen kẽ từ mở đầu đến kết, tránh xếp dồn hoặc chia đều máy móc. Giữ nguyên lời thu, nhạc, phụ đề và độ dài nếu chỉ đổi hình.
+
+Dùng ảnh AI chân thực cho phần còn lại cùng tư liệu, đồ họa và nhận diện. Không giới hạn tỷ lệ ảnh. Mỗi ảnh có mã P, prompt tiếng Anh, negative prompt, góc máy, ánh sáng, bối cảnh, nhân vật, khoảng trống cắt hình và phương án thay thế. Mô tả điểm đầu, cuối, hướng, tốc độ và chủ thể cần nhấn khi zoom, pan, đổi nét hoặc tách lớp trong phần mềm dựng. Đổi góc hay thêm chi tiết khi ảnh bị giữ quá lâu. Khung cuối giữ tĩnh tính riêng vào AI_STILL. Image-to-video và chuyển động do mô hình sinh tính vào AI_VIDEO.
+
+Kiểm hai trần riêng biệt, đều 100 giây. Cộng chính xác thời lượng AI_VIDEO trên timeline và tổng giây tính phí kể cả làm tròn theo gói, biến thể, kéo dài và lượt lỗi. Trước mỗi lượt, cộng chi phí đã phát sinh với phần dự kiến còn lại. Nếu vượt, thay cảnh ít quan trọng bằng ảnh hoặc tư liệu trước khi tạo. Không tự tạo lại. Không dùng phê duyệt tỷ lệ để vượt trần. Khi thay hồ sơ đã duyệt, sao lưu riêng và so SHA-256 trước khi sửa, tăng phiên bản, giữ ZIP cũ.
