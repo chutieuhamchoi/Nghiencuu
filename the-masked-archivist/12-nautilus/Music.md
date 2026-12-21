@@ -1,4 +1,4 @@
-# Music • 12 • V2.4
+# Music • 12 • V2.5
 
 Follow Audio column per cue. Exit at first cue with a different bed or VO only. Fade in 1 s, out 2 s within range. Fallback VO and room tone. No looping. Owner confirmed Suno Pro at catalog snapshot 5024de5. No independent clearance or mix audition. Track times are ceilings.
 

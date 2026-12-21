@@ -1,8 +1,8 @@
 # Why Risk Taking a Damaged Submarine Back Under the Arctic Ice?
 
-The Masked Archivist · 12 · V2.4 · FOUR DAYS LATER
+The Masked Archivist · 12 · V2.5 · FOUR DAYS LATER
 
-English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreations labeled. No authentic underwater sound assumed.
+20 unique five-second clips only. Use Motion-Map.csv for exact cuts. All still movement in editor. English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreations labeled. No authentic underwater sound assumed.
 
 ## 00:00 The way out
 
@@ -10,55 +10,55 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** The men inside Nautilus could hear the Arctic scraping across the roof.
 
-**Picture** Track a nervous vibration along a curved overhead rib • S1, S2 • Visual-Plan.csv C001  
+**Picture** 00:00.000 V01 Close on two overhead steel ribs. A small drop trembles on a rivet as contact travels overhead, then falls. Steel stays intact. Hold the camera still to make the tremor visible. / 00:05.000 V01-hold Hold last clean frame from V01 • S1, S2 • Motion-Map.csv C001  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window • subdued steel friction, designed sound only  
 **Exit on** Three feet of ice above their heads.  
-**Fallback** Original ink illustration • Track a nervous vibration along a curved overhead rib • label Illustration  
+**Fallback** Use a single original illustration of Close on two overhead steel ribs with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C002 · 00:00:05,333 – 00:00:09,444
 
 **On** Three feet of ice above their heads.
 
-**Picture** Tilt from dark water to a solid ice ceiling • S1, S2 • Visual-Plan.csv C002  
+**Picture** 00:05.333 P001 P001 • Establish a clear wide composition. Tilt from dark water to a solid ice ceiling • Pan left to right 5% at 111%, steady horizon • S1, S2 • Motion-Map.csv C002  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window • [PAUSE] 1 s. During pause hold final composition, no new action.  
 **Exit on** Their ice drill had failed. They’d already lost their usual way of diving.  
-**Fallback** Original ink illustration • Tilt from dark water to a solid ice ceiling • label Illustration  
+**Fallback** Original shaded sketch for P001 • Establish a clear wide composition. Tilt from dark water to a solid ice ceiling  
 **Rights** Original planned. Review output before publication.
 
 ### C003 · 00:00:09,444 – 00:00:15,222
 
 **On** Their ice drill had failed. They’d already lost their usual way of diving.
 
-**Picture** Rack focus from idle drill coupling to hands near a brass wheel • S1, S2 • Visual-Plan.csv C003  
+**Picture** 00:09.444 P002 P002 • Establish a clear wide composition. Rack focus from idle drill coupling to hands near a brass wheel • Pull back 112→101% to reveal surroundings • S1, S2 • Motion-Map.csv C003  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** Slowly, they backed out into open water.  
-**Fallback** Original ink illustration • Rack focus from idle drill coupling to hands near a brass wheel • label Illustration  
+**Fallback** Original shaded sketch for P002 • Establish a clear wide composition. Rack focus from idle drill coupling to hands near a brass wheel  
 **Rights** Original planned. Review output before publication.
 
 ### C004 · 00:00:15,222 – 00:00:18,333
 
 **On** Slowly, they backed out into open water.
 
-**Picture** Follow the stern sliding out into light • S1, S2 • Visual-Plan.csv C004  
+**Picture** 00:15.222 P003 P003 • Establish a clear wide composition. Follow the stern sliding out into light • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S2 • Motion-Map.csv C004  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** They were clear of the ice.  
-**Fallback** Original ink illustration • Follow the stern sliding out into light • label Illustration  
+**Fallback** Original shaded sketch for P003 • Establish a clear wide composition. Follow the stern sliding out into light  
 **Rights** Original planned. Review output before publication.
 
 ### C005 · 00:00:18,333 – 00:00:22,000
 
 **On** They were clear of the ice.
 
-**Picture** Hold on clear water widening at the floe edge • S1, S2 • Visual-Plan.csv C005  
+**Picture** 00:18.333 P004 P004 • Establish a clear wide composition. Hold on clear water widening at the floe edge • Rack focus from foreground to background using two blur masks • S1, S2 • Motion-Map.csv C005  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window • [PAUSE] 1 s. During pause hold final composition, no new action.  
 **Exit on** Four days later, they tried to go back under.  
-**Fallback** Original ink illustration • Hold on clear water widening at the floe edge • label Illustration  
+**Fallback** Original shaded sketch for P004 • Establish a clear wide composition. Hold on clear water widening at the floe edge  
 **Rights** Original planned. Review output before publication.
 
 ### C006 · 00:00:22,000 – 00:00:27,000
@@ -76,11 +76,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** What could possibly be worth hearing that sound again?
 
-**Picture** Linger on the same overhead rib as vibration fades • S1, S2 • Visual-Plan.csv C007  
+**Picture** 00:27.000 V02 From below the floe, move with the dark bow toward a thin margin of daylight. Stop just short of the edge. A visual question, not footage of a second dive. • S1, S2 • Motion-Map.csv C007  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window • [PAUSE] 1 s. During pause hold final composition, no new action.  
 **Exit on** I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.  
-**Fallback** Original ink illustration • Linger on the same overhead rib as vibration fades • label Illustration  
+**Fallback** Use a single original illustration of From below the floe, move with the dark bow toward a thin margin of daylight with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C008 · 00:00:32,000 – 00:00:41,000
@@ -153,44 +153,44 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** That’s the day they tried to go back under. And of all the things they carried north, one piece of equipment helps explain why.
 
-**Picture** Slide a closed equipment case into view • S1, S2 • Visual-Plan.csv C014  
+**Picture** 01:32.000 P005 P005 • Establish a clear wide composition. Slide a closed equipment case into view • Scale 107→101%, hold final 0.5 s / 01:38.000 P005 P005 • Establish a clear wide composition. Slide a closed equipment case into view • Pan right to left 4% at 110%, end on center • S1, S2 • Motion-Map.csv C014  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** It couldn’t steer the boat. It couldn’t get them a single breath of air. And most of the people it was there for were thousands of miles away.  
-**Fallback** Original ink illustration • Slide a closed equipment case into view • label Illustration  
+**Fallback** Original shaded sketch for P005 • Establish a clear wide composition. Slide a closed equipment case into view  
 **Rights** Original planned. Review output before publication.
 
 ### C015 · 00:01:44,000 – 00:01:58,000
 
 **On** It couldn’t steer the boat. It couldn’t get them a single breath of air. And most of the people it was there for were thousands of miles away.
 
-**Picture** Track a latch still shut on the case • S1, S2 • Visual-Plan.csv C015  
+**Picture** 01:44.000 P006 P006 • Establish a clear wide composition. Track a latch still shut on the case • Pan left to right 5% at 111%, steady horizon / 01:51.000 P006 P006 • Establish a clear wide composition. Track a latch still shut on the case • Pull back 112→101% to reveal surroundings • S1, S2 • Motion-Map.csv C015  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** Imagine being one of those people. What would you need to see before you’d believe somebody had actually taken a submarine under the Arctic ice?  
-**Fallback** Original ink illustration • Track a latch still shut on the case • label Illustration  
+**Fallback** Original shaded sketch for P006 • Establish a clear wide composition. Track a latch still shut on the case  
 **Rights** Original planned. Review output before publication.
 
 ### C016 · 00:01:58,000 – 00:02:10,500
 
 **On** Imagine being one of those people. What would you need to see before you’d believe somebody had actually taken a submarine under the Arctic ice?
 
-**Picture** Observe distant floe from shore level • S1, S2 • Visual-Plan.csv C016  
+**Picture** 01:58.000 P007 P007 • Establish a clear wide composition. Observe distant floe from shore level • Mask foreground, shift 1.5% against fixed background, no edge fill / 02:04.250 P007 P007 • Establish a clear wide composition. Observe distant floe from shore level • Drift upward 4% at 110%, soften the far plane • S1, S2 • Motion-Map.csv C016  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** By September, the crew knew exactly what the ocean could do to a man on that boat. They’d already lost one of their own. And they’d come within a handhold of losing two more.  
-**Fallback** Original ink illustration • Observe distant floe from shore level • label Illustration  
+**Fallback** Original shaded sketch for P007 • Establish a clear wide composition. Observe distant floe from shore level  
 **Rights** Original planned. Review output before publication.
 
 ### C017 · 00:02:10,500 – 00:02:27,500
 
 **On** By September, the crew knew exactly what the ocean could do to a man on that boat. They’d already lost one of their own. And they’d come within a handhold of losing two more.
 
-**Picture** Leave a wet section of rail empty • S1, S2 • Visual-Plan.csv C017  
+**Picture** 02:10.500 V03 A low swell surges over an empty rail. Water drains through the scuppers leaving a loose line swaying, no person in the water. / 02:15.500 V03-hold Hold last clean frame from V03 / 02:16.167 P008 P008 • Establish a clear wide composition. Leave a wet section of rail empty • Pan right to left 4% at 110%, end on center / 02:21.833 P009 P009 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Leave a wet section of rail empty • Scale 100→108%, anchor on principal detail, ease out • S1, S2 • Motion-Map.csv C017  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** The man they’d lost was Willard Grimmer.  
-**Fallback** Original ink illustration • Leave a wet section of rail empty • label Illustration  
+**Fallback** Use a single original illustration of A low swell surges over an empty rail with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ## 02:27 A bucket of ice
@@ -199,77 +199,77 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** The man they’d lost was Willard Grimmer.
 
-**Picture** Empty coil of rope on a harbor bollard • S1, S3, S8 • Visual-Plan.csv C018  
+**Picture** 02:27.500 P010 P010 • Establish a clear wide composition. Empty coil of rope on a harbor bollard • Pan left to right 5% at 111%, steady horizon • S1, S3, S8 • Motion-Map.csv C018  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** He was a quartermaster. He was swept overboard in New York Harbor and drowned. They hadn’t even held the ceremony to give the submarine her new name.  
-**Fallback** Original ink illustration • Empty coil of rope on a harbor bollard • label Illustration  
+**Fallback** Original shaded sketch for P010 • Establish a clear wide composition. Empty coil of rope on a harbor bollard  
 **Rights** Original planned. Review output before publication.
 
 ### C019 · 00:02:31,000 – 00:02:44,500
 
 **On** He was a quartermaster. He was swept overboard in New York Harbor and drowned. They hadn’t even held the ceremony to give the submarine her new name.
 
-**Picture** Pan from empty mooring to New York harbor chop • S1, S3, S8 • Visual-Plan.csv C019  
+**Picture** 02:31.000 P011 P011 • Establish a clear wide composition. Pan from empty mooring to New York harbor chop • Mask foreground, shift 1.5% against fixed background, no edge fill / 02:37.750 P011 P011 • Establish a clear wide composition. Pan from empty mooring to New York harbor chop • Drift upward 4% at 110%, soften the far plane • S1, S3, S8 • Motion-Map.csv C019  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** On March twenty-fourth, nineteen thirty-one, more than eight hundred people gathered at the Brooklyn Navy Yard for the christening.  
-**Fallback** Original ink illustration • Pan from empty mooring to New York harbor chop • label Illustration  
+**Fallback** Original shaded sketch for P011 • Establish a clear wide composition. Pan from empty mooring to New York harbor chop  
 **Rights** Original planned. Review output before publication.
 
 ### C020 · 00:02:44,500 – 00:02:54,000
 
 **On** On March twenty-fourth, nineteen thirty-one, more than eight hundred people gathered at the Brooklyn Navy Yard for the christening.
 
-**Picture** Spectators in period coats gather along a Brooklyn pier • S1, S3, S8 • Visual-Plan.csv C020  
+**Picture** 02:44.500 P012 P012 • Establish a clear wide composition. Spectators in period coats gather along a Brooklyn pier • Rack focus from foreground to background using two blur masks / 02:49.250 P012 P012 • Establish a clear wide composition. Spectators in period coats gather along a Brooklyn pier • Scale 107→101%, hold final 0.5 s • S1, S3, S8 • Motion-Map.csv C020  
 **Text** BROOKLYN • 1931 • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** It was Prohibition. In place of the champagne you might expect, they brought out a silver bucket full of cracked ice.  
-**Fallback** Original ink illustration • Spectators in period coats gather along a Brooklyn pier • label Illustration  
+**Fallback** Original shaded sketch for P012 • Establish a clear wide composition. Spectators in period coats gather along a Brooklyn pier  
 **Rights** Original planned. Review output before publication.
 
 ### C021 · 00:02:54,000 – 00:03:04,500
 
 **On** It was Prohibition. In place of the champagne you might expect, they brought out a silver bucket full of cracked ice.
 
-**Picture** Hands present a silver pail of crushed ice • S1, S3, S8 • Visual-Plan.csv C021  
+**Picture** 02:54.000 V04 Two gloved hands lift a silver pail on the Brooklyn pier. Cracked ice shifts against the rim in the sunlight. No bottle. / 02:59.000 V04-hold Hold last clean frame from V04 / 02:59.250 P013 P013 • Establish a clear wide composition. Hands present a silver pail of crushed ice • Pan left to right 5% at 111%, steady horizon • S1, S3, S8 • Motion-Map.csv C021  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** Before that crowd got there, the boat had been known by a letter and a number. O-twelve. She’d served in the United States Navy. Now an Australian explorer named Hubert Wilkins wanted to take her to the North Pole.  
-**Fallback** Original ink illustration • Hands present a silver pail of crushed ice • label Illustration  
+**Fallback** Use a single original illustration of Two gloved hands lift a silver pail on the Brooklyn pier with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C022 · 00:03:04,500 – 00:03:24,000
 
 **On** Before that crowd got there, the boat had been known by a letter and a number. O-twelve. She’d served in the United States Navy. Now an Australian explorer named Hubert Wilkins wanted to take her to the North Pole.
 
-**Picture** Drift past rivets of a docked low WWI submarine • S1, S3, S8 • Visual-Plan.csv C022  
+**Picture** 03:04.500 P014 P014 • Establish a clear wide composition. Drift past rivets of a docked low WWI submarine • Pull back 112→101% to reveal surroundings / 03:11.000 P014 P014 • Establish a clear wide composition. Drift past rivets of a docked low WWI submarine • Mask foreground, shift 1.5% against fixed background, no edge fill / 03:17.500 P015 P015 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Drift past rivets of a docked low WWI submarine • Rack focus from foreground to background using two blur masks • S1, S3, S8 • Motion-Map.csv C022  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** In the Arctic, the wind can move whole fields of ice. A ship could spend hours looking for a way through, only to have the opening close before she got there.  
-**Fallback** Original ink illustration • Drift past rivets of a docked low WWI submarine • label Illustration  
+**Fallback** Original shaded sketch for P014 • Establish a clear wide composition. Drift past rivets of a docked low WWI submarine  
 **Rights** Original planned. Review output before publication.
 
 ### C023 · 00:03:24,000 – 00:03:39,500
 
 **On** In the Arctic, the wind can move whole fields of ice. A ship could spend hours looking for a way through, only to have the opening close before she got there.
 
-**Picture** Wind drags loose snow across a floe • S1, S3, S8 • Visual-Plan.csv C023  
+**Picture** 03:24.000 V05 Wind sweeps loose snow across uneven sea ice in successive gusts, briefly erasing tracks. Low locked horizon. / 03:29.000 V05-hold Hold last clean frame from V05 / 03:29.167 P016 P016 • Establish a clear wide composition. Wind drags loose snow across a floe • Pan right to left 4% at 110%, end on center / 03:34.333 P017 P017 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Wind drags loose snow across a floe • Scale 100→108%, anchor on principal detail, ease out • S1, S3, S8 • Motion-Map.csv C023  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** Meanwhile, a little way below your feet, there’s water going in exactly the direction you want to go.  
-**Fallback** Original ink illustration • Wind drags loose snow across a floe • label Illustration  
+**Fallback** Use a single original illustration of Wind sweeps loose snow across uneven sea ice in successive gusts, briefly erasing tracks with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C024 · 00:03:39,500 – 00:03:48,500
 
 **On** Meanwhile, a little way below your feet, there’s water going in exactly the direction you want to go.
 
-**Picture** Particles drift horizontally under ice • S1, S3, S8 • Visual-Plan.csv C024  
+**Picture** 03:39.500 P018 P018 • Establish a clear wide composition. Particles drift horizontally under ice • Pull back 112→101% to reveal surroundings / 03:44.000 P018 P018 • Establish a clear wide composition. Particles drift horizontally under ice • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S3, S8 • Motion-Map.csv C024  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** Why not take that road?  
-**Fallback** Original ink illustration • Particles drift horizontally under ice • label Illustration  
+**Fallback** Original shaded sketch for P018 • Establish a clear wide composition. Particles drift horizontally under ice  
 **Rights** Original planned. Review output before publication.
 
 ### C025 · 00:03:48,500 – 00:03:51,000
@@ -287,22 +287,22 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Well, suppose you did. And while you were down there, the ice moved over the spot where you’d planned to come up.
 
-**Picture** Crewman looks up from a narrow walkway • S1, S3, S8 • Visual-Plan.csv C026  
+**Picture** 03:51.000 P019 P019 • Establish a clear wide composition. Crewman looks up from a narrow walkway • Rack focus from foreground to background using two blur masks / 03:56.500 P019 P019 • Establish a clear wide composition. Crewman looks up from a narrow walkway • Pan right to left 4% at 110%, end on center • S1, S3, S8 • Motion-Map.csv C026  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** O-twelve ran on batteries underwater. Sooner or later, the engines would need air to charge them again.  
-**Fallback** Original ink illustration • Crewman looks up from a narrow walkway • label Illustration  
+**Fallback** Original shaded sketch for P019 • Establish a clear wide composition. Crewman looks up from a narrow walkway  
 **Rights** Original planned. Review output before publication.
 
 ### C027 · 00:04:02,000 – 00:04:10,500
 
 **On** O-twelve ran on batteries underwater. Sooner or later, the engines would need air to charge them again.
 
-**Picture** Pass lead acid battery housings below deck • S1, S3, S8 • Visual-Plan.csv C027  
+**Picture** 04:02.000 P020 P020 • Establish a clear wide composition. Pass lead acid battery housings below deck • Scale 100→108%, anchor on principal detail, ease out / 04:06.250 P020 P020 • Establish a clear wide composition. Pass lead acid battery housings below deck • Pan left to right 5% at 111%, steady horizon • S1, S3, S8 • Motion-Map.csv C027  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** If the boat couldn’t break through the ice, the drill was supposed to cut a hole up to the surface. They could draw fresh air down to the crew and run the engines right there under the floe.  
-**Fallback** Original ink illustration • Pass lead acid battery housings below deck • label Illustration  
+**Fallback** Original shaded sketch for P020 • Establish a clear wide composition. Pass lead acid battery housings below deck  
 **Rights** Original planned. Review output before publication.
 
 ### C028 · 00:04:10,500 – 00:04:29,500
@@ -320,22 +320,22 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** The crowd in Brooklyn could see every inch of the boat above the waterline. The moment Wilkins succeeded, there’d be nothing left for a crowd to see.
 
-**Picture** Sightline from pier follows hull to water level • S1, S3, S8 • Visual-Plan.csv C029  
+**Picture** 04:29.500 P021 P021 • Establish a clear wide composition. Sightline from pier follows hull to water level • Scale 107→101%, hold final 0.5 s / 04:36.250 P021 P021 • Establish a clear wide composition. Sightline from pier follows hull to water level • Pan right to left 4% at 110%, end on center • S1, S3, S8 • Motion-Map.csv C029  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** That was a problem Wilkins understood especially well. Long before he took a submarine north, his job had been to bring back pictures from places his audience couldn’t go.  
-**Fallback** Original ink illustration • Sightline from pier follows hull to water level • label Illustration  
+**Fallback** Original shaded sketch for P021 • Establish a clear wide composition. Sightline from pier follows hull to water level  
 **Rights** Original planned. Review output before publication.
 
 ### C030 · 00:04:43,000 – 00:04:57,500
 
 **On** That was a problem Wilkins understood especially well. Long before he took a submarine north, his job had been to bring back pictures from places his audience couldn’t go.
 
-**Picture** Photographer closes leather lens case • S1, S3, S8 • Visual-Plan.csv C030  
+**Picture** 04:43.000 P022 P022 • Establish a clear wide composition. Photographer closes leather lens case • Pan left to right 5% at 111%, steady horizon / 04:50.250 P022 P022 • Establish a clear wide composition. Photographer closes leather lens case • Pull back 112→101% to reveal surroundings • S1, S3, S8 • Motion-Map.csv C030  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** He’d filmed a war in the Balkans. He’d worked as a photographer in the Arctic. And tucked away in the story of that second attempt is a tool he knew as well as anybody aboard.  
-**Fallback** Original ink illustration • Photographer closes leather lens case • label Illustration  
+**Fallback** Original shaded sketch for P022 • Establish a clear wide composition. Photographer closes leather lens case  
 **Rights** Original planned. Review output before publication.
 
 ## 04:57 Two men overboard
@@ -344,154 +344,154 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** He’d filmed a war in the Balkans. He’d worked as a photographer in the Arctic. And tucked away in the story of that second attempt is a tool he knew as well as anybody aboard.
 
-**Picture** Fingers turn the focusing ring of an early cinema camera • S1, S3, S8 • Visual-Plan.csv C031  
+**Picture** 04:57.500 V06 On a 1930s hand-cranked camera the operator rotates a knurled focus ring. A small bright reflection travels around the glass. End on a sharp lens. / 05:02.500 V06-hold Hold last clean frame from V06 / 05:03.333 P023 P023 • Establish a clear wide composition. Fingers turn the focusing ring of an early cinema camera • Drift upward 4% at 110%, soften the far plane / 05:09.167 P024 P024 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Fingers turn the focusing ring of an early cinema camera • Scale 107→101%, hold final 0.5 s • S1, S3, S8 • Motion-Map.csv C031  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** A movie camera.  
-**Fallback** Original ink illustration • Fingers turn the focusing ring of an early cinema camera • label Illustration  
+**Fallback** Use a single original illustration of On a 1930s hand-cranked camera the operator rotates a knurled focus ring with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C032 · 00:05:15,000 – 00:05:17,500
 
 **On** A movie camera.
 
-**Picture** Hand crank camera in profile • S1, S3, S8 • Visual-Plan.csv C032  
+**Picture** 05:15.000 P025 P025 • Establish a clear wide composition. Hand crank camera in profile • Pan right to left 4% at 110%, end on center • S1, S3, S8 • Motion-Map.csv C032  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board • [PAUSE] 1 s. During pause hold final composition, no new action.  
 **Exit on** Where would you put the man operating it? Leave him on the ice, and he could film the boat disappearing. Take him down with you, and he could show you where it went.  
-**Fallback** Original ink illustration • Hand crank camera in profile • label Illustration  
+**Fallback** Original shaded sketch for P025 • Establish a clear wide composition. Hand crank camera in profile  
 **Rights** Original planned. Review output before publication.
 
 ### C033 · 00:05:17,500 – 00:05:34,000
 
 **On** Where would you put the man operating it? Leave him on the ice, and he could film the boat disappearing. Take him down with you, and he could show you where it went.
 
-**Picture** Orbit the edge from just above water toward a vacant spot for a tripod • S1, S3, S8 • Visual-Plan.csv C033  
+**Picture** 05:17.500 P026 P026 • Establish a clear wide composition. Orbit the edge from just above water toward a vacant spot for a tripod • Scale 100→108%, anchor on principal detail, ease out / 05:23.000 P026 P026 • Establish a clear wide composition. Orbit the edge from just above water toward a vacant spot for a tripod • Pan left to right 5% at 111%, steady horizon / 05:28.500 P027 P027 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Orbit the edge from just above water toward a vacant spot for a tripod • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S3, S8 • Motion-Map.csv C033  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** Back home, readers of the New York American were expecting exclusive reports from Wilkins. His agreement with Hearst Enterprises also made it important to get the expedition on film.  
-**Fallback** Original ink illustration • Orbit the edge from just above water toward a vacant spot for a tripod • label Illustration  
+**Fallback** Original shaded sketch for P026 • Establish a clear wide composition. Orbit the edge from just above water toward a vacant spot for a tripod  
 **Rights** Original planned. Review output before publication.
 
 ### C034 · 00:05:34,000 – 00:05:48,500
 
 **On** Back home, readers of the New York American were expecting exclusive reports from Wilkins. His agreement with Hearst Enterprises also made it important to get the expedition on film.
 
-**Picture** Fold a New York paper across a blank image slot • S1, S3, S8 • Visual-Plan.csv C034  
+**Picture** 05:34.000 P028 P028 • Establish a clear wide composition. Fold a New York paper across a blank image slot • Drift upward 4% at 110%, soften the far plane / 05:41.250 P028 P028 • Establish a clear wide composition. Fold a New York paper across a blank image slot • Rack focus from foreground to background using two blur masks • S1, S3, S8 • Motion-Map.csv C034  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** The day after they tried to go back under, William Randolph Hearst sent Wilkins a radio message.  
-**Fallback** Original ink illustration • Fold a New York paper across a blank image slot • label Illustration  
+**Fallback** Original shaded sketch for P028 • Establish a clear wide composition. Fold a New York paper across a blank image slot  
 **Rights** Original planned. Review output before publication.
 
 ### C035 · 00:05:48,500 – 00:05:57,000
 
 **On** The day after they tried to go back under, William Randolph Hearst sent Wilkins a radio message.
 
-**Picture** Radio operator adjusts a dial, message unseen • S1, S3, S8 • Visual-Plan.csv C035  
+**Picture** 05:48.500 P029 P029 • Establish a clear wide composition. Radio operator adjusts a dial, message unseen • Scale 107→101%, hold final 0.5 s / 05:52.750 P029 P029 • Establish a clear wide composition. Radio operator adjusts a dial, message unseen • Scale 100→108%, anchor on principal detail, ease out • S1, S3, S8 • Motion-Map.csv C035  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** With so much riding on that footage, what do you suppose Hearst asked him to do?  
-**Fallback** Original ink illustration • Radio operator adjusts a dial, message unseen • label Illustration  
+**Fallback** Original shaded sketch for P029 • Establish a clear wide composition. Radio operator adjusts a dial, message unseen  
 **Rights** Original planned. Review output before publication.
 
 ### C036 · 00:05:57,000 – 00:06:07,000
 
 **On** With so much riding on that footage, what do you suppose Hearst asked him to do?
 
-**Picture** Headphones resting beside receiver • S1, S3, S8 • Visual-Plan.csv C036  
+**Picture** 05:57.000 P030 P030 • Establish a clear wide composition. Headphones resting beside receiver • Pan left to right 5% at 111%, steady horizon / 06:02.000 P030 P030 • Establish a clear wide composition. Headphones resting beside receiver • Pull back 112→101% to reveal surroundings • S1, S3, S8 • Motion-Map.csv C036  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board • [PAUSE] 2 s. During pause hold final composition, no new action.  
 **Exit on** In June, a distress call went out from the Atlantic, while the Arctic was still a long way off.  
-**Fallback** Original ink illustration • Headphones resting beside receiver • label Illustration  
+**Fallback** Original shaded sketch for P030 • Establish a clear wide composition. Headphones resting beside receiver  
 **Rights** Original planned. Review output before publication.
 
 ### C037 · 00:06:07,000 – 00:06:16,500
 
 **On** In June, a distress call went out from the Atlantic, while the Arctic was still a long way off.
 
-**Picture** Morse key moves in short bursts • S1, S3, S8 • Visual-Plan.csv C037  
+**Picture** 06:07.000 P031 P031 • Establish a clear wide composition. Morse key moves in short bursts • Mask foreground, shift 1.5% against fixed background, no edge fill / 06:11.750 P031 P031 • Establish a clear wide composition. Morse key moves in short bursts • Rack focus from foreground to background using two blur masks • S1, S3, S8 • Motion-Map.csv C037  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** Nautilus needed a tow.  
-**Fallback** Original ink illustration • Morse key moves in short bursts • label Illustration  
+**Fallback** Original shaded sketch for P031 • Establish a clear wide composition. Morse key moves in short bursts  
 **Rights** Original planned. Review output before publication.
 
 ### C038 · 00:06:16,500 – 00:06:18,500
 
 **On** Nautilus needed a tow.
 
-**Picture** Hawser draws taut at sea • S1, S3, S8 • Visual-Plan.csv C038  
+**Picture** 06:16.500 P032 P032 • Establish a clear wide composition. Hawser draws taut at sea • Scale 107→101%, hold final 0.5 s • S1, S3, S8 • Motion-Map.csv C038  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** Out in the Atlantic, one engine had suffered a cracked cylinder. The other had broken down under the strain. On June fourteenth, Nautilus sent out an SOS. An American battleship, Wyoming, answered.  
-**Fallback** Original ink illustration • Hawser draws taut at sea • label Illustration  
+**Fallback** Original shaded sketch for P032 • Establish a clear wide composition. Hawser draws taut at sea  
 **Rights** Original planned. Review output before publication.
 
 ### C039 · 00:06:18,500 – 00:06:34,500
 
 **On** Out in the Atlantic, one engine had suffered a cracked cylinder. The other had broken down under the strain. On June fourteenth, Nautilus sent out an SOS. An American battleship, Wyoming, answered.
 
-**Picture** Engineer wipes oil from a stopped piston housing • S1, S3, S8 • Visual-Plan.csv C039  
+**Picture** 06:18.500 P033 P033 • Establish a clear wide composition. Engineer wipes oil from a stopped piston housing • Pan right to left 4% at 110%, end on center / 06:23.833 P033 P033 • Establish a clear wide composition. Engineer wipes oil from a stopped piston housing • Scale 100→108%, anchor on principal detail, ease out / 06:29.167 P034 P034 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Engineer wipes oil from a stopped piston housing • Pull back 112→101% to reveal surroundings • S1, S3, S8 • Motion-Map.csv C039  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** For a while, the boat that was supposed to find a new way across the top of the world couldn’t get across the Atlantic under her own power.  
-**Fallback** Original ink illustration • Engineer wipes oil from a stopped piston housing • label Illustration  
+**Fallback** Original shaded sketch for P033 • Establish a clear wide composition. Engineer wipes oil from a stopped piston housing  
 **Rights** Original planned. Review output before publication.
 
 ### C040 · 00:06:34,500 – 00:06:48,500
 
 **On** For a while, the boat that was supposed to find a new way across the top of the world couldn’t get across the Atlantic under her own power.
 
-**Picture** Distant battleship tows a low dark hull • S1, S3, S8 • Visual-Plan.csv C040  
+**Picture** 06:34.500 P035 P035 • Establish a clear wide composition. Distant battleship tows a low dark hull • Mask foreground, shift 1.5% against fixed background, no edge fill / 06:41.500 P035 P035 • Establish a clear wide composition. Distant battleship tows a low dark hull • Drift upward 4% at 110%, soften the far plane • S1, S3, S8 • Motion-Map.csv C040  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** Four days into that emergency, the weather got worse. A sea swept away the bridge. Two men went overboard. Edward Clark, the quartermaster, and Raymond Drakio, an engineer.  
-**Fallback** Original ink illustration • Distant battleship tows a low dark hull • label Illustration  
+**Fallback** Original shaded sketch for P035 • Establish a clear wide composition. Distant battleship tows a low dark hull  
 **Rights** Original planned. Review output before publication.
 
 ### C041 · 00:06:48,500 – 00:07:02,500
 
 **On** Four days into that emergency, the weather got worse. A sea swept away the bridge. Two men went overboard. Edward Clark, the quartermaster, and Raymond Drakio, an engineer.
 
-**Picture** Spray sweeps across empty bridge rail in heavy swell • S1, S3, S8 • Visual-Plan.csv C041  
+**Picture** 06:48.500 V07 The deck rolls and one Atlantic swell swamps the empty bridge. White spray blocks the view then clears to reveal the rail. No injuries shown. / 06:53.500 V07-hold Hold last clean frame from V07 / 06:55.500 P036 P036 • Establish a clear wide composition. Spray sweeps across empty bridge rail in heavy swell • Pan right to left 4% at 110%, end on center • S1, S3, S8 • Motion-Map.csv C041  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** Back in New York, the sea had taken Willard Grimmer.  
-**Fallback** Original ink illustration • Spray sweeps across empty bridge rail in heavy swell • label Illustration  
+**Fallback** Use a single original illustration of The deck rolls and one Atlantic swell swamps the empty bridge with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C042 · 00:07:02,500 – 00:07:07,500
 
 **On** Back in New York, the sea had taken Willard Grimmer.
 
-**Picture** Wave recedes from a wet steel handhold • S1, S3, S8 • Visual-Plan.csv C042  
+**Picture** 07:02.500 P037 P037 • Establish a clear wide composition. Wave recedes from a wet steel handhold • Scale 100→108%, anchor on principal detail, ease out • S1, S3, S8 • Motion-Map.csv C042  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** Clark and Drakio were still hanging on.  
-**Fallback** Original ink illustration • Wave recedes from a wet steel handhold • label Illustration  
+**Fallback** Original shaded sketch for P037 • Establish a clear wide composition. Wave recedes from a wet steel handhold  
 **Rights** Original planned. Review output before publication.
 
 ### C043 · 00:07:07,500 – 00:07:11,000
 
 **On** Clark and Drakio were still hanging on.
 
-**Picture** Two sets of wet sleeves grip steel at water level • S1, S3, S8 • Visual-Plan.csv C043  
+**Picture** 07:07.500 P038 P038 • Establish a clear wide composition. Two sets of wet sleeves grip steel at water level • Pan left to right 5% at 111%, steady horizon • S1, S3, S8 • Motion-Map.csv C043  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** They managed to crawl back onto the boat. Then they got down through the hatch on top of the conning tower.  
-**Fallback** Original ink illustration • Two sets of wet sleeves grip steel at water level • label Illustration  
+**Fallback** Original shaded sketch for P038 • Establish a clear wide composition. Two sets of wet sleeves grip steel at water level  
 **Rights** Original planned. Review output before publication.
 
 ### C044 · 00:07:11,000 – 00:07:21,500
 
 **On** They managed to crawl back onto the boat. Then they got down through the hatch on top of the conning tower.
 
-**Picture** Two sailors haul their torsos onto wet plating • S1, S3, S8 • Visual-Plan.csv C044  
+**Picture** 07:11.000 V08 At water level two wet sailors grip the hull lip, pull their shoulders over it and hold. Rear view, stagger their movements. Keep their hands anchored. / 07:16.000 V08-hold Hold last clean frame from V08 / 07:16.250 P039 P039 • Establish a clear wide composition. Two sailors haul their torsos onto wet plating • Drift upward 4% at 110%, soften the far plane • S1, S3, S8 • Motion-Map.csv C044  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** There’s a photograph I mentioned at the beginning. Danenhower opening that hatch with ice on the drill. I look at the size of the opening a little differently now.  
-**Fallback** Original ink illustration • Two sailors haul their torsos onto wet plating • label Illustration  
+**Fallback** Use a single original illustration of At water level two wet sailors grip the hull lip, pull their shoulders over it and hold with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C045 · 00:07:21,500 – 00:07:36,000
@@ -509,11 +509,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Out on the Atlantic, two men had been desperate to get in through it. In a few weeks, the question would be whether anybody could open it and get out.
 
-**Picture** Track fingers across the steel rim to deck • S1, S3, S8 • Visual-Plan.csv C046  
+**Picture** 07:36.000 P040 P040 • Establish a clear wide composition. Track fingers across the steel rim to deck • Pan right to left 4% at 110%, end on center / 07:43.500 P040 P040 • Establish a clear wide composition. Track fingers across the steel rim to deck • Pan left to right 5% at 111%, steady horizon • S1, S3, S8 • Motion-Map.csv C046  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** They got the boat to Ireland. There were repairs in England. By August, Nautilus was working her way up the Norwegian coast, still having trouble with an engine.  
-**Fallback** Original ink illustration • Track fingers across the steel rim to deck • label Illustration  
+**Fallback** Original shaded sketch for P040 • Establish a clear wide composition. Track fingers across the steel rim to deck  
 **Rights** Original planned. Review output before publication.
 
 ## 07:51 Something missing
@@ -533,22 +533,22 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** At one point she got all of seven miles out of Tromsø before a problem with a fuel valve stopped her. Seven miles. A pretty discouraging afternoon if you were keeping track of how much farther you had to go to reach the Pole.
 
-**Picture** Mechanic checks a stationary fuel valve • S1, S2 • Visual-Plan.csv C048  
+**Picture** 08:05.000 P041 P041 • Establish a clear wide composition. Mechanic checks a stationary fuel valve • Drift upward 4% at 110%, soften the far plane / 08:12.333 P041 P041 • Establish a clear wide composition. Mechanic checks a stationary fuel valve • Scale 107→101%, hold final 0.5 s / 08:19.667 P042 P042 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Mechanic checks a stationary fuel valve • Pan right to left 4% at 110%, end on center • S1, S2 • Motion-Map.csv C048  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** And yet, on the evening of August nineteenth, they saw it. Pack ice.  
-**Fallback** Original ink illustration • Mechanic checks a stationary fuel valve • label Illustration  
+**Fallback** Original shaded sketch for P041 • Establish a clear wide composition. Mechanic checks a stationary fuel valve  
 **Rights** Original planned. Review output before publication.
 
 ### C049 · 00:08:27,000 – 00:08:33,500
 
 **On** And yet, on the evening of August nineteenth, they saw it. Pack ice.
 
-**Picture** Pack emerges on the horizon • S1, S2 • Visual-Plan.csv C049  
+**Picture** 08:27.000 P043 P043 • Establish a clear wide composition. Pack emerges on the horizon • Scale 100→108%, anchor on principal detail, ease out • S1, S2 • Motion-Map.csv C049  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** One of the photographs from the voyage shows what some of the crew did when they had a chance to get out onto a floe. They went for a walk.  
-**Fallback** Original ink illustration • Pack emerges on the horizon • label Illustration  
+**Fallback** Original shaded sketch for P043 • Establish a clear wide composition. Pack emerges on the horizon  
 **Rights** Original planned. Review output before publication.
 
 ### C050 · 00:08:33,500 – 00:08:48,500
@@ -566,11 +566,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** It sounds like such a small pleasure. Take a few steps in any direction you like. Keep going without having to turn sideways to let somebody past. Stand up straight and stretch your arms as far as they’ll go.
 
-**Picture** Boots leave tracks across the floe • S1, S2 • Visual-Plan.csv C051  
+**Picture** 08:48.500 V09 Two pairs of period leather boots crunch through powder and leave fresh prints. A long shadow stretches out behind them. Match the direction of the archival walk. / 08:53.500 V09-hold Hold last clean frame from V09 / 08:55.000 P044 P044 • Establish a clear wide composition. Boots leave tracks across the floe • Rack focus from foreground to background using two blur masks / 09:01.500 P045 P045 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Boots leave tracks across the floe • Scale 107→101%, hold final 0.5 s • S1, S2 • Motion-Map.csv C051  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** Of all the photographs of men exploring the Arctic, this is the one that gives me the best idea of how small it must have felt inside that boat.  
-**Fallback** Original ink illustration • Boots leave tracks across the floe • label Illustration  
+**Fallback** Use a single original illustration of Two pairs of period leather boots crunch through powder and leave fresh prints with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C052 · 00:09:08,000 – 00:09:22,500
@@ -588,22 +588,22 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Up to that point, when something went wrong, the crew could usually get a wrench on it. Then Danenhower ordered a check before diving.
 
-**Picture** Mechanic lays tools out on cramped bench • S1, S2 • Visual-Plan.csv C053  
+**Picture** 09:22.500 P046 P046 • Establish a clear wide composition. Mechanic lays tools out on cramped bench • Pull back 112→101% to reveal surroundings / 09:28.500 P046 P046 • Establish a clear wide composition. Mechanic lays tools out on cramped bench • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S2 • Motion-Map.csv C053  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** How do you go about fixing a part of your submarine when you can’t find it?  
-**Fallback** Original ink illustration • Mechanic lays tools out on cramped bench • label Illustration  
+**Fallback** Original shaded sketch for P046 • Establish a clear wide composition. Mechanic lays tools out on cramped bench  
 **Rights** Original planned. Review output before publication.
 
 ### C054 · 00:09:34,500 – 00:09:42,500
 
 **On** How do you go about fixing a part of your submarine when you can’t find it?
 
-**Picture** Hands pause over empty mounting space • S1, S2 • Visual-Plan.csv C054  
+**Picture** 09:34.500 P047 P047 • Establish a clear wide composition. Hands pause over empty mounting space • Rack focus from foreground to background using two blur masks / 09:38.500 P047 P047 • Establish a clear wide composition. Hands pause over empty mounting space • Scale 107→101%, hold final 0.5 s • S1, S2 • Motion-Map.csv C054  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** The diving planes were missing.  
-**Fallback** Original ink illustration • Hands pause over empty mounting space • label Illustration  
+**Fallback** Original shaded sketch for P047 • Establish a clear wide composition. Hands pause over empty mounting space  
 **Rights** Original planned. Review output before publication.
 
 ### C055 · 00:09:42,500 – 00:09:45,000
@@ -621,11 +621,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Hold your hand flat in a stream of water. Tip your fingers up a little, and you can feel the current lift your hand.
 
-**Picture** Hand angles into running water for analogy • S1, S2 • Visual-Plan.csv C056  
+**Picture** 09:45.000 P048 P048 • Establish a clear wide composition. Hand angles into running water for analogy • Scale 100→108%, anchor on principal detail, ease out / 09:51.000 P048 P048 • Establish a clear wide composition. Hand angles into running water for analogy • Pull back 112→101% to reveal surroundings • S1, S2 • Motion-Map.csv C056  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** Those little planes did something much like that in water. Now the captain had a boat he could drive forward, and a good deal less say in where the bow went when he did.  
-**Fallback** Original ink illustration • Hand angles into running water for analogy • label Illustration  
+**Fallback** Original shaded sketch for P048 • Establish a clear wide composition. Hand angles into running water for analogy  
 **Rights** Original planned. Review output before publication.
 
 ### C057 · 00:09:57,000 – 00:10:14,000
@@ -643,11 +643,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Wilkins had an idea about what might have happened. According to the account at Ohio State, where his papers are kept, he suspected that members of his own crew had sabotaged the boat.
 
-**Picture** Unoccupied workbench, no suspect • S1, S2 • Visual-Plan.csv C058  
+**Picture** 10:14.000 P049 P049 • Establish a clear wide composition. Unoccupied workbench, no suspect • Pan right to left 4% at 110%, end on center / 10:19.500 P049 P049 • Establish a clear wide composition. Unoccupied workbench, no suspect • Scale 100→108%, anchor on principal detail, ease out / 10:25.000 P050 P050 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Unoccupied workbench, no suspect • Pan left to right 5% at 111%, steady horizon • S1, S2 • Motion-Map.csv C058  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** A missing part and a man’s suspicion. That’s as far as the evidence I’ve seen takes us.  
-**Fallback** Original ink illustration • Unoccupied workbench, no suspect • label Illustration  
+**Fallback** Original shaded sketch for P049 • Establish a clear wide composition. Unoccupied workbench, no suspect  
 **Rights** Original planned. Review output before publication.
 
 ### C059 · 00:10:30,500 – 00:10:39,000
@@ -665,44 +665,44 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** But what a suspicion to take down with you.
 
-**Picture** Anonymous men pass one another in a tight passage • S1, S2 • Visual-Plan.csv C060  
+**Picture** 10:39.000 P051 P051 • Establish a clear wide composition. Anonymous men pass one another in a tight passage • Rack focus from foreground to background using two blur masks • S1, S2 • Motion-Map.csv C060  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** Suppose you were right. Suppose somebody on your boat wanted badly enough to keep it on the surface that they’d taken away your means of diving normally.  
-**Fallback** Original ink illustration • Anonymous men pass one another in a tight passage • label Illustration  
+**Fallback** Original shaded sketch for P051 • Establish a clear wide composition. Anonymous men pass one another in a tight passage  
 **Rights** Original planned. Review output before publication.
 
 ### C061 · 00:10:43,500 – 00:10:57,000
 
 **On** Suppose you were right. Suppose somebody on your boat wanted badly enough to keep it on the surface that they’d taken away your means of diving normally.
 
-**Picture** Follow boots down ladder to small compartment • S1, S2 • Visual-Plan.csv C061  
+**Picture** 10:43.500 P052 P052 • Establish a clear wide composition. Follow boots down ladder to small compartment • Scale 107→101%, hold final 0.5 s / 10:50.250 P052 P052 • Establish a clear wide composition. Follow boots down ladder to small compartment • Pan right to left 4% at 110%, end on center • S1, S2 • Motion-Map.csv C061  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** Would you still want to be sealed inside that boat, under a sheet of ice, depending on the people in there with you to get you back out?  
-**Fallback** Original ink illustration • Follow boots down ladder to small compartment • label Illustration  
+**Fallback** Original shaded sketch for P052 • Establish a clear wide composition. Follow boots down ladder to small compartment  
 **Rights** Original planned. Review output before publication.
 
 ### C062 · 00:10:57,000 – 00:11:11,000
 
 **On** Would you still want to be sealed inside that boat, under a sheet of ice, depending on the people in there with you to get you back out?
 
-**Picture** Hand hesitates at hatch rim • S1, S2 • Visual-Plan.csv C062  
+**Picture** 10:57.000 V10 A wool sleeve enters frame. A hand pauses on the hatch coaming then takes a firm grip as the deck sways. No sabotage implied. / 11:02.000 V10-hold Hold last clean frame from V10 / 11:04.000 P053 P053 • Establish a clear wide composition. Hand hesitates at hatch rim • Pull back 112→101% to reveal surroundings • S1, S2 • Motion-Map.csv C062  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** Wilkins was still willing to go. What Danenhower had to work out was how.  
-**Fallback** Original ink illustration • Hand hesitates at hatch rim • label Illustration  
+**Fallback** Use a single original illustration of A wool sleeve enters frame with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C063 · 00:11:11,000 – 00:11:18,000
 
 **On** Wilkins was still willing to go. What Danenhower had to work out was how.
 
-**Picture** Watch crew return to deck near ice • S1, S2 • Visual-Plan.csv C063  
+**Picture** 11:11.000 P054 P054 • Establish a clear wide composition. Watch crew return to deck near ice • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S2 • Motion-Map.csv C063  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** On the morning of August twenty-sixth, the sea was calm. The ice was packed close together. And the crew spent some of that morning taking photographs near the edge.  
-**Fallback** Original ink illustration • Watch crew return to deck near ice • label Illustration  
+**Fallback** Original shaded sketch for P054 • Establish a clear wide composition. Watch crew return to deck near ice  
 **Rights** Original planned. Review output before publication.
 
 ## 11:18 The sound
@@ -711,44 +711,44 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** On the morning of August twenty-sixth, the sea was calm. The ice was packed close together. And the crew spent some of that morning taking photographs near the edge.
 
-**Picture** Crew frames floe edge with period camera • S1, S2 • Visual-Plan.csv C064  
+**Picture** 11:18.000 P055 P055 • Establish a clear wide composition. Crew frames floe edge with period camera • Drift upward 4% at 110%, soften the far plane / 11:25.250 P055 P055 • Establish a clear wide composition. Crew frames floe edge with period camera • Scale 107→101%, hold final 0.5 s • S1, S2 • Motion-Map.csv C064  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** They could already bring home pictures of the Arctic. The scientists even had a way to bring home a little of the Arctic itself. They worked through a special chamber in the submarine to take a sample of the ocean floor.  
-**Fallback** Original ink illustration • Crew frames floe edge with period camera • label Illustration  
+**Fallback** Original shaded sketch for P055 • Establish a clear wide composition. Crew frames floe edge with period camera  
 **Rights** Original planned. Review output before publication.
 
 ### C065 · 00:11:32,500 – 00:11:53,000
 
 **On** They could already bring home pictures of the Arctic. The scientists even had a way to bring home a little of the Arctic itself. They worked through a special chamber in the submarine to take a sample of the ocean floor.
 
-**Picture** Sample tube rises into chamber with dark sediment • S1, S2 • Visual-Plan.csv C065  
+**Picture** 11:32.500 V11 Inside the sampling chamber a narrow corer rises, water runs off the tube, a dark sediment plug appears in the lower end. No transparent submarine walls. / 11:37.500 V11-hold Hold last clean frame from V11 / 11:39.333 P056 P056 • Establish a clear wide composition. Sample tube rises into chamber with dark sediment • Scale 100→108%, anchor on principal detail, ease out / 11:46.167 P057 P057 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Sample tube rises into chamber with dark sediment • Pan left to right 5% at 111%, steady horizon • S1, S2 • Motion-Map.csv C065  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** But there was still one photograph nobody aboard could have taken on that trip yet.  
-**Fallback** Original ink illustration • Sample tube rises into chamber with dark sediment • label Illustration  
+**Fallback** Use a single original illustration of Inside the sampling chamber a narrow corer rises, water runs off the tube, a dark sediment plug appears in the lower end with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C066 · 00:11:53,000 – 00:12:00,500
 
 **On** But there was still one photograph nobody aboard could have taken on that trip yet.
 
-**Picture** Fingers leave one frame slot empty • S1, S2 • Visual-Plan.csv C066  
+**Picture** 11:53.000 P058 P058 • Establish a clear wide composition. Fingers leave one frame slot empty • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S2 • Motion-Map.csv C066  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** The view from inside Nautilus, looking up at the bottom of the ice.  
-**Fallback** Original ink illustration • Fingers leave one frame slot empty • label Illustration  
+**Fallback** Original shaded sketch for P058 • Establish a clear wide composition. Fingers leave one frame slot empty  
 **Rights** Original planned. Review output before publication.
 
 ### C067 · 00:12:00,500 – 00:12:07,000
 
 **On** The view from inside Nautilus, looking up at the bottom of the ice.
 
-**Picture** Look up at pale texture through dark water • S1, S2 • Visual-Plan.csv C067  
+**Picture** 12:00.500 P059 P059 • Establish a clear wide composition. Look up at pale texture through dark water • Drift upward 4% at 110%, soften the far plane • S1, S2 • Motion-Map.csv C067  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** August thirty-first.  
-**Fallback** Original ink illustration • Look up at pale texture through dark water • label Illustration  
+**Fallback** Original shaded sketch for P059 • Establish a clear wide composition. Look up at pale texture through dark water  
 **Rights** Original planned. Review output before publication.
 
 ### C068 · 00:12:07,000 – 00:12:08,000
@@ -777,99 +777,99 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Very gently. If you’d been standing on the deck of a boat tilted at that angle, you might barely have noticed it.
 
-**Picture** Track a barely inclined deck seam past boots • S1, S2 • Visual-Plan.csv C070  
+**Picture** 12:29.500 P060 P060 • Establish a clear wide composition. Track a barely inclined deck seam past boots • Pull back 112→101% to reveal surroundings / 12:35.000 P060 P060 • Establish a clear wide composition. Track a barely inclined deck seam past boots • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S2 • Motion-Map.csv C070  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** It was enough.  
-**Fallback** Original ink illustration • Track a barely inclined deck seam past boots • label Illustration  
+**Fallback** Original shaded sketch for P060 • Establish a clear wide composition. Track a barely inclined deck seam past boots  
 **Rights** Original planned. Review output before publication.
 
 ### C071 · 00:12:40,500 – 00:12:42,000
 
 **On** It was enough.
 
-**Picture** Bow moves ahead at shallow pitch • S1, S2 • Visual-Plan.csv C071  
+**Picture** 12:40.500 P061 P061 • Establish a clear wide composition. Bow moves ahead at shallow pitch • Rack focus from foreground to background using two blur masks • S1, S2 • Motion-Map.csv C071  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** The bow went under the edge of a floe. The ice was about three feet thick.  
-**Fallback** Original ink illustration • Bow moves ahead at shallow pitch • label Illustration  
+**Fallback** Original shaded sketch for P061 • Establish a clear wide composition. Bow moves ahead at shallow pitch  
 **Rights** Original planned. Review output before publication.
 
 ### C072 · 00:12:42,000 – 00:12:50,000
 
 **On** The bow went under the edge of a floe. The ice was about three feet thick.
 
-**Picture** Ice edge crosses above low bow • S1, S2 • Visual-Plan.csv C072  
+**Picture** 12:42.000 V12 1931 first dive. Seen in side profile the low O-12 bow glides right beneath a fixed overhang. Daylight disappears over the bow. No drill operating. / 12:47.000 V12-hold Hold last clean frame from V12 • S1, S2 • Motion-Map.csv C072  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** Remember the men out for a walk? For a few minutes, a floe had given them all the room in the world. Now the ice was the ceiling.  
-**Fallback** Original ink illustration • Ice edge crosses above low bow • label Illustration  
+**Fallback** Use a single original illustration of 1931 first dive with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C073 · 00:12:50,000 – 00:13:04,000
 
 **On** Remember the men out for a walk? For a few minutes, a floe had given them all the room in the world. Now the ice was the ceiling.
 
-**Picture** Pan from flecks of snow trapped in ice to confined water gap • S1, S2 • Visual-Plan.csv C073  
+**Picture** 12:50.000 P062 P062 • Establish a clear wide composition. Pan from flecks of snow trapped in ice to confined water gap • Scale 100→108%, anchor on principal detail, ease out / 12:57.000 P062 P062 • Establish a clear wide composition. Pan from flecks of snow trapped in ice to confined water gap • Pull back 112→101% to reveal surroundings • S1, S2 • Motion-Map.csv C073  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-WON-001 Hadal Life  
 **Exit on** Wilkins had spent months trying to get there. Then he heard the scraping. And from the sound of it, he thought the whole structure on top of the submarine was coming apart.  
-**Fallback** Original ink illustration • Pan from flecks of snow trapped in ice to confined water gap • label Illustration  
+**Fallback** Original shaded sketch for P062 • Establish a clear wide composition. Pan from flecks of snow trapped in ice to confined water gap  
 **Rights** Original planned. Review output before publication.
 
 ### C074 · 00:13:04,000 – 00:13:20,000
 
 **On** Wilkins had spent months trying to get there. Then he heard the scraping. And from the sound of it, he thought the whole structure on top of the submarine was coming apart.
 
-**Picture** Track overhead fittings as steel shudders lightly • S1, S2 • Visual-Plan.csv C074  
+**Picture** 13:04.000 V13 In the narrow compartment two men glance upward together as overhead fittings tremble. A dim lamp shivers then settles. No structural failure. / 13:09.000 V13-hold Hold last clean frame from V13 / 13:09.333 P063 P063 • Establish a clear wide composition. Track overhead fittings as steel shudders lightly • Drift upward 4% at 110%, soften the far plane / 13:14.667 P064 P064 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Track overhead fittings as steel shudders lightly • Rack focus from foreground to background using two blur masks • S1, S2 • Motion-Map.csv C074  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only • subdued steel friction, designed sound only  
 **Exit on** He used the word “terrifying.”  
-**Fallback** Original ink illustration • Track overhead fittings as steel shudders lightly • label Illustration  
+**Fallback** Use a single original illustration of In the narrow compartment two men glance upward together as overhead fittings tremble with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C075 · 00:13:20,000 – 00:13:24,500
 
 **On** He used the word “terrifying.”
 
-**Picture** Tight portrait of a listening ear under knit cap • S1, S2 • Visual-Plan.csv C075  
+**Picture** 13:20.000 P065 P065 • Establish a clear wide composition. Tight portrait of a listening ear under knit cap • Pan right to left 4% at 110%, end on center • S1, S2 • Motion-Map.csv C075  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only • [PAUSE] 2 s. During pause hold final composition, no new action.  
 **Exit on** The men checked what they could from inside the boat. As far as they could tell, nothing was damaged.  
-**Fallback** Original ink illustration • Tight portrait of a listening ear under knit cap • label Illustration  
+**Fallback** Original shaded sketch for P065 • Establish a clear wide composition. Tight portrait of a listening ear under knit cap  
 **Rights** Original planned. Review output before publication.
 
 ### C076 · 00:13:24,500 – 00:13:34,000
 
 **On** The men checked what they could from inside the boat. As far as they could tell, nothing was damaged.
 
-**Picture** Lamp beam moves along intact seams • S1, S2 • Visual-Plan.csv C076  
+**Picture** 13:24.500 P066 P066 • Establish a clear wide composition. Lamp beam moves along intact seams • Scale 100→108%, anchor on principal detail, ease out / 13:29.250 P066 P066 • Establish a clear wide composition. Lamp beam moves along intact seams • Pan left to right 5% at 111%, steady horizon • S1, S2 • Motion-Map.csv C076  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** Danenhower tipped the nose a little farther down.  
-**Fallback** Original ink illustration • Lamp beam moves along intact seams • label Illustration  
+**Fallback** Original shaded sketch for P066 • Establish a clear wide composition. Lamp beam moves along intact seams  
 **Rights** Original planned. Review output before publication.
 
 ### C077 · 00:13:34,000 – 00:13:38,000
 
 **On** Danenhower tipped the nose a little farther down.
 
-**Picture** Bow angles slightly deeper • S1, S2 • Visual-Plan.csv C077  
+**Picture** 13:34.000 P067 P067 • Establish a clear wide composition. Bow angles slightly deeper • Pull back 112→101% to reveal surroundings • S1, S2 • Motion-Map.csv C077  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** And kept going.  
-**Fallback** Original ink illustration • Bow angles slightly deeper • label Illustration  
+**Fallback** Original shaded sketch for P067 • Establish a clear wide composition. Bow angles slightly deeper  
 **Rights** Original planned. Review output before publication.
 
 ### C078 · 00:13:38,000 – 00:13:40,500
 
 **On** And kept going.
 
-**Picture** Hold forward drift beneath a continuous floe • S1, S2 • Visual-Plan.csv C078  
+**Picture** 13:38.000 P068 P068 • Establish a clear wide composition. Hold forward drift beneath a continuous floe • Drift upward 4% at 110%, soften the far plane • S1, S2 • Motion-Map.csv C078  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent • [PAUSE] 1 s. During pause hold final composition, no new action.  
 **Exit on** After crossing an ocean and working their way up the coast of Norway, the men had come to the shortest leg of the trip. Three feet. Straight up.  
-**Fallback** Original ink illustration • Hold forward drift beneath a continuous floe • label Illustration  
+**Fallback** Original shaded sketch for P068 • Establish a clear wide composition. Hold forward drift beneath a continuous floe  
 **Rights** Original planned. Review output before publication.
 
 ## 13:40 Three feet from the sky
@@ -889,66 +889,66 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** They tried the drill.
 
-**Picture** Drive shaft starts to turn • S1, S2 • Visual-Plan.csv C080  
+**Picture** 13:54.500 P069 P069 • Establish a clear wide composition. Drive shaft starts to turn • Pan right to left 4% at 110%, end on center • S1, S2 • Motion-Map.csv C080  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** The shaft failed.  
-**Fallback** Original ink illustration • Drive shaft starts to turn • label Illustration  
+**Fallback** Original shaded sketch for P069 • Establish a clear wide composition. Drive shaft starts to turn  
 **Rights** Original planned. Review output before publication.
 
 ### C081 · 00:13:56,500 – 00:13:59,000
 
 **On** The shaft failed.
 
-**Picture** Rotation stops without sparks • S1, S2 • Visual-Plan.csv C081  
+**Picture** 13:56.500 P070 P070 • Establish a clear wide composition. Rotation stops without sparks • Pan left to right 5% at 111%, steady horizon • S1, S2 • Motion-Map.csv C081  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent • [PAUSE] 1 s. During pause hold final composition, no new action.  
 **Exit on** The captain had managed to get them down without the diving planes. Could he get them out without the drill?  
-**Fallback** Original ink illustration • Rotation stops without sparks • label Illustration  
+**Fallback** Original shaded sketch for P070 • Establish a clear wide composition. Rotation stops without sparks  
 **Rights** Original planned. Review output before publication.
 
 ### C082 · 00:13:59,000 – 00:14:09,000
 
 **On** The captain had managed to get them down without the diving planes. Could he get them out without the drill?
 
-**Picture** Crew look up at motionless drive • S1, S2 • Visual-Plan.csv C082  
+**Picture** 13:59.000 V14 A crew member looks from the stopped drill shaft to a second silhouette. Both look up. The shaft remains motionless, no fire or sparks. / 14:04.000 P071 P071 • Establish a clear wide composition. Crew look up at motionless drive • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S2 • Motion-Map.csv C082  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** Remember that opening in the ice we worried might move while the boat was down? There was one place Danenhower knew he’d seen open water just a little while ago.  
-**Fallback** Original ink illustration • Crew look up at motionless drive • label Illustration  
+**Fallback** Use a single original illustration of A crew member looks from the stopped drill shaft to a second silhouette with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C083 · 00:14:09,000 – 00:14:24,000
 
 **On** Remember that opening in the ice we worried might move while the boat was down? There was one place Danenhower knew he’d seen open water just a little while ago.
 
-**Picture** Trace brighter open water beyond the floe • S1, S2 • Visual-Plan.csv C083  
+**Picture** 14:09.000 P072 P072 • Establish a clear wide composition. Trace brighter open water beyond the floe • Drift upward 4% at 110%, soften the far plane / 14:16.500 P072 P072 • Establish a clear wide composition. Trace brighter open water beyond the floe • Scale 107→101%, hold final 0.5 s • S1, S2 • Motion-Map.csv C083  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** Right behind him.  
-**Fallback** Original ink illustration • Trace brighter open water beyond the floe • label Illustration  
+**Fallback** Original shaded sketch for P072 • Establish a clear wide composition. Trace brighter open water beyond the floe  
 **Rights** Original planned. Review output before publication.
 
 ### C084 · 00:14:24,000 – 00:14:26,500
 
 **On** Right behind him.
 
-**Picture** Reveal stern nearest open water • S1, S2 • Visual-Plan.csv C084  
+**Picture** 14:24.000 P073 P073 • Establish a clear wide composition. Reveal stern nearest open water • Pan right to left 4% at 110%, end on center • S1, S2 • Motion-Map.csv C084  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent • [PAUSE] 1 s. During pause hold final composition, no new action.  
 **Exit on** Danenhower backed Nautilus out from underneath the floe.  
-**Fallback** Original ink illustration • Reveal stern nearest open water • label Illustration  
+**Fallback** Original shaded sketch for P073 • Establish a clear wide composition. Reveal stern nearest open water  
 **Rights** Original planned. Review output before publication.
 
 ### C085 · 00:14:26,500 – 00:14:30,500
 
 **On** Danenhower backed Nautilus out from underneath the floe.
 
-**Picture** Follow slow reverse toward clear water • S1, S2 • Visual-Plan.csv C085  
+**Picture** 14:26.500 P074 P074 • Establish a clear wide composition. Follow slow reverse toward clear water • Scale 100→108%, anchor on principal detail, ease out • S1, S2 • Motion-Map.csv C085  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** There’s a funny thing about leaving that way. The first part of the boat to get clear would have been the stern. The captain’s hatch was farther forward. So there’d be a moment when part of Nautilus had open sky above it again, and a man coming up through that hatch would still have had ice over his head.  
-**Fallback** Original ink illustration • Follow slow reverse toward clear water • label Illustration  
+**Fallback** Original shaded sketch for P074 • Establish a clear wide composition. Follow slow reverse toward clear water  
 **Rights** Original planned. Review output before publication.
 
 ### C086 · 00:14:30,500 – 00:15:00,000
@@ -966,55 +966,55 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** And the bow, the part they’d worked so hard to get under, would be the last to come free.
 
-**Picture** Follow bow moving backward below rough ice • S1, S2 • Visual-Plan.csv C087  
+**Picture** 15:00.000 P075 P075 • Establish a clear wide composition. Follow bow moving backward below rough ice • Scale 107→101%, hold final 0.5 s / 15:04.750 P075 P075 • Establish a clear wide composition. Follow bow moving backward below rough ice • Scale 100→108%, anchor on principal detail, ease out • S1, S2 • Motion-Map.csv C087  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** The edge of the ice passed over the bow a second time. The first time, it meant they’d made it. The second time, it meant they’d made it out.  
-**Fallback** Original ink illustration • Follow bow moving backward below rough ice • label Illustration  
+**Fallback** Original shaded sketch for P075 • Establish a clear wide composition. Follow bow moving backward below rough ice  
 **Rights** Original planned. Review output before publication.
 
 ### C088 · 00:15:09,500 – 00:15:24,000
 
 **On** The edge of the ice passed over the bow a second time. The first time, it meant they’d made it. The second time, it meant they’d made it out.
 
-**Picture** Sunlit edge passes over the bow in reverse • S1, S2 • Visual-Plan.csv C088  
+**Picture** 15:09.500 V15 Match the first dive side view exactly. Bow faces right throughout. Hull slides left in reverse, the fixed floe edge clears the bow and daylight returns. / 15:14.500 V15-hold Hold last clean frame from V15 / 15:16.750 P076 P076 • Establish a clear wide composition. Sunlit edge passes over the bow in reverse • Pull back 112→101% to reveal surroundings • S1, S2 • Motion-Map.csv C088  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** By then the crew could tell you what it sounded like under a floe. Danenhower could tell you how to get there. And anybody who wanted a photograph of the boat beside the ice could have had one days ago.  
-**Fallback** Original ink illustration • Sunlit edge passes over the bow in reverse • label Illustration  
+**Fallback** Use a single original illustration of Match the first dive side view exactly with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C089 · 00:15:24,000 – 00:15:44,000
 
 **On** By then the crew could tell you what it sounded like under a floe. Danenhower could tell you how to get there. And anybody who wanted a photograph of the boat beside the ice could have had one days ago.
 
-**Picture** Pull back from a boat beside a floe • S1, S2 • Visual-Plan.csv C089  
+**Picture** 15:24.000 P077 P077 • Establish a clear wide composition. Pull back from a boat beside a floe • Mask foreground, shift 1.5% against fixed background, no edge fill / 15:30.667 P077 P077 • Establish a clear wide composition. Pull back from a boat beside a floe • Rack focus from foreground to background using two blur masks / 15:37.333 P078 P078 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Pull back from a boat beside a floe • Scale 107→101%, hold final 0.5 s • S1, S2 • Motion-Map.csv C089  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** But try to imagine opening your newspaper in New York and seeing a photograph of Nautilus floating beside a piece of ice.  
-**Fallback** Original ink illustration • Pull back from a boat beside a floe • label Illustration  
+**Fallback** Original shaded sketch for P077 • Establish a clear wide composition. Pull back from a boat beside a floe  
 **Rights** Original planned. Review output before publication.
 
 ### C090 · 00:15:44,000 – 00:15:55,000
 
 **On** But try to imagine opening your newspaper in New York and seeing a photograph of Nautilus floating beside a piece of ice.
 
-**Picture** Newspaper unfolds to reveal an editorial silhouette beside ice • S1, S2 • Visual-Plan.csv C090  
+**Picture** 15:44.000 P079 P079 • Establish a clear wide composition. Newspaper unfolds to reveal an editorial silhouette beside ice • Pan right to left 4% at 110%, end on center / 15:49.500 P079 P079 • Establish a clear wide composition. Newspaper unfolds to reveal an editorial silhouette beside ice • Scale 100→108%, anchor on principal detail, ease out • S1, S2 • Motion-Map.csv C090  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** What would it take to convince you that a few minutes earlier she’d been underneath it?  
-**Fallback** Original ink illustration • Newspaper unfolds to reveal an editorial silhouette beside ice • label Illustration  
+**Fallback** Original shaded sketch for P079 • Establish a clear wide composition. Newspaper unfolds to reveal an editorial silhouette beside ice  
 **Rights** Original planned. Review output before publication.
 
 ### C091 · 00:15:55,000 – 00:16:03,000
 
 **On** What would it take to convince you that a few minutes earlier she’d been underneath it?
 
-**Picture** Finger traces the blank space beneath the printed waterline • S1, S2 • Visual-Plan.csv C091  
+**Picture** 15:55.000 P080 P080 • Establish a clear wide composition. Finger traces the blank space beneath the printed waterline • Pull back 112→101% to reveal surroundings / 15:59.000 P080 P080 • Establish a clear wide composition. Finger traces the blank space beneath the printed waterline • Mask foreground, shift 1.5% against fixed background, no edge fill • S1, S2 • Motion-Map.csv C091  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-TEN-001 The Descent  
 **Exit on** Four days later, on September fourth, the expedition tried again.  
-**Fallback** Original ink illustration • Finger traces the blank space beneath the printed waterline • label Illustration  
+**Fallback** Original shaded sketch for P080 • Establish a clear wide composition. Finger traces the blank space beneath the printed waterline  
 **Rights** Original planned. Review output before publication.
 
 ## 16:03 The picture they went back for
@@ -1045,44 +1045,44 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** A photograph gives you one moment. With a movie camera, you could keep the edge of the ice in the frame and let the audience watch the last few feet of submarine slip underneath it.
 
-**Picture** Lift one still beside a run of unexposed film • S1 • Visual-Plan.csv C094  
+**Picture** 16:17.500 P081 P081 • Establish a clear wide composition. Lift one still beside a run of unexposed film • Scale 100→108%, anchor on principal detail, ease out / 16:23.333 P081 P081 • Establish a clear wide composition. Lift one still beside a run of unexposed film • Pan left to right 5% at 111%, steady horizon / 16:29.167 P082 P082 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Lift one still beside a run of unexposed film • Pull back 112→101% to reveal surroundings • S1 • Motion-Map.csv C094  
 **Text** No added text • Imagined scene  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** Imagine sitting in a dark theater. You’ve watched the bow go in. Now the stern is gone, too. For a little while, the whole screen is just ice and water.  
-**Fallback** Original ink illustration • Lift one still beside a run of unexposed film • label Illustration  
+**Fallback** Original shaded sketch for P081 • Establish a clear wide composition. Lift one still beside a run of unexposed film  
 **Rights** Original planned. Review output before publication.
 
 ### C095 · 00:16:35,000 – 00:16:50,000
 
 **On** Imagine sitting in a dark theater. You’ve watched the bow go in. Now the stern is gone, too. For a little while, the whole screen is just ice and water.
 
-**Picture** Projector beam crosses a dark theater toward an imagined Arctic projection • S1 • Visual-Plan.csv C095  
+**Picture** 16:35.000 V16 In an imagined cinema a projector shutter flickers on. Dust drifts across the light as an indistinct white shape expands on the screen. No legible film or historical footage. / 16:40.000 V16-hold Hold last clean frame from V16 / 16:42.500 P083 P083 • Establish a clear wide composition. Projector beam crosses a dark theater toward an imagined Arctic projection • Rack focus from foreground to background using two blur masks • S1 • Motion-Map.csv C095  
 **Text** No added text • Imagined scene  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** How long before you start looking for the boat to come back?  
-**Fallback** Original ink illustration • Projector beam crosses a dark theater toward an imagined Arctic projection • label Illustration  
+**Fallback** Use a single original illustration of In an imagined cinema a projector shutter flickers on with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C096 · 00:16:50,000 – 00:16:56,000
 
 **On** How long before you start looking for the boat to come back?
 
-**Picture** Silhouettes lean toward a fading white screen • S1 • Visual-Plan.csv C096  
+**Picture** 16:50.000 P084 P084 • Establish a clear wide composition. Silhouettes lean toward a fading white screen • Scale 107→101%, hold final 0.5 s • S1 • Motion-Map.csv C096  
 **Text** No added text • Imagined scene  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** That’s the shot I’d love to see. I can’t tell you they got it.  
-**Fallback** Original ink illustration • Silhouettes lean toward a fading white screen • label Illustration  
+**Fallback** Original shaded sketch for P084 • Establish a clear wide composition. Silhouettes lean toward a fading white screen  
 **Rights** Original planned. Review output before publication.
 
 ### C097 · 00:16:56,000 – 00:17:03,000
 
 **On** That’s the shot I’d love to see. I can’t tell you they got it.
 
-**Picture** Empty reel against projection gate • S1 • Visual-Plan.csv C097  
+**Picture** 16:56.000 P085 P085 • Establish a clear wide composition. Empty reel against projection gate • Pan right to left 4% at 110%, end on center • S1 • Motion-Map.csv C097  
 **Text** No added text • Imagined scene  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** The record describes an attempt. It doesn’t say how far they got. And those two photographs I started with still leave me looking for a reel of film I can tie to September fourth.  
-**Fallback** Original ink illustration • Empty reel against projection gate • label Illustration  
+**Fallback** Original shaded sketch for P085 • Establish a clear wide composition. Empty reel against projection gate  
 **Rights** Original planned. Review output before publication.
 
 ### C098 · 00:17:03,000 – 00:17:20,000
@@ -1100,22 +1100,22 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** So who wanted that picture badly enough to try again? My first thought was the man whose newspapers would get the story.
 
-**Picture** Morning paper slides across newsroom desk • S1 • Visual-Plan.csv C099  
+**Picture** 17:20.000 P086 P086 • Establish a clear wide composition. Morning paper slides across newsroom desk • Drift upward 4% at 110%, soften the far plane / 17:25.500 P086 P086 • Establish a clear wide composition. Morning paper slides across newsroom desk • Scale 107→101%, hold final 0.5 s • S1 • Motion-Map.csv C099  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** William Randolph Hearst.  
-**Fallback** Original ink illustration • Morning paper slides across newsroom desk • label Illustration  
+**Fallback** Original shaded sketch for P086 • Establish a clear wide composition. Morning paper slides across newsroom desk  
 **Rights** Original planned. Review output before publication.
 
 ### C100 · 00:17:31,000 – 00:17:34,500
 
 **On** William Randolph Hearst.
 
-**Picture** Unprinted publisher desk nameplate for overlay • S1 • Visual-Plan.csv C100  
+**Picture** 17:31.000 P087 P087 • Establish a clear wide composition. Unprinted publisher desk nameplate for overlay • Pan right to left 4% at 110%, end on center • S1 • Motion-Map.csv C100  
 **Text** WILLIAM RANDOLPH HEARST • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board • [PAUSE] 2 s. During pause hold final composition, no new action.  
 **Exit on** Then I read the entry for September fifth.  
-**Fallback** Original ink illustration • Unprinted publisher desk nameplate for overlay • label Illustration  
+**Fallback** Original shaded sketch for P087 • Establish a clear wide composition. Unprinted publisher desk nameplate for overlay  
 **Rights** Original planned. Review output before publication.
 
 ### C101 · 00:17:34,500 – 00:17:39,500
@@ -1133,11 +1133,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Hearst had radioed Wilkins. The Arctic season was slipping away. He urged him to come home.
 
-**Picture** Radio operator removes headset, no forged cable • S1 • Visual-Plan.csv C102  
+**Picture** 17:39.500 P088 P088 • Establish a clear wide composition. Radio operator removes headset, no forged cable • Pan left to right 5% at 111%, steady horizon / 17:43.500 P088 P088 • Establish a clear wide composition. Radio operator removes headset, no forged cable • Mask foreground, shift 1.5% against fixed background, no edge fill • S1 • Motion-Map.csv C102  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-INV-001 Evidence Board  
 **Exit on** That was the day after they’d tried to get the dive on film.  
-**Fallback** Original ink illustration • Radio operator removes headset, no forged cable • label Illustration  
+**Fallback** Original shaded sketch for P088 • Establish a clear wide composition. Radio operator removes headset, no forged cable  
 **Rights** Original planned. Review output before publication.
 
 ### C103 · 00:17:47,500 – 00:17:54,000
@@ -1155,33 +1155,33 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** I’d been so busy thinking about who was waiting for the film in New York that I’d overlooked somebody at the other end of the story.
 
-**Picture** Track from newspaper edge to camera body • S1 • Visual-Plan.csv C104  
+**Picture** 17:54.000 P089 P089 • Establish a clear wide composition. Track from newspaper edge to camera body • Rack focus from foreground to background using two blur masks / 18:00.500 P089 P089 • Establish a clear wide composition. Track from newspaper edge to camera body • Scale 107→101%, hold final 0.5 s • S1 • Motion-Map.csv C104  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** And who aboard had once made a living behind a movie camera?  
-**Fallback** Original ink illustration • Track from newspaper edge to camera body • label Illustration  
+**Fallback** Original shaded sketch for P089 • Establish a clear wide composition. Track from newspaper edge to camera body  
 **Rights** Original planned. Review output before publication.
 
 ### C105 · 00:18:07,000 – 00:18:13,000
 
 **On** And who aboard had once made a living behind a movie camera?
 
-**Picture** Hand turns crank beside lens • S1 • Visual-Plan.csv C105  
+**Picture** 18:07.000 V17 Beside the same brass lens as the first camera shot, fingers rotate the crank in an even circle. Keep the magazine fixed. Cut before revealing the subject. / 18:12.000 V17-hold Hold last clean frame from V17 • S1 • Motion-Map.csv C105  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** Hubert Wilkins. We don’t know who first suggested a second attempt. But of those two men, only Wilkins had heard the ice scraping across the roof.  
-**Fallback** Original ink illustration • Hand turns crank beside lens • label Illustration  
+**Fallback** Use a single original illustration of Beside the same brass lens as the first camera shot, fingers rotate the crank in an even circle with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C106 · 00:18:13,000 – 00:18:26,000
 
 **On** Hubert Wilkins. We don’t know who first suggested a second attempt. But of those two men, only Wilkins had heard the ice scraping across the roof.
 
-**Picture** Return to a listening crew member under overhead ribs • S1 • Visual-Plan.csv C106  
+**Picture** 18:13.000 P090 P090 • Establish a clear wide composition. Return to a listening crew member under overhead ribs • Pan left to right 5% at 111%, steady horizon / 18:19.500 P090 P090 • Establish a clear wide composition. Return to a listening crew member under overhead ribs • Pull back 112→101% to reveal surroundings • S1 • Motion-Map.csv C106  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** On September sixth, the weather had made it too difficult to carry on with the science. Wilkins called an end to the expedition.  
-**Fallback** Original ink illustration • Return to a listening crew member under overhead ribs • label Illustration  
+**Fallback** Original shaded sketch for P090 • Establish a clear wide composition. Return to a listening crew member under overhead ribs  
 **Rights** Original planned. Review output before publication.
 
 ## 18:26 The last dive of Nautilus
@@ -1190,77 +1190,77 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** On September sixth, the weather had made it too difficult to carry on with the science. Wilkins called an end to the expedition.
 
-**Picture** Wind pushes low cloud over retreating ship • S1, S7 • Visual-Plan.csv C107  
+**Picture** 18:26.000 P091 P091 • Establish a clear wide composition. Wind pushes low cloud over retreating ship • Mask foreground, shift 1.5% against fixed background, no edge fill / 18:31.750 P091 P091 • Establish a clear wide composition. Wind pushes low cloud over retreating ship • Rack focus from foreground to background using two blur masks • S1, S7 • Motion-Map.csv C107  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** The next day brought another little piece of news from the Arctic. They’d lost the radio mast in a storm.  
-**Fallback** Original ink illustration • Wind pushes low cloud over retreating ship • label Illustration  
+**Fallback** Original shaded sketch for P091 • Establish a clear wide composition. Wind pushes low cloud over retreating ship  
 **Rights** Original planned. Review output before publication.
 
 ### C108 · 00:18:37,500 – 00:18:47,500
 
 **On** The next day brought another little piece of news from the Arctic. They’d lost the radio mast in a storm.
 
-**Picture** Storm spray obscures bare mast footing • S1, S7 • Visual-Plan.csv C108  
+**Picture** 18:37.500 V18 On the return voyage, salt spray clears from the already bare radio mast footing as the deck rolls. No invented footage of the actual break. / 18:42.500 P092 P092 • Establish a clear wide composition. Storm spray obscures bare mast footing • Pan right to left 4% at 110%, end on center • S1, S7 • Motion-Map.csv C108  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** Even going home, the boat was still coming apart.  
-**Fallback** Original ink illustration • Storm spray obscures bare mast footing • label Illustration  
+**Fallback** Use a single original illustration of On the return voyage, salt spray clears from the already bare radio mast footing as the deck rolls with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C109 · 00:18:47,500 – 00:18:52,000
 
 **On** Even going home, the boat was still coming apart.
 
-**Picture** Navigator steadies chart against roll • S1, S7 • Visual-Plan.csv C109  
+**Picture** 18:47.500 P093 P093 • Establish a clear wide composition. Navigator steadies chart against roll • Scale 100→108%, anchor on principal detail, ease out • S1, S7 • Motion-Map.csv C109  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** They made it to Bergen, Norway. The crew went their separate ways. And later that year, a small procession of vessels accompanied Nautilus out to the place where she was going to make one last dive.  
-**Fallback** Original ink illustration • Navigator steadies chart against roll • label Illustration  
+**Fallback** Original shaded sketch for P093 • Establish a clear wide composition. Navigator steadies chart against roll  
 **Rights** Original planned. Review output before publication.
 
 ### C110 · 00:18:52,000 – 00:19:10,000
 
 **On** They made it to Bergen, Norway. The crew went their separate ways. And later that year, a small procession of vessels accompanied Nautilus out to the place where she was going to make one last dive.
 
-**Picture** Drift past a low hull near Bergen cliffs • S1, S7 • Visual-Plan.csv C110  
+**Picture** 18:52.000 P094 P094 • Establish a clear wide composition. Drift past a low hull near Bergen cliffs • Pull back 112→101% to reveal surroundings / 18:58.000 P094 P094 • Establish a clear wide composition. Drift past a low hull near Bergen cliffs • Mask foreground, shift 1.5% against fixed background, no edge fill / 19:04.000 P095 P095 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Drift past a low hull near Bergen cliffs • Drift upward 4% at 110%, soften the far plane • S1, S7 • Motion-Map.csv C110  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** This time there was no trouble getting her to go down. They opened a valve and let the water in.  
-**Fallback** Original ink illustration • Drift past a low hull near Bergen cliffs • label Illustration  
+**Fallback** Original shaded sketch for P094 • Establish a clear wide composition. Drift past a low hull near Bergen cliffs  
 **Rights** Original planned. Review output before publication.
 
 ### C111 · 00:19:10,000 – 00:19:20,000
 
 **On** This time there was no trouble getting her to go down. They opened a valve and let the water in.
 
-**Picture** Hand opens valve wheel slowly • S1, S7 • Visual-Plan.csv C111  
+**Picture** 19:10.000 V19 Close view of a crewman turning a sea valve by hand during deliberate scuttling preparations off Bergen. The wheel turns steadily. Dry compartment, no panic. / 19:15.000 P096 P096 • Establish a clear wide composition. Hand opens valve wheel slowly • Pan right to left 4% at 110%, end on center • S1, S7 • Motion-Map.csv C111  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** They left her on the bottom.  
-**Fallback** Original ink illustration • Hand opens valve wheel slowly • label Illustration  
+**Fallback** Use a single original illustration of Close view of a crewman turning a sea valve by hand during deliberate scuttling preparations off Bergen with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C112 · 00:19:20,000 – 00:19:23,000
 
 **On** They left her on the bottom.
 
-**Picture** Unmanned dark hull settles toward seabed off Bergen, no ice • S1, S7 • Visual-Plan.csv C112  
+**Picture** 19:20.000 P097 P097 • Establish a clear wide composition. Unmanned dark hull settles toward seabed off Bergen, no ice • Scale 100→108%, anchor on principal detail, ease out • S1, S7 • Motion-Map.csv C112  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** Twenty-seven years after that crowd gathered in Brooklyn, a piece of news came out of the Arctic. For anybody who remembered the old submarine, it must have sounded impossible.  
-**Fallback** Original ink illustration • Unmanned dark hull settles toward seabed off Bergen, no ice • label Illustration  
+**Fallback** Original shaded sketch for P097 • Establish a clear wide composition. Unmanned dark hull settles toward seabed off Bergen, no ice  
 **Rights** Original planned. Review output before publication.
 
 ### C113 · 00:19:23,000 – 00:19:37,500
 
 **On** Twenty-seven years after that crowd gathered in Brooklyn, a piece of news came out of the Arctic. For anybody who remembered the old submarine, it must have sounded impossible.
 
-**Picture** Turn an album page to a later decade • S7 • Visual-Plan.csv C113  
+**Picture** 19:23.000 P098 P098 • Establish a clear wide composition. Turn an album page to a later decade • Pan left to right 5% at 111%, steady horizon / 19:30.250 P098 P098 • Establish a clear wide composition. Turn an album page to a later decade • Pull back 112→101% to reveal surroundings • S7 • Motion-Map.csv C113  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-MYS-001 The Window  
 **Exit on** A submarine had passed directly beneath the North Pole.  
-**Fallback** Original ink illustration • Turn an album page to a later decade • label Illustration  
+**Fallback** Original shaded sketch for P098 • Establish a clear wide composition. Turn an album page to a later decade  
 **Rights** Original planned. Review output before publication.
 
 ### C114 · 00:19:37,500 – 00:19:42,000
@@ -1302,11 +1302,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Wilkins was still alive when it happened.
 
-**Picture** Folded 1958 newspaper and wire spectacles • S7 • Visual-Plan.csv C117  
+**Picture** 19:59.000 P099 P099 • Establish a clear wide composition. Folded 1958 newspaper and wire spectacles • Pan left to right 5% at 111%, steady horizon • S7 • Motion-Map.csv C117  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** In fact, there’s a photograph of him taken that fall. October eighteenth, nineteen fifty-eight. He’s aboard another nuclear submarine, alongside her commander, James Calvert.  
-**Fallback** Original ink illustration • Folded 1958 newspaper and wire spectacles • label Illustration  
+**Fallback** Original shaded sketch for P099 • Establish a clear wide composition. Folded 1958 newspaper and wire spectacles  
 **Rights** Original planned. Review output before publication.
 
 ### C118 · 00:20:02,500 – 00:20:14,500
@@ -1346,22 +1346,22 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** Just over six weeks later, Hubert Wilkins died at the age of seventy.
 
-**Picture** Light falls across empty chair • S7 • Visual-Plan.csv C121  
+**Picture** 20:23.500 P100 P100 • Establish a clear wide composition. Light falls across empty chair • Pan right to left 4% at 110%, end on center • S7 • Motion-Map.csv C121  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** For the first time in this story, I had what I’d wanted back at the beginning. Two photographs I could put in order. A date on each of them. And one name that connected them.  
-**Fallback** Original ink illustration • Light falls across empty chair • label Illustration  
+**Fallback** Original shaded sketch for P100 • Establish a clear wide composition. Light falls across empty chair  
 **Rights** Original planned. Review output before publication.
 
 ### C122 · 00:20:30,000 – 00:20:47,500
 
 **On** For the first time in this story, I had what I’d wanted back at the beginning. Two photographs I could put in order. A date on each of them. And one name that connected them.
 
-**Picture** Lift a page to a second photograph slot • S7 • Visual-Plan.csv C122  
+**Picture** 20:30.000 P101 P101 • Establish a clear wide composition. Lift a page to a second photograph slot • Scale 100→108%, anchor on principal detail, ease out / 20:35.833 P101 P101 • Establish a clear wide composition. Lift a page to a second photograph slot • Pan left to right 5% at 111%, steady horizon / 20:41.667 P102 P102 • Cut to a complementary macro detail, isolated texture or silhouette from a different angle, matching the previous frame. Lift a page to a second photograph slot • Mask foreground, shift 1.5% against fixed background, no edge fill • S7 • Motion-Map.csv C122  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** There’s another photograph in the Ohio State collection. It shows a submarine crew gathered for a ceremony. The two pictures are five months apart, almost to the day.  
-**Fallback** Original ink illustration • Lift a page to a second photograph slot • label Illustration  
+**Fallback** Original shaded sketch for P101 • Establish a clear wide composition. Lift a page to a second photograph slot  
 **Rights** Original planned. Review output before publication.
 
 ### C123 · 00:20:47,500 – 00:21:01,500
@@ -1390,11 +1390,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** The submarine had just come up through the ice at the North Pole. And there in the caption was the name I’d written down.
 
-**Picture** Drift over fractured polar ice under low sky, no hull • S7 • Visual-Plan.csv C125  
+**Picture** 21:03.500 P103 P103 • Establish a clear wide composition. Drift over fractured polar ice under low sky, no hull • Scale 100→108%, anchor on principal detail, ease out / 21:09.500 P103 P103 • Establish a clear wide composition. Drift over fractured polar ice under low sky, no hull • Pan left to right 5% at 111%, steady horizon • S7 • Motion-Map.csv C125  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** Skate.  
-**Fallback** Original ink illustration • Drift over fractured polar ice under low sky, no hull • label Illustration  
+**Fallback** Original shaded sketch for P103 • Establish a clear wide composition. Drift over fractured polar ice under low sky, no hull  
 **Rights** Original planned. Review output before publication.
 
 ### C126 · 00:21:15,500 – 00:21:17,000
@@ -1423,22 +1423,22 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** The same boat Wilkins had visited in October had carried his ashes to the North Pole. The crew scattered them over the ice.
 
-**Picture** Wind lifts snow across an unoccupied stretch of polar ice • S7 • Visual-Plan.csv C128  
+**Picture** 21:23.000 V20 Wind lifts a veil of loose snow over empty polar ice, briefly revealing the horizon. No people or ashes depicted. Let the last crystals settle. / 21:28.000 V20-hold Hold last clean frame from V20 / 21:28.750 P104 P104 • Establish a clear wide composition. Wind lifts snow across an unoccupied stretch of polar ice • Scale 107→101%, hold final 0.5 s • S7 • Motion-Map.csv C128  
 **Text** No added text • Illustrative reconstruction  
 **Audio** BGM-RES-001 Return to the Window  
 **Exit on** I went looking for a picture of a submarine going under the ice.  
-**Fallback** Original ink illustration • Wind lifts snow across an unoccupied stretch of polar ice • label Illustration  
+**Fallback** Use a single original illustration of Wind lifts a veil of loose snow over empty polar ice, briefly revealing the horizon with 4% manual push. Never regenerate a failed clip on this budget.  
 **Rights** Original planned. Review output before publication.
 
 ### C129 · 00:21:34,500 – 00:21:41,000
 
 **On** I went looking for a picture of a submarine going under the ice.
 
-**Picture** Close the empty film can • S7 • Visual-Plan.csv C129  
+**Picture** 21:34.500 P105 P105 • Establish a clear wide composition. Close the empty film can • Pan right to left 4% at 110%, end on center • S7 • Motion-Map.csv C129  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only  
 **Exit on** The picture I’ll remember is of the men who came up through it.  
-**Fallback** Original ink illustration • Close the empty film can • label Illustration  
+**Fallback** Original shaded sketch for P105 • Establish a clear wide composition. Close the empty film can  
 **Rights** Original planned. Review output before publication.
 
 ### C130 · 00:21:41,000 – 00:21:47,500
@@ -1456,11 +1456,11 @@ English recording copy in Tap12-loi-dan.txt. All times estimated. Keep recreatio
 
 **On** They’d brought Wilkins the rest of the way.
 
-**Picture** Recede from windblown snow into pale horizon • S7 • Visual-Plan.csv C131  
+**Picture** 21:47.500 P106 P106 • Establish a clear wide composition. Recede from windblown snow into pale horizon • Pull back 112→101% to reveal surroundings • S7 • Motion-Map.csv C131  
 **Text** No added text • Illustrative reconstruction  
 **Audio** VO only • [PAUSE] 2 s. During pause hold final composition, no new action.  
 **Exit on** If you want the next file opened, subscribe. The archive is far from empty.  
-**Fallback** Original ink illustration • Recede from windblown snow into pale horizon • label Illustration  
+**Fallback** Original shaded sketch for P106 • Establish a clear wide composition. Recede from windblown snow into pale horizon  
 **Rights** Original planned. Review output before publication.
 
 ### C132 · 00:21:53,500 – 00:22:00,500

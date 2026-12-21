@@ -1,4 +1,4 @@
-# Episode 12 · V2.4
+# Episode 12 · V2.5
 
 Why Risk Taking a Damaged Submarine Back Under the Arctic Ice?
 

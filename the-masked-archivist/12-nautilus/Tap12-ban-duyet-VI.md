@@ -1,6 +1,6 @@
 # Why Risk Taking a Damaged Submarine Back Under the Arctic Ice?
 
-The Masked Archivist · 12 · V2.4 · Bản duyệt lời kể. Chỉ thu tệp EN. Các mốc là ước tính.
+The Masked Archivist · 12 · V2.5 · Bản duyệt lời kể. Chỉ thu tệp EN. Các mốc là ước tính.
 
 ## 00:00 The way out · Lối thoát
 
