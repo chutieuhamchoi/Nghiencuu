@@ -2121,7 +2121,8 @@ function refreshFeaturedOptions(select, values) {
 }
 
 function renderFeatured() {
-  const started = topics.filter(item => item.stage !== 'Chờ nghiên cứu');
+  const started = topics.filter(item => item.stage !== 'Chờ nghiên cứu')
+    .sort((a, b) => Number(numberOf(b)) - Number(numberOf(a)));
   const entries = started.map(item => ({item, type: topicType(item), status: featuredStatusOf(item)}));
   refreshFeaturedOptions(featuredTopic, entries.map(entry => entry.type));
   refreshFeaturedOptions(featuredStatus, entries.map(entry => entry.status));
