@@ -11,7 +11,7 @@ Tài liệu này có thể dùng trực tiếp khi khởi động project khác.
 5. **Gợi ý.** Giới thiệu nhân vật ngay trước đoạn hành động hoặc quan sát của họ làm đổi hiểu biết. Nếu đoạn đó nằm sau khối giải thích dài đầu tiên, có thể nhắc trước nhân vật bằng một chi tiết gợi tò mò và để dành điểm nhấn cho cảnh chính.
 6. **Gợi ý.** Thử góc kể bằng câu hỏi khán giả và kiểm kê hình trước khi chốt. Chấp nhận phương án thay thế chỉ đích danh, đủ giải thích. Ghi rõ cảnh bằng chứng then chốt nào chỉ có hình thay thế.
 7. **Đơn vị bắt buộc, trục định vị là gợi ý.** Chọn một hệ đơn vị chính cho lời dẫn và đồ họa. Khi trích số đo bằng đơn vị khác, giữ đơn vị gốc và quy đổi ngay tại chỗ. Dùng trục định vị ở nơi người xem cần biết đang ở đâu hoặc ở mốc nào.
-8. **Bắt buộc.** Báo theo cue và số giây. Ghi riêng loại hình (tư liệu thật, tái hiện, đồ họa động, đồ họa tĩnh, cảnh chỉ có chữ) và tình trạng quyền (đã có kèm tệp và căn cứ, đang chờ, hoặc không cần). Tách số giây theo phương án dựng hiện tại và số giây có thể thay nếu có quyền. Hai cột không cộng trùng. Cue ghép thì chia giây theo loại. Chỉ tính đồ họa động khi chuyển động giúp người xem hiểu thêm. Cảnh chỉ có chữ có mục tiêu 15%, trần 20%, vượt trần phải nêu lý do và duyệt riêng.
+8. **Bắt buộc.** Báo theo cue và số giây. Ghi riêng loại hình (tư liệu thật, tái hiện, đồ họa động, đồ họa tĩnh, cảnh chỉ có chữ) và tình trạng quyền (đã có kèm tệp và căn cứ, đang chờ, hoặc không cần). Tách số giây theo phương án dựng hiện tại và số giây có thể thay nếu có quyền. Hai cột không cộng trùng. Cue ghép thì chia giây theo loại. Chỉ tính đồ họa động khi chuyển động giúp người xem hiểu thêm. Chữ riêng và nhận diện gộp chung có mục tiêu 3%, trần 5%.
 9. **Bắt buộc.** Rà mức chắc chắn theo từng nhận định và phân biệt nguồn gốc với bản tóm lược. Số từ rào đón theo chương chỉ là tín hiệu rà, và lời dẫn phải phản ánh mức chắc chắn của bằng chứng.
 10. **Bắt buộc với kịch bản có video tham khảo.** Rà ba lớp theo timestamp: hình mở, câu chữ và trình tự tiết lộ. Kiểm chứng dữ kiện bằng nguồn độc lập. Lời dẫn bác phát biểu và tránh nêu tên kênh. Với phát biểu cụ thể, ghi nguồn và timestamp trong mô tả video, ưu tiên bằng chứng phản bác trên hình. Nguồn phản biện phải trực tiếp trả lời phát biểu đang xét. Chỉ gọi một ngộ nhận là “phổ biến” khi có nguồn trực tiếp ghi nhận mức độ phổ biến (khảo sát, tài liệu giáo khoa hoặc mục giải thích/FAQ chính thức của cơ quan chuyên môn gọi tên ngộ nhận). Khi thiếu căn cứ đó, dùng “One explanation that has been offered…” và dẫn ít nhất một nguồn cho thấy cách giải thích từng được đưa ra.
 
@@ -121,3 +121,28 @@ Trước khi xuất, đối chiếu bản dựng với lời thu đã khóa. Xem
 
 - [Quy trình đang dùng tại The Masked Archivist](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/quy-trinh-kich-ban.md).
 - [Ví dụ hồ sơ bàn giao V1.0 của Baychimo](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/09-baychimo/README.md).
+
+## Nghiệm thu hình ảnh trước bàn giao
+
+Từ đề cương, chọn phương tiện kể cho từng hành động. Dùng cảnh có chuyển động thật của chủ thể cho tương tác, cảm xúc và diễn biến. Chỉ dùng sơ đồ khi cần giải thích. Không tự gán loại khi thiếu dữ liệu. Không tính lia máy trên ảnh tĩnh là video AI động.
+
+| Loại | Mục tiêu | Giới hạn |
+|---|---:|---:|
+| AI_VIDEO • video AI chân thực | 60% | ít nhất 50% |
+| AI_STILL • ảnh AI có chuyển động máy | 15% | tối đa 20% |
+| ARCHIVE • tư liệu thật | 10% | linh hoạt |
+| GRAPHIC • đồ họa và sơ đồ | 12% | tối đa 20% |
+| TEXT_BRAND • chữ riêng và nhận diện | 3% | tối đa 5% |
+
+Tính theo thời lượng, không làm tròn trước khi so ngưỡng. Chia cue ghép thành các cảnh liên tiếp. Chọn một lớp hình chính khi chồng chữ. Không cộng phương án dự phòng. Tách kế hoạch và tệp có thật. Gắn nhãn Reconstruction cho tái dựng sự kiện, Illustration cho cảnh giả định. Không tạo chứng cứ giả.
+
+### Tạo hồ sơ trong thư mục nháp riêng
+
+Dùng Node.js 18 trở lên và [visual-gate.cjs](visual-gate.cjs). Chuẩn bị một tệp *-moc-dung.csv có Cue, Start, End, Seconds và tệp cùng tiền tố *-phu-de-vi.srt. Mốc giờ HH:MM:SS,mmm. Timeline bắt đầu từ 0 và bao gồm khoảng nghỉ. Đối chiếu phần đuôi với khoảng nghỉ và thời lượng bản thu.
+
+Soạn Visual-Input.json với trường shots là mảng cảnh theo thứ tự. Mỗi cảnh ghi Cue khớp bảng dựng, Type theo bảng trên, StartMs và EndMs là số nguyên mili giây tuyệt đối, Subject, Action, Environment gồm thời kỳ, Camera, Lighting, Continuity, Fallback, Disclosure, Status và Rights. Status dùng PLANNED khi chưa tạo, READY khi có tệp và căn cứ quyền, FALLBACK khi đã chọn phương án thay thế và tính theo loại thực dùng. Rights nêu nguồn, tệp và tình trạng quyền. AI_VIDEO bắt buộc có Prompt tiếng Anh dùng trực tiếp và Negative nêu lỗi cần tránh. Đừng điền mẫu chung cho đủ trường.
+
+1. Chạy `node visual-gate.cjs build DIR` để tạo Visual-Plan.csv, AI-Video-Prompts.md, Character-Consistency.md và Visual-Audit.md. Giữ Visual-Input.json để tái kiểm. DIR là thư mục nháp.
+2. Đối chiếu từng shot với lời, loại hình, số giây, trạng thái tệp và quyền. Xem lại hành động có thực sự chuyển động, prompt có nêu chủ thể, động tác, bối cảnh, máy, ánh sáng và tính liên tục. Bảng dựng cũ ghi loại khác phải cập nhật cho khớp. Dựng thử mở đầu, cú lật, kết. Phân biệt dự toán với hình đã xem. Hỏi liệu người dựng có thể thực hiện chỉ bằng hồ sơ này.
+3. Chạy `node visual-gate.cjs check DIR` độc lập trước khi đóng gói, sau giải nén và trước khi đồng bộ. Dùng [pack-visual.ps1](pack-visual.ps1) để tạo ZIP sau khi rà thủ công. FAIL hoặc chưa kiểm tra thì dừng bàn giao, không chuyển trạng thái hay đưa lên web. PASS tự động chỉ xác nhận cấu trúc và tỷ lệ. Mọi thay đổi cần kiểm lại.
+4. Ngoại lệ chỉ áp dụng cho tỷ lệ từng loại đã được chủ kênh duyệt. Ghi approval ở cấp gốc JSON với approved bằng true, types là mảng mã loại, by, reason và reference dẫn tới phê duyệt thật. Kiểm chứng thủ công và tránh công khai dữ liệu riêng. Không tự duyệt. Không miễn lỗi thiếu trường, toàn đồ họa, sai thời lượng hoặc thiếu báo cáo.

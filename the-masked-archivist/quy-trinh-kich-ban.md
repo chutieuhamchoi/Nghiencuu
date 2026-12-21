@@ -107,3 +107,7 @@ Mục 9 là nhận định tổng thể. Mục 10 bằng tổng mục 1–9 chia
 - V1.0 mở bằng thời gian mất liên lạc. V1.1 đặt hai hướng tìm kiếm bên cạnh 239 người trên chuyến bay rồi hỏi người xem sẽ chọn hướng nào. Giữ rõ rằng việc đối chiếu hai bản đồ diễn ra sau sự kiện.
 - Chương 4 của V1.1 nối giờ hãng báo tọa độ 02:35:52 với cuộc gọi lúc 02:39:52. Khoảng cách bốn phút dẫn tới câu hỏi về tín hiệu của cuộc gọi không có người nghe. Thứ tự thời gian không chứng minh quan hệ nhân quả.
 - Chương 7–8 giảm từ 6 phút 15 giây xuống 2 phút 17 giây. Đồ họa giải thích phép đo, lời dẫn theo quyết định chọn hướng. Hai cuộc gọi, chiếc neo và mảnh cánh dùng nhịp nghỉ khác nhau. Không lấy thời lượng, số khoảng nghỉ hay cấu trúc của tập này làm định mức.
+
+## Chọn hình ngay từ đề cương
+
+Ghi loại hình dự kiến và số giây cho mỗi cảnh. Bám hành động và cảm xúc, dùng sơ đồ cho điều cần giải thích. Trước khi khóa, theo [quy trình kiểm tra hình ảnh](quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md#nghiệm-thu-hình-ảnh-trước-bàn-giao). Không xuất hồ sơ chính thức nếu thiếu kiểm tra tự động hoặc rà thủ công.
