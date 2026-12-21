@@ -1,10 +1,14 @@
-# The Masked Archivist · Tập 17 · Ran · V1.0
+# The Masked Archivist · Tập 17 · Ran · V1.1
 
-**They Sent a Submarine Beneath Antarctica. It Never Returned.**
+**Why Did This Submarine Never Return From Antarctica?**
 
 Thumbnail **NO WAY UP**. Dùng hình minh họa Ran màu cam dưới trần băng, không vẽ tàu va chạm hay có người trong khoang.
 
-2846 từ tiếng Anh · 22:48 dự kiến · 10 chương · 73 cue · 303 khối phụ đề Việt. Đây là hồ sơ bàn giao kịch bản, chưa có video hoặc audio thành phẩm.
+2756 từ tiếng Anh · 22:07 dự kiến · 11 chương · 77 cue · 309 khối phụ đề Việt. Đây là hồ sơ bàn giao kịch bản, chưa có video hoặc audio thành phẩm.
+
+## Thay đổi V1.1
+
+Đổi tiêu đề, hé lộ điểm hẹn Dotson ngay sau lần trễ hẹn năm 2019. Nén thử tàu và các đường gờ. Đặt hai bản đồ cạnh nhau dưới dạng giả định, tuyệt đối không dựng đường đi cuối như dữ liệu thật. Hạ nhạc khi hỏi nguyên nhân, giữ yên bản đồ trước khi tàu quay về.
 
 ## Cách dùng
 
@@ -23,11 +27,11 @@ Thumbnail **NO WAY UP**. Dùng hình minh họa Ran màu cam dưới trần băn
 
 ## Kế hoạch hình và nhạc
 
-- Motion graphic · 1101.89 s
+- Motion graphic · 1103.38 s
 - Brand still · 15.24 s
-- Reconstruction · 251.83 s
+- Reconstruction · 208.65 s
 - Tư liệu bên ngoài, thẻ chỉ chữ và phương án thay thế cộng thêm đều 0 s. Các con số là dự toán. Đồ họa và tái hiện do đội dựng sản xuất.
-- Nhạc tham khảo catalog v1, lấy 90 giây đầu từ cue mở mỗi đoạn. Không lặp, fade 1 giây hai đầu đoạn. Chưa nghe thử dưới giọng. Chờ kiểm tra quyền Suno khi tạo bản nhạc. Nếu chưa đủ quyền dùng VO sạch. Không ghép tín hiệu cấp cứu giả.
+- Nhạc tham khảo catalog v1, lấy 90 giây đầu từ cue mở mỗi đoạn. Không lặp, fade 1 giây hai đầu đoạn. Chưa nghe thử dưới giọng. Chủ kênh xác nhận nhạc kho chung tải từ tài khoản Suno Pro. Nếu chưa đủ quyền dùng VO sạch. Không ghép tín hiệu cấp cứu giả.
 
 - [BGM-MYS-001 • The Window](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-MYS-001_the-window.mp3)
 - [BGM-TEN-001 • The Descent](https://chutieuhamchoi.github.io/Nghiencuu/nhac-nen/mp3/BGM-TEN-001_the-descent.mp3)

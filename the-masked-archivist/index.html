@@ -460,7 +460,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 
 <section class="catalogue" aria-labelledby="cat">
   <div class="section-head"><h2 id="cat">Danh mục <span id="total">58</span> đề tài</h2><p>Tập 18 · Santa Claus đã bàn giao V1.0. Chọn một tập để đọc kịch bản hoặc tải hồ sơ.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã xuất bản trên YouTube. <a href="#tap-14">Tập 14 · MH370</a> đã xuất bản trên YouTube. <a href="#tap-15">Tập 15 · Hiệu ứng Mandela</a> đã xuất bản trên <a href="https://youtu.be/irtRwgMWYaY?si=347ZPNI13Q59hEXh" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-16">Tập 16 · Sodder Children</a> đã bàn giao V3. <a href="#tap-17">Tập 17 · Ran</a> đã bàn giao V1.0. <a href="#tap-18">Tập 18 · Santa Claus</a> đã bàn giao V1.0. Kho chờ dùng mã K01–K40. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã bàn giao V1.1, cập nhật 16/12/2026. <a href="#tap-13">Tập 13 · G20</a> đã xuất bản trên YouTube. <a href="#tap-14">Tập 14 · MH370</a> đã xuất bản trên YouTube. <a href="#tap-15">Tập 15 · Hiệu ứng Mandela</a> đã xuất bản trên <a href="https://youtu.be/irtRwgMWYaY?si=347ZPNI13Q59hEXh" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-16">Tập 16 · Sodder Children</a> đã bàn giao V3. <a href="#tap-17">Tập 17 · Ran</a> đã bàn giao V1.1. <a href="#tap-18">Tập 18 · Santa Claus</a> đã bàn giao V1.0. Kho chờ dùng mã K01–K40. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -666,7 +666,7 @@ const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c'
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
   'santa-18': {href:'18-santa/Masked-Archivist-Tap18-Santa-V1.0.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
-  'ran-17': {href:'17-ran/Masked-Archivist-Tap17-Ran-V1.0.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
+  'ran-17': {href:'17-ran/Masked-Archivist-Tap17-Ran-V1.1.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
   'sodder-16': {href:'16-sodder/Masked-Archivist-Tap16-Sodder-V3.zip', label:'Hồ sơ bàn giao V3 · ZIP'},
   'mandela-15': {href:'15-mandela/Masked-Archivist-Tap15-V1.0-Handoff.zip', label:'Hồ sơ bàn giao V1.0 · ZIP'},
   'mh370': {href:'14-mh370/Masked-Archivist-Tap14-V1.1-Handoff.zip', label:'Hồ sơ bàn giao V1.1 · ZIP'},
@@ -686,7 +686,7 @@ const dossiers = {
 };
 const scripts = {
   'santa-18': {path:'18-santa/kich-ban.md?v=1.0'},
-  'ran-17': {path:'17-ran/kich-ban.md?v=1.0'},
+  'ran-17': {path:'17-ran/kich-ban.md?v=1.1'},
   'sodder-16': {path:'16-sodder/kich-ban.md?v=3'},
   'mandela-15': {path:'15-mandela/kich-ban.md?v=1.0'},
   'mh370': {path:'14-mh370/kich-ban.md?v=1.1'},
@@ -1150,7 +1150,7 @@ const initialTopics = [
     "notes": "Vì sao ảnh vệ tinh khiến một đỉnh ở dãy Ellsworth trông giống công trình nhân tạo?\n\nGợi ý minh họa: Hai góc nhìn cùng tỷ lệ tại 79°58′39.25″S, 81°57′32.21″W. Có thể dùng mặt cắt địa hình và đối chứng Matterhorn."
   },
   {"id":"santa-18","title":"Why Did We All Agree to Pretend Santa Is Real?","stage":"Đã bàn giao","source":"https://www.smithsonianmag.com/arts-culture/brief-history-sending-letter-santa-180957441/","due":"","notes":"Tập 18 · Đã bàn giao V1.0 · 23:19 dự kiến · 10 chương · 69 cue · 339 khối phụ đề Việt. Thumbnail EVERYONE KNEW."},
-  {"id":"ran-17","title":"They Sent a Submarine Beneath Antarctica. It Never Returned.","stage":"Đã bàn giao","source":"https://www.gu.se/en/news/underwater-vehicle-gone-missing-under-a-glacier","due":"","notes":"Tập 17 · Đã bàn giao V1.0 · 22:48 dự kiến · 10 chương · 73 cue · 303 khối phụ đề Việt. Thumbnail NO WAY UP."},
+  {"id":"ran-17","title":"Why Did This Submarine Never Return From Antarctica?","stage":"Đã bàn giao","source":"https://www.gu.se/en/news/underwater-vehicle-gone-missing-under-a-glacier","due":"","notes":"Tập 17 · Đã bàn giao V1.1 · 22:07 dự kiến · 11 chương · 77 cue · 309 khối phụ đề Việt. Thumbnail NO WAY UP."},
   {
     "id": "sodder-16",
     "title": "The Christmas Five Children Never Came Home",
@@ -1180,7 +1180,7 @@ const initialTopics = [
 ];
 const catalogueReviews = {
   "santa-18": {"vi":"Vì sao chúng ta cùng giả vờ rằng ông già Noel có thật?","summary":"Một đứa trẻ nhận ra nét chữ quen trên thẻ quà. Em có mười giây để quyết định có nên kể cho em trai nghe. Năm 1939, Wilson cũng từng nghi ngờ, rồi vẫn viết thư cho ông già Noel.","rank":"Đã bàn giao · V1.0 · 23:19","check":"Căn phụ đề theo bản thu. Chưa rõ Wilson có nhận được hồi âm."},
-  "ran-17": {"vi":"Chiếc tàu ngầm không trở về từ dưới băng Nam Cực","summary":"Năm 2019, Anna đợi một chấm cam giữa những mảng băng. Năm năm sau, Ran lại trễ hẹn ở Dotson.","rank":"Đã bàn giao · V1.0 · 22:48","check":"Căn phụ đề theo bản thu. Kiểm quyền hình và nhạc. Chưa xác định nguyên nhân mất tích."},
+  "ran-17": {"vi":"Vì sao chiếc tàu ngầm này không bao giờ trở về từ Nam Cực?","summary":"Năm 2019, Anna đợi một chấm cam giữa những mảng băng. Năm năm sau, Ran lại trễ hẹn ở Dotson.","rank":"Đã bàn giao · V1.1 · 22:07","check":"Căn phụ đề theo bản thu. Kiểm quyền hình và nhạc. Chưa xác định nguyên nhân mất tích."},
   "sodder-16": {"vi":"Đêm Giáng sinh năm đứa trẻ nhà Sodder không trở về","summary":"Sau vụ cháy đêm Giáng sinh năm 1945, Jennie Sodder dành hơn 43 năm tìm con. Một bức ảnh từ Kentucky khiến gia đình thay đổi tấm biển trên đường 16.","rank":"Đã bàn giao · V3 · 19:29","check":"Căn theo bản thu, xác minh quyền hình và nhạc. Giữ nhãn tưởng tượng ở đoạn kết."},
   "mandela-15": {"vi":"Hiệu ứng Mandela · Bạn nhớ chiếc váy của Britney màu gì?","summary":"Hai bức vẽ cách nhau một câu chuyện. Vì sao nhiều người cùng nhớ sai một chi tiết?","rank":"Tập 15 · Đã xuất bản · V1.0","check":"Xem video trên YouTube hoặc tải hồ sơ V1.0."},
   "g20-13": {"vi":"Ai thực sự điều hành G20?","summary":"Nam Phi từng chủ trì G20 rồi không được mời tới Miami. Brazil dự hội nghị nhưng từ chối ủng hộ Tuyên bố Doral. Tập lần theo hai hồ sơ này và lịch sử G20 để phân biệt quyền chủ trì, quyền đồng thuận và việc thực thi cam kết.","rank":"Tập 13 · Đã xuất bản · V1.0","check":"Căn mốc theo bản thu và xác minh quyền trước khi chèn ảnh hoặc bản chụp."},
@@ -1941,7 +1941,7 @@ function renderScript(md, id) {
     const chapter = /^## (\d\d:\d\d) · (.+)$/gm;
     const starts = [...md.matchAll(chapter)].map(match => match[1]);
     md = md.replace(chapter, (_, time, name) =>
-      '**' + time + '–' + (starts[starts.indexOf(time) + 1] || (id === 'santa-18' ? '23:19' : id === 'ran-17' ? '22:48' : '19:29')) + ' | ' + name + '**')
+      '**' + time + '–' + (starts[starts.indexOf(time) + 1] || (id === 'santa-18' ? '23:19' : id === 'ran-17' ? '22:07' : '19:29')) + ' | ' + name + '**')
       .replace(/^### (C\d+ · .+)$/gm, '**$1**')
       .replace(/^\*([^*]+)\*$/gm, '*Dựng — $1*')
       .replace(/^## Sources$/gm, '**Nguồn tham khảo**');
