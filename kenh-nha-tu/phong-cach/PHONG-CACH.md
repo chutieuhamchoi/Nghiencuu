@@ -1,51 +1,54 @@
 # Sổ tay phong cách · The 4 PM Count
 
-Trạng thái: đề xuất, chờ duyệt. Lập ngày 23/12/2026.
+Trạng thái: cách kể đã theo ý ông chủ (không có nhân vật kể chuyện); giọng và hình chờ duyệt. Cập nhật ngày 23/12/2026.
 
 ## 1. Ý tưởng chung
 
 Mỗi tập bắt đầu bằng một thứ đếm được: 25 tấm ảnh, 47 giường, 8 giờ. Cuối tập đếm lại đúng thứ đó, và con số mang nghĩa khác. Người xem hiểu hệ thống qua một chi tiết nhỏ.
 
-Bốn kênh đã phân tích đi theo bốn lối khác: bối cảnh AI tả thực, nhân vật cựu tù, hoạt hình người que, tư liệu giật gân. Kênh này dùng mô hình phòng giam thu nhỏ và một nhân vật áo cam.
+Kênh **không có nhân vật kể chuyện**. Không ai tự giới thiệu, không xưng "I", không câu cửa miệng. Video vào thẳng câu chuyện từ giây đầu và ở trong câu chuyện tới hết.
+
+Bốn kênh đã phân tích đi theo bốn lối khác: bối cảnh AI tả thực, nhân vật cựu tù, hoạt hình người que, tư liệu giật gân. Kênh này dùng mô hình phòng giam thu nhỏ và một người áo cam trong hình. Người này là hình minh họa, không nói và không dẫn chuyện.
 
 ## 2. Cách kể
 
 | Mốc | Phần | Việc phải làm |
 |---|---|---|
-| 0:00–0:30 | Tiếng gọi điểm danh | Hình có chuyển động ngay. Nêu con số, nêu điều vô lý, đặt câu hỏi. |
-| 0:30–0:36 | Tên kênh | Đồng hồ chỉ 4 giờ. |
+| 0:00–0:30 | Vào thẳng cảnh | Một người, một nơi, một việc đang xảy ra. Điều vô lý lộ ra từ chính cảnh đó. |
+| 0:30–0:36 | Tên kênh | Chữ nhỏ đặt trên hình đang chạy. Không dừng chuyện, không lời chào. |
 | 0:36–4:00 | Quy định | Đọc quy định bằng lời thường. Cho thấy nó chạm vào một người thế nào. |
 | 4:00–8:00 | Một ngày | Đi theo giờ. Mỗi mốc giờ phải thêm một điều mới. |
 | 8:00–12:00 | Vì sao có quy định | Vụ việc hoặc hồ sơ đã sinh ra nó. |
 | 12:00–16:00 | Hai lời kể | Nhà tù nói gì, tù nhân nói gì, hồ sơ xác nhận tới đâu. |
 | 16:00–20:00 | Cái giá | Gia đình, nạn nhân, nhân viên, người đã ra tù. |
 | 20:00–22:30 | Đếm lại | Trở về con số đầu tập và trả lời câu hỏi. |
-| 22:30–23:00 | Khép | "The count is clear." Dẫn sang tập sau. |
-
-Câu cửa miệng: mở bằng **"Four o'clock. Stand up."**, khép bằng **"The count is clear."** Trong sổ tay trại Ashland, tù nhân phải ở yên tại giường tới khi lần đếm được "cleared".
+| 22:30–23:00 | Khép | Dừng ở hình ảnh hoặc câu cuối của câu chuyện. Gợi ý video tiếp theo chỉ bằng chữ trên màn hình kết. |
 
 Quy tắc lời:
 
-- Người dẫn là người đọc hồ sơ và đi cùng người xem. Không xưng từng ở tù, không giả làm nhân chứng.
-- Câu ngắn, từ thường. Một ý một câu. Dùng "you" khi đặt người xem vào căn phòng, không dùng để dọa.
-- Nói rõ mức chắc chắn: "the record says", "he told investigators", "we don't know".
+- Kể ở ngôi thứ ba. Giọng đọc không có tên, tiểu sử hay ý kiến riêng.
+- Bỏ các câu nói về video: "in this video", "let's look at", "welcome back", "subscribe".
+- Mỗi tập bám một người hoặc một vụ có thật khi có đủ nguồn. Nếu chỉ có quy định, dùng một người không tên và gắn nhãn `ILLUSTRATION`; không bịa tên, lời nói hay tình tiết.
+- Giải thích nằm trong hành động: người trong chuyện gặp quy định nào thì mới nói về quy định đó.
+- Câu ngắn, từ thường. Một ý một câu. Hạn chế "you".
+- Nói rõ mức chắc chắn: "the record says", "he told investigators", "no record shows".
 - Không gọi ai là quái vật. Nêu tội danh một lần, nhắc nạn nhân bằng tên khi phù hợp, rồi quay lại câu chuyện.
-- Mỗi chương có một câu hỏi mới. Không báo trước rằng câu hỏi sẽ bỏ ngỏ.
+- Chuyển chương bằng việc tiếp theo xảy ra, không bằng câu dẫn. Câu hỏi có thể nằm trong tình huống, không cần nói thành lời.
 
 ## 3. Giọng đọc
 
 | Phương án | Chất giọng | Được | Mất |
 |---|---|---|---|
-| **A. Nữ, 40–50 tuổi (đề xuất)** | Trầm, khô, bình tĩnh, như người giữ sổ | Tạo tương phản với bối cảnh nam giới; khác giọng của James Whitfield | Cần chọn kỹ để không thành giọng bản tin |
+| **A. Nữ, 40–50 tuổi (đề xuất)** | Trầm, tự nhiên, bình tĩnh; nghe thấy chuyện, không để ý tới người đọc | Tạo tương phản với bối cảnh nam giới; khác giọng của James Whitfield | Cần chọn kỹ để không thành giọng bản tin |
 | B. Nam, 45–55 tuổi | Trầm, tiết chế, hơi khàn | Quen tai khán giả phim tài liệu | Dễ lẫn với kênh khác |
-| C. Hai giọng | A dẫn; giọng thứ hai chỉ đọc trích hồ sơ | Phân biệt lời kể và tài liệu | Tốn công dựng |
+| C. Hai giọng | A kể; giọng thứ hai chỉ đọc trích hồ sơ | Phân biệt lời kể và tài liệu | Tốn công dựng |
 
 Tốc độ khoảng 130 từ/phút, chậm hơn ở con số. Tập 23 phút có khoảng 2.700–2.900 từ, đã trừ khoảng lặng. Im lặng 1–2 giây sau con số quan trọng, ít nhất 4 giây khi vật chứng hiện lần đầu.
 
 Mô tả để tạo giọng A:
 
 ```
-American woman, late forties. Low, dry, steady voice. Sounds like a records clerk who has read every file and has nothing to prove. Calm, close to the microphone, no broadcast polish, no drama. Slight pause before numbers. Warm only when she speaks about families. General American accent.
+American woman, late forties. Low, natural, unhurried voice for third-person documentary storytelling. The story comes first and the voice stays invisible: no persona, no host energy, no announcer polish, no drama. Short sentences land plainly. Small pauses before turning points. General American accent.
 ```
 
 Chọn giọng: đọc cùng đoạn mẫu ở mục 6 bằng A và B, nghe trên loa điện thoại, rồi chốt một giọng cho cả mùa.
@@ -70,8 +73,9 @@ Bản phác phương án A: `phong-giam-mau.svg`. Đây là bản vẽ hướng,
 | Nắng 4 giờ | `#FBE3B4` | Khe sáng, thế giới bên ngoài |
 | Giấy hồ sơ | `#F8F9F5` | Tài liệu, chữ |
 
-### Nhân vật 1600
+### Người áo cam 1600
 
+- Chỉ là người trong hình: không nói, không nhìn máy quay, không giới thiệu kênh.
 - Đàn ông không tên, áo liền quần cam, số 1600 trên ngực (16 giờ). Mặt giản lược, thường thấy từ sau, từ trên hoặc từ xa.
 - Đại diện cho "bất kỳ ai", không bao giờ là người có thật.
 - Mỗi tập chỉ đổi tuổi, dáng, bối cảnh khi câu chuyện cần. Tập về nữ tù nhân dùng nhân vật nữ cùng quy tắc.
@@ -122,21 +126,24 @@ Một mô hình, một người áo cam, một con số lớn, tối đa ba ch�
 - Chữ trên hình: một phông không chân, đậm, tối đa 7 từ.
 - Âm nền là nhân vật thứ hai: đèn huỳnh quang, chìa khóa, cửa thép, loa điểm danh. Không giả làm ghi âm thật.
 - Mỗi lần đếm trên hình có một tiếng gõ nhẹ. Đó là dấu hiệu âm thanh riêng của kênh, đi cùng nhạc hiệu.
-- Nhạc theo tab Nhạc nền.
+- Nhạc theo tab Nhạc nền. Nhạc hiệu 6 giây chạy dưới hình, không cắt ngang câu chuyện.
 
 ## 6. Đoạn mẫu 40 giây · The Prison With No Fence
 
 | Hình | Lời đọc | Nghĩa |
 |---|---|---|
-| Đồng hồ nhảy sang 4 giờ. Người áo cam đứng dậy. | **Four o'clock. Stand up.** | Bốn giờ. Đứng dậy. |
-| Mô hình nhà tập thể, từng người đứng cạnh giường, số đếm chạy. | In federal prison, this happens every afternoon. The work stops. The talking stops. And every man stands beside his bunk until someone has looked at him, and counted one. | Ở nhà tù liên bang, chiều nào cũng vậy. Ngừng làm. Ngừng nói. Ai cũng đứng cạnh giường, tới khi có người nhìn mình và đếm: một. |
-| Máy quay lùi qua cửa sổ. Bên ngoài không có tường. | Now look past the window. At this kind of prison, there may be no fence at all. Just grass, and a road. | Giờ hãy nhìn ra ngoài cửa sổ. Ở loại nhà tù này, có khi không có hàng rào nào. Chỉ có cỏ và một con đường. |
-| Người áo cam đứng yên, ánh nắng chạm mũi giày. Nhạc tắt. | He could walk to that road. So why is he standing still? | Anh ta có thể đi bộ ra con đường ấy. Vậy vì sao anh ta vẫn đứng yên? |
+| Kim giờ chạm số 4. Người áo cam đặt cuốn sách xuống, đứng dậy. | At four in the afternoon, a man puts down his book and stands up beside his bunk. | Bốn giờ chiều, một người đàn ông đặt cuốn sách xuống, đứng dậy cạnh giường. |
+| Mô hình nhà tập thể, cả dãy người đứng im. Một lính canh đi qua, số đếm chạy. | So does everyone else in the room. Nobody talks. An officer walks down the row, looks at each of them, and counts. | Cả phòng cũng đứng dậy. Không ai nói gì. Một nhân viên đi dọc hàng, nhìn từng người và đếm. |
+| Máy quay đi qua cửa sổ. Bên ngoài là cỏ và đường. | Outside the window, there is no wall. No fence. Just grass, and beyond the grass, a road. | Ngoài cửa sổ không có tường. Không hàng rào. Chỉ có cỏ, và sau bãi cỏ là một con đường. |
+| Người áo cam nhìn ra đường. Nắng chạm mũi giày. Nhạc tắt. | He could reach it in a few minutes. He has years left to serve. And he does not move. | Anh ta chỉ mất vài phút là tới đó. Án còn nhiều năm. Vậy mà anh ta đứng yên. |
+
+Cảnh này là minh họa về một người không tên, gắn nhãn `ILLUSTRATION`. Khi viết kịch bản, ưu tiên thay bằng một người có thật và có hồ sơ.
 
 Nguồn: sổ tay trại Ashland (điểm danh đứng lúc 16 giờ, giữ im lặng) và trang phân loại nhà tù của BOP (hàng rào hạn chế hoặc không có).
 
 ## 7. Kiểm trước khi xuất bản
 
+1. Giây đầu tiên đã ở trong câu chuyện chưa? Có câu nào nói về video, kênh hay người kể không?
 1. Con số đầu tập có quay lại ở cuối và đổi nghĩa không?
 2. Có đồ vật nào khác màu cam không?
 3. Cảnh dựng lại có đúng đồng phục và nhãn không?

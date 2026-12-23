@@ -108,11 +108,11 @@
  "template": [
   {
    "time": "0:00–0:30",
-   "part": "Cảnh mở và câu hỏi",
+   "part": "Vào thẳng cảnh",
    "codes": [
     "BGM-MYS-001"
    ],
-   "how": "Có thể đổi theo từng tập. Tắt nhạc ngay sau câu hỏi."
+   "how": "Có thể đổi theo từng tập. Tắt nhạc ở khoảnh khắc vô lý nhất của cảnh."
   },
   {
    "time": "0:30–0:36",
@@ -120,7 +120,7 @@
    "codes": [
     "BGM-THM-001"
    ],
-   "how": "Bản 6 giây."
+   "how": "Bản 6 giây, chạy dưới hình. Tên kênh hiện bằng chữ nhỏ, câu chuyện không dừng."
   },
   {
    "time": "0:36–4:00",
