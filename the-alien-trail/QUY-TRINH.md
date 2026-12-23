@@ -59,7 +59,7 @@ Mọi video nghiên cứu của mùa 1 (T01–T20) dùng chung **bộ nhạc n�
 
 **Mẫu ghi cue:** `Audio: B01 (BGM-INV-002, loop 2:05) · in on "…" · −20 dB under voice · out on "…" (2 s fade)`. Ghi đủ mã mùa 1, mã kho, bản tệp, câu neo vào/ra, mức âm và cách vào/ra. Đọc lưu ý dựng trong mô tả từng bài trước khi đặt (ví dụ nốt nhấn của B01 ở 2:15, đoạn nâng của B04).
 
-**Thêm hoặc thay bài nhạc:** tạo trên Suno theo prompt trong brief (Instrumental, Style of Music, Exclude Styles). Tèo xử lý theo quy ước kho: chuẩn hóa −18 LUFS, MP3 320 kbps, cắt bản lặp hoặc bản ngắn, ghi mô tả, phân tích kỹ thuật và cách cắt, rồi đồng bộ lên trang. Ghi gói Suno hoặc giấy phép vào `license_note` trước khi dùng cho video bật kiếm tiền.
+**Thêm hoặc thay bài nhạc:** tạo trên Suno theo prompt trong brief (Instrumental, Style of Music, Exclude Styles). Tèo xử lý theo quy ước kho: chuẩn hóa −18 LUFS, MP3 320 kbps, cắt bản lặp hoặc bản ngắn, ghi mô tả, phân tích kỹ thuật và cách cắt, rồi đồng bộ lên trang. Ghi `license_note`: "Tạo bằng Suno gói Pro."
 
 ### 1.2 Đánh giá chất lượng kịch bản
 

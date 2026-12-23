@@ -1,58 +1,253 @@
 {
  "updated": "2026-12-23",
- "note": "Mức hợp dựa trên mô tả trong kho, chưa nghe thử trên cảnh dựng.",
- "fit": {
-  "BGM-MYS-001": {
-   "level": "Cân nhắc",
-   "use": "Mở tập có không khí bí ẩn. Mô tả có tiếng sonar, dễ gợi biển sâu; nghe lại trước khi dùng."
-  },
-  "BGM-TEN-001": {
-   "level": "Hợp",
-   "use": "Chuyển trại, cửa thép, khu biệt giam. Tiếng kim loại hợp bối cảnh nhà tù."
-  },
-  "BGM-INV-001": {
-   "level": "Rất hợp",
-   "use": "Lật hồ sơ tòa, đọc báo cáo, so số liệu."
-  },
-  "BGM-WON-001": {
-   "level": "Ít hợp",
-   "use": "Chất biển sâu, lấp lánh. Chỉ dùng cho ký ức hoặc thế giới bên ngoài."
-  },
-  "BGM-RES-001": {
-   "level": "Hợp",
-   "use": "Kết tập nhân văn: già đi, tang lễ, đồ dùng còn lại. Có tiếng sonar xa, cần nghe lại."
-  },
+ "note": "Chọn theo mô tả bài, chưa nghe thử trên cảnh dựng.",
+ "roles": {
   "BGM-THM-001": {
-   "level": "Không dùng làm nhận diện",
-   "use": "Đây là chữ ký âm thanh của The Alien Trail. Giữ trong thư viện để tham khảo; kênh mới cần motif riêng."
+   "order": 1,
+   "role": "Nhạc hiệu",
+   "use": "Dấu hiệu nhận biết kênh: sau câu hỏi mở, chuyển chương và khép tập.",
+   "cuts": {
+    "mp3/BGM-THM-001_the-alien-trail-signature_12s.mp3": "Khép tập, sau câu trả lời cuối.",
+    "mp3/BGM-THM-001_the-alien-trail-signature_6s.mp3": "Ngay sau câu hỏi mở, khi tên kênh hiện lên.",
+    "mp3/BGM-THM-001_the-alien-trail-signature_3s.mp3": "Hiện tên chương.",
+    "mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-1s5.mp3": "Chuyển chương nhanh, một nốt.",
+    "mp3/BGM-THM-001_the-alien-trail-signature_t01-turn-3s.mp3": "Chuyển chương có khoảng giữ hình 3 giây.",
+    "mp3/BGM-THM-001_the-alien-trail-signature_e01-endcard-15s.mp3": "Màn hình kết ngắn, câu dẫn sang tập sau.",
+    "mp3/BGM-THM-001_the-alien-trail-signature_e01-endcard-25s.mp3": "Màn hình kết có video gợi ý."
+   }
+  },
+  "BGM-MYS-001": {
+   "order": 2,
+   "role": "Mở tập",
+   "use": "Cảnh đầu tiên và câu hỏi mở. Trầm, thưa, nhiều khoảng trống. Hợp nhất với Alcatraz, vì tiếng sonar xa gợi mặt nước quanh đảo.",
+   "cuts": {}
   },
   "BGM-INV-002": {
-   "level": "Rất hợp",
-   "use": "Nhạc nền chính dưới lời dẫn: quy định, lịch ngày, cách vận hành."
+   "order": 3,
+   "role": "Nền chính",
+   "use": "Dưới lời dẫn khi giải thích quy định, lịch ngày và cách nhà tù vận hành.",
+   "cuts": {
+    "mp3/BGM-INV-002_tat-investigate_loop.mp3": "Nối tiếp nhiều lần để phủ chương dài.",
+    "mp3/BGM-INV-002_tat-investigate_t02-drop.mp3": "Ngay trước khi vật chứng hiện hình: nhạc rút đi, giữ im lặng ít nhất 4 giây."
+   }
   },
-  "BGM-WON-002": {
-   "level": "Ít hợp",
-   "use": "Chỉ dùng cho cảnh giả định có nhãn rõ."
+  "BGM-INV-001": {
+   "order": 4,
+   "role": "Mở hồ sơ",
+   "use": "Lật hồ sơ tòa, đọc báo cáo giám sát, so số liệu. Nhịp tích tắc đều.",
+   "cuts": {}
   },
   "BGM-INV-003": {
-   "level": "Rất hợp",
-   "use": "Kích thước phòng giam, đồng hồ điểm danh, sơ đồ khu giam."
+   "order": 5,
+   "role": "Giờ điểm danh",
+   "use": "Đồng hồ, lịch theo giờ, kích thước phòng giam, sơ đồ khu giam. Nhịp đều hợp với tên kênh nhất.",
+   "cuts": {
+    "mp3/BGM-INV-003_tat-measure_loop.mp3": "Phủ chuỗi cảnh đếm giờ hoặc đo phòng dài hơn một phút."
+   }
+  },
+  "BGM-TEN-001": {
+   "order": 6,
+   "role": "Cửa thép",
+   "use": "Xe chuyển trại, cửa đóng, đi sâu vào khu giam. Có tiếng kim loại kẽo kẹt và kèn trầm.",
+   "cuts": {}
   },
   "BGM-TEN-002": {
-   "level": "Rất hợp",
-   "use": "Hai lời kể trái ngược, vụ kiện, báo cáo giám sát."
-  },
-  "BGM-RES-002": {
-   "level": "Hợp",
-   "use": "Câu trả lời cuối tập, kết luận có giới hạn."
+   "order": 7,
+   "role": "Hai lời kể",
+   "use": "Tù nhân nói một đằng, nhà tù nói một nẻo; vụ kiện và phản biện.",
+   "cuts": {
+    "mp3/BGM-TEN-002_tat-counter-evidence_loop.mp3": "Nối tối đa ba lần liền nhau, vì đoạn ngắn dễ lộ vòng lặp."
+   }
   },
   "BGM-MYS-002": {
-   "level": "Rất hợp",
-   "use": "Alcatraz, Sing Sing, Angola và tư liệu lưu trữ."
+   "order": 8,
+   "role": "Tư liệu cũ",
+   "use": "Ảnh lưu trữ, nội quy cũ, Alcatraz, Sing Sing, Angola.",
+   "cuts": {
+    "mp3/BGM-MYS-002_tat-archive_loop.mp3": "Phủ chương lịch sử dài."
+   }
+  },
+  "BGM-WON-001": {
+   "order": 9,
+   "role": "Ký ức bên ngoài",
+   "use": "Ảnh gia đình, ký ức, giấc mơ, điều tù nhân nhớ. Sáng và lạ, tương phản với phòng giam.",
+   "cuts": {}
+  },
+  "BGM-WON-002": {
+   "order": 10,
+   "role": "Giả định",
+   "use": "Cảnh đặt người xem vào tình huống giả định. Luôn có nhãn trên hình.",
+   "cuts": {
+    "mp3/BGM-WON-002_tat-hypothetical_loop.mp3": "Cảnh giả định dài hơn hai phút."
+   }
   },
   "BGM-WON-003": {
-   "level": "Cân nhắc",
-   "use": "Cảnh rộng nhìn từ xa, đảo, sa mạc; hoặc đoạn ra tù."
+   "order": 11,
+   "role": "Khoảng trống",
+   "use": "Cảnh rộng: đảo, sa mạc, đất trống quanh trại, ngày ra tù.",
+   "cuts": {
+    "mp3/BGM-WON-003_tat-worlds_loop.mp3": "Phủ chuỗi cảnh rộng hoặc đoạn ra tù dài."
+   }
+  },
+  "BGM-RES-002": {
+   "order": 12,
+   "role": "Câu trả lời",
+   "use": "Trả lời câu hỏi mở. Lắng, nâng nhẹ rồi tắt.",
+   "cuts": {
+    "mp3/BGM-RES-002_tat-verdict_60s.mp3": "Đặt lùi thời gian để nhạc tắt đúng câu trả lời cuối.",
+    "mp3/BGM-RES-002_tat-verdict_coda24s.mp3": "Hai hoặc ba câu kết, không có đoạn nâng."
+   }
+  },
+  "BGM-RES-001": {
+   "order": 13,
+   "role": "Lắng lại",
+   "use": "Kết tập về con người: tuổi già, tang lễ, đồ dùng còn lại, nạn nhân.",
+   "cuts": {}
   }
- }
+ },
+ "template": [
+  {
+   "time": "0:00–0:30",
+   "part": "Cảnh mở và câu hỏi",
+   "codes": [
+    "BGM-MYS-001"
+   ],
+   "how": "Có thể đổi theo từng tập. Tắt nhạc ngay sau câu hỏi."
+  },
+  {
+   "time": "0:30–0:36",
+   "part": "Tên kênh",
+   "codes": [
+    "BGM-THM-001"
+   ],
+   "how": "Bản 6 giây."
+  },
+  {
+   "time": "0:36–4:00",
+   "part": "Địa điểm và quy định",
+   "codes": [
+    "BGM-INV-002"
+   ],
+   "how": "Bản lặp. Rút nhạc trước vật chứng đầu tiên."
+  },
+  {
+   "time": "4:00–8:00",
+   "part": "Hồ sơ và con số",
+   "codes": [
+    "BGM-INV-001",
+    "BGM-INV-003"
+   ],
+   "how": "Mở hồ sơ trước, chuyển sang Giờ điểm danh khi có đồng hồ hoặc số đo."
+  },
+  {
+   "time": "8:00–12:00",
+   "part": "Lịch sử hoặc chuyến chuyển trại",
+   "codes": [
+    "BGM-MYS-002",
+    "BGM-TEN-001"
+   ],
+   "how": "Chọn một bài theo nội dung."
+  },
+  {
+   "time": "12:00–16:00",
+   "part": "Hai lời kể trái ngược",
+   "codes": [
+    "BGM-TEN-002"
+   ],
+   "how": "Chia thành đoạn dưới 1 phút 45, xen khoảng im lặng."
+  },
+  {
+   "time": "16:00–20:00",
+   "part": "Con người trong câu chuyện",
+   "codes": [
+    "BGM-WON-001",
+    "BGM-WON-003",
+    "BGM-INV-002"
+   ],
+   "how": "Chọn một bài màu riêng, phần còn lại dùng Nền chính."
+  },
+  {
+   "time": "20:00–22:00",
+   "part": "Câu trả lời",
+   "codes": [
+    "BGM-RES-002"
+   ],
+   "how": "Bản 1 phút, tắt đúng câu cuối."
+  },
+  {
+   "time": "22:00–23:00",
+   "part": "Lắng lại và màn hình kết",
+   "codes": [
+    "BGM-RES-001",
+    "BGM-THM-001"
+   ],
+   "how": "Khép bằng nhạc hiệu 12 giây hoặc bản màn hình kết 15–25 giây."
+  }
+ ],
+ "episodes": [
+  {
+   "n": 1,
+   "open": "BGM-MYS-001",
+   "main": "BGM-MYS-002",
+   "accent": "BGM-INV-003",
+   "end": "BGM-RES-002",
+   "why": "Đảo giữa vịnh, nội quy cũ, lịch ngày theo giờ."
+  },
+  {
+   "n": 2,
+   "open": "BGM-INV-003",
+   "main": "BGM-INV-002",
+   "accent": "BGM-WON-003",
+   "end": "BGM-RES-002",
+   "why": "Mở bằng lần đếm 4 giờ chiều; khoảng đất trống không hàng rào là điểm nhấn."
+  },
+  {
+   "n": 3,
+   "open": "BGM-TEN-001",
+   "main": "BGM-INV-001",
+   "accent": "BGM-TEN-002",
+   "end": "BGM-RES-002",
+   "why": "Chuyến chuyển trại, báo cáo giám sát, lời kể của tù nhân và nhân viên."
+  },
+  {
+   "n": 4,
+   "open": "BGM-MYS-002",
+   "main": "BGM-INV-002",
+   "accent": "BGM-INV-001",
+   "end": "BGM-RES-001",
+   "why": "Số liệu tuổi già nằm giữa, kết lắng."
+  },
+  {
+   "n": 5,
+   "open": "BGM-TEN-001",
+   "main": "BGM-INV-002",
+   "accent": "BGM-TEN-002",
+   "end": "BGM-RES-002",
+   "why": "Cửa vào khu bảo vệ, rồi hai cách nhìn về việc bảo vệ người bị ghét."
+  },
+  {
+   "n": 6,
+   "open": "BGM-MYS-001",
+   "main": "BGM-INV-001",
+   "accent": "BGM-WON-002",
+   "end": "BGM-RES-002",
+   "why": "Cảnh giả định đặt người xem vào sân tù."
+  },
+  {
+   "n": 7,
+   "open": "BGM-MYS-002",
+   "main": "BGM-INV-002",
+   "accent": "BGM-INV-003",
+   "end": "BGM-RES-001",
+   "why": "Đồng hồ 8 giờ của chuyến đi dự tang lễ."
+  },
+  {
+   "n": 8,
+   "open": "BGM-INV-003",
+   "main": "BGM-MYS-002",
+   "accent": "BGM-WON-001",
+   "end": "BGM-RES-001",
+   "why": "Đếm từng món đồ, rồi mở ký ức từ các tấm ảnh."
+  }
+ ]
 }

@@ -59,4 +59,4 @@ Một bài có thể kèm các bản cắt ngắn trong trường `variants` c�
 2. Chọn nhóm, lấy số tiếp theo trong nhóm đó.
 3. Xử lý như trên, đặt tệp vào `mp3/`.
 4. Thêm một mục vào `tracks` trong `catalog.json` và một dòng vào bảng ở trên.
-5. Ghi gói Suno lúc tạo vào `license_note` trước khi dùng cho video bật kiếm tiền.
+5. Ghi `license_note`: "Tạo bằng Suno gói Pro." Toàn bộ nhạc trong kho dùng gói này.

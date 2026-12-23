@@ -56,11 +56,13 @@ input{width:100%}.btn{cursor:pointer;font-weight:650;text-decoration:none;displa
 .trk .h{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}.trk h3{font-size:1.06rem;margin-right:auto}
 .trk code{font-weight:700;color:var(--accent)}.meta{color:var(--muted);font-size:.89rem}
 audio{width:100%;max-width:540px;height:40px}
+.jump{font:inherit;font-weight:650;color:var(--accent);background:none;border:0;padding:0;margin:0 12px 2px 0;text-decoration:underline;text-underline-offset:.18em;cursor:pointer;text-align:left}
 .trk details{border:0;margin:0;background:none}.trk summary{display:block;padding:4px 0;font-weight:650}
 .v{display:grid;gap:3px;padding:8px 0;border-top:1px solid var(--line)}
 .err{color:var(--accent);font-weight:650}
 footer{border-top:1px solid var(--line);padding:16px 0 30px;font-size:.92rem}
 @media(max-width:720px){.over{grid-template-columns:1fr}.clock{width:64px;height:64px}.id{gap:14px}.in{padding-left:14px}summary{grid-template-columns:28px 1fr auto}}
+.jump{white-space:nowrap}
 </style></head>
 <body>
 <header><div class="wrap">
@@ -107,8 +109,12 @@ footer{border-top:1px solid var(--line);padding:16px 0 30px;font-size:.92rem}
 </div>
 
 <div id="nhac-nen" role="tabpanel" aria-labelledby="t-nhac-nen" hidden>
-<section class="b"><h2 id="mh">Thư viện nhạc nền</h2><p class="lead">Toàn bộ nhạc của The Masked Archivist và The Alien Trail, lấy trực tiếp từ kho chung. Bài mới thêm vào kho sẽ tự hiện ở đây. Mức hợp dựa trên mô tả bài, chưa nghe thử trên cảnh dựng.</p>
-<div class="tools"><label class="grow">Tìm bài<input id="mq" type="search"></label><label>Kênh gốc<select id="mc"><option value="">Tất cả</option><option>The Masked Archivist</option><option>The Alien Trail</option></select></label><label>Mức hợp<select id="mf"><option value="">Tất cả</option><option>Rất hợp</option><option>Hợp</option><option>Cân nhắc</option><option>Ít hợp</option><option>Không dùng làm nhận diện</option></select></label></div>
+<section class="b"><h2>Nhạc theo mạch một tập</h2><p class="lead">Khung mẫu cho tập 23 phút. Cả 13 bài của The Masked Archivist và The Alien Trail giờ có vai trò riêng ở kênh này. Dưới lời đọc, để nhạc khoảng -20 đến -24 dB. Bấm tên bài để tới chỗ nghe.</p>
+<div class="scroll"><table><thead><tr><th>Mốc</th><th>Phần</th><th>Nhạc</th><th>Cách dùng</th></tr></thead><tbody id="tp"></tbody></table></div></section>
+<section class="b"><h2>Nhạc cho 8 tập đầu</h2><p class="lead">Mọi tập dùng chung nhạc hiệu. Bốn cột dưới là phần làm mỗi tập khác nhau.</p>
+<div class="scroll"><table><thead><tr><th>Tập</th><th>Mở tập</th><th>Nền chính</th><th>Điểm nhấn</th><th>Kết</th><th>Lý do</th></tr></thead><tbody id="ep"></tbody></table></div></section>
+<section class="b"><h2 id="mh">Thư viện nhạc nền</h2><p class="lead">Chọn theo mô tả bài, chưa nghe thử trên cảnh dựng. Tệp nhạc giữ mã BGM của kho chung.</p>
+<div class="tools"><label class="grow">Tìm bài hoặc vai trò<input id="mq" type="search"></label><label>Kênh gốc<select id="mc"><option value="">Tất cả</option><option>The Masked Archivist</option><option>The Alien Trail</option></select></label></div>
 <p class="lead" id="ms" role="status"></p><div id="mus">Đang tải…</div></section>
 </div>
 </main>
@@ -148,17 +154,20 @@ get('du-lieu/ke-hoach.json').then(p=>{const di=p.stages.indexOf('Đã bàn giao'
  const w=p.episodes.filter(e=>!isDone(e)),d=p.episodes.filter(isDone);
  $('ps').textContent=w.length+' tập, chưa tập nào có kịch bản. '+w.filter(e=>e.pilot).length+' tập thử đang kiểm chứng nguồn. Cập nhật '+dt(p.updated)+'.';
  $('eps').replaceChildren(...w.map(card));$('done').replaceChildren(...(d.length?d.map(card):[el('p',{className:'empty',textContent:'Chưa có tập nào bàn giao. Khi một tập xong, kịch bản và gói ZIP sẽ nằm ở đây.'})]))}).catch(e=>fail('eps',e));
-Promise.all([get('../nhac-nen/catalog.json'),get('du-lieu/nhac-nen.json')]).then(([c,f])=>{const ord=['Rất hợp','Hợp','Cân nhắc','Ít hợp','Không dùng làm nhận diện',''];
- const l=c.tracks.map(t=>({...t,from:t.channel==='the-alien-trail'?'The Alien Trail':'The Masked Archivist',fit:f.fit[t.code]||{level:'',use:'Chưa đánh giá cho kênh này.'}})).sort((a,b)=>ord.indexOf(a.fit.level)-ord.indexOf(b.fit.level));
+Promise.all([get('../nhac-nen/catalog.json'),get('du-lieu/nhac-nen.json'),get('du-lieu/ke-hoach.json')]).then(([c,f,p])=>{
+ const none={order:99,role:'Chưa gán vai trò',use:'Bài mới trong kho, chưa đánh giá cho kênh này.',cuts:{}};
+ const l=c.tracks.map(t=>({...t,from:t.channel==='the-alien-trail'?'The Alien Trail':'The Masked Archivist',r:f.roles[t.code]||none})).sort((a,b)=>a.r.order-b.r.order);
  const nv=l.reduce((s,t)=>s+(t.variants||[]).length,0);$('mh').textContent='Thư viện nhạc nền · '+l.length+' bài, '+nv+' bản cắt';
  const base='../nhac-nen/';
- const draw=()=>{const q=$('mq').value.trim().toLowerCase(),k=$('mc').value,m=$('mf').value,r=l.filter(t=>(!k||t.from===k)&&(!m||t.fit.level===m)&&(!q||[t.code,t.title,t.description,t.fit.use].join(' ').toLowerCase().includes(q)));
-  $('ms').textContent='Hiện '+r.length+' trong '+l.length+' bài.';
-  $('mus').replaceChildren(...r.map(t=>el('article',{className:'trk'},el('div',{className:'h'},el('code',{textContent:t.code}),el('h3',{textContent:t.title}),el('span',{className:'st'+(t.fit.level==='Rất hợp'?' on':''),textContent:t.fit.level||'Chưa đánh giá'})),
-   el('p',{className:'meta',textContent:'Từ '+t.from+' · '+ms(t.duration)+(t.loopable?' · lặp được':'')}),el('p',{},el('strong',{textContent:'Dùng ở kênh này: '}),t.fit.use),el('p',{className:'meta',textContent:t.description}),
+ const jump=k=>{const b=el('button',{type:'button',className:'jump',textContent:f.roles[k].role,title:k});b.onclick=()=>{$('mq').value='';$('mc').value='';draw();const n=$(k);n.scrollIntoView({block:'center'});n.focus({preventScroll:true})};return b};
+ $('tp').replaceChildren(...f.template.map(x=>el('tr',{},el('td',{className:'n',style:'text-align:left',textContent:x.time}),el('td',{textContent:x.part}),el('td',{},...x.codes.map(jump)),el('td',{textContent:x.how}))));
+ $('ep').replaceChildren(...f.episodes.map(e=>{const q=p.episodes.find(y=>y.n===e.n);return el('tr',{},el('td',{},el('b',{textContent:String(e.n).padStart(2,'0')+' · '}),q?q.vi:''),...[e.open,e.main,e.accent,e.end].map(k=>el('td',{},jump(k))),el('td',{textContent:e.why}))}));
+ const draw=()=>{const q=$('mq').value.trim().toLowerCase(),k=$('mc').value,r=l.filter(t=>(!k||t.from===k)&&(!q||[t.code,t.title,t.description,t.r.role,t.r.use].join(' ').toLowerCase().includes(q)));
+  $('ms').textContent=r.length?'Hiện '+r.length+' trong '+l.length+' bài.':'Không có bài khớp bộ lọc.';
+  $('mus').replaceChildren(...r.map(t=>el('article',{className:'trk',id:t.code,tabIndex:-1},el('div',{className:'h'},el('h3',{textContent:t.r.role}),el('code',{textContent:t.code})),
+   el('p',{className:'meta',textContent:'Tên gốc: '+t.title+' · từ '+t.from+' · '+ms(t.duration)+(t.loopable?' · lặp được':'')}),el('p',{},el('strong',{textContent:'Dùng cho: '}),t.r.use),el('p',{className:'meta',textContent:'Màu nhạc: '+t.description}),
    el('audio',{controls:true,preload:'none',src:base+t.file}),el('p',{},el('a',{className:'btn',href:base+t.file,download:'',textContent:'Tải MP3'})),
-   (t.variants||[]).length?el('details',{},el('summary',{textContent:t.variants.length+' bản cắt'}),...t.variants.map(v=>el('div',{className:'v'},el('span',{},v.label+' · ',el('a',{href:base+v.file,download:'',textContent:'Tải'})),el('audio',{controls:true,preload:'none',src:base+v.file})))):null,
-   el('p',{className:'meta',textContent:t.license_note||''}))))};
- for(const i of['mq','mc','mf'])$(i).oninput=draw;draw()}).catch(e=>fail('mus',e));
+   (t.variants||[]).length?el('details',{},el('summary',{textContent:t.variants.length+' bản cắt'}),...t.variants.map(v=>el('div',{className:'v'},el('span',{},el('strong',{textContent:(v.duration<60?String(v.duration).replace('.',',')+' giây':ms(v.duration))+' · '}),(t.r.cuts[v.file]||v.desc||v.label)+' ',el('a',{href:base+v.file,download:'',textContent:'Tải'})),el('audio',{controls:true,preload:'none',src:base+v.file})))):null)))};
+ for(const i of['mq','mc'])$(i).oninput=draw;draw()}).catch(e=>fail('mus',e));
 </script>
 </body></html>

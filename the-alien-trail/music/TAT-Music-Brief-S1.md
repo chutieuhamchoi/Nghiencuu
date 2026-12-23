@@ -166,4 +166,4 @@ Trang theo dõi: [The Alien Trail · Nhạc nền của kênh](https://chutieuha
 | T02 | BGM-INV-002 (bản cắt) | 1,2 s trước khi vật chứng lên hình |
 | E01 | BGM-THM-001 (bản ghép) | 15 s hoặc 25 s cho end card (dựng thử) |
 
-3. Ghi gói Suno hoặc giấy phép vào `license_note` trước khi dùng cho video bật kiếm tiền.
+3. Ghi `license_note`: "Tạo bằng Suno gói Pro."
