@@ -42,7 +42,7 @@ summary small{display:block;color:var(--muted);font-size:.88rem}
 .sc{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
 .in{padding:2px 14px 16px 68px;display:grid;gap:12px}
 .in h4{font-size:.9rem;color:var(--muted);margin-bottom:3px}
-.in ul{margin:0;padding-left:18px}.in li+li{margin-top:5px}
+.in ul,.in ol{margin:0;padding-left:20px}.in li+li{margin-top:5px}
 blockquote{margin:0;border-left:3px solid var(--accent);padding:2px 0 2px 14px;font-size:1.05rem;max-width:68ch}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:12px}
 .tools label{display:grid;gap:3px;font-size:.86rem;color:var(--muted)}
@@ -106,12 +106,12 @@ tbody th{white-space:nowrap;font-weight:650}
 </div>
 
 <div id="ke-hoach" role="tabpanel" aria-labelledby="t-ke-hoach" hidden>
-<section class="b"><h2>Cách kể và phong cách hình</h2><p class="lead">Không có nhân vật kể chuyện: vào thẳng câu chuyện từ giây đầu. Giọng và hình còn chờ duyệt. Mỗi tập bắt đầu bằng một thứ đếm được, rồi cuối tập đếm lại, và con số mang nghĩa khác.</p>
+<section class="b"><h2>Cách kể và phong cách hình</h2><p class="lead">Không có nhân vật kể chuyện: vào thẳng câu chuyện từ giây đầu. Giọng nam. Hình còn chờ duyệt. Mỗi tập bắt đầu bằng một thứ đếm được, rồi cuối tập đếm lại, và con số mang nghĩa khác.</p>
 <figure><img src="phong-cach/phong-giam-mau.svg" alt="Mô hình phòng giam cắt lớp màu xám, một tù nhân áo cam mang số 1600 đứng cạnh giường tầng, đồng hồ chỉ 4 giờ" width="1600" height="900"><figcaption>Bản phác hướng hình: mô hình thu nhỏ, màu cam chỉ dành cho người trong câu chuyện và kim giờ.</figcaption></figure>
 <div class="scroll"><table><tbody>
 <tr><th>Mạch kể</th><td>Vào thẳng cảnh → quy định → một ngày → vì sao có quy định → hai lời kể → cái giá → đếm lại</td></tr>
 <tr><th>Ngôi kể</th><td>Ngôi thứ ba. Không tự giới thiệu, không xưng “I”, không chào, không câu cửa miệng.</td></tr>
-<tr><th>Giọng đọc</th><td>Nữ Mỹ 40–50 tuổi, trầm, tự nhiên, không có cá tính riêng, khoảng 130 từ/phút. Thử song song với giọng nam trước khi chốt.</td></tr>
+<tr><th>Giọng đọc</th><td>Nam Mỹ 45–55 tuổi, trầm, tiết chế, tự nhiên, khoảng 130 từ/phút. Đã chốt giọng nam.</td></tr>
 <tr><th>Người trong hình</th><td>Người áo cam số 1600 (16 giờ), không nói, không tên, mặt giản lược, không bao giờ là người có thật.</td></tr>
 <tr><th>Áo cam</th><td>Là biểu tượng của kênh. Khi dựng lại nơi có thật, dùng đúng đồng phục theo nguồn và gắn nhãn RECONSTRUCTION.</td></tr>
 <tr><th>Nhịp hình</th><td>140–170 hình cho 23 phút, tối đa 100 giây video AI.</td></tr>
@@ -124,7 +124,7 @@ tbody th{white-space:nowrap;font-weight:650}
 <div id="nhac-nen" role="tabpanel" aria-labelledby="t-nhac-nen" hidden>
 <section class="b"><h2>Nhạc theo mạch một tập</h2><p class="lead">Khung mẫu cho tập 23 phút. Cả 13 bài của The Masked Archivist và The Alien Trail giờ có vai trò riêng ở kênh này. Dưới lời đọc, để nhạc khoảng -20 đến -24 dB. Bấm tên bài để tới chỗ nghe.</p>
 <div class="scroll"><table><thead><tr><th>Mốc</th><th>Phần</th><th>Nhạc</th><th>Cách dùng</th></tr></thead><tbody id="tp"></tbody></table></div></section>
-<section class="b"><h2>Nhạc cho 8 tập đầu</h2><p class="lead">Mọi tập dùng chung nhạc hiệu. Bốn cột dưới là phần làm mỗi tập khác nhau.</p>
+<section class="b"><h2>Nhạc cho các tập đầu</h2><p class="lead">Mọi tập dùng chung nhạc hiệu. Bốn cột dưới là phần làm mỗi tập khác nhau.</p>
 <div class="scroll"><table><thead><tr><th>Tập</th><th>Mở tập</th><th>Nền chính</th><th>Điểm nhấn</th><th>Kết</th><th>Lý do</th></tr></thead><tbody id="ep"></tbody></table></div></section>
 <section class="b"><h2 id="mh">Thư viện nhạc nền</h2><p class="lead">Chọn theo mô tả bài, chưa nghe thử trên cảnh dựng. Tệp nhạc giữ mã BGM của kho chung.</p>
 <div class="tools"><label class="grow">Tìm bài hoặc vai trò<input id="mq" type="search"></label><label>Kênh gốc<select id="mc"><option value="">Tất cả</option><option>The Masked Archivist</option><option>The Alien Trail</option></select></label></div>
@@ -162,8 +162,8 @@ Promise.all([get('du-lieu/de-tai.json'),get('du-lieu/ke-hoach.json'),vids]).then
   el('div',{className:'in'},h4('Câu hỏi trung tâm',el('p',{textContent:t.question})),h4('Link gốc',el('ul',{},...t.links.map(u=>{const v=titles[u.slice(-11)];return el('li',{},link(u,v?v[1]:u),v?' · '+num(v[4])+' lượt xem':'')}))),h4('Nguồn cần tìm',el('p',{textContent:t.sources})),h4('Lưu ý',el('p',{textContent:t.note}))))}));
 }).catch(e=>fail('topics',e));
 get('du-lieu/ke-hoach.json').then(p=>{const di=p.stages.indexOf('Đã bàn giao'),isDone=e=>p.stages.indexOf(e.stage)>=di;
- const card=e=>el('details',{id:'tap-'+e.n},el('summary',{},el('span',{className:'r',textContent:String(e.n).padStart(2,'0')}),el('span',{},el('b',{lang:'en',textContent:e.title}),el('small',{textContent:e.vi+(e.pilot?' · tập thử':'')})),el('span',{className:'st'+(e.stage===p.stages[0]?'':' on'),textContent:e.stage})),
-  el('div',{className:'in'},h4('Câu hỏi trung tâm',el('p',{textContent:e.q})),e.opening?h4('Đoạn mở nháp, khoảng 30 giây',el('blockquote',{lang:'en',textContent:e.opening})):null,h4('Dữ kiện đã có nguồn',el('ul',{},...e.facts.map(f=>el('li',{},f.t+' ',link(f.u,'Nguồn'))))),h4('Hình dự kiến',el('p',{textContent:e.visuals})),h4('Việc còn lại',el('ul',{},...e.todo.map(t=>el('li',{textContent:t})))),e.package?el('p',{},link(e.package,'Tải gói bàn giao')):null));
+ const card=e=>el('details',{id:'tap-'+e.n},el('summary',{},el('span',{className:'r',textContent:String(e.n).padStart(2,'0')}),el('span',{},el('b',{lang:'en',textContent:e.title}),el('small',{textContent:e.vi+(e.opener?' · tập mở đầu đề xuất':e.pilot?' · tập thử':'')})),el('span',{className:'st'+(e.stage===p.stages[0]?'':' on'),textContent:e.stage})),
+  el('div',{className:'in'},h4('Câu hỏi trung tâm',el('p',{textContent:e.q})),e.axis?h4('Người thật làm trục câu chuyện',el('p',{textContent:e.axis})):null,e.opening?h4('Đoạn mở nháp, khoảng 30 giây',el('blockquote',{lang:'en',textContent:e.opening})):null,e.outline?h4('Mạch câu chuyện',el('ol',{},...e.outline.map(t=>el('li',{textContent:t})))):null,h4('Dữ kiện đã có nguồn',el('ul',{},...e.facts.map(f=>el('li',{},f.t+' ',link(f.u,'Nguồn'))))),e.refs?h4('Video đã có về vụ này',el('ul',{},...e.refs.map(f=>el('li',{},link(f.u,f.t))))):null,h4('Hình dự kiến',el('p',{textContent:e.visuals})),h4('Việc còn lại',el('ul',{},...e.todo.map(t=>el('li',{textContent:t})))),e.package?el('p',{},link(e.package,'Tải gói bàn giao')):null));
  const w=p.episodes.filter(e=>!isDone(e)),d=p.episodes.filter(isDone);
  $('ps').textContent=w.length+' tập, chưa tập nào có kịch bản. '+w.filter(e=>e.pilot).length+' tập thử đang kiểm chứng nguồn. Cập nhật '+dt(p.updated)+'.';
  $('eps').replaceChildren(...w.map(card));$('done').replaceChildren(...(d.length?d.map(card):[el('p',{className:'empty',textContent:'Chưa có tập nào bàn giao. Khi một tập xong, kịch bản và gói ZIP sẽ nằm ở đây.'})]))}).catch(e=>fail('eps',e));

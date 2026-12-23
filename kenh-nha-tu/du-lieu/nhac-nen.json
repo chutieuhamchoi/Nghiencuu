@@ -187,11 +187,11 @@
  "episodes": [
   {
    "n": 1,
-   "open": "BGM-MYS-001",
-   "main": "BGM-MYS-002",
-   "accent": "BGM-INV-003",
+   "open": "BGM-INV-003",
+   "main": "BGM-INV-002",
+   "accent": "BGM-WON-003",
    "end": "BGM-RES-002",
-   "why": "Đảo giữa vịnh, nội quy cũ, lịch ngày theo giờ."
+   "why": "Nhịp đếm mở đầu; khoảng rộng cho 13 năm bên ngoài; câu trả lời khi thẩm phán đếm lại ngày."
   },
   {
    "n": 2,
@@ -219,22 +219,6 @@
   },
   {
    "n": 5,
-   "open": "BGM-TEN-001",
-   "main": "BGM-INV-002",
-   "accent": "BGM-TEN-002",
-   "end": "BGM-RES-002",
-   "why": "Cửa vào khu bảo vệ, rồi hai cách nhìn về việc bảo vệ người bị ghét."
-  },
-  {
-   "n": 6,
-   "open": "BGM-MYS-001",
-   "main": "BGM-INV-001",
-   "accent": "BGM-WON-002",
-   "end": "BGM-RES-002",
-   "why": "Cảnh giả định đặt người xem vào sân tù."
-  },
-  {
-   "n": 7,
    "open": "BGM-MYS-002",
    "main": "BGM-INV-002",
    "accent": "BGM-INV-003",
@@ -242,12 +226,36 @@
    "why": "Đồng hồ 8 giờ của chuyến đi dự tang lễ."
   },
   {
-   "n": 8,
+   "n": 6,
    "open": "BGM-INV-003",
    "main": "BGM-MYS-002",
    "accent": "BGM-WON-001",
    "end": "BGM-RES-001",
    "why": "Đếm từng món đồ, rồi mở ký ức từ các tấm ảnh."
+  },
+  {
+   "n": 7,
+   "open": "BGM-MYS-001",
+   "main": "BGM-MYS-002",
+   "accent": "BGM-INV-003",
+   "end": "BGM-RES-002",
+   "why": "Đảo giữa vịnh, nội quy cũ, lịch ngày theo giờ."
+  },
+  {
+   "n": 8,
+   "open": "BGM-MYS-001",
+   "main": "BGM-INV-001",
+   "accent": "BGM-WON-002",
+   "end": "BGM-RES-002",
+   "why": "Cảnh giả định đặt người xem vào sân tù."
+  },
+  {
+   "n": 9,
+   "open": "BGM-TEN-001",
+   "main": "BGM-INV-002",
+   "accent": "BGM-TEN-002",
+   "end": "BGM-RES-002",
+   "why": "Cửa vào khu bảo vệ, rồi hai cách nhìn về việc bảo vệ người bị ghét."
   }
  ]
 }

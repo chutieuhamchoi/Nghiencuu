@@ -1,6 +1,6 @@
 # Sổ tay phong cách · The 4 PM Count
 
-Trạng thái: cách kể đã theo ý ông chủ (không có nhân vật kể chuyện); giọng và hình chờ duyệt. Cập nhật ngày 23/12/2026.
+Trạng thái: cách kể đã theo ý ông chủ (không có nhân vật kể chuyện); giọng nam đã chốt; hình chờ duyệt. Cập nhật ngày 23/12/2026.
 
 ## 1. Ý tưởng chung
 
@@ -37,21 +37,18 @@ Quy tắc lời:
 
 ## 3. Giọng đọc
 
-| Phương án | Chất giọng | Được | Mất |
-|---|---|---|---|
-| **A. Nữ, 40–50 tuổi (đề xuất)** | Trầm, tự nhiên, bình tĩnh; nghe thấy chuyện, không để ý tới người đọc | Tạo tương phản với bối cảnh nam giới; khác giọng của James Whitfield | Cần chọn kỹ để không thành giọng bản tin |
-| B. Nam, 45–55 tuổi | Trầm, tiết chế, hơi khàn | Quen tai khán giả phim tài liệu | Dễ lẫn với kênh khác |
-| C. Hai giọng | A kể; giọng thứ hai chỉ đọc trích hồ sơ | Phân biệt lời kể và tài liệu | Tốn công dựng |
+Đã chốt: **một giọng nam**, dùng cho cả mùa.
 
-Tốc độ khoảng 130 từ/phút, chậm hơn ở con số. Tập 23 phút có khoảng 2.700–2.900 từ, đã trừ khoảng lặng. Im lặng 1–2 giây sau con số quan trọng, ít nhất 4 giây khi vật chứng hiện lần đầu.
-
-Mô tả để tạo giọng A:
+- Nam Mỹ 45–55 tuổi, trầm, tiết chế, tự nhiên. Người nghe chú ý tới câu chuyện, không chú ý tới người đọc.
+- Khác James Whitfield: không khàn gằn, không giọng từng trải, không răn dạy.
+- Khoảng 130 từ/phút, chậm hơn ở con số. Tập 23 phút có khoảng 2.700–2.900 từ, đã trừ khoảng lặng.
+- Im lặng 1–2 giây sau con số quan trọng, ít nhất 4 giây khi vật chứng hiện lần đầu.
 
 ```
-American woman, late forties. Low, natural, unhurried voice for third-person documentary storytelling. The story comes first and the voice stays invisible: no persona, no host energy, no announcer polish, no drama. Short sentences land plainly. Small pauses before turning points. General American accent.
+American man, around fifty. Low, natural, restrained voice for third-person documentary storytelling. The story comes first and the voice stays invisible: no persona, no tough-guy gravel, no announcer polish, no drama. Short sentences land plainly. Small pauses before turning points. General American accent.
 ```
 
-Chọn giọng: đọc cùng đoạn mẫu ở mục 6 bằng A và B, nghe trên loa điện thoại, rồi chốt một giọng cho cả mùa.
+Tạo 3 giọng ứng viên, đọc cùng đoạn mở tập 01, nghe trên loa điện thoại rồi chọn một.
 
 ## 4. Hình ảnh
 
