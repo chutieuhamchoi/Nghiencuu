@@ -1,154 +1,108 @@
-# Tập 01 · The Man the Prison Forgot to Count · V1.0
+# Tập 01 · The Man Missouri Forgot to Call · V1.1
 
-*Người đàn ông nhà tù quên đếm*
+*Người đàn ông Missouri quên gọi trình diện*
 
-2162 từ tiếng Anh · khoảng 18:20 ở 130 từ/phút · 10 chương · 96 cue · giọng nam, ngôi thứ ba
+1511 từ tiếng Anh · khoảng 12:36 ở 130 từ/phút · 8 chương · 64 cue · chờ ông chủ duyệt.
 
-Trạng thái: chờ duyệt. Mốc giờ là ước tính, căn lại theo bản thu.
+**Ảnh bìa:** Căn nhà và phòng giam cắt lớp. Áo cam treo trên móc. Chữ `4,794 DAYS` (4.794 ngày).
 
-Thumbnail: căn nhà sáng đèn và phòng giam trống đặt cạnh nhau, áo cam treo trên móc. Chữ: **4,794 DAYS**
+**Giọng:** Nam Mỹ khoảng 50 tuổi, trầm và tự nhiên. Nói con số chậm, thoại thuật lại cùng một giọng. Các mốc dựng tính theo lời, cần căn lại theo bản thu.
 
+**Hình:** Dựng từ mô hình tĩnh và chuyển động trong phần mềm dựng. Thời lượng video AI lên kế hoạch là 0 giây. Màu cam dành cho kim giờ và áo/người tù tượng trưng. Dùng hình giản lược, không tạo mặt người thật bằng AI. Che tên trẻ em, địa chỉ, biển số, họ của Dennis và tên người anh em kế trong mọi hồ sơ xuất hiện. Chỉ dùng ảnh AP hoặc âm thanh This American Life khi có quyền.
+
+**Màn hình kết:** Gợi tập sau bằng chữ khi đã chốt đề tài.
 
 ## 0:00 · Release Day / Ngày ra tù
 
-Nhạc: BGM-INV-003 (Giờ điểm danh)
+Nhạc: BGM-INV-003
 
 ### C01 · 0:00
 
-**EN** In the summer of 2013, a prisoner in Missouri was about to finish a thirteen-year sentence.
+**EN** Four thousand seven hundred ninety-four days. That's how much time a Missouri judge would later credit toward Mike Anderson's sentence.
 
-**VI** Mùa hè năm 2013, một tù nhân ở Missouri sắp mãn án mười ba năm.
+**VI** Bốn nghìn bảy trăm chín mươi tư ngày. Đó là số ngày một thẩm phán Missouri sau này công nhận vào thời gian chấp hành án của Mike Anderson.
 
-*Hình (ILLUSTRATION):* Mô hình phòng giam. Bộ áo cam treo trên móc, giường phẳng phiu. Kim giờ nhích tới số 4. Máy tiến chậm vào chiếc áo.
+*Hình (DATA):* Mô hình phòng giam cắt lớp, áo cam treo trên móc. Số hiện ngay từ khung đầu. Chữ `4,794 DAYS` (4.794 ngày), một tiếng gõ nhẹ. Giữ 1,5 giây sau lời.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-### C02 · 0:07
+*Sau lời:* giữ 1.5 giây.
 
-**EN** As far as the prison system knew, he had served every day of it. The release date was coming up. There was paperwork to prepare.
+### C02 · 0:10
 
-**VI** Theo những gì hệ thống nhà tù biết, anh đã ở đủ từng ngày. Ngày thả sắp tới. Giấy tờ phải chuẩn bị.
+**EN** In July 2013, Missouri was getting ready to release Anderson. His thirteen-year sentence was supposed to be ending.
 
-*Hình (ILLUSTRATION):* Bàn giấy trong mô hình: tập hồ sơ mở, con dấu, tờ lịch bóc dần.
+**VI** Tháng Bảy năm 2013, Missouri đang chuẩn bị trả tự do cho Anderson. Theo dự kiến, bản án mười ba năm của anh sắp hết.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Hình (ILLUSTRATION):* Cắt sang bàn giấy trong mô hình, lịch tháng Bảy bên cạnh hồ sơ trơn.
+
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
 ### C03 · 0:19
 
-**EN** But the prisoner wasn't there. Nobody had broken a lock. Nobody had cut a fence.
+**EN** Anderson was at home. He'd been out on bond while his case was on appeal. After the courts upheld his convictions, he never received an order to report to prison.
 
-**VI** Nhưng tù nhân không có ở đó. Không ổ khóa nào bị phá. Không hàng rào nào bị cắt.
+**VI** Anderson đang ở nhà. Anh được tại ngoại trong thời gian kháng cáo. Khi tòa giữ nguyên các phán quyết có tội, anh vẫn chẳng nhận được lệnh trình diện để chấp hành án.
 
-*Hình (ILLUSTRATION):* Quay lại phòng giam: ổ khóa nguyên, song sắt nguyên, giường chưa ai nằm. Nhạc tắt ở từ "there".
+*Hình (ILLUSTRATION):* Lướt từ phòng giam sang căn nhà mô hình. Tên kênh hiện nhỏ ở góc khoảng 0:30, khi lời vẫn chạy.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/) · [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man)
 
-### C04 · 0:27
+## 0:34 · The Night Deposit / Chuyến gửi tiền đêm
 
-**EN** The records said he had been behind bars since the year 2000. He had spent nearly all of that time at home, under his own name.
+Nhạc: BGM-TEN-001
 
-**VI** Hồ sơ ghi anh ngồi tù từ năm 2000. Gần như toàn bộ thời gian đó, anh ở nhà, dùng đúng tên mình.
+### C08 · 0:34
 
-*Hình (ILLUSTRATION):* Máy lướt ngang qua bức tường: cùng một mô hình, bên cạnh phòng giam là căn nhà ba phòng ngủ sáng đèn.
+**EN** On an August night in 1999, Dennis drove to a bank in St. Charles, Missouri.
 
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
+**VI** Một đêm tháng Tám năm 1999, Dennis lái xe tới một ngân hàng ở St. Charles, Missouri.
 
-### C05 · 0:40
+*Hình (MAP):* Bản đồ Missouri, đánh dấu St. Charles.
 
-**EN** He had a wife. He was a father of four. He had a construction company. He paid his taxes. He coached his son's football team.
+*Nguồn:* [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html)
 
-**VI** Anh có vợ. Anh là cha của bốn đứa trẻ. Anh có công ty xây dựng. Anh đóng thuế. Anh huấn luyện đội bóng của con trai.
+### C09 · 0:41
 
-*Hình (ILLUSTRATION):* Các chi tiết trong nhà sáng lên theo từng câu: bốn đôi giày trẻ em, mũ bảo hộ, tờ khai thuế, quả bóng.
+**EN** It was close to eleven. Dennis was an assistant manager at Burger King. He was there to deposit the day's money, more than two thousand dollars.
 
-*Nguồn:* [This American Life số 518, phần giới thiệu](https://www.thisamericanlife.org/518/except-for-that-one-thing) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
+**VI** Lúc đó gần mười một giờ đêm. Dennis là trợ lý quản lý ở Burger King. Anh đến gửi số tiền thu trong ngày, hơn hai nghìn đô la.
 
-### C06 · 0:52
+*Hình (ILLUSTRATION):* Xe dừng cạnh ngân hàng. Cắt sang túi tiền, không logo.
 
-**EN** For four thousand, seven hundred and ninety-four days, no one came to get him.
+*Nguồn:* [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html)
 
-**VI** Suốt bốn nghìn bảy trăm chín mươi tư ngày, không ai tới bắt anh.
+### C11 · 0:54
 
-*Hình (DATA):* Bộ đếm chạy nhanh rồi dừng ở 4,794. Bên trái là nhà, bên phải là phòng giam trống.
+**EN** Two men in masks came up behind him. Dennis later testified that both had guns and that he was threatened with being shot if he didn't drop the bags.
 
-*Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
-
-### C07 · 1:00
-
-**EN** Then, one morning in July, somebody did.
-
-**VI** Rồi một buổi sáng tháng Bảy, có người tới.
-
-*Hình (ILLUSTRATION):* Bóng người đổ lên cửa trước căn nhà. Cắt đen.
-
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 1.8 giây sau lời*
-
-
-## 1:05 · The Night Deposit / Lần gửi tiền ban đêm
-
-Nhạc: BGM-TEN-001 (Cửa thép)
-
-### C08 · 1:05
-
-**EN** It began with a robbery. And the robbery was real.
-
-**VI** Chuyện bắt đầu bằng một vụ cướp. Và vụ cướp ấy có thật.
-
-*Hình (ILLUSTRATION):* Thị trấn thu nhỏ trong đêm, một ô đèn ngân hàng còn sáng. Tên kênh hiện nhỏ ở góc.
-
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF)
-
-### C09 · 1:10
-
-**EN** August fifteenth, 1999. About eleven at night. In St. Charles, Missouri, the assistant manager of a Burger King drove to a bank with the day's money. More than two thousand dollars.
-
-**VI** Ngày 15 tháng 8 năm 1999. Khoảng mười một giờ đêm. Ở St. Charles, Missouri, trợ lý quản lý một cửa hàng Burger King lái xe tới ngân hàng, mang theo tiền bán trong ngày. Hơn hai nghìn đô la.
-
-*Hình (MAP / ILLUSTRATION):* Bản đồ Missouri, chấm sáng ở St. Charles. Chuyển sang xe hơi nhỏ đỗ cạnh ngân hàng. Không dùng logo.
-
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF)
-
-### C10 · 1:25
-
-**EN** His name was Dennis. He put his key into the night deposit drawer. Behind him, he heard footsteps.
-
-**VI** Tên anh là Dennis. Anh tra chìa vào ngăn gửi tiền ban đêm. Sau lưng, anh nghe tiếng bước chân.
-
-*Hình (ILLUSTRATION):* Cận chìa khóa trong ổ. Hai bóng dài lấn vào vệt đèn dưới đất.
-
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF)
-
-### C11 · 1:34
-
-**EN** Two men in masks. Dennis would say later that both of them had guns. They told him to drop the bags, or they would blow his head off.
-
-**VI** Hai gã đeo mặt nạ. Sau này Dennis kể cả hai đều có súng. Chúng bảo anh thả túi xuống, không thì chúng bắn nát đầu.
+**VI** Hai người đeo mặt nạ tiến đến từ phía sau. Sau này Dennis khai rằng cả hai có súng và anh bị dọa bắn nếu không thả túi tiền xuống.
 
 *Hình (ILLUSTRATION):* Nhìn từ trên cao: một hình người giữa hai hình người. Không cận vũ khí.
 
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF)
+*Nguồn:* [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html)
 
-### C12 · 1:48
+### C12 · 1:08
 
 **EN** He dropped the bags. The two men ran across the grass, toward some apartments. They had warned him not to follow.
 
 **VI** Anh thả túi. Hai gã chạy qua bãi cỏ, về phía khu căn hộ. Chúng đã cảnh cáo anh đừng đuổi theo.
 
-*Hình (ILLUSTRATION):* Dấu chân hiện dần trên bãi cỏ mô hình, dẫn tới khu căn hộ.
+*Hình (ILLUSTRATION):* Dấu chân dẫn qua bãi cỏ trong mô hình.
 
 *Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF)
 
-### C13 · 1:58
+### C13 · 1:18
 
 **EN** Dennis went after them. A small blue car came tearing out of a side street. Its headlights went dark. But Dennis was already reading the license plate.
 
 **VI** Dennis vẫn đuổi. Một chiếc xe xanh nhỏ lao ra từ phố ngang. Đèn pha vụt tắt. Nhưng Dennis đang đọc biển số.
 
-*Hình (ILLUSTRATION):* Xe xanh phóng qua đỉnh dốc, đèn tắt. Biển số để mờ.
+*Hình (ILLUSTRATION):* Xe xanh qua đỉnh dốc, đèn tắt. Biển số để trống.
 
 *Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF)
 
-### C14 · 2:11
+### C14 · 1:31
 
 **EN** A few hours later, police found the car. Inside were a checkbook, a payroll document, and a Sam's Club card with a photograph on it. The car belonged to a man named Cornealious Anderson. People called him Mike.
 
@@ -158,7 +112,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF)
 
-### C15 · 2:29
+### C15 · 1:49
 
 **EN** He was in his early twenties. He reported the car stolen, and then he was gone. It took police about two months to find him. He was at his girlfriend's apartment, in the bedroom, hiding under the bedding.
 
@@ -166,94 +120,97 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Hình (ILLUSTRATION):* Căn hộ cắt lớp. Đống chăn trong phòng ngủ, một mũi giày lộ ra.
 
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C16 · 2:47
+### C16 · 2:07
 
-**EN** He admitted it. At trial, he said the robbery was his stepbrother's idea, and the only weapon was a BB gun. But he had told Dennis to drop the money. And he had taken half of it.
+**EN** Anderson admitted taking part. He said his stepbrother had a BB gun and that it was the only weapon. Anderson acknowledged telling Dennis to drop the money and taking half of it.
 
-**VI** Anh nhận tội. Tại tòa, anh khai vụ cướp là ý của người anh em kế, và vũ khí duy nhất là khẩu súng hơi. Nhưng chính anh đã bảo Dennis thả tiền xuống. Và anh đã lấy một nửa.
+**VI** Anderson thừa nhận có tham gia. Anh nói người anh em kế mang súng hơi bắn đạn bi và đó là vũ khí duy nhất. Anderson thừa nhận đã bảo Dennis thả tiền và lấy một nửa.
 
-*Hình (DOCUMENT):* Hồ sơ State v. Anderson, SC84035, trang tóm tắt sự việc. Tô sáng đúng câu.
+*Hình (DOCUMENT):* Trích phần lời khai trong phán quyết SC84035. Chỉ lấy đoạn cần thiết, che các tên và chi tiết nhận dạng theo quy tắc kênh.
 
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Phán quyết State v. Anderson, 76 S.W.3d 275 (Mo. 2002)](https://caselaw.findlaw.com/mo-supreme-court/1067330.html)
+*Nguồn:* [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html)
 
-### C17 · 3:05
+*Sau lời:* giữ 4 giây.
 
-**EN** No gun was ever found. Dennis only knew what he had seen. He would carry that night for years.
+### C17 · 2:26
 
-**VI** Không tìm thấy khẩu súng nào. Dennis chỉ biết điều mình đã thấy. Đêm đó sẽ theo anh nhiều năm.
+**EN** Police never recovered a gun.
+
+**VI** Cảnh sát không thu được khẩu súng nào.
 
 *Hình (ILLUSTRATION):* Ngăn gửi tiền trống, chìa khóa vẫn cắm. Giữ hình.
 
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
+*Nguồn:* [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html)
 
+## 2:29 · Thirteen Years / Mười ba năm
 
-## 3:15 · Thirteen Years / Mười ba năm
+Nhạc: BGM-INV-001
 
-Nhạc: BGM-INV-001 (Mở hồ sơ)
+### C18 · 2:29
 
-### C18 · 3:15
+**EN** A Missouri jury found Anderson guilty in 2000. The judge sentenced him to ten years for first-degree robbery, followed by three years for armed criminal action.
 
-**EN** In March of 2000, a jury found Mike Anderson guilty. Ten years for the robbery. Three more for using a weapon. The judge ordered one to follow the other. Thirteen years.
-
-**VI** Tháng Ba năm 2000, bồi thẩm đoàn kết luận Mike Anderson có tội. Mười năm vì tội cướp. Thêm ba năm vì dùng vũ khí. Thẩm phán cho hai án nối nhau. Mười ba năm.
+**VI** Năm 2000, bồi thẩm đoàn ở Missouri kết luận Anderson có tội. Thẩm phán tuyên mười năm vì tội cướp cấp độ một, tiếp theo là ba năm vì tội phạm có sử dụng vũ khí.
 
 *Hình (DATA):* 10 + 3 = 13, từng năm xếp thành một viên gạch bê tông.
 
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+*Nguồn:* [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html)
 
-### C19 · 3:30
+### C19 · 2:42
 
-**EN** He was sent to Fulton, where the state takes in its new prisoners. That is where the count should have started.
+**EN** Anderson went to the state prison intake center in Fulton.
 
-**VI** Anh bị đưa tới Fulton, nơi bang tiếp nhận tù nhân mới. Lẽ ra từ đó người ta bắt đầu đếm.
+**VI** Anderson được đưa đến trung tâm tiếp nhận tù nhân của bang ở Fulton.
 
-*Hình (ILLUSTRATION):* Cổng kép trong mô hình Fulton. Người áo cam đi vào, bộ đếm bật lên 1.
+*Hình (ILLUSTRATION):* Cổng tiếp nhận trong mô hình tượng trưng, tránh tái tạo kiến trúc hoặc đồng phục Fulton.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C20 · 3:40
+### C20 · 2:47
 
 **EN** But his family hired a lawyer to appeal, and a court let him out while the appeal went on. The bond was twenty-five thousand dollars. His stepfather put up property to cover it.
 
 **VI** Nhưng gia đình thuê luật sư kháng cáo, và tòa cho anh ra ngoài trong lúc chờ. Tiền bảo lãnh là hai mươi lăm nghìn đô la. Cha dượng anh thế chấp tài sản để lo khoản đó.
 
-*Hình (ILLUSTRATION):* Tờ giấy bảo lãnh. Căn nhà nhỏ đặt lên cân, đối trọng là chìa khóa cổng.
+*Hình (ILLUSTRATION):* Một căn nhà mô hình đặt cạnh tờ giấy bảo lãnh dạng minh họa.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C21 · 3:56
+### C21 · 3:03
 
-**EN** In June of 2000, Mike Anderson walked out of Fulton. If the appeal failed, he would be told when to come back.
+**EN** In June 2000, Anderson left Fulton on bond while his appeal was pending.
 
-**VI** Tháng Sáu năm 2000, Mike Anderson bước ra khỏi Fulton. Nếu kháng cáo thất bại, người ta sẽ báo anh khi nào phải quay lại.
+**VI** Tháng Sáu năm 2000, Anderson rời Fulton sau khi được tại ngoại trong lúc chờ kháng cáo.
 
-*Hình (ILLUSTRATION):* Người áo cam bước qua cổng thành người mặc áo thường. Áo cam ở lại trên móc.
+*Hình (ILLUSTRATION):* Người mặc xám đi qua cổng tượng trưng. Cắt sang áo cam treo trong phòng giam biểu tượng.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C22 · 4:07
+### C22 · 3:09
 
-**EN** A man went home. On paper, it was as if he had never left.
+**EN** A bond gave Anderson a way to stay out while the court considered the appeal. His family had put up property to secure it. The thirteen-year sentence was still on the books when he went home.
 
-**VI** Người thì về nhà. Còn trên giấy tờ, như thể anh chưa từng rời đi.
+**VI** Tiền bảo lãnh cho phép Anderson ở ngoài trong lúc tòa xét kháng cáo. Gia đình anh đã đưa tài sản ra bảo đảm. Khi anh về nhà, bản án mười ba năm vẫn còn hiệu lực.
 
-*Hình (ILLUSTRATION):* Chia đôi: người đi về phía nhà, hồ sơ có tên anh nằm lại trong ngăn kéo Fulton. Ngăn kéo đóng.
+*Hình (ILLUSTRATION):* Cắt giữa tờ bảo lãnh minh họa và cổng khép lại.
 
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · *Giữ 1.8 giây sau lời*
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/) · [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html)
 
-### C23 · 4:15
+### C23 · 3:26
 
 **EN** The appeal turned on a brochure. Police had found an advertisement for Beretta pistols in an apartment where Anderson used to live. The prosecutor had shown it to the jury. The question was whether that was fair.
 
 **VI** Kháng cáo xoay quanh một tờ quảng cáo. Cảnh sát tìm thấy tờ quảng cáo súng ngắn Beretta trong căn hộ Anderson từng ở. Công tố viên đã cho bồi thẩm đoàn xem nó. Câu hỏi là làm vậy có công bằng không.
 
-*Hình (DOCUMENT):* Phán quyết của Tòa Tối cao Missouri. Tờ quảng cáo vẽ trơn, không logo.
+*Hình (DOCUMENT):* Trích trang phán quyết SC84035 nêu tranh luận về vật chứng. Tô sáng đoạn liên quan, che tên người anh em kế. Giữ 4 giây.
 
 *Nguồn:* [Phán quyết State v. Anderson, 76 S.W.3d 275 (Mo. 2002)](https://caselaw.findlaw.com/mo-supreme-court/1067330.html)
 
-### C24 · 4:33
+*Sau lời:* giữ 4 giây.
+
+### C24 · 3:48
 
 **EN** In May of 2002, the Supreme Court of Missouri said the brochure should never have been used. It also said that didn't change the result. On the weapon charge, the vote was four to three. Both convictions stood.
 
@@ -263,217 +220,181 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 *Nguồn:* [Phán quyết State v. Anderson, 76 S.W.3d 275 (Mo. 2002)](https://caselaw.findlaw.com/mo-supreme-court/1067330.html)
 
-### C25 · 4:51
+### C25 · 4:06
 
-**EN** So the waiting was over. Somebody had to tell the prison to expect him.
+**EN** The convictions stood. Anderson was still out on bond.
 
-**VI** Vậy là hết thời gian chờ. Phải có người báo cho nhà tù chuẩn bị nhận anh.
+**VI** Các phán quyết có tội được giữ nguyên. Anderson vẫn đang tại ngoại.
 
 *Hình (ILLUSTRATION):* Điện thoại bàn trong văn phòng mô hình. Đèn báo tắt.
 
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+*Nguồn:* [State v. Anderson, SC84035](https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html) · [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C26 · 4:59
+### C26 · 4:10
 
-**EN** Nobody did. Years later, a court filing would trace it to a clerk, who never told the Supreme Court that Anderson was free on bond.
+**EN** Years later, the attorney general's office said in a court filing that a trial court clerk had failed to tell Missouri's highest court that Anderson was out on bond.
 
-**VI** Không ai báo. Nhiều năm sau, một văn bản nộp tòa truy ra nguyên nhân: một thư ký đã không cho Tòa Tối cao biết Anderson đang tại ngoại.
+**VI** Nhiều năm sau, văn phòng Tổng chưởng lý nói trong một văn bản nộp tòa rằng thư ký tòa sơ thẩm đã không báo cho tòa cao nhất Missouri biết Anderson đang tại ngoại.
 
-*Hình (ILLUSTRATION):* Phong bì trượt khỏi mép bàn, rơi vào khe giữa hai tủ hồ sơ.
+*Hình (ILLUSTRATION):* Hai bàn hồ sơ trong mô hình. Dùng giấy trơn.
 
-*Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
+*Nguồn:* [Washington Post dẫn văn bản của Tổng chưởng lý](https://www.washingtonpost.com/news/morning-mix/wp/2014/05/06/a-happy-ending-for-missouri-man-who-waited-4794-days-to-be-taken-to-jail/)
 
-### C27 · 5:11
+### C27 · 4:24
 
-**EN** So no one went looking for him. As far as the Department of Corrections knew, he was already inside.
+**EN** Anderson didn't get an order to report.
 
-**VI** Nên không ai đi tìm anh. Theo những gì Sở Cải huấn biết, anh đã ở trong rồi.
+**VI** Anderson không nhận được lệnh trình diện.
 
-*Hình (ILLUSTRATION):* Bảng danh sách tù nhân, một dòng tên sáng đều. Bộ đếm vẫn chạy.
+*Hình (ILLUSTRATION):* Cắt sang cửa nhà trong mô hình.
 
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man)
 
+*Sau lời:* giữ 1.5 giây.
 
-## 5:21 · Wait / Chờ
+## 4:29 · On Paper / Trên giấy
 
-Nhạc: BGM-INV-002 (Nền chính)
+Nhạc: BGM-INV-002
 
-### C28 · 5:21
+### C28 · 4:29
 
 **EN** Mike Anderson knew he wasn't. He waited to be picked up. He asked his lawyer what he should do.
 
 **VI** Mike Anderson biết mình không ở đó. Anh chờ người tới bắt. Anh hỏi luật sư nên làm gì.
 
-*Hình (ILLUSTRATION):* Căn hộ nhỏ, túi đồ xếp sẵn cạnh cửa. Kim đồng hồ quay hết vòng này tới vòng khác.
+*Hình (ILLUSTRATION):* Cửa nhà và điện thoại trên bàn. Không dựng hành động chuẩn bị hành lý.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403)
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man) · [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403)
 
-### C29 · 5:30
+### C29 · 4:39
 
-**EN** As Anderson remembers it, the lawyer said it was a mistake. The state would figure it out. And he shouldn't turn himself in, because nobody was asking him to.
+**EN** Anderson recalls speaking to his lawyer about whether he should report. He stayed out while the state took no action.
 
-**VI** Theo Anderson nhớ lại, luật sư nói đó là một sự nhầm lẫn. Bang rồi sẽ nhận ra. Và anh không nên tự ra trình diện, vì chẳng ai yêu cầu.
+**VI** Anderson nhớ mình đã hỏi luật sư liệu có phải trình diện không. Anh vẫn ở ngoài trong khi bang chưa có động thái nào.
 
 *Hình (ILLUSTRATION):* Điện thoại nhấc khỏi máy, dây xoắn. Bên ngoài cửa sổ trời sáng rồi tối.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man)
 
-### C30 · 5:44
+### C30 · 4:48
 
-**EN** So he didn't. Nobody asked, and he didn't push. That was a choice, too.
+**EN** Anderson stayed home.
 
-**VI** Nên anh không ra. Không ai hỏi, anh cũng không nhắc. Đó cũng là một lựa chọn.
+**VI** Anderson vẫn ở nhà.
 
 *Hình (ILLUSTRATION):* Túi đồ cạnh cửa được mở ra, quần áo trở về ngăn kéo.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 1.5 giây sau lời*
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man)
 
-### C31 · 5:52
+### C31 · 4:50
 
-**EN** Then, in 2004, he told them. Not in person. On paper.
+**EN** Then, in 2004, Anderson's lawyer put his custody status in writing.
 
-**VI** Rồi năm 2004, anh đã nói cho họ biết. Không phải trực tiếp. Mà trên giấy.
+**VI** Rồi năm 2004, luật sư của Anderson ghi rõ tình trạng giam giữ của anh trong một văn bản.
 
 *Hình (ILLUSTRATION):* Tờ đơn trượt vào khung hình. Nhạc rút đi trong 1,2 giây.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C32 · 5:58
+### C32 · 4:56
 
-**EN** His lawyer asked the court to take another look at the case. The filing gave Anderson's address. And it said this.
+**EN** He asked the court to review the case. In the filing, he included one line about where Anderson was.
 
-**VI** Luật sư của anh xin tòa xem lại vụ án. Đơn ghi địa chỉ của Anderson. Và trong đơn có câu này.
+**VI** Ông đề nghị tòa xem xét lại vụ án. Trong đơn, ông viết một dòng về tình trạng giam giữ của Anderson.
 
-*Hình (RECONSTRUCTION):* Tái hiện trang đơn. Địa chỉ bị che đen. Không nhạc.
+*Hình (RECONSTRUCTION):* Hiện một trang giấy trơn với đúng dòng ở cue kế tiếp. Không dựng địa chỉ, số hồ sơ giả hay dấu tòa.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C33 · 6:09
+### C33 · 5:05
 
 **EN** "Movant is not presently incarcerated."
 
 **VI** "Người nộp đơn hiện không bị giam giữ."
 
-*Hình (DOCUMENT):* Chỉ còn câu này trên nền giấy. Giữ im lặng ít nhất 4 giây.
+*Hình (RECONSTRUCTION):* Chỉ hiện `Movant is not presently incarcerated.` (Người nộp đơn hiện không bị giam giữ). Ghi nguồn bài báo ngay trên hình. Giữ im lặng 4 giây sau lời.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 4 giây sau lời*
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C34 · 6:15
+*Sau lời:* giữ 4 giây.
 
-**EN** Five words. In plain English, the man this court sentenced to thirteen years is not in prison.
+### C34 · 5:12
 
-**VI** Năm từ tiếng Anh. Nói cho dễ hiểu: người bị tòa này kết án mười ba năm hiện không ở trong tù.
+**EN** Five words. Anderson was out of prison.
+
+**VI** Năm từ tiếng Anh. Anderson đang ở ngoài tù.
 
 *Hình (DATA):* Năm từ tách rời, rồi kéo sáng căn nhà phía sau tờ giấy.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C35 · 6:24
+### C35 · 5:16
 
-**EN** No transcript of what came next has been found. But Anderson says the prosecutor stood up and corrected the record. His office had checked. Mr. Anderson was in Fulton.
+**EN** Anderson later recalled that a prosecutor told the court he was in custody at Fulton.
 
-**VI** Không tìm thấy biên bản ghi lại chuyện tiếp theo. Nhưng Anderson kể công tố viên đã đính chính trước tòa. Văn phòng ông đã kiểm tra. Anderson đang ở Fulton.
+**VI** Sau này Anderson kể rằng một công tố viên nói với tòa anh đang bị giam ở Fulton.
 
 *Hình (ILLUSTRATION):* Phòng xử mô hình nhìn từ trên. Ghế của bị đơn trống.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man) · [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C36 · 6:38
+### C36 · 5:23
 
-**EN** Mr. Anderson was at home.
+**EN** According to Anderson, his lawyer called him afterward and was surprised to learn he was still out. Anderson asked whether he was supposed to turn himself in. He remembers his lawyer telling him to expect the state to come for him.
 
-**VI** Anderson đang ở nhà.
+**VI** Theo Anderson, sau đó luật sư gọi điện và ngạc nhiên khi biết anh vẫn ở ngoài. Anderson hỏi liệu mình có phải tự ra trình diện không. Anh nhớ luật sư bảo hãy chuẩn bị tinh thần rằng người của bang sẽ tới bắt anh.
 
-*Hình (ILLUSTRATION):* Cắt thẳng sang căn hộ, đèn sáng, có người ngồi bên bàn.
+*Hình (ILLUSTRATION):* Hai chiếc điện thoại trong hai không gian mô hình. Không đưa lời thoại lên hình.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 2 giây sau lời*
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C37 · 6:42
+### C39 · 5:43
 
-**EN** His own lawyer heard it, and assumed the prosecutor had newer information than he did. Maybe his client had just been picked up.
+**EN** The court denied his request in 2005. Anderson remained out of prison.
 
-**VI** Luật sư của anh nghe vậy, và cho rằng công tố viên có thông tin mới hơn mình. Có lẽ thân chủ vừa bị bắt.
-
-*Hình (ILLUSTRATION):* Hai tập hồ sơ trên hai bàn, nội dung trái nhau.
-
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
-
-### C38 · 6:53
-
-**EN** The court had the truth in writing. If Anderson's memory is right, it had the wrong answer out loud. And the wrong answer won.
-
-**VI** Tòa có sự thật trên giấy. Nếu Anderson nhớ đúng, tòa cũng nghe câu trả lời sai bằng lời. Và câu trả lời sai đã thắng.
-
-*Hình (ILLUSTRATION):* Tờ đơn được cho vào hộp lưu trữ. Nắp đóng.
-
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
-
-### C39 · 7:05
-
-**EN** In 2005, that appeal failed. After that, for years, he heard nothing from the courts at all.
-
-**VI** Năm 2005, lần kháng cáo đó thất bại. Sau đó, nhiều năm liền, anh không nghe gì từ tòa án nữa.
+**VI** Năm 2005, tòa bác đơn của Anderson. Anh vẫn ở ngoài tù.
 
 *Hình (ILLUSTRATION):* Hộp lưu trữ lùi vào dãy kệ dài hun hút.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 1.8 giây sau lời*
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
+*Sau lời:* giữ 1.8 giây.
 
-## 7:15 · Four Thousand Days / Bốn nghìn ngày
+## 5:50 · At Home / Ở nhà
 
-Nhạc: BGM-WON-003 (Khoảng trống)
+Nhạc: BGM-WON-003
 
-### C40 · 7:15
+### C40 · 5:50
 
-**EN** For the first few years, he worried constantly. It was worst in the car, when police pulled in behind him.
+**EN** Anderson said he spent the first few years worrying, especially when a police car pulled in behind him.
 
-**VI** Mấy năm đầu, anh lo lắng suốt. Tệ nhất là lúc lái xe, khi có xe cảnh sát chạy phía sau.
+**VI** Anderson kể rằng mấy năm đầu anh thường lo lắng, nhất là khi có xe cảnh sát chạy phía sau.
 
 *Hình (ILLUSTRATION):* Xe bán tải nhỏ trên đường mô hình, đèn pha phía sau tiến gần.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man)
 
-### C41 · 7:25
+### C43 · 5:59
 
-**EN** "Day by day, month by month, year by year, time passed," he said later, "and they never picked me up."
+**EN** He went back to carpentry and eventually registered a contracting business with the state under his own name.
 
-**VI** "Ngày qua ngày, tháng qua tháng, năm qua năm, thời gian cứ trôi," sau này anh kể, "và họ chẳng bao giờ tới bắt tôi."
+**VI** Anh quay lại làm nghề mộc rồi đăng ký công ty xây dựng với bang bằng chính tên mình.
 
-*Hình (ILLUSTRATION):* Bóng nắng quét qua mặt tiền căn hộ, ngày rồi đêm, mùa này sang mùa khác.
+*Hình (ILLUSTRATION):* Dựng khung nhà gỗ trong mô hình. Cắt sang tờ đăng ký minh họa, tránh mô phỏng hồ sơ thật.
 
-*Nguồn:* [AP trên Las Vegas Review-Journal, 5/2014](https://www.reviewjournal.com/?p=396343)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/) · [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-### C42 · 7:35
-
-**EN** Once, he says, an officer looked him up. The system showed he was on probation, or parole. He had never reported for either one.
-
-**VI** Anh kể có lần một cảnh sát tra tên anh. Hệ thống báo anh đang được quản chế hoặc tạm tha. Anh chưa từng trình diện cho cái nào.
-
-*Hình (ILLUSTRATION):* Màn hình tra cứu, trạng thái nhấp nháy đổi qua lại. Xe phía sau rẽ đi.
-
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
-
-### C43 · 7:47
-
-**EN** He went back to work as a carpenter. Later, he opened a company of his own. He registered it with the state. The same state that believed he was in a cell.
-
-**VI** Anh quay lại làm thợ mộc. Về sau, anh mở công ty riêng. Anh đăng ký với bang. Chính cái bang tin rằng anh đang ở trong phòng giam.
-
-*Hình (ILLUSTRATION):* Khung nhà gỗ dựng lên. Tờ đăng ký kinh doanh đặt cạnh danh sách tù nhân, cùng một cái tên.
-
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
-
-### C44 · 8:02
+### C44 · 6:08
 
 **EN** He paid taxes. He renewed his driver's license. He never used another name.
 
 **VI** Anh đóng thuế. Anh gia hạn bằng lái. Anh chưa bao giờ dùng tên khác.
 
-*Hình (ILLUSTRATION):* Ba tờ giấy tờ chồng lên nhau, cùng một chữ ký. Số để mờ.
+*Hình (ILLUSTRATION):* Cận giấy tờ minh họa, tránh chữ ký và số nhận dạng.
 
 *Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released) · [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison)
 
-### C45 · 8:09
+### C45 · 6:14
 
 **EN** He married, had a daughter, and divorced. Then he met a woman named LaQonna. In 2007, they married. He built their house from the ground up.
 
@@ -481,9 +402,9 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Hình (ILLUSTRATION):* Căn nhà ở cảnh đầu hiện ra từng lớp: móng, khung, mái, đèn.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [This American Life số 518, phần giới thiệu](https://www.thisamericanlife.org/518/except-for-that-one-thing)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/) · [This American Life số 518, phần giới thiệu](https://www.thisamericanlife.org/518/except-for-that-one-thing)
 
-### C46 · 8:21
+### C46 · 6:27
 
 **EN** He ran the video equipment at his church. He coached football.
 
@@ -493,387 +414,253 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
 
-### C47 · 8:27
+### C47 · 6:33
 
-**EN** And there was one thing he kept from his wife. He never told her. He said later that it was a burden he had to carry, and he didn't want her carrying it, too.
+**EN** Anderson said he never told LaQonna about the sentence. He said he didn't want her to carry that burden.
 
-**VI** Và có một điều anh giấu vợ. Anh chưa bao giờ nói với chị. Sau này anh bảo đó là gánh nặng anh phải mang, và anh không muốn chị mang cùng.
+**VI** Anderson kể rằng anh chưa từng nói với LaQonna về bản án. Anh nói mình không muốn cô phải mang gánh nặng đó.
 
-*Hình (ILLUSTRATION):* Nhà cắt lớp ban đêm: vợ ngủ, chồng thức bên bàn bếp. Qua bức tường là phòng giam trống.
+*Hình (ILLUSTRATION):* Hai bộ chìa khóa trên bàn bếp trong mô hình, nhìn từ trên.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 1.8 giây sau lời*
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man)
 
-### C48 · 8:44
+### C48 · 6:42
 
-**EN** A prison counts people all the time. In the federal system, it happens at least five times a day. An officer has to see a living person.
+**EN** Anderson described being stopped while driving. He remembered waiting while officers checked his information, then being told to fix a taillight or renew his tags. Each time he was sent on his way, he went back to work and back to his family.
 
-**VI** Nhà tù đếm người liên tục. Trong hệ thống liên bang, ít nhất năm lần mỗi ngày. Nhân viên phải nhìn thấy một người sống.
+**VI** Anderson kể về những lần bị cảnh sát dừng xe. Anh nhớ mình chờ họ tra thông tin, rồi được nhắc sửa đèn hậu hoặc gia hạn đăng ký xe. Mỗi lần được cho đi, anh lại trở về với công việc và gia đình.
 
-*Hình (ILLUSTRATION):* Nhạc chuyển sang nhịp điểm danh. Dãy phòng giam, đèn pin quét qua từng ô, mỗi ô một tiếng gõ.
+*Hình (ILLUSTRATION):* Cận đèn hậu xe mô hình, sau đó cắt sang nơi làm việc và cửa nhà.
 
-*Nguồn:* [OIG 24-047, dẫn quy định đếm tù PS 5500.14 của BOP](https://oig.justice.gov/sites/default/files/reports/24-047.pdf)
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C49 · 8:57
+### C50 · 7:02
 
-**EN** Mike Anderson belonged to the state system, not the federal one. News reports on his case don't explain which list had his name on it, or why no count ever caught the gap.
+**EN** Years passed. Anderson kept working. The call to report to prison still hadn't come.
 
-**VI** Mike Anderson thuộc hệ thống của bang, không phải liên bang. Báo chí viết về vụ này không giải thích tên anh nằm trong danh sách nào, hay vì sao không lần đếm nào phát hiện ra chỗ trống.
+**VI** Nhiều năm trôi qua. Anderson vẫn đi làm. Lệnh trình diện để chấp hành án vẫn không đến.
 
-*Hình (ILLUSTRATION):* Đèn pin quét tới ô cuối: giường trống, áo treo. Tiếng gõ vẫn vang. Số đếm vẫn tăng thêm một.
+*Hình (ILLUSTRATION):* Cắt giữa công trường, sân bóng và căn nhà qua các mùa.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
+*Nguồn:* [NPR, phỏng vấn Anderson](https://www.nprillinois.org/equity-justice/2014-05-07/justice-delayed-brings-freedom-for-missouri-man) · [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-### C50 · 9:14
+### C52 · 7:09
 
-**EN** What is clear is that the years kept adding up. Two thousand six. Two thousand nine. Two thousand twelve. A man grew older in a house in Missouri. And on paper, a man with the same name was doing his time.
+**EN** When Jessica Lussenhop later tried to trace the discrepancy, she contacted the prison department, the county warrant office, the courts, and the attorney general's office. She reported that none of them explained how Anderson came to be listed as a prisoner while he was living outside.
 
-**VI** Điều chắc chắn là năm tháng cứ cộng dồn. Hai nghìn không trăm lẻ sáu. Hai nghìn không trăm lẻ chín. Hai nghìn mười hai. Một người đàn ông già đi trong một căn nhà ở Missouri. Còn trên giấy, một người cùng tên đang ngồi tù.
+**VI** Khi Jessica Lussenhop lần lại chỗ hồ sơ lệch nhau, cô liên hệ với Sở Cải huấn, bộ phận phụ trách lệnh bắt của hạt, các tòa và văn phòng Tổng chưởng lý. Theo bài tường thuật của cô, các cơ quan ấy đều không giải thích vì sao hồ sơ ghi Anderson là tù nhân trong khi anh sống bên ngoài.
 
-*Hình (ILLUSTRATION):* Chia đôi. Bên trái: vạch đo chiều cao con trên khung cửa dâng dần. Bên phải: vạch đếm ngày trên tường phòng giam trống.
+*Hình (ILLUSTRATION):* Lần lượt hiện tên các cơ quan trên các tờ phiếu trung tính. Tránh dựng bảng điểm danh hoặc số buồng giam.
 
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C51 · 9:34
+## 7:31 · Back in Custody / Bị giam trở lại
 
-**EN** After enough time, he let himself wonder if it was over. "Maybe," he thought, "they just wiped the slate clean."
+Nhạc: BGM-INV-003
 
-**VI** Sau từng ấy năm, anh bắt đầu tự hỏi hay là chuyện đã xong. "Có lẽ," anh nghĩ, "họ đã xóa sạch mọi thứ rồi."
+### C53 · 7:31
 
-*Hình (ILLUSTRATION):* Tường phòng giam: các vạch đếm mờ dần, gần như biến mất.
+**EN** In July 2013, the Missouri Department of Corrections began preparing for Anderson's release. That's when officials discovered he wasn't in prison.
 
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+**VI** Tháng Bảy năm 2013, Sở Cải huấn Missouri bắt đầu chuẩn bị trả tự do cho Anderson. Khi đó, giới chức phát hiện anh không ở trong tù.
 
-### C52 · 9:44
+*Hình (ILLUSTRATION):* Trở lại bàn giấy rồi phòng giam tượng trưng ở đầu tập.
 
-**EN** They hadn't.
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/) · [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-**VI** Họ không hề xóa.
+### C55 · 7:42
 
-*Hình (ILLUSTRATION):* Các vạch hiện lại, đậm hơn. Nhạc tắt.
+**EN** On July twenty-fifth, U.S. marshals came to Anderson's home and took him into custody.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 2.2 giây sau lời*
+**VI** Ngày 25 tháng Bảy, các nhân viên Cảnh sát Tư pháp Liên bang Mỹ đến nhà và bắt Anderson.
 
+*Hình (ILLUSTRATION):* Cửa trước của căn nhà mô hình ở đầu tập. Bóng người xuất hiện ngoài cửa, không vũ khí hay thoại diễn lại.
 
-## 9:48 · Dawn / Rạng sáng
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/) · [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-Nhạc: BGM-TEN-001 (Cửa thép)
+*Sau lời:* giữ 1.5 giây.
 
-### C53 · 9:48
+### C59 · 7:50
 
-**EN** Early that summer, the Department of Corrections began preparing for a release. A thirteen-year sentence was ending. That was when it found there was no one to let go.
+**EN** LaQonna was away on a business trip. Anderson called her after the marshals arrived.
 
-**VI** Đầu mùa hè năm ấy, Sở Cải huấn bắt đầu chuẩn bị cho một lần thả tù. Một bản án mười ba năm sắp hết. Đó là lúc họ phát hiện không có ai để thả.
+**VI** LaQonna đang đi công tác. Anderson gọi cho cô sau khi các nhân viên tư pháp tới.
 
-*Hình (ILLUSTRATION):* Trở lại phòng giam ở cảnh đầu. Cửa mở. Bên trong chỉ có bộ áo cam.
+*Hình (ILLUSTRATION):* Hai không gian mô hình nối bằng một vệt sáng. Không hiện số điện thoại.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+*Nguồn:* [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C54 · 10:02
+### C60 · 7:57
 
-**EN** The department contacted the attorney general's office. A warrant went out.
+**EN** LaQonna said she could hear the marshals in the background. She heard him say that the arrest had to do with something from thirteen years earlier. She said she only understood what he meant the next day, after speaking with an attorney.
 
-**VI** Sở liên hệ văn phòng tổng chưởng lý. Lệnh bắt được ban hành.
+**VI** LaQonna kể cô nghe thấy các nhân viên tư pháp ở đầu dây bên kia. Cô nghe Anderson nói vụ bắt giữ liên quan đến một chuyện từ mười ba năm trước. Theo cô, phải đến hôm sau, khi nói chuyện với luật sư, cô mới hiểu anh muốn nói gì.
 
-*Hình (ILLUSTRATION):* Lệnh bắt chạy qua máy fax. Áo cam rời khỏi móc.
+*Hình (ILLUSTRATION):* Giữ hai không gian mô hình và cắt sang chiếc điện thoại đặt xuống bàn. Không dùng audio tư liệu.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C55 · 10:08
+### C61 · 8:17
 
-**EN** July twenty-fifth, 2013. A Thursday, at dawn. LaQonna was away in Oklahoma City on a business trip. Mike was just waking up. Their little girl was in her crib.
+**EN** Anderson was back in state custody. The prison system now had to decide how much time he still owed.
 
-**VI** Ngày 25 tháng 7 năm 2013. Thứ Năm, lúc rạng sáng. LaQonna đang đi công tác ở Oklahoma City. Mike vừa thức giấc. Con gái nhỏ của họ nằm trong nôi.
+**VI** Anderson lại bị bang giam giữ. Giờ đây hệ thống nhà tù phải xác định anh còn phải chấp hành bao nhiêu thời gian.
 
-*Hình (ILLUSTRATION):* Nhà cắt lớp trong ánh xanh trước bình minh. Đèn ngủ hình trăng. Bên ngoài, ba chiếc xe dừng.
+*Hình (ILLUSTRATION):* Một hình người xám nhìn từ sau trước cổng cách điệu, rồi cắt tới lịch trên bàn.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-### C56 · 10:22
+### C62 · 8:26
 
-**EN** Then came the pounding on the door. U.S. Marshals. Open up, or the door comes down.
+**EN** When Lussenhop visited him in November, she reported that Anderson was spending about twenty-two hours a day in his cell at Fulton. Anderson talked about the dates he had missed since July. The first day of school. His wedding anniversary. Birthdays at home.
 
-**VI** Rồi tiếng đập cửa dồn dập. Cảnh sát liên bang. Mở ra, không thì phá cửa.
+**VI** Khi Lussenhop đến gặp anh vào tháng Mười Một, cô cho biết Anderson ở trong buồng giam tại Fulton khoảng hai mươi hai giờ mỗi ngày. Anderson kể về những ngày anh đã bỏ lỡ từ tháng Bảy. Ngày đầu năm học. Kỷ niệm ngày cưới. Những buổi sinh nhật trong gia đình.
 
-*Hình (ILLUSTRATION):* Cửa trước rung. Bụi rơi khỏi khung gỗ. Không nhạc, chỉ tiếng đập.
+*Hình (ILLUSTRATION):* Phòng giam biểu tượng, rồi ba hình cận nối tiếp gồm ba lô, nhẫn cưới và nến sinh nhật.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C57 · 10:30
+### C63 · 8:46
 
-**EN** He remembers about eight officers, with helmets, shields and rifles. He put his hands up, and told them they had the wrong man.
+**EN** Anderson's new lawyer, Patrick Megaro, asked a court to release him. He argued that Missouri had waited too long to make Anderson serve the sentence.
 
-**VI** Anh nhớ có khoảng tám người, mũ sắt, khiên, súng trường. Anh giơ tay lên, nói họ bắt nhầm người rồi.
+**VI** Luật sư mới của Anderson, Patrick Megaro, đề nghị tòa trả tự do cho anh. Ông lập luận rằng Missouri đã chờ quá lâu mới buộc Anderson chấp hành án.
 
-*Hình (ILLUSTRATION):* Nhìn từ trên: tám hình người xám vây một người mặc đồ ngủ.
+*Hình (ILLUSTRATION):* Hai chồng hồ sơ trơn, trên một chồng là tờ lịch tháng Bảy.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C58 · 10:41
+### C64 · 8:59
 
-**EN** No, they said. It's you. Thirteen years ago. You remember.
+**EN** Tim Lohmar, the St. Charles County prosecutor at the time of the interview, told Lussenhop that the sentence still had to be served. He acknowledged what the arrest had done to the family. He also worried about setting a precedent for letting a person put off a prison sentence and then argue that years of good conduct should take its place.
 
-**VI** Không, họ nói. Chính là anh. Mười ba năm trước. Anh nhớ mà.
+**VI** Tim Lohmar, công tố viên hạt St. Charles lúc được phỏng vấn, nói với Lussenhop rằng bản án vẫn phải được thi hành. Ông thừa nhận việc bắt giữ đã ảnh hưởng đến gia đình. Ông cũng lo việc tạo tiền lệ cho phép một người trì hoãn chấp hành án rồi viện dẫn những năm cư xử tốt để thay cho thời gian trong tù.
 
-*Hình (ILLUSTRATION):* Cận đôi tay hạ xuống. Hình người đứng yên.
+*Hình (ILLUSTRATION):* Phòng phỏng vấn cách điệu, không mặt người. Cắt sang bản án biểu tượng và lịch.
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 2 giây sau lời*
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C59 · 10:48
+### C65 · 9:27
 
-**EN** He was still in his pajamas when he got his wife on the phone. "Baby," he said, "I'm sorry."
+**EN** Megaro's argument started with what the state had done. Anderson had been available. His lawyer had told a court he was out. Then, after years of silence, the state took him away from a family and a business he had built in the meantime.
 
-**VI** Anh vẫn mặc đồ ngủ khi gọi được cho vợ. "Em ơi," anh nói, "anh xin lỗi."
+**VI** Lập luận của Megaro bắt đầu từ cách bang đã xử lý vụ việc. Anderson vẫn sống công khai. Luật sư từng báo với tòa rằng anh đang ở ngoài. Rồi sau nhiều năm im lặng, bang đưa anh đi, xa gia đình và công việc anh đã gây dựng trong thời gian đó.
 
-*Hình (ILLUSTRATION):* Hai căn phòng cách xa nhau: nhà ở Missouri và phòng khách sạn ở Oklahoma, nối bằng một vệt sáng.
+*Hình (ILLUSTRATION):* Lặp lại lá đơn minh họa rồi cắt sang khung nhà và bàn làm việc.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript) · [Jessica Lussenhop, bài Riverfront Times đăng lại trong Open Casebook](https://opencasebook.org/casebooks/10954-criminal-law-spring-2027/as-printable-html/3/)
 
-### C60 · 10:58
+### C71 · 9:48
 
-**EN** She had known nothing about it.
+**EN** After Lussenhop's reporting aired on public radio, more than thirty-five thousand people signed a petition asking for Anderson's release. One response came from someone who had known Anderson for only a few minutes, at a bank in St. Charles.
 
-**VI** Chị hoàn toàn không biết gì.
+**VI** Sau khi phóng sự của Lussenhop phát trên đài phát thanh công cộng, hơn ba mươi lăm nghìn người ký kiến nghị đòi trả tự do cho Anderson. Một ý kiến đến từ người chỉ từng gặp Anderson trong vài phút, tại một ngân hàng ở St. Charles.
 
-*Hình (ILLUSTRATION):* Phòng khách sạn. Một mình LaQonna, quay lưng.
+*Hình (ILLUSTRATION):* Các chấm xám hiện dần, rồi cắt sang ngăn gửi tiền ở hồi đầu.
 
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
+*Nguồn:* [Washington Post về kiến nghị](https://www.washingtonpost.com/news/post-nation/wp/2014/05/05/missouri-man-sent-to-prison-13-years-later-than-intended-is-released//) · [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C61 · 11:02
+## 10:07 · Dennis / Dennis
 
-**EN** Her mother came to take the children. A few hours later, Mike Anderson walked into Fulton. The same place he had walked out of thirteen years before.
+Âm nền nhẹ, để khoảng lặng sau lời Dennis.
 
-**VI** Mẹ chị tới đón lũ trẻ. Vài giờ sau, Mike Anderson bước vào Fulton. Đúng nơi anh đã bước ra mười ba năm trước.
+### C74 · 10:07
 
-*Hình (ILLUSTRATION):* Lặp lại góc máy ở chương 3, chiều ngược lại: người mặc đồ thường bước qua cổng thành người áo cam.
+**EN** While Anderson was in prison, Dennis came across a story about the case. He recognized the bank deposit, the robbery, and finally himself.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+**VI** Trong lúc Anderson ở tù, Dennis đọc được một bài viết về vụ án. Anh nhận ra chuyện gửi tiền ở ngân hàng, vụ cướp, rồi nhận ra người trong bài chính là mình.
 
-### C62 · 11:16
+*Hình (ILLUSTRATION):* Tờ tạp chí trên bàn, cắt về ngăn gửi tiền trong mô hình.
 
-**EN** The prison finally had its prisoner. It just hadn't decided what to do about the thirteen years.
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-**VI** Cuối cùng nhà tù cũng có tù nhân của mình. Chỉ là chưa biết tính sao với mười ba năm kia.
+### C75 · 10:18
 
-*Hình (ILLUSTRATION):* Lần đầu tiên có người ngồi trên chiếc giường ở cảnh mở. Bộ đếm về 0.
+**EN** Dennis told reporter Jessica Lussenhop that after the robbery he had trouble sleeping. He refused to take deposits to the bank at night. He said he wanted to be by himself.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 2 giây sau lời*
+**VI** Dennis kể với phóng viên Jessica Lussenhop rằng sau vụ cướp anh khó ngủ. Anh từ chối mang tiền ra ngân hàng vào ban đêm. Anh nói mình chỉ muốn ở một mình.
 
+*Hình (ILLUSTRATION):* Cận túi tiền ở quầy, rồi cắt sang một chiếc ghế trong mô hình.
 
-## 11:25 · The Arithmetic / Phép tính
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-Nhạc: BGM-TEN-002 (Hai lời kể)
+### C76 · 10:33
 
-### C63 · 11:25
+**EN** Dennis said he was angry when he found out Anderson hadn't gone back to prison. Then he thought about what Anderson had done with the intervening years.
 
-**EN** Everything now came down to counting. Had the sentence been running all that time? Or had it never started?
+**VI** Dennis kể anh đã tức giận khi biết Anderson chưa quay lại tù. Rồi anh nghĩ về những gì Anderson đã làm trong từng ấy năm.
 
-**VI** Giờ mọi thứ quy về việc đếm. Bản án đã chạy suốt thời gian đó? Hay chưa từng bắt đầu?
+*Hình (ILLUSTRATION):* Giữ bài báo trên bàn. Không dựng chữ hoặc ảnh mặt người thật.
 
-*Hình (DATA):* Bàn cân: một bên là căn nhà, một bên là phòng giam. Bộ đếm chớp giữa 0 và 4,794.
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-*Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison)
+### C77 · 10:46
 
-### C64 · 11:35
+**EN** Dennis's daughter told him her class had read the story. She thought the state should let Anderson go. Then Dennis told her that he was the man who'd been robbed.
 
-**EN** There was a case for each side. A jury had convicted him. A man had been robbed and threatened with death. A clerk's mistake doesn't erase that.
+**VI** Con gái Dennis kể với cha rằng lớp cô đã đọc bài báo. Cô nghĩ bang nên trả tự do cho Anderson. Sau đó Dennis nói với cô rằng chính anh là người bị cướp.
 
-**VI** Bên nào cũng có lý. Bồi thẩm đoàn đã kết tội anh. Một người đã bị cướp và bị dọa giết. Lỗi của một thư ký không xóa được chuyện đó.
+*Hình (ILLUSTRATION):* Ba lô và bài báo đặt cạnh nhau. Tránh tên, đồng phục trường và đặc điểm nhận dạng.
 
-*Hình (ILLUSTRATION):* Chìa khóa trong ngăn gửi tiền đặt lên đĩa cân bên phải.
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-*Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+### C79 · 11:00
 
-### C65 · 11:48
+**EN** By then, Dennis had come to the same conclusion. He told Lussenhop he wanted the state to leave Anderson alone.
 
-**EN** And Anderson had known. For thirteen years, he knew there was a sentence waiting. He never walked in and asked for it.
+**VI** Đến lúc ấy, Dennis cũng đi đến kết luận đó. Anh nói với Lussenhop rằng anh muốn bang để Anderson yên.
 
-**VI** Và Anderson đã biết. Suốt mười ba năm, anh biết có một bản án đang chờ. Anh chưa bao giờ tự bước vào nhận nó.
+*Hình (ILLUSTRATION):* Giữ khung hình tĩnh, để 2 giây im lặng sau lời.
 
-*Hình (ILLUSTRATION):* Túi đồ cạnh cửa ở chương 4 đặt lên cùng đĩa cân.
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Sau lời:* giữ 2 giây.
 
-### C66 · 11:59
+### C78 · 11:12
 
-**EN** On the other side was what he had done with the time. He hadn't run. He hadn't hidden. His lawyer had told a court, in writing, that he was free.
+**EN** Lussenhop carried Dennis's response back to the prison. Anderson told her he was grateful. He also said he was sorry that the case had brought the robbery back into Dennis's life.
 
-**VI** Phía bên kia là những gì anh đã làm với quãng thời gian ấy. Anh không chạy. Anh không trốn. Luật sư của anh đã báo cho tòa, bằng văn bản, rằng anh đang ở ngoài.
+**VI** Lussenhop mang lời của Dennis trở lại nhà tù. Anderson nói với cô rằng anh biết ơn. Anh cũng nói mình lấy làm tiếc vì vụ án lại gợi Dennis nhớ đến vụ cướp.
 
-*Hình (ILLUSTRATION):* Tờ đơn "not presently incarcerated" đặt lên đĩa cân bên trái.
+*Hình (ILLUSTRATION):* Cắt từ bàn ăn sang cửa phòng thăm gặp mô hình. Giữ máy tĩnh.
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
+*Nguồn:* [This American Life, transcript số 518](https://www.thisamericanlife.org/518/transcript)
 
-### C67 · 12:14
+## 11:27 · Ten Minutes / Mười phút
 
-**EN** His new lawyer, Patrick Megaro, called it cruel. The state had let a man believe he'd been spared. It had let him build a family. And then, one morning, it came to the door.
+Nhạc: BGM-INV-003
 
-**VI** Luật sư mới, Patrick Megaro, gọi đó là tàn nhẫn. Bang đã để một người tin rằng mình được tha. Để anh dựng nên một gia đình. Rồi một buổi sáng, bang tới gõ cửa.
+### C72 · 11:27
 
-*Hình (ILLUSTRATION):* Cánh cửa căn nhà đặt lên cân, làm cân rung.
+**EN** The dispute reached a courtroom in southeast Missouri. Judge Terry Lynn Brown would decide whether Anderson should get credit toward his sentence for the years he'd spent outside prison.
 
-*Nguồn:* [ABA Journal, 2014](https://abajournal.com/news/article/clerical_error_kept_man_out_of_prison_for_13_years_incarceration_is_cruel_a)
+**VI** Vụ việc được đưa ra một phòng xử ở đông nam Missouri. Thẩm phán Terry Lynn Brown sẽ quyết định có tính những năm Anderson ở ngoài tù vào thời gian chấp hành án hay không.
 
-### C68 · 12:30
+*Hình (ILLUSTRATION):* Cửa phòng xử trong mô hình. Chuyển sang cảnh Dennis đọc bài báo.
 
-**EN** Megaro found a Missouri case where a convicted man had gone free. It was from 1912.
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-**VI** Megaro tìm được một vụ ở Missouri mà người bị kết án đã được thả tự do. Vụ đó từ năm 1912.
+### C81 · 11:41
 
-*Hình (ILLUSTRATION):* Kệ sách luật cũ, một cuốn nhô ra. Năm 1912 hiện lên.
+**EN** On May fifth, 2014, Anderson stood before Judge Brown in Charleston, Missouri. More than nine months had passed since the marshals came to his door.
 
-*Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison)
+**VI** Ngày 5 tháng 5 năm 2014, Anderson đứng trước Thẩm phán Brown ở Charleston, Missouri. Đã hơn chín tháng kể từ ngày các nhân viên tư pháp đến nhà anh.
 
-### C69 · 12:38
+*Hình (ILLUSTRATION):* Phòng xử tượng trưng, nhân vật xám nhìn từ sau. Chữ `MAY 5, 2014` (5 tháng 5 năm 2014).
 
-**EN** He also asked the governor for mercy. That was a long shot. When a reporter first looked into the case, the governor had shortened one sentence in more than four years.
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-**VI** Ông cũng xin thống đốc khoan hồng. Cơ hội rất mong manh. Lúc một phóng viên bắt đầu tìm hiểu vụ này, thống đốc mới giảm án cho đúng một người trong hơn bốn năm.
+### C82 · 11:53
 
-*Hình (ILLUSTRATION):* Chồng đơn xin khoan hồng cao ngất, một tờ duy nhất được đóng dấu.
+**EN** The state's lawyer asked Brown to weigh the original crime, Anderson's conduct since then, and what continued imprisonment would mean for his family. 
 
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
+**VI** Luật sư của bang đề nghị Brown cân nhắc vụ cướp, cách Anderson sống từ đó đến nay và việc tiếp tục giam giữ sẽ ảnh hưởng ra sao đến gia đình. 
 
-### C70 · 12:53
+*Hình (ILLUSTRATION):* Cắt giữa khay gửi tiền, khung nhà và bàn thẩm phán mô hình.
 
-**EN** Inside, Anderson said he would not put his family on his visitor list.
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-**VI** Trong tù, Anderson nói sẽ không ghi tên người nhà vào danh sách thăm nuôi.
-
-*Hình (ILLUSTRATION):* Tờ danh sách thăm nuôi để trắng. Hai chiếc ghế trống hai bên tấm kính.
-
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 1.8 giây sau lời*
-
-### C71 · 13:00
-
-**EN** The reporter was Jessica Lussenhop, of the Riverfront Times in St. Louis. After her story, it went out on public radio across the country. More than thirty-five thousand people signed a petition to let him go.
-
-**VI** Phóng viên ấy là Jessica Lussenhop, báo Riverfront Times ở St. Louis. Sau bài của cô, câu chuyện lên sóng phát thanh công cộng toàn quốc. Hơn ba mươi lăm nghìn người ký đơn xin thả anh.
-
-*Hình (DATA):* Từng chấm sáng xuất hiện trên bản đồ nước Mỹ, tăng tới 35,000.
-
-*Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
-
-### C72 · 13:18
-
-**EN** The attorney general, Chris Koster, argued that locking him up was not cruel and unusual. But in the same filing, he pointed to another door. Don't ask a court to throw out the sentence. Ask for credit for the time.
-
-**VI** Tổng chưởng lý Chris Koster lập luận rằng giam anh không phải là hình phạt tàn nhẫn, bất thường. Nhưng cũng trong văn bản đó, ông chỉ ra một lối khác. Đừng xin tòa hủy bản án. Hãy xin tính thời gian.
-
-*Hình (ILLUSTRATION):* Văn bản trả lời của tổng chưởng lý. Cánh cửa thứ hai trong mô hình tòa án mở hé.
-
-*Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
-
-### C73 · 13:37
-
-**EN** Don't erase the count. Finish it.
-
-**VI** Đừng xóa phép đếm. Hãy đếm cho xong.
-
-*Hình (DATA):* Bộ đếm rời số 0, bắt đầu chạy.
-
-*Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison) · *Giữ 2 giây sau lời*
-
-
-## 13:42 · Dennis / Dennis
-
-Nhạc: BGM-RES-001 (Lắng lại)
-
-### C74 · 13:42
-
-**EN** There was one more person in this story. For him, the thirteen years had been different.
-
-**VI** Trong câu chuyện này còn một người nữa. Với anh, mười ba năm ấy đã trôi qua theo cách khác.
-
-*Hình (ILLUSTRATION):* Trở lại ngăn gửi tiền trong đêm. Đèn ngân hàng còn sáng.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
-
-### C75 · 13:50
-
-**EN** After the robbery, Dennis was afraid the two men would come back for him. He quit his job. He cut himself off from people. In time, his marriage broke up.
-
-**VI** Sau vụ cướp, Dennis sợ hai gã kia sẽ quay lại tìm mình. Anh nghỉ việc. Anh xa lánh mọi người. Rồi hôn nhân tan vỡ.
-
-*Hình (ILLUSTRATION):* Căn nhà thứ ba, chưa từng xuất hiện. Rèm khép. Hai chiếc ghế thành một.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
-
-### C76 · 14:05
-
-**EN** He read about Mike Anderson in the paper. And he got in touch. He wanted someone to know what that night had cost him.
-
-**VI** Anh đọc về Mike Anderson trên báo. Và anh liên hệ với tòa báo. Anh muốn có người biết đêm đó đã lấy đi của mình những gì.
-
-*Hình (ILLUSTRATION):* Tờ báo trên bàn bếp, một ngọn đèn. Tay đặt lên điện thoại.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
-
-### C77 · 14:17
-
-**EN** Around the same time, his daughter's high school class read the article, too. She came home and told her father about it. A man the state forgot to lock up. She asked him what he thought.
-
-**VI** Khoảng thời gian đó, lớp cấp ba của con gái anh cũng đọc bài báo ấy. Cô bé về nhà kể cho cha nghe. Chuyện một người bị bang quên bắt giam. Cô hỏi cha nghĩ sao.
-
-*Hình (ILLUSTRATION):* Ba lô học sinh cạnh ghế. Hai người ngồi đối diện, bài báo ở giữa. Mặt giản lược.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
-
-### C78 · 14:34
-
-**EN** She didn't know he was in it.
-
-**VI** Cô không biết cha mình có trong câu chuyện.
-
-*Hình (ILLUSTRATION):* Máy lùi chậm khỏi bàn. Im lặng.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 2.5 giây sau lời*
-
-### C79 · 14:40
-
-**EN** Dennis had every reason to want those thirteen years served. What he said, on national radio, was this. "They need to leave the man alone."
-
-**VI** Dennis có đủ lý do để muốn mười ba năm ấy phải được thi hành. Nhưng trên đài phát thanh toàn quốc, anh nói thế này. "Hãy để người ta yên."
-
-*Hình (ILLUSTRATION):* Micro radio. Câu nói hiện thành chữ trên nền tối.
-
-*Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 1.8 giây sau lời*
-
-### C80 · 14:53
-
-**EN** It didn't mean the robbery hadn't mattered. He had already told them how much it had.
-
-**VI** Nói vậy không có nghĩa vụ cướp chẳng là gì. Anh đã kể nó nặng nề thế nào rồi.
-
-*Hình (ILLUSTRATION):* Rèm cửa nhà Dennis hé ra, một vệt nắng lọt vào.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 2.2 giây sau lời*
-
-
-## 15:03 · Ten Minutes / Mười phút
-
-Nhạc: BGM-RES-002 (Câu trả lời)
-
-### C81 · 15:03
-
-**EN** May fifth, 2014. A Monday. A courtroom in Charleston, Missouri. Since the morning of the arrest, two hundred and eighty-four days had gone by.
-
-**VI** Ngày 5 tháng 5 năm 2014. Thứ Hai. Một phòng xử ở Charleston, Missouri. Từ buổi sáng bị bắt, đã hai trăm tám mươi tư ngày trôi qua.
-
-*Hình (ILLUSTRATION):* Phòng xử mô hình. Lần này ghế bị đơn có người áo cam. Bộ đếm: 284.
-
-*Nguồn:* [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · Tèo tự tính từ các mốc ngày
-
-### C82 · 15:15
-
-**EN** The lawyer for the state barely objected. He asked the judge to weigh the crime, the thirteen years that came after it, and what prison would do to the family.
-
-**VI** Luật sư của bang hầu như không phản đối. Ông đề nghị thẩm phán cân nhắc tội đã phạm, mười ba năm sau đó, và việc giam giữ sẽ ảnh hưởng gia đình ra sao.
-
-*Hình (ILLUSTRATION):* Chiếc cân ở chương 7 đặt trên bàn thẩm phán, gần thăng bằng.
-
-*Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
-
-### C83 · 15:29
+### C83 · 12:04
 
 **EN** The whole hearing took about ten minutes.
 
@@ -881,139 +668,38 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Hình (ILLUSTRATION):* Đồng hồ phòng xử. Kim phút đi được hai số.
 
-*Nguồn:* [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-### C84 · 15:33
+### C84 · 12:08
 
-**EN** Judge Terry Lynn Brown spoke to him directly. "You've been a good father," he said. "You've been a good husband." That told the judge he was "a good man and a changed man."
+**EN** Brown told Anderson that the way he'd lived during those years showed he'd changed.
 
-**VI** Thẩm phán Terry Lynn Brown nói thẳng với anh. "Anh đã là một người cha tốt," ông nói. "Anh đã là một người chồng tốt." Với ông, điều đó cho thấy anh là "một người tốt và đã thay đổi".
+**VI** Brown nói với Anderson rằng cách anh sống trong những năm đó cho thấy anh đã thay đổi.
 
-*Hình (ILLUSTRATION):* Nhìn từ sau lưng người áo cam lên bục thẩm phán. Không cận mặt.
+*Hình (ILLUSTRATION):* Giữ góc từ sau lưng nhân vật xám. Không tạo chân dung thẩm phán.
 
-*Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again)
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-### C85 · 15:49
+### C85 · 12:15
 
-**EN** Then the judge gave him credit for the days. All of them, from the conviction to the arrest. Four thousand, seven hundred and ninety-four.
+**EN** Brown gave Anderson four thousand seven hundred ninety-four days of credit toward his sentence. He ordered Anderson released that day.
 
-**VI** Rồi thẩm phán tính ngày cho anh. Toàn bộ, từ lúc kết án tới lúc bị bắt. Bốn nghìn bảy trăm chín mươi tư.
+**VI** Brown công nhận bốn nghìn bảy trăm chín mươi tư ngày vào thời gian chấp hành án của Anderson. Ông ra lệnh trả tự do cho anh ngay hôm đó.
 
-*Hình (DATA):* Bộ đếm chạy. Mỗi con số là một ô sáng trong căn nhà: bữa tối, sân bóng, công trường.
+*Hình (DATA):* Lặp lại khung đầu. Một tiếng gõ khi hiện `4,794 DAYS CREDITED` (4.794 ngày được tính vào án). Giữ 2 giây sau lời.
 
-*Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-### C86 · 16:01
+*Sau lời:* giữ 2 giây.
 
-**EN** Count backward from that July morning, and the number lands in June of 2000. The month he walked out of Fulton.
+### C89 · 12:26
 
-**VI** Đếm ngược từ buổi sáng tháng Bảy ấy, con số dừng ở tháng Sáu năm 2000. Đúng tháng anh bước ra khỏi Fulton.
+**EN** That day, Mike Anderson walked out of the courthouse with his family.
 
-*Hình (DATA):* Lịch lật ngược thật nhanh, dừng ở tháng 6/2000. Cổng Fulton.
+**VI** Hôm đó, Mike Anderson bước ra khỏi tòa cùng gia đình.
 
-*Nguồn:* Tèo tự tính từ các mốc ngày · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Hình (ILLUSTRATION):* Ba hình người giản lược nhìn từ phía sau bước ra khỏi phòng xử. Cắt về áo cam treo ở khung đầu. Giữ 4 giây sau lời rồi sang màn hình kết.
 
-### C87 · 16:12
+*Nguồn:* [AP, tường thuật phiên xử](https://www.ajc.com/news/national/man-missouri-prison-term-foul-freed/NQd9QDH71LJz69w8hVSnWK/)
 
-**EN** Thirteen years comes to about four thousand, seven hundred and fifty days. He was past it. No parole. No one to report to.
-
-**VI** Mười ba năm là khoảng bốn nghìn bảy trăm năm mươi ngày. Anh đã vượt qua con số đó. Không quản chế. Không phải trình diện ai.
-
-*Hình (DATA):* Vạch đích ở 4,750. Bộ đếm đã nằm bên kia vạch.
-
-*Nguồn:* Tèo tự tính từ các mốc ngày · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
-
-### C88 · 16:23
-
-**EN** "Go home to your family, Mr. Anderson."
-
-**VI** "Anh Anderson, về nhà với gia đình đi."
-
-*Hình (ILLUSTRATION):* Áo cam trở lại móc. Không nhạc.
-
-*Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · *Giữ 2 giây sau lời*
-
-### C89 · 16:29
-
-**EN** Behind him, about ten of his relatives were crying. Then he walked out of the courthouse with his wife and their little girl.
-
-**VI** Phía sau anh, khoảng mười người thân đang khóc. Rồi anh bước ra khỏi tòa cùng vợ và con gái nhỏ.
-
-*Hình (ILLUSTRATION):* Ba hình người nhìn từ sau, đi ra ánh nắng 4 giờ.
-
-*Nguồn:* [AP trên BlackAmericaWeb, 5/5/2014](https://blackamericaweb.com/2014/05/05/missouri-judge-frees-man-state-forgot-to-jail/) · [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · *Giữ 2.5 giây sau lời*
-
-
-## 16:42 · One More Time / Thêm một lần nữa
-
-Nhạc: BGM-INV-003 (Giờ điểm danh)
-
-### C90 · 16:42
-
-**EN** Six months later, in the early hours of a Sunday, a woman's purse was snatched at a White Castle in St. Louis. About half an hour after that, police stopped a man who was walking to his car. It was Mike Anderson.
-
-**VI** Sáu tháng sau, rạng sáng một Chủ nhật, một phụ nữ bị giật túi ở quán White Castle tại St. Louis. Khoảng nửa tiếng sau, cảnh sát chặn một người đang đi bộ ra xe. Đó là Mike Anderson.
-
-*Hình (ILLUSTRATION):* Phố đêm mô hình. Đèn xanh đỏ quét lên tường. Không logo.
-
-*Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403) · [Fox News, 11/2014](https://www.foxnews.com/us/after-avoiding-prison-due-to-clerical-error-changed-man-facing-new-robbery-charge)
-
-### C91 · 17:02
-
-**EN** He said he had been at a birthday party, in a bar about a mile away. His lawyer said forty people could back him up. The officers took him to the scene. The woman and a witness said he was the one. He was charged with robbery.
-
-**VI** Anh nói mình vừa dự tiệc sinh nhật ở một quán bar cách đó khoảng một dặm. Luật sư nói có bốn mươi người làm chứng. Cảnh sát đưa anh tới hiện trường. Người phụ nữ và một nhân chứng nói đúng là anh. Anh bị buộc tội cướp.
-
-*Hình (MAP / DATA):* Bản đồ hai điểm cách nhau một dặm. Bốn mươi chấm sáng trong quán bar.
-
-*Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403)
-
-### C92 · 17:24
-
-**EN** Once again, the system was sure it knew where Mike Anderson had been.
-
-**VI** Một lần nữa, hệ thống tin chắc mình biết Mike Anderson đã ở đâu.
-
-*Hình (ILLUSTRATION):* Hồ sơ mới trượt vào ngăn kéo cũ mang tên anh.
-
-*Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403) · *Giữ 1.8 giây sau lời*
-
-### C93 · 17:32
-
-**EN** This time, his wife went looking. LaQonna found surveillance video. Prosecutors gathered more, and began to have doubts about how he had been identified.
-
-**VI** Lần này, vợ anh đi tìm. LaQonna tìm được video giám sát. Bên công tố thu thập thêm, và bắt đầu nghi ngờ cách người ta nhận diện anh.
-
-*Hình (ILLUSTRATION):* LaQonna quay lưng, trước một dãy màn hình nhỏ. Một màn hình sáng lên.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403)
-
-### C94 · 17:44
-
-**EN** In February of 2015, the charge was dropped. The prosecutor apologized.
-
-**VI** Tháng Hai năm 2015, cáo buộc được hủy bỏ. Công tố viên xin lỗi.
-
-*Hình (ILLUSTRATION):* Hồ sơ được rút khỏi ngăn kéo.
-
-*Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403) · *Giữ 1.5 giây sau lời*
-
-### C95 · 17:50
-
-**EN** Mike Anderson's sentence is over. Thirteen years, for what he did to Dennis. Most of it was served in a house he built with his own hands, on job sites, and beside a football field.
-
-**VI** Bản án của Mike Anderson đã hết. Mười ba năm, cho việc anh gây ra với Dennis. Phần lớn thời gian ấy trôi qua trong căn nhà anh tự tay dựng, ở các công trường, và bên sân bóng.
-
-*Hình (ILLUSTRATION):* Quay lại mô hình ở cảnh đầu: nhà và phòng giam cạnh nhau. Nhà sáng đèn.
-
-*Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released) · [This American Life số 518, phần giới thiệu](https://www.thisamericanlife.org/518/except-for-that-one-thing) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
-
-### C96 · 18:08
-
-**EN** The state had counted every one of those days. It just never checked that he was there.
-
-**VI** Bang đã đếm từng ngày trong đó. Chỉ là chưa bao giờ kiểm tra xem anh có ở đấy không.
-
-*Hình (ILLUSTRATION):* Đèn nhà tắt dần. Trong phòng giam, bộ áo cam vẫn treo, không ai mặc. Kim giờ chỉ số 4. Giữ hình.
-
-*Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 4 giây sau lời*
+*Sau lời:* giữ 4 giây.
