@@ -2,6 +2,8 @@
 
 Nhạc nền không lời cho mọi kênh và loại video trong dự án Nghiên cứu. Xem, nghe thử và tải trên trang: [The Masked Archivist · tab Nhạc nền](https://chutieuhamchoi.github.io/Nghiencuu/the-masked-archivist/#nhac-nen).
 
+Kho này cũng là thư viện của [The 4 PM Count](https://chutieuhamchoi.github.io/Nghiencuu/kenh-nha-tu/#nhac-nen).
+
 - `catalog.json`: danh mục máy đọc được. Trang hồ sơ kênh đọc tệp này để hiện tab Nhạc nền.
 - `mp3/`: tệp nhạc đã xử lý, tên tệp bắt đầu bằng mã bài.
 

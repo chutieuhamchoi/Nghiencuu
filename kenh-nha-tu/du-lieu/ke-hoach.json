@@ -1,0 +1,241 @@
+{
+ "updated": "2026-12-23",
+ "stages": [
+  "Chờ nghiên cứu",
+  "Kiểm chứng nguồn",
+  "Viết kịch bản",
+  "Đã chốt kịch bản",
+  "Dựng video",
+  "Đã bàn giao",
+  "Đã xuất bản"
+ ],
+ "episodes": [
+  {
+   "n": 1,
+   "title": "Why Some Men Asked to Go to Alcatraz",
+   "vi": "Vì sao có người xin được chuyển tới Alcatraz",
+   "topic": 1,
+   "stage": "Kiểm chứng nguồn",
+   "pilot": true,
+   "q": "Nhà tù nổi tiếng nghiêm khắc này có gì mà vài tù nhân lại xin tới?",
+   "facts": [
+    {
+     "t": "Tù nhân có bốn quyền: ăn, mặc, chỗ ở, chăm sóc y tế. Mọi thứ khác là đặc quyền phải giành lấy.",
+     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+    },
+    {
+     "t": "Nhiều tù nhân coi điều kiện sống ở đây tốt hơn nhà tù liên bang khác vì mỗi người một phòng; vài người đã xin chuyển tới.",
+     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+    },
+    {
+     "t": "Trung bình 260–275 tù nhân, chưa bao giờ đầy sức chứa 336. Đóng cửa ngày 21/3/1963.",
+     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+    },
+    {
+     "t": "Năm 1959, chi phí mỗi người mỗi ngày là 10,10 USD, so với 3,00 USD ở USP Atlanta.",
+     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+    },
+    {
+     "t": "Báo cáo lịch sử của NPS có Phụ lục B: lịch ngày và nội quy tù nhân năm 1956.",
+     "u": "https://www.nps.gov/parkhistory/online_books/goga/alcatraz_hfr.pdf"
+    }
+   ],
+   "opening": "Alcatraz held the men other federal prisons could not manage. Inmates had a right to four things: food, clothing, shelter, and medical care. Everything else had to be earned. And yet, according to the Bureau of Prisons, several inmates asked to be sent there. They wanted the transfer. So what could a man find on the Rock that he could not find in any other federal prison?",
+   "visuals": "Ảnh bảo tàng Alcatraz của NPS, ảnh lưu trữ liên bang; ảnh AI cho sinh hoạt trong phòng giam. Phải kiểm quyền từng ảnh.",
+   "todo": [
+    "Đọc Phụ lục B của báo cáo NPS, lập lịch một ngày theo giờ",
+    "Tìm tên hoặc hồ sơ của ít nhất một người đã xin chuyển tới"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Prison With No Fence",
+   "vi": "Nhà tù không có hàng rào",
+   "topic": 2,
+   "stage": "Kiểm chứng nguồn",
+   "pilot": true,
+   "q": "Không có hàng rào giữ lại, vì sao người ta không bỏ đi?",
+   "facts": [
+    {
+     "t": "Trại giam liên bang an ninh tối thiểu có nhà ở tập thể, ít nhân viên và hàng rào hạn chế hoặc không có.",
+     "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
+    },
+    {
+     "t": "Nhiều trại nằm cạnh nhà tù chính và cung cấp lao động cho nơi đó.",
+     "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
+    },
+    {
+     "t": "Sổ tay trại Ashland (bản lưu 2012): điểm danh lúc nửa đêm, 3 giờ, 5 giờ, 16 giờ và 21 giờ; lần 16 giờ phải đứng.",
+     "u": "https://webarchive.library.unt.edu/web/20121014004254/http://www.bop.gov/locations/institutions/ash/ASH_camp_aohandbook.pdf"
+    }
+   ],
+   "opening": "This federal prison may have no fence around it. The men sleep in dormitories. There are fewer officers than in almost any other kind of federal prison. But every afternoon, at four o'clock, everything stops. Every man goes to his bunk, stands up, and waits to be counted. If nothing is stopping them from walking away, what is holding them there?",
+   "visuals": "Sơ đồ so sánh năm mức an ninh, đồng hồ điểm danh, ảnh AI nhà tập thể.",
+   "todo": [
+    "Lấy sổ tay trại bản đang hiệu lực",
+    "Tìm số liệu bỏ trốn khỏi trại và mức án cho tội bỏ trốn",
+    "Kiểm lại câu so sánh số nhân viên với bản hiện hành"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "How Your Past Reaches Prison Before You Do",
+   "vi": "Quá khứ của bạn tới nhà tù trước bạn bằng cách nào",
+   "topic": 5,
+   "stage": "Kiểm chứng nguồn",
+   "pilot": true,
+   "q": "Thông tin về một tù nhân lan tới nơi giam mới qua những con đường nào?",
+   "facts": [
+    {
+     "t": "Hơn 100 nhân viên BOP biết trước việc chuyển James “Whitey” Bulger tới Hazelton.",
+     "u": "https://live-doj.oversight.gov/sites/default/files/2022-12/12-07-2022.pdf"
+    },
+    {
+     "t": "Nhân viên nói công khai về việc này trước mặt tù nhân, trái chính sách. OIG không thấy ý đồ xấu.",
+     "u": "https://oig.justice.gov/news/doj-oig-releases-report-investigation-and-review-federal-bureau-prisons-handling-transfer"
+    },
+    {
+     "t": "Bulger chết trong vòng 12 giờ sau khi tới. Tù nhân đã cá cược ông sống được bao lâu.",
+     "u": "https://www.nhpr.org/2022-12-07/doj-watchdog-finds-missteps-by-prison-officials-ahead-of-whitey-bulgers-killing"
+    },
+    {
+     "t": "Cựu cảnh sát Derek Chauvin bị cáo buộc là bị đâm 22 nhát trong thư viện luật ở FCI Tucson, tháng 11/2023.",
+     "u": "https://npr.org/2023/12/01/1216687698/derek-chauvin-inmate-stabbed-charged-attempted-murder"
+    }
+   ],
+   "opening": "Before James Bulger reached a federal prison in West Virginia, more than a hundred prison officials knew he was coming. So did the inmates. Some of them were betting on how long he would live. He arrived. In less than twelve hours, he was dead. So how does a man's past get to a prison before he does?",
+   "visuals": "Trích trang báo cáo OIG (tài liệu liên bang), bản đồ đường chuyển trại, dòng thời gian 12 giờ.",
+   "todo": [
+    "Đọc toàn văn báo cáo OIG 12/2022",
+    "Cập nhật kết quả xét xử của cả hai vụ",
+    "Nhắc tới nạn nhân của Bulger và George Floyd"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Growing Old Behind Bars",
+   "vi": "Già đi sau song sắt",
+   "topic": 8,
+   "stage": "Chờ nghiên cứu",
+   "q": "Nhà tù làm gì khi tù nhân không còn leo nổi giường tầng?",
+   "facts": [
+    {
+     "t": "Số tù nhân liên bang từ 50 tuổi tăng 25%: từ 24.857 (2009) lên 30.962 (2013).",
+     "u": "https://nicic.gov/impact-aging-inmate-population-federal-bureau-prisons"
+    },
+    {
+     "t": "Chi phí trung bình 24.538 USD mỗi người, so với 22.676 USD ở người trẻ hơn.",
+     "u": "https://oig.justice.gov/news/doj-oig-releases-report-impact-aging-inmate-population-federal-bureau-prisons"
+    },
+    {
+     "t": "Thiếu giường tầng dưới và phòng cho người khuyết tật vì quá tải.",
+     "u": "https://oig.justice.gov/news/doj-oig-releases-report-impact-aging-inmate-population-federal-bureau-prisons"
+    }
+   ],
+   "visuals": "Biểu đồ tuổi, ảnh AI hành lang và xe lăn.",
+   "todo": [
+    "Tìm số liệu mới hơn 2013"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "47 Beds for the Men Other Prisoners Want to Hurt",
+   "vi": "47 giường cho những người bị cả nhà tù săn lùng",
+   "topic": 7,
+   "stage": "Chờ nghiên cứu",
+   "q": "Nhà tù bảo vệ người bị ghét nhất bằng cách nào?",
+   "facts": [
+    {
+     "t": "Corcoran (California) có khu giam bảo vệ 47 giường, dành cho người có thể bị tù nhân khác tấn công. Đây không phải khu chỉ dành cho sát nhân hàng loạt.",
+     "u": "https://www.corrections1.com/arrests-and-sentencing/articles/charles-manson-isnt-the-only-high-profile-criminal-in-this-calif-prison-KuvzayQfHRjgN2vk"
+    },
+    {
+     "t": "Số tù nhân diện bảo vệ ở California tăng từ 24.000 (2008) lên 41.000 (2016).",
+     "u": "https://katu.com/news/nation-world/dismantling-california-at-risk-inmate-housing-brings-hurdles"
+    }
+   ],
+   "visuals": "Sơ đồ phân khu, ảnh AI; không dùng ảnh nạn nhân.",
+   "todo": [
+    "Xác minh khu này còn hoạt động không",
+    "Chưa tìm thấy nguồn cho tuyên bố “khu chỉ dành cho sát nhân” của Autopsy: không dùng"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Why Some Prisoners Are Never Attacked",
+   "vi": "Vì sao có người không bao giờ bị tấn công",
+   "topic": 10,
+   "stage": "Chờ nghiên cứu",
+   "q": "Điều gì bảo vệ một người không có cơ bắp hay băng nhóm?",
+   "facts": [
+    {
+     "t": "Theo David Skarbek, băng nhóm hình thành để hạn chế bạo lực bột phát, không phải để gây hỗn loạn.",
+     "u": "https://blog.oup.com/?p=72854"
+    },
+    {
+     "t": "Khi nhà tù còn nhỏ, danh tiếng cá nhân đủ giữ trật tự; dân số tù tăng làm cơ chế này mất tác dụng.",
+     "u": "https://asteriskmag.com/issues/08/why-we-have-prison-gangs"
+    }
+   ],
+   "visuals": "Sơ đồ mạng lưới danh tiếng, đồ họa động.",
+   "todo": [
+    "Đọc chương 2–3 sách của Skarbek",
+    "Tìm số liệu BJS về bạo lực"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Who Pays When a Prisoner Goes to a Funeral?",
+   "vi": "Ai trả tiền khi tù nhân đi dự tang lễ?",
+   "topic": 14,
+   "stage": "Chờ nghiên cứu",
+   "q": "Khi cha mẹ mất, ai quyết định và ai trả tiền cho lần gặp cuối?",
+   "facts": [
+    {
+     "t": "Quy định liên bang cho phép chuyến đi có áp giải tới tang lễ hoặc thăm người thân ruột thịt hấp hối; giám đốc nhà tù duyệt.",
+     "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
+    },
+    {
+     "t": "Chính phủ trả lương người áp giải trong 8 giờ đầu mỗi ngày. Phần còn lại, gồm đi lại, do tù nhân hoặc gia đình trả và phải nộp trước.",
+     "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
+    },
+    {
+     "t": "Người áp giải phải luôn nhìn thấy tù nhân; có thể dùng còng.",
+     "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
+    }
+   ],
+   "visuals": "Mẫu đơn, đồng hồ 8 giờ, ảnh AI nhà tang lễ.",
+   "todo": [
+    "Tìm một trường hợp có tên và nguồn",
+    "So với quy định của ít nhất một bang"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "25 Photos and a Plain Ring",
+   "vi": "25 tấm ảnh và một chiếc nhẫn trơn",
+   "topic": 13,
+   "stage": "Chờ nghiên cứu",
+   "q": "Một đời người còn lại gì khi phải vừa trong một ngăn tủ?",
+   "facts": [
+    {
+     "t": "Quy định liên bang tháng 5/2026: tối đa 25 ảnh rời và một album; không nhận ảnh Polaroid.",
+     "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
+    },
+    {
+     "t": "Một nhẫn cưới trơn, không đá, không chạm khắc cầu kỳ.",
+     "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
+    },
+    {
+     "t": "Không được giữ món đồ trị giá trên 100 USD.",
+     "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
+    }
+   ],
+   "visuals": "Cảnh mở đầu: xếp từng món lên bàn, ảnh AI từ trên xuống.",
+   "todo": [
+    "Đọc lại nguyên văn mục 2 và 4 của quy định",
+    "Tìm thư hoặc hồi ký có tên"
+   ]
+  }
+ ]
+}

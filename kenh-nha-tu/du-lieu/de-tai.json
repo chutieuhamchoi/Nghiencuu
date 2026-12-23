@@ -1,0 +1,427 @@
+{
+ "updated": "2026-12-23",
+ "topics": [
+  {
+   "rank": 1,
+   "score": 94.0,
+   "views": 460878,
+   "title": "Life on Alcatraz: Hearing the City You Can't Reach",
+   "question": "Ngày thường trên đảo diễn ra theo quy tắc nào?",
+   "group": "Alcatraz",
+   "links": [
+    "https://www.youtube.com/watch?v=62KnXKNbvc4",
+    "https://www.youtube.com/watch?v=WcX_OLnpMag",
+    "https://www.youtube.com/watch?v=H07LUBuv4nI"
+   ],
+   "sources": "Tư liệu NPS và BOP; nội quy tù nhân Alcatraz; National Archives",
+   "note": "Nhiều ảnh tư liệu liên bang, dễ dựng"
+  },
+  {
+   "rank": 2,
+   "score": 89.0,
+   "views": 278477,
+   "title": "Inside Club Fed: What Easy Prison Really Takes Away",
+   "question": "Nhà tù nhẹ có thật sự nhẹ không?",
+   "group": "Nhà tù nhẹ và tù nhân giàu",
+   "links": [
+    "https://www.youtube.com/watch?v=38dKOx6jQhk",
+    "https://www.youtube.com/watch?v=w32_7dxQupw"
+   ],
+   "sources": "Quy định phân loại an ninh của BOP; sổ tay trại FPC; bản án công khai",
+   "note": "Ít bạo lực, hợp quảng cáo"
+  },
+  {
+   "rank": 3,
+   "score": 87.0,
+   "views": 624084,
+   "title": "84 Square Feet: How a Man Lives Inside ADX Florence",
+   "question": "Căn phòng này kiểm soát từng giờ của một người ra sao?",
+   "group": "ADX: đời sống trong phòng giam",
+   "links": [
+    "https://www.youtube.com/watch?v=MzTL_qTj2-8",
+    "https://www.youtube.com/watch?v=xYw5KkCDeUk",
+    "https://www.youtube.com/watch?v=k_T7oHbx7gA"
+   ],
+   "sources": "Hồ sơ Cunningham v. BOP; báo cáo thanh tra ADX của DC CIC",
+   "note": "Đã bão hòa: đoạn mở của Autopsy gần trùng lời Inside The Cell. Phải có tài liệu và cấu trúc riêng"
+  },
+  {
+   "rank": 4,
+   "score": 86.0,
+   "views": 609335,
+   "title": "Seven Men and the Prison Built to Hold Them",
+   "question": "Mỗi người đã làm đổi quy tắc nào của ADX?",
+   "group": "Tù nhân khét tiếng (chân dung)",
+   "links": [
+    "https://www.youtube.com/watch?v=DtHCSkcnRio",
+    "https://www.youtube.com/watch?v=2IwIckIjFko"
+   ],
+   "sources": "Bản án và hồ sơ kháng cáo; thông cáo DOJ",
+   "note": "Không xếp hạng tội ác; mỗi người gắn với một thay đổi"
+  },
+  {
+   "rank": 5,
+   "score": 84.0,
+   "views": 828114,
+   "title": "Your Old Job Follows You Into Prison",
+   "question": "Vì sao nghề cũ quyết định ai được yên, ai bị nhắm tới?",
+   "group": "Lai lịch: nghề, tội danh, thói quen",
+   "links": [
+    "https://www.youtube.com/watch?v=G5hZtMN2QOo",
+    "https://www.youtube.com/watch?v=95_a5dRxBzo",
+    "https://www.youtube.com/watch?v=l3VIeMBjCqQ"
+   ],
+   "sources": "Báo cáo OIG 12/2022 về vụ Whitey Bulger; hồ sơ vụ đâm Derek Chauvin; quy trình phân loại của BOP",
+   "note": "Kể bằng vụ có hồ sơ, không dùng giai thoại của người dẫn"
+  },
+  {
+   "rank": 6,
+   "score": 84.0,
+   "views": 463287,
+   "title": "How Prison Officials Read a Tattoo",
+   "question": "Hình xăm được dùng làm bằng chứng ra sao, và sai ở đâu?",
+   "group": "Hình xăm",
+   "links": [
+    "https://www.youtube.com/watch?v=TpV0ijWdN-I",
+    "https://www.youtube.com/watch?v=8RYdGEluBYQ",
+    "https://www.youtube.com/watch?v=GOsS5yUTbeU"
+   ],
+   "sources": "Tài liệu nhận diện băng nhóm; vụ kiện về nhận diện sai",
+   "note": "Đổi góc: từ giải mã hình xăm sang độ tin cậy của bằng chứng"
+  },
+  {
+   "rank": 7,
+   "score": 84.0,
+   "views": 423459,
+   "title": "The Unit That Holds Serial Killers",
+   "question": "Nhà tù quyết định ai phải tách khỏi mọi người thế nào?",
+   "group": "Sát nhân hàng loạt: nơi giam, hành quyết",
+   "links": [
+    "https://www.youtube.com/watch?v=YHrshCwOkFs",
+    "https://www.youtube.com/watch?v=IfCA7ZyAR3g"
+   ],
+   "sources": "Quy định giam bảo vệ của từng bang; hồ sơ tòa; hồ sơ tù nhân công khai",
+   "note": "Kể về cách phân loại và giam giữ, không kể lại chi tiết tội ác"
+  },
+  {
+   "rank": 8,
+   "score": 84.0,
+   "views": 116832,
+   "title": "Growing Old Behind Bars",
+   "question": "Nhà tù làm gì khi tù nhân không thể tự đi tới nhà ăn?",
+   "group": "Già, bệnh, chết trong tù",
+   "links": [
+    "https://www.youtube.com/watch?v=5i2Pj7dEkrc",
+    "https://www.youtube.com/watch?v=tO1rDoX6qMY",
+    "https://www.youtube.com/watch?v=Cutvm_yLO8s"
+   ],
+   "sources": "Báo cáo OIG 5/2015 về tù nhân cao tuổi; số liệu BJS; hồ sơ phóng thích nhân đạo",
+   "note": "Có kết quả ở hai kênh; góc nhân văn, ít trùng"
+  },
+  {
+   "rank": 9,
+   "score": 80.0,
+   "views": 418941,
+   "title": "The Unwritten Rules of the Prison Yard",
+   "question": "Ai đặt ra luật ở nơi đã có nội quy?",
+   "group": "Luật bất thành văn, lời nói",
+   "links": [
+    "https://www.youtube.com/watch?v=AvlhICYQreU",
+    "https://www.youtube.com/watch?v=NGaGmA3X1Jw",
+    "https://www.youtube.com/watch?v=h7JGXu4Jf0w"
+   ],
+   "sources": "Nghiên cứu của Skarbek; nghiên cứu dân tộc học trong tù",
+   "note": "Chọn 5 quy tắc có nguồn thay vì liệt kê 15"
+  },
+  {
+   "rank": 10,
+   "score": 80.0,
+   "views": 299354,
+   "title": "Why Some Prisoners Are Never Attacked",
+   "question": "Điều gì bảo vệ một người không có cơ bắp hay băng nhóm?",
+   "group": "Tránh bạo lực, bạn cùng phòng",
+   "links": [
+    "https://www.youtube.com/watch?v=44sGIukPHLU",
+    "https://www.youtube.com/watch?v=qNI4sUnBzGU",
+    "https://www.youtube.com/watch?v=0DIk60h6-XY"
+   ],
+   "sources": "Nghiên cứu của David Skarbek; số liệu BJS về bạo lực trong tù",
+   "note": "Đề tài thắng ở hai kênh khác nhau"
+  },
+  {
+   "rank": 11,
+   "score": 78.0,
+   "views": 279240,
+   "title": "What the Unabomber Wrote From His Cell",
+   "question": "Thư của ông ta cho biết gì về ADX?",
+   "group": "Tù nhân khét tiếng (chân dung)",
+   "links": [
+    "https://www.youtube.com/watch?v=ANzpiAMEudk",
+    "https://www.youtube.com/watch?v=lMoY0YWRKcw"
+   ],
+   "sources": "Bộ sưu tập Labadie, Đại học Michigan; hồ sơ tòa",
+   "note": "Kiểm tra quyền trích thư; nhắc tới nạn nhân"
+  },
+  {
+   "rank": 12,
+   "score": 77.0,
+   "views": 242353,
+   "title": "Protective Custody: Where Prisons Hide the Hunted",
+   "question": "Nhà nước có nghĩa vụ bảo vệ cả người bị ghét nhất không?",
+   "group": "Tội phạm xâm hại trẻ em, trả thù",
+   "links": [
+    "https://www.youtube.com/watch?v=G12WvH5_Zs0",
+    "https://www.youtube.com/watch?v=LVWm09A3Scs"
+   ],
+   "sources": "Án lệ Farmer v. Brennan; chuẩn PREA; quy định giam bảo vệ",
+   "note": "Không cổ vũ trả thù, không dùng từ và hình như Autopsy"
+  },
+  {
+   "rank": 13,
+   "score": 76.0,
+   "views": 199135,
+   "title": "The Small Things Prison Takes Away First",
+   "question": "Mất điều nhỏ nào khiến một người thay đổi nhiều nhất?",
+   "group": "Sinh hoạt: ngủ, tắm, nóng, vệ sinh",
+   "links": [
+    "https://www.youtube.com/watch?v=mGTDips0bBM",
+    "https://www.youtube.com/watch?v=9MtHw5HkcIc",
+    "https://www.youtube.com/watch?v=tefEyMxdChs"
+   ],
+   "sources": "Nội quy đồ dùng cá nhân; danh mục commissary; thư tù nhân",
+   "note": "Dễ đồng cảm, hợp ảnh AI"
+  },
+  {
+   "rank": 14,
+   "score": 76.0,
+   "views": 46235,
+   "title": "When a Prisoner's Parent Dies",
+   "question": "Ai quyết định họ có được dự tang lễ không?",
+   "group": "Gia đình, thăm gặp, ngày lễ",
+   "links": [
+    "https://www.youtube.com/watch?v=7_iDEwbLK-E",
+    "https://www.youtube.com/watch?v=6U2fPFoQMHg"
+   ],
+   "sources": "Quy định của BOP về furlough và chuyến đi có áp giải",
+   "note": "Kênh nhỏ vẫn đạt 46 nghìn lượt xem"
+  },
+  {
+   "rank": 15,
+   "score": 76.0,
+   "views": 42306,
+   "title": "Every Prison Call Has a Listener",
+   "question": "Ai nghe, ai thu tiền và ai trả giá?",
+   "group": "Gia đình, thăm gặp, ngày lễ",
+   "links": [
+    "https://www.youtube.com/watch?v=g1K7utD8cxA",
+    "https://www.youtube.com/watch?v=bopq02My390",
+    "https://www.youtube.com/watch?v=BY0MgDm39l8"
+   ],
+   "sources": "FCC và Đạo luật Martha Wright-Reed; quy định giám sát cuộc gọi của BOP",
+   "note": "Hợp gia đình tù nhân"
+  },
+  {
+   "rank": 16,
+   "score": 74.0,
+   "views": 155690,
+   "title": "The First Night in Prison, Hour by Hour",
+   "question": "Hệ thống biến một người thành một con số thế nào?",
+   "group": "Ngày đầu, nhập trại, toàn cảnh",
+   "links": [
+    "https://www.youtube.com/watch?v=XBhHgcqKP5k",
+    "https://www.youtube.com/watch?v=Zm-0onpaioc",
+    "https://www.youtube.com/watch?v=G8V6n6CJBgc"
+   ],
+   "sources": "Sổ tay nhập trại (A&O) của BOP; quy định khám xét",
+   "note": "Cả ba kênh đều làm; nên bám một cơ sở cụ thể"
+  },
+  {
+   "rank": 17,
+   "score": 73.0,
+   "views": 45177,
+   "title": "Why Ramen Became Prison Money",
+   "question": "Điều gì làm một gói mì có giá hơn tiền?",
+   "group": "Đồ ăn, kinh tế ngầm, hàng lậu",
+   "links": [
+    "https://www.youtube.com/watch?v=LW-FEsfaHZs",
+    "https://www.youtube.com/watch?v=p-Uy5xeziH4",
+    "https://www.youtube.com/watch?v=VUSFt9iNGsA"
+   ],
+   "sources": "Nghiên cứu của Michael Gibson-Light; bảng giá commissary",
+   "note": "Dễ hiểu, hợp quảng cáo"
+  },
+  {
+   "rank": 18,
+   "score": 72.0,
+   "views": 392957,
+   "title": "Range 13: The Four Cells Behind ADX",
+   "question": "Biết được gì về bốn phòng giam ít người thấy nhất?",
+   "group": "ADX: khu đặc biệt và kỷ luật",
+   "links": [
+    "https://www.youtube.com/watch?v=cznbpzFAqiI",
+    "https://www.youtube.com/watch?v=CO6Ss02npkQ",
+    "https://www.youtube.com/watch?v=_sNS2LrMPuw"
+   ],
+   "sources": "Báo cáo DC CIC; hồ sơ vụ Silverstein v. BOP",
+   "note": "Phải tách rõ phần đã xác nhận và phần báo chí thuật lại"
+  },
+  {
+   "rank": 19,
+   "score": 72.0,
+   "views": 349200,
+   "title": "The Paperwork Every Prisoner Fears",
+   "question": "Hồ sơ tội danh lan ra sân tù bằng cách nào?",
+   "group": "Lai lịch: nghề, tội danh, thói quen",
+   "links": [
+    "https://www.youtube.com/watch?v=ynJD1vC5egI",
+    "https://www.youtube.com/watch?v=GwxSFbsxfNs"
+   ],
+   "sources": "Chính sách BOP về giữ hồ sơ tòa; khảo sát của Federal Judicial Center",
+   "note": "Tránh mô tả chi tiết tội phạm tình dục"
+  },
+  {
+   "rank": 20,
+   "score": 72.0,
+   "views": 43843,
+   "title": "Angola: The Prison That Was a Plantation",
+   "question": "Điều gì đã đổi và điều gì vẫn còn?",
+   "group": "Nhà tù Mỹ khác (Angola, Sing Sing…)",
+   "links": [
+    "https://www.youtube.com/watch?v=MU0xhtV7MO4",
+    "https://www.youtube.com/watch?v=l6EOyaQgmAU"
+   ],
+   "sources": "Hồ sơ vụ kiện lao động đồng ruộng; lưu trữ bang Louisiana",
+   "note": "Nhiều tư liệu; chủ đề chủng tộc cần viết cẩn thận"
+  },
+  {
+   "rank": 21,
+   "score": 71.0,
+   "views": 453211,
+   "title": "The Hidden Meaning of Ordinary Words in Prison",
+   "question": "Vì sao một câu bình thường có thể thành món nợ?",
+   "group": "Luật bất thành văn, lời nói",
+   "links": [
+    "https://www.youtube.com/watch?v=p_38iPlNtaQ",
+    "https://www.youtube.com/watch?v=4vUjpQC9SmA",
+    "https://www.youtube.com/watch?v=pYSpvIb7sn0"
+   ],
+   "sources": "Nghiên cứu ngôn ngữ trong tù; hồi ký có tên; lời khai trước tòa",
+   "note": "Nhu cầu rất cao nhưng khó tìm nguồn gốc"
+  },
+  {
+   "rank": 22,
+   "score": 71.0,
+   "views": 74809,
+   "title": "How Do You Sleep When the Lights Never Go Off?",
+   "question": "Cơ thể và luật buồng giam thay đổi giấc ngủ thế nào?",
+   "group": "Sinh hoạt: ngủ, tắm, nóng, vệ sinh",
+   "links": [
+    "https://www.youtube.com/watch?v=uVnB8QKLU6g",
+    "https://www.youtube.com/watch?v=tUyalfkSnik"
+   ],
+   "sources": "Án lệ về đèn sáng liên tục; sổ tay nhập trại BOP; nghiên cứu giấc ngủ",
+   "note": "Hai kênh cùng có kết quả tốt trong tháng 12"
+  },
+  {
+   "rank": 23,
+   "score": 68.0,
+   "views": 237844,
+   "title": "What Happens If You Say No to a Prison Gang?",
+   "question": "Từ chối phe nhóm thì còn lại lựa chọn nào?",
+   "group": "Băng nhóm, shot caller, chỉ điểm",
+   "links": [
+    "https://www.youtube.com/watch?v=kyfvt8eJAoE",
+    "https://www.youtube.com/watch?v=Gh_QI5Cso9o",
+    "https://www.youtube.com/watch?v=oz52UKvZHoI"
+   ],
+   "sources": "Nghiên cứu của Skarbek; cáo trạng RICO; chính sách của CDCR",
+   "note": "Không hướng dẫn, không tôn vinh băng nhóm"
+  },
+  {
+   "rank": 24,
+   "score": 68.0,
+   "views": 32772,
+   "title": "The Prison Cell That Becomes an Oven",
+   "question": "Nóng tới mức nào thì thành hình phạt trái hiến pháp?",
+   "group": "Sinh hoạt: ngủ, tắm, nóng, vệ sinh",
+   "links": [
+    "https://www.youtube.com/watch?v=WKG9CzZYGS8",
+    "https://www.youtube.com/watch?v=SzF6buX_59s"
+   ],
+   "sources": "Hồ sơ Tiede v. Collier (Texas); số liệu nhiệt độ của TDCJ",
+   "note": "Có xung đột pháp lý và số đo rõ"
+  },
+  {
+   "rank": 25,
+   "score": 68.0,
+   "views": 17884,
+   "title": "The Prison Built by Its Own Prisoners",
+   "question": "Sing Sing được xây thế nào, và để làm gì?",
+   "group": "Nhà tù Mỹ khác (Angola, Sing Sing…)",
+   "links": [
+    "https://www.youtube.com/watch?v=67bfrHvSjIo",
+    "https://www.youtube.com/watch?v=zHJhR2rk6og"
+   ],
+   "sources": "Lưu trữ bang New York; ảnh Library of Congress",
+   "note": "Nhu cầu thấp hơn, tư liệu hình tốt"
+  },
+  {
+   "rank": 26,
+   "score": 68.0,
+   "views": 16101,
+   "title": "Why Japan's Prisons Are So Quiet",
+   "question": "Trật tự tuyệt đối phải trả giá bằng gì?",
+   "group": "Nhà tù thế giới",
+   "links": [
+    "https://www.youtube.com/watch?v=YYw-hIbxf-A"
+   ],
+   "sources": "Báo cáo nhân quyền về nhà tù Nhật; Bộ Tư pháp Nhật",
+   "note": "Nhu cầu mới có một video làm mốc"
+  },
+  {
+   "rank": 27,
+   "score": 65.0,
+   "views": 151109,
+   "title": "What Happens If You Refuse to Fight?",
+   "question": "Không đánh lại có thật sự an toàn hơn?",
+   "group": "Tránh bạo lực, bạn cùng phòng",
+   "links": [
+    "https://www.youtube.com/watch?v=cXXjj62rsmM",
+    "https://www.youtube.com/watch?v=Gzs2T9ntRFo",
+    "https://www.youtube.com/watch?v=uJbjwsYWiAY"
+   ],
+   "sources": "Bộ quy định kỷ luật của BOP; án lệ về nghĩa vụ bảo vệ",
+   "note": "Không hướng dẫn đánh nhau"
+  },
+  {
+   "rank": 28,
+   "score": 65.0,
+   "views": 46054,
+   "title": "Christmas Behind Bars",
+   "question": "Ngày lễ khác ngày thường ở điểm nào?",
+   "group": "Gia đình, thăm gặp, ngày lễ",
+   "links": [
+    "https://www.youtube.com/watch?v=X_PvbHuJrCM",
+    "https://www.youtube.com/watch?v=wXqJizQ_C8c",
+    "https://www.youtube.com/watch?v=JHdcVfYUw3M"
+   ],
+   "sources": "Thực đơn lễ của BOP; lịch thăm gặp",
+   "note": "Đề tài theo mùa: đăng trước lễ 2–3 tuần"
+  },
+  {
+   "rank": 29,
+   "score": 59.0,
+   "views": 52618,
+   "title": "Polar Owl: Russia's Prison Above the Arctic Circle",
+   "question": "Khí hậu và nội quy cùng giam người ra sao?",
+   "group": "Nhà tù thế giới",
+   "links": [
+    "https://www.youtube.com/watch?v=KWQ8VJya900",
+    "https://www.youtube.com/watch?v=3ch_O9ajQN4",
+    "https://www.youtube.com/watch?v=r2zAK01KW5w"
+   ],
+   "sources": "Báo cáo của Hội đồng châu Âu (CPT); phóng sự có tên tác giả",
+   "note": "Chính trị nhạy cảm; tách lời nhân chứng và nguồn nhà nước"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The 4 PM Count | Hồ sơ kênh</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#e9ebe6;--paper:#f8f9f5;--ink:#1c2322;--muted:#56605c;--line:#c3c9c1;--accent:#a33a1c;--steel:#27363a}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+h1,h2,h3,h4,p{margin:0}h1,h2,h3{line-height:1.2}
+a{color:var(--accent);text-underline-offset:.18em}
+:focus-visible{outline:3px solid #c98a2b;outline-offset:2px}
+header{background:var(--steel);color:#eef1ec;padding:14px 0 26px}
+header a{color:#eef1ec}
+.top{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem;margin-bottom:26px}
+.id{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.clock{width:96px;height:96px}
+h1{font:800 clamp(2rem,5.4vw,3.3rem)/1.02 "Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+.id p{color:#c9d2cc;margin-top:8px;max-width:62ch}
+main{padding:24px 0 56px}
+.over{display:grid;grid-template-columns:3fr 2fr;gap:28px;margin-bottom:28px}
+.over h2{font-size:1.2rem;margin-bottom:8px}.over p+p{margin-top:10px}
+.en{border-left:3px solid var(--accent);padding-left:14px;margin-top:14px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:0;font-size:.95rem;align-content:start}
+dt{color:var(--muted)}dd{margin:0}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--steel);margin-bottom:22px;overflow-x:auto}
+.tabs button{font:inherit;font-weight:700;border:0;background:none;color:var(--muted);padding:11px 18px;min-height:46px;white-space:nowrap;cursor:pointer;border-radius:6px 6px 0 0}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--steel);color:#fff}
+[hidden]{display:none!important}
+section.b{margin-bottom:34px}
+.b>h2{font-size:1.3rem;margin-bottom:6px}.lead{color:var(--muted);max-width:75ch;margin-bottom:12px}
+.scroll{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+thead th{color:var(--muted);font-weight:650;white-space:nowrap}
+tbody tr:last-child>*{border-bottom:0}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+ul.plain{margin:0;padding-left:20px;max-width:80ch}ul.plain li+li{margin-top:6px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:6px;margin-bottom:8px}
+summary{cursor:pointer;padding:11px 14px;display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:baseline}
+summary b{font-weight:680}summary .r{color:var(--muted);font-variant-numeric:tabular-nums}
+summary small{display:block;color:var(--muted);font-size:.88rem}
+.sc{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.in{padding:2px 14px 16px 68px;display:grid;gap:12px}
+.in h4{font-size:.9rem;color:var(--muted);margin-bottom:3px}
+.in ul{margin:0;padding-left:18px}.in li+li{margin-top:5px}
+blockquote{margin:0;border-left:3px solid var(--accent);padding:2px 0 2px 14px;font-size:1.05rem;max-width:68ch}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:12px}
+.tools label{display:grid;gap:3px;font-size:.86rem;color:var(--muted)}
+.tools .grow{flex:1 1 240px}
+input,select,.btn{font:inherit;color:var(--ink);background:var(--paper);border:1px solid #8d978f;border-radius:5px;padding:8px 11px;min-height:42px;max-width:100%}
+input{width:100%}.btn{cursor:pointer;font-weight:650;text-decoration:none;display:inline-block}.btn:hover{border-color:var(--ink)}
+.st{display:inline-block;font-size:.86rem;font-weight:650;border:1px solid #8d978f;border-radius:4px;padding:1px 8px;white-space:nowrap}
+.st.on{background:#f3e0c4;border-color:#b98a3e}
+.empty{background:var(--paper);border:1px dashed #8d978f;border-radius:6px;padding:18px}
+.trk{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:10px;display:grid;gap:8px}
+.trk .h{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}.trk h3{font-size:1.06rem;margin-right:auto}
+.trk code{font-weight:700;color:var(--accent)}.meta{color:var(--muted);font-size:.89rem}
+audio{width:100%;max-width:540px;height:40px}
+.trk details{border:0;margin:0;background:none}.trk summary{display:block;padding:4px 0;font-weight:650}
+.v{display:grid;gap:3px;padding:8px 0;border-top:1px solid var(--line)}
+.err{color:var(--accent);font-weight:650}
+footer{border-top:1px solid var(--line);padding:16px 0 30px;font-size:.92rem}
+@media(max-width:720px){.over{grid-template-columns:1fr}.clock{width:64px;height:64px}.id{gap:14px}.in{padding-left:14px}summary{grid-template-columns:28px 1fr auto}}
+</style></head>
+<body>
+<header><div class="wrap">
+<nav class="top" aria-label="Điều hướng dự án"><a href="../">← Nghiên cứu</a><a href="../the-masked-archivist/">The Masked Archivist</a><a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/kenh-nha-tu">Thư mục GitHub</a></nav>
+<div class="id"><svg class="clock" viewBox="0 0 100 100" role="img" aria-label="Đồng hồ chỉ 4 giờ"><circle cx="50" cy="50" r="46" fill="none" stroke="#eef1ec" stroke-width="4"/><path d="M50 9v8M91 50h-8M50 91v-8M9 50h8" stroke="#eef1ec" stroke-width="4"/><path d="M50 50V22" stroke="#eef1ec" stroke-width="5" stroke-linecap="round"/><path d="M50 50l19 11" stroke="#e2703f" stroke-width="7" stroke-linecap="round"/></svg>
+<div><h1>The 4 PM Count</h1><p>Tên tạm. Kênh documentary tiếng Anh về đời sống thật trong nhà tù, kể bằng hồ sơ và quy định.</p></div></div>
+</div></header>
+<main class="wrap">
+<div class="over">
+<div><h2>Tổng quan kênh</h2>
+<p>Mỗi ngày lúc 4 giờ chiều, tù nhân ở nhà tù liên bang Mỹ phải đứng dậy để được đếm (<a href="https://webarchive.library.unt.edu/web/20121014004254/http://www.bop.gov/locations/institutions/ash/ASH_camp_aohandbook.pdf">sổ tay trại Ashland</a>). Kênh lấy khoảnh khắc đó làm tên và làm cách kể: từ một quy định nhỏ, tìm ra cả hệ thống phía sau.</p>
+<p>Câu hỏi xuyên suốt: nhà tù thay đổi một con người bằng những quy tắc nào?</p>
+<div class="en" lang="en"><p>The 4 PM Count is a documentary series about how prison really works: the rules, the rooms, and the people who live by them. Every episode starts with one small detail and follows the records behind it. We do not glorify crime, and we do not forget the victims.</p></div></div>
+<dl><dt>Khán giả</dt><dd>Người nói tiếng Anh, thị trường Mỹ</dd><dt>Định dạng</dt><dd>Video 20–25 phút, không lộ mặt</dd><dt>Người dẫn</dt><dd>Trung lập, không đóng vai cựu tù</dd><dt>Hình</dt><dd>Ảnh AI nhất quán, tư liệu có quyền, tối đa 100 giây video AI mỗi tập</dd><dt>Nguồn</dt><dd>Mỗi tập có ít nhất một hồ sơ gốc</dd><dt>Không làm</dt><dd>Cổ vũ trả thù, hướng dẫn bạo lực, chép kênh khác</dd><dt>YouTube</dt><dd>Chưa lập. @The4PMCount chưa có trang kênh khi kiểm ngày 23/12/2026</dd><dt>Tên dự phòng</dt><dd>Four O'Clock Count</dd></dl>
+</div>
+<div class="tabs" role="tablist" aria-label="Nội dung kênh">
+<button role="tab" id="t-nghien-cuu" aria-controls="nghien-cuu" aria-selected="true">Nghiên cứu</button>
+<button role="tab" id="t-ke-hoach" aria-controls="ke-hoach" aria-selected="false" tabindex="-1">Kế hoạch</button>
+<button role="tab" id="t-nhac-nen" aria-controls="nhac-nen" aria-selected="false" tabindex="-1">Nhạc nền</button>
+</div>
+
+<div id="nghien-cuu" role="tabpanel" aria-labelledby="t-nghien-cuu">
+<section class="b"><h2>Bốn kênh đã phân tích</h2><p class="lead">Số liệu lấy từ YouTube ngày 23/12/2026.</p>
+<div class="scroll"><table><thead><tr><th>Kênh</th><th class="n">Video</th><th class="n">Tổng lượt xem</th><th class="n">Trung vị</th><th class="n">Từ 100 nghìn</th><th>Cách kể</th><th>Bài học</th></tr></thead><tbody>
+<tr><td><a href="https://www.youtube.com/@InsideTheCell1/videos">Inside The Cell</a></td><td class="n">50</td><td class="n">4.051.620</td><td class="n">5.985</td><td class="n">12</td><td>Trung lập, xen tư liệu</td><td>Con số và không gian cụ thể kéo người xem. Hai phần ba lượt xem đến từ các video về ADX.</td></tr>
+<tr><td><a href="https://www.youtube.com/@JamesWhitfield-g4l/videos">James Whitfield</a></td><td class="n">87</td><td class="n">7.548.158</td><td class="n">38.929</td><td class="n">20</td><td>Ngôi thứ nhất, tự nhận 29 năm tù, có nhãn AI</td><td>Tình huống người xem tự soi vào mình. Không dùng làm nguồn.</td></tr>
+<tr><td><a href="https://www.youtube.com/@BehindClosedDoors-USA/videos">Behind Closed Doors</a></td><td class="n">81</td><td class="n">658.535</td><td class="n">604</td><td class="n">1</td><td>Hoạt hình người que, có nhãn AI</td><td>Khá lên khi chuyển sang chuyện ngủ, ăn, nóng, gia đình.</td></tr>
+<tr><td><a href="https://www.youtube.com/@Autopsy_/videos">Autopsy</a></td><td class="n">130</td><td class="n">6.212.230</td><td class="n">12.376</td><td class="n">10</td><td>Giật gân, cắt ghép tư liệu truyền hình</td><td>Video trên một giờ có trung vị cao hơn hẳn. Không theo nội dung trả thù.</td></tr>
+</tbody></table></div></section>
+<section class="b"><h2>Kết luận dùng để chọn hướng</h2><ul class="plain">
+<li>Đề tài đời thường có người xem ngay cả ở kênh nhỏ: một kênh 2 nghìn người đăng ký đạt 46–61 nghìn lượt xem với chuyện ngủ và tang lễ.</li>
+<li>ADX Florence đã bão hòa. Đoạn mở <a href="https://www.youtube.com/watch?v=k_T7oHbx7gA">video của Autopsy</a> gần trùng lời <a href="https://www.youtube.com/watch?v=MzTL_qTj2-8">video của Inside The Cell</a>.</li>
+<li>Nhân vật cựu tù bằng AI có rủi ro về kiếm tiền và lòng tin, nên kênh dùng người dẫn trung lập.</li>
+<li>Tuyên bố “khu chỉ dành cho sát nhân hàng loạt” chưa tìm thấy nguồn. Có nguồn cho khu giam bảo vệ ở Corcoran, và mục đích của nó khác.</li>
+</ul><p style="margin-top:12px"><a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/review/Phan-tich-4-kenh-va-thu-tu-de-tai.md">Đọc báo cáo đầy đủ</a> · <a href="review/danh-sach-348-video-4-kenh.csv" download>Tải danh sách video (CSV)</a></p></section>
+<section class="b"><h2>Kho đề tài</h2><p class="lead">Điểm gồm nhu cầu 40%, khả năng kiểm chứng 25%, an toàn kiếm tiền 20%, khác biệt 15%. Ba tiêu chí sau là đánh giá chủ quan. Mở từng đề tài để xem link và nguồn cần tìm.</p><div id="topics">Đang tải…</div></section>
+<section class="b"><h2>Video tham khảo</h2><div class="tools"><label class="grow">Tìm theo tên<input id="q" type="search"></label><label>Kênh<select id="fc"><option value="">Tất cả</option></select></label><label>Nhóm đề tài<select id="fg"><option value="">Tất cả</option></select></label><label>Sắp xếp<select id="fs"><option value="v">Nhiều lượt xem</option><option value="d">Mới nhất</option></select></label></div>
+<p class="lead" id="vc" role="status"></p><div class="scroll"><table><thead><tr><th>Video</th><th>Kênh</th><th>Nhóm</th><th class="n">Lượt xem</th><th class="n">Phút</th><th>Ngày đăng</th></tr></thead><tbody id="vb"></tbody></table></div><p style="margin-top:12px"><button class="btn" id="vm" type="button">Xem thêm 40 video</button></p></section>
+</div>
+
+<div id="ke-hoach" role="tabpanel" aria-labelledby="t-ke-hoach" hidden>
+<section class="b"><h2>Đang chuẩn bị và sản xuất</h2><p class="lead" id="ps"></p><div id="eps">Đang tải…</div></section>
+<section class="b"><h2>Đã bàn giao</h2><div id="done"></div></section>
+</div>
+
+<div id="nhac-nen" role="tabpanel" aria-labelledby="t-nhac-nen" hidden>
+<section class="b"><h2 id="mh">Thư viện nhạc nền</h2><p class="lead">Toàn bộ nhạc của The Masked Archivist và The Alien Trail, lấy trực tiếp từ kho chung. Bài mới thêm vào kho sẽ tự hiện ở đây. Mức hợp dựa trên mô tả bài, chưa nghe thử trên cảnh dựng.</p>
+<div class="tools"><label class="grow">Tìm bài<input id="mq" type="search"></label><label>Kênh gốc<select id="mc"><option value="">Tất cả</option><option>The Masked Archivist</option><option>The Alien Trail</option></select></label><label>Mức hợp<select id="mf"><option value="">Tất cả</option><option>Rất hợp</option><option>Hợp</option><option>Cân nhắc</option><option>Ít hợp</option><option>Không dùng làm nhận diện</option></select></label></div>
+<p class="lead" id="ms" role="status"></p><div id="mus">Đang tải…</div></section>
+</div>
+</main>
+<footer><div class="wrap"><a href="../">Về trang Nghiên cứu</a> · <a href="https://github.com/chutieuhamchoi/Nghiencuu/tree/main/nhac-nen">Kho nhạc nền trên GitHub</a></div></footer>
+<script>
+'use strict';
+const $=i=>document.getElementById(i);
+const el=(t,p={},...k)=>{const n=Object.assign(document.createElement(t),p);n.append(...k.filter(x=>x!=null));return n};
+const num=n=>n.toLocaleString('vi-VN'),dt=d=>d.split('-').reverse().join('/'),ms=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(u);return r.json()};
+const fail=(i,e)=>{console.error(e);$(i).replaceChildren(el('p',{className:'err',textContent:'Không tải được dữ liệu. Tải lại trang để thử lần nữa.'}))};
+const link=(u,t)=>el('a',{href:u,target:'_blank',rel:'noopener',textContent:t});
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const show=(t,f)=>{for(const x of tabs){const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on}if(f)t.focus()};
+const go=()=>{const t=$('t-'+location.hash.slice(1));if(t)show(t)};
+tabs.forEach((t,i)=>{t.onclick=()=>{show(t);history.replaceState(null,'','#'+t.getAttribute('aria-controls'))};t.onkeydown=e=>{const n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();const x=tabs[(n+tabs.length)%tabs.length];show(x,true);x.click()}});
+addEventListener('hashchange',go);go();
+const titles={};
+const vids=get('du-lieu/video.json');
+vids.then(d=>{for(const v of d.videos)titles[v[0]]=v;
+ d.channels.forEach((c,i)=>$('fc').append(el('option',{value:i,textContent:c})));d.groups.forEach((g,i)=>$('fg').append(el('option',{value:i,textContent:g})));
+ let lim=40;const draw=()=>{const q=$('q').value.trim().toLowerCase(),c=$('fc').value,g=$('fg').value;
+  let l=d.videos.filter(v=>(!q||v[1].toLowerCase().includes(q))&&(c===''||v[2]===+c)&&(g===''||v[3]===+g));
+  if($('fs').value==='d')l=[...l].sort((a,b)=>b[5].localeCompare(a[5]));
+  $('vb').replaceChildren(...l.slice(0,lim).map(v=>el('tr',{},el('td',{},link('https://www.youtube.com/watch?v='+v[0],v[1])),el('td',{textContent:d.channels[v[2]]}),el('td',{textContent:d.groups[v[3]]}),el('td',{className:'n',textContent:num(v[4])}),el('td',{className:'n',textContent:v[6]}),el('td',{className:'n',textContent:dt(v[5])}))));
+  $('vc').textContent=l.length?'Hiện '+Math.min(lim,l.length)+' trong '+l.length+' video.':'Không có video khớp bộ lọc.';$('vm').hidden=l.length<=lim};
+ for(const i of['q','fc','fg','fs'])$(i).oninput=()=>{lim=40;draw()};$('vm').onclick=()=>{lim+=40;draw()};draw()}).catch(e=>fail('vc',e));
+const h4=(t,...k)=>el('div',{},el('h4',{textContent:t}),...k);
+Promise.all([get('du-lieu/de-tai.json'),get('du-lieu/ke-hoach.json'),vids]).then(([d,p])=>{
+ $('topics').replaceChildren(...d.topics.map(t=>{const ep=p.episodes.find(e=>e.topic===t.rank);
+  return el('details',{},el('summary',{},el('span',{className:'r',textContent:t.rank}),el('span',{},el('b',{lang:'en',textContent:t.title}),el('small',{textContent:t.group+(ep?' · đã vào kế hoạch, tập '+ep.n:'')})),el('span',{className:'sc',textContent:num(t.score)+' điểm'})),
+  el('div',{className:'in'},h4('Câu hỏi trung tâm',el('p',{textContent:t.question})),h4('Link gốc',el('ul',{},...t.links.map(u=>{const v=titles[u.slice(-11)];return el('li',{},link(u,v?v[1]:u),v?' · '+num(v[4])+' lượt xem':'')}))),h4('Nguồn cần tìm',el('p',{textContent:t.sources})),h4('Lưu ý',el('p',{textContent:t.note}))))}));
+}).catch(e=>fail('topics',e));
+get('du-lieu/ke-hoach.json').then(p=>{const di=p.stages.indexOf('Đã bàn giao'),isDone=e=>p.stages.indexOf(e.stage)>=di;
+ const card=e=>el('details',{id:'tap-'+e.n},el('summary',{},el('span',{className:'r',textContent:String(e.n).padStart(2,'0')}),el('span',{},el('b',{lang:'en',textContent:e.title}),el('small',{textContent:e.vi+(e.pilot?' · tập thử':'')})),el('span',{className:'st'+(e.stage===p.stages[0]?'':' on'),textContent:e.stage})),
+  el('div',{className:'in'},h4('Câu hỏi trung tâm',el('p',{textContent:e.q})),e.opening?h4('Đoạn mở nháp, khoảng 30 giây',el('blockquote',{lang:'en',textContent:e.opening})):null,h4('Dữ kiện đã có nguồn',el('ul',{},...e.facts.map(f=>el('li',{},f.t+' ',link(f.u,'Nguồn'))))),h4('Hình dự kiến',el('p',{textContent:e.visuals})),h4('Việc còn lại',el('ul',{},...e.todo.map(t=>el('li',{textContent:t})))),e.package?el('p',{},link(e.package,'Tải gói bàn giao')):null));
+ const w=p.episodes.filter(e=>!isDone(e)),d=p.episodes.filter(isDone);
+ $('ps').textContent=w.length+' tập, chưa tập nào có kịch bản. '+w.filter(e=>e.pilot).length+' tập thử đang kiểm chứng nguồn. Cập nhật '+dt(p.updated)+'.';
+ $('eps').replaceChildren(...w.map(card));$('done').replaceChildren(...(d.length?d.map(card):[el('p',{className:'empty',textContent:'Chưa có tập nào bàn giao. Khi một tập xong, kịch bản và gói ZIP sẽ nằm ở đây.'})]))}).catch(e=>fail('eps',e));
+Promise.all([get('../nhac-nen/catalog.json'),get('du-lieu/nhac-nen.json')]).then(([c,f])=>{const ord=['Rất hợp','Hợp','Cân nhắc','Ít hợp','Không dùng làm nhận diện',''];
+ const l=c.tracks.map(t=>({...t,from:t.channel==='the-alien-trail'?'The Alien Trail':'The Masked Archivist',fit:f.fit[t.code]||{level:'',use:'Chưa đánh giá cho kênh này.'}})).sort((a,b)=>ord.indexOf(a.fit.level)-ord.indexOf(b.fit.level));
+ const nv=l.reduce((s,t)=>s+(t.variants||[]).length,0);$('mh').textContent='Thư viện nhạc nền · '+l.length+' bài, '+nv+' bản cắt';
+ const base='../nhac-nen/';
+ const draw=()=>{const q=$('mq').value.trim().toLowerCase(),k=$('mc').value,m=$('mf').value,r=l.filter(t=>(!k||t.from===k)&&(!m||t.fit.level===m)&&(!q||[t.code,t.title,t.description,t.fit.use].join(' ').toLowerCase().includes(q)));
+  $('ms').textContent='Hiện '+r.length+' trong '+l.length+' bài.';
+  $('mus').replaceChildren(...r.map(t=>el('article',{className:'trk'},el('div',{className:'h'},el('code',{textContent:t.code}),el('h3',{textContent:t.title}),el('span',{className:'st'+(t.fit.level==='Rất hợp'?' on':''),textContent:t.fit.level||'Chưa đánh giá'})),
+   el('p',{className:'meta',textContent:'Từ '+t.from+' · '+ms(t.duration)+(t.loopable?' · lặp được':'')}),el('p',{},el('strong',{textContent:'Dùng ở kênh này: '}),t.fit.use),el('p',{className:'meta',textContent:t.description}),
+   el('audio',{controls:true,preload:'none',src:base+t.file}),el('p',{},el('a',{className:'btn',href:base+t.file,download:'',textContent:'Tải MP3'})),
+   (t.variants||[]).length?el('details',{},el('summary',{textContent:t.variants.length+' bản cắt'}),...t.variants.map(v=>el('div',{className:'v'},el('span',{},v.label+' · ',el('a',{href:base+v.file,download:'',textContent:'Tải'})),el('audio',{controls:true,preload:'none',src:base+v.file})))):null,
+   el('p',{className:'meta',textContent:t.license_note||''}))))};
+ for(const i of['mq','mc','mf'])$(i).oninput=draw;draw()}).catch(e=>fail('mus',e));
+</script>
+</body></html>

@@ -1,0 +1,58 @@
+{
+ "updated": "2026-12-23",
+ "note": "Mức hợp dựa trên mô tả trong kho, chưa nghe thử trên cảnh dựng.",
+ "fit": {
+  "BGM-MYS-001": {
+   "level": "Cân nhắc",
+   "use": "Mở tập có không khí bí ẩn. Mô tả có tiếng sonar, dễ gợi biển sâu; nghe lại trước khi dùng."
+  },
+  "BGM-TEN-001": {
+   "level": "Hợp",
+   "use": "Chuyển trại, cửa thép, khu biệt giam. Tiếng kim loại hợp bối cảnh nhà tù."
+  },
+  "BGM-INV-001": {
+   "level": "Rất hợp",
+   "use": "Lật hồ sơ tòa, đọc báo cáo, so số liệu."
+  },
+  "BGM-WON-001": {
+   "level": "Ít hợp",
+   "use": "Chất biển sâu, lấp lánh. Chỉ dùng cho ký ức hoặc thế giới bên ngoài."
+  },
+  "BGM-RES-001": {
+   "level": "Hợp",
+   "use": "Kết tập nhân văn: già đi, tang lễ, đồ dùng còn lại. Có tiếng sonar xa, cần nghe lại."
+  },
+  "BGM-THM-001": {
+   "level": "Không dùng làm nhận diện",
+   "use": "Đây là chữ ký âm thanh của The Alien Trail. Giữ trong thư viện để tham khảo; kênh mới cần motif riêng."
+  },
+  "BGM-INV-002": {
+   "level": "Rất hợp",
+   "use": "Nhạc nền chính dưới lời dẫn: quy định, lịch ngày, cách vận hành."
+  },
+  "BGM-WON-002": {
+   "level": "Ít hợp",
+   "use": "Chỉ dùng cho cảnh giả định có nhãn rõ."
+  },
+  "BGM-INV-003": {
+   "level": "Rất hợp",
+   "use": "Kích thước phòng giam, đồng hồ điểm danh, sơ đồ khu giam."
+  },
+  "BGM-TEN-002": {
+   "level": "Rất hợp",
+   "use": "Hai lời kể trái ngược, vụ kiện, báo cáo giám sát."
+  },
+  "BGM-RES-002": {
+   "level": "Hợp",
+   "use": "Câu trả lời cuối tập, kết luận có giới hạn."
+  },
+  "BGM-MYS-002": {
+   "level": "Rất hợp",
+   "use": "Alcatraz, Sing Sing, Angola và tư liệu lưu trữ."
+  },
+  "BGM-WON-003": {
+   "level": "Cân nhắc",
+   "use": "Cảnh rộng nhìn từ xa, đảo, sa mạc; hoặc đoạn ra tù."
+  }
+ }
+}
