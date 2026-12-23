@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "stages": [
   "Chờ nghiên cứu",
   "Kiểm chứng nguồn",
@@ -14,7 +14,7 @@
    "n": 1,
    "title": "The Man the Prison Forgot to Count",
    "vi": "Người đàn ông nhà tù quên đếm",
-   "stage": "Kiểm chứng nguồn",
+   "stage": "Viết kịch bản",
    "pilot": true,
    "opener": true,
    "q": "Nếu nhà tù quên bắt giam một người suốt 13 năm, án đó tính là đã xong hay chưa bắt đầu?",
@@ -59,10 +59,10 @@
    ],
    "visuals": "Ngôi nhà và phòng giam trống đặt cạnh nhau trong cùng một mô hình. Áo cam treo trên móc, không có người mặc, cho tới lúc anh bị bắt. Không tạo mặt Anderson bằng AI; ảnh AP và âm thanh This American Life cần mua hoặc xin quyền.",
    "todo": [
-    "Đọc bài gốc của Riverfront Times và bản án State v. Anderson (SC84035)",
-    "Đối chiếu chỗ các nguồn lệch nhau: súng thật hay súng hơi, 9 hay 10 tháng trong tù",
-    "Lấy đơn kiện và phản hồi của Tổng chưởng lý Koster",
-    "Kiểm lời nạn nhân từ nguồn gốc, kể công bằng cho ông"
+    "Ông chủ duyệt kịch bản V1.0",
+    "Nghe hoặc đọc bản gốc This American Life 518 và bài Riverfront Times ngày 14/2/2014 để kiểm lời Dennis",
+    "Lấy văn bản của Tổng chưởng lý Koster và lệnh tòa ngày 5/5/2014",
+    "Tạo ba giọng nam ứng viên, đọc thử đoạn mở"
    ],
    "refs": [
     {
@@ -81,7 +81,9 @@
      "t": "The Odd Docket, 10 phút 43: 44 lượt xem",
      "u": "https://www.youtube.com/watch?v=F3ZDcHZlsYI"
     }
-   ]
+   ],
+   "script": "tap-01-nguoi-bi-quen/",
+   "scriptNote": "V1.0, chờ duyệt · 2157 từ · khoảng 18:17"
   },
   {
    "n": 2,
