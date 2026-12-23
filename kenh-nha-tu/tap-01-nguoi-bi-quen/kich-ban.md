@@ -2,7 +2,7 @@
 
 *Người đàn ông nhà tù quên đếm*
 
-2157 từ tiếng Anh · khoảng 18:17 ở 130 từ/phút · 10 chương · 96 cue · giọng nam, ngôi thứ ba
+2162 từ tiếng Anh · khoảng 18:20 ở 130 từ/phút · 10 chương · 96 cue · giọng nam, ngôi thứ ba
 
 Trạng thái: chờ duyệt. Mốc giờ là ước tính, căn lại theo bản thu.
 
@@ -55,13 +55,13 @@ Nhạc: BGM-INV-003 (Giờ điểm danh)
 
 ### C05 · 0:40
 
-**EN** He had a wife. Between them, they had four children. He had a construction company. He paid his taxes. He coached his son's football team.
+**EN** He had a wife. He was a father of four. He had a construction company. He paid his taxes. He coached his son's football team.
 
-**VI** Anh có vợ. Hai người có bốn đứa con. Anh có công ty xây dựng. Anh đóng thuế. Anh huấn luyện đội bóng của con trai.
+**VI** Anh có vợ. Anh là cha của bốn đứa trẻ. Anh có công ty xây dựng. Anh đóng thuế. Anh huấn luyện đội bóng của con trai.
 
 *Hình (ILLUSTRATION):* Các chi tiết trong nhà sáng lên theo từng câu: bốn đôi giày trẻ em, mũ bảo hộ, tờ khai thuế, quả bóng.
 
-*Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
+*Nguồn:* [This American Life số 518, phần giới thiệu](https://www.thisamericanlife.org/518/except-for-that-one-thing) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
 
 ### C06 · 0:52
 
@@ -160,15 +160,15 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 ### C15 · 2:29
 
-**EN** He was in his early twenties. He reported the car stolen, and then he was gone. It took police about two months to find him. He was at his girlfriend's apartment, in a back room, hiding under the bedding.
+**EN** He was in his early twenties. He reported the car stolen, and then he was gone. It took police about two months to find him. He was at his girlfriend's apartment, in the bedroom, hiding under the bedding.
 
-**VI** Anh mới ngoài hai mươi. Anh báo mất xe rồi biến mất. Cảnh sát mất khoảng hai tháng mới tìm ra. Anh ở căn hộ của bạn gái, trong phòng phía sau, trốn dưới đống chăn.
+**VI** Anh mới ngoài hai mươi. Anh báo mất xe rồi biến mất. Cảnh sát mất khoảng hai tháng mới tìm ra. Anh ở căn hộ của bạn gái, trong phòng ngủ, trốn dưới đống chăn.
 
-*Hình (ILLUSTRATION):* Căn hộ cắt lớp. Đống chăn trong phòng sau, một mũi giày lộ ra.
+*Hình (ILLUSTRATION):* Căn hộ cắt lớp. Đống chăn trong phòng ngủ, một mũi giày lộ ra.
 
 *Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C16 · 2:48
+### C16 · 2:47
 
 **EN** He admitted it. At trial, he said the robbery was his stepbrother's idea, and the only weapon was a BB gun. But he had told Dennis to drop the money. And he had taken half of it.
 
@@ -203,7 +203,7 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 *Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C19 · 3:31
+### C19 · 3:30
 
 **EN** He was sent to Fulton, where the state takes in its new prisoners. That is where the count should have started.
 
@@ -213,7 +213,7 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
 
-### C20 · 3:41
+### C20 · 3:40
 
 **EN** But his family hired a lawyer to appeal, and a court let him out while the appeal went on. The bond was twenty-five thousand dollars. His stepfather put up property to cover it.
 
@@ -223,7 +223,7 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C21 · 3:57
+### C21 · 3:56
 
 **EN** In June of 2000, Mike Anderson walked out of Fulton. If the appeal failed, he would be told when to come back.
 
@@ -243,7 +243,7 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · *Giữ 1.8 giây sau lời*
 
-### C23 · 4:16
+### C23 · 4:15
 
 **EN** The appeal turned on a brochure. Police had found an advertisement for Beretta pistols in an apartment where Anderson used to live. The prosecutor had shown it to the jury. The question was whether that was fair.
 
@@ -255,15 +255,15 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 ### C24 · 4:33
 
-**EN** In May of 2002, the Supreme Court of Missouri said the brochure should never have been used. It also said that didn't change the result. Four judges to three. The conviction stood.
+**EN** In May of 2002, the Supreme Court of Missouri said the brochure should never have been used. It also said that didn't change the result. On the weapon charge, the vote was four to three. Both convictions stood.
 
-**VI** Tháng Năm năm 2002, Tòa Tối cao Missouri nói tờ quảng cáo đáng lẽ không được dùng. Tòa cũng nói điều đó không làm đổi kết quả. Bốn thẩm phán thuận, ba chống. Bản án giữ nguyên.
+**VI** Tháng Năm năm 2002, Tòa Tối cao Missouri nói tờ quảng cáo đáng lẽ không được dùng. Tòa cũng nói điều đó không làm đổi kết quả. Riêng tội dùng vũ khí, bốn thẩm phán thuận, ba chống. Cả hai tội danh giữ nguyên.
 
 *Hình (DATA):* Bảy chiếc ghế thẩm phán: bốn ghế sáng, ba ghế tối.
 
 *Nguồn:* [Phán quyết State v. Anderson, 76 S.W.3d 275 (Mo. 2002)](https://caselaw.findlaw.com/mo-supreme-court/1067330.html)
 
-### C25 · 4:49
+### C25 · 4:51
 
 **EN** So the waiting was over. Somebody had to tell the prison to expect him.
 
@@ -273,7 +273,7 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C26 · 4:56
+### C26 · 4:59
 
 **EN** Nobody did. Years later, a court filing would trace it to a clerk, who never told the Supreme Court that Anderson was free on bond.
 
@@ -283,7 +283,7 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 
 *Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
 
-### C27 · 5:08
+### C27 · 5:11
 
 **EN** So no one went looking for him. As far as the Department of Corrections knew, he was already inside.
 
@@ -294,11 +294,11 @@ Nhạc: BGM-INV-001 (Mở hồ sơ)
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
 
 
-## 5:19 · Wait / Chờ
+## 5:21 · Wait / Chờ
 
 Nhạc: BGM-INV-002 (Nền chính)
 
-### C28 · 5:19
+### C28 · 5:21
 
 **EN** Mike Anderson knew he wasn't. He waited to be picked up. He asked his lawyer what he should do.
 
@@ -308,7 +308,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403)
 
-### C29 · 5:28
+### C29 · 5:30
 
 **EN** As Anderson remembers it, the lawyer said it was a mistake. The state would figure it out. And he shouldn't turn himself in, because nobody was asking him to.
 
@@ -318,7 +318,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
 
-### C30 · 5:42
+### C30 · 5:44
 
 **EN** So he didn't. Nobody asked, and he didn't push. That was a choice, too.
 
@@ -328,7 +328,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 1.5 giây sau lời*
 
-### C31 · 5:50
+### C31 · 5:52
 
 **EN** Then, in 2004, he told them. Not in person. On paper.
 
@@ -338,7 +338,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C32 · 5:56
+### C32 · 5:58
 
 **EN** His lawyer asked the court to take another look at the case. The filing gave Anderson's address. And it said this.
 
@@ -348,7 +348,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C33 · 6:06
+### C33 · 6:09
 
 **EN** "Movant is not presently incarcerated."
 
@@ -358,7 +358,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 4 giây sau lời*
 
-### C34 · 6:13
+### C34 · 6:15
 
 **EN** Five words. In plain English, the man this court sentenced to thirteen years is not in prison.
 
@@ -368,7 +368,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C35 · 6:21
+### C35 · 6:24
 
 **EN** No transcript of what came next has been found. But Anderson says the prosecutor stood up and corrected the record. His office had checked. Mr. Anderson was in Fulton.
 
@@ -378,7 +378,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C36 · 6:35
+### C36 · 6:38
 
 **EN** Mr. Anderson was at home.
 
@@ -388,7 +388,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 2 giây sau lời*
 
-### C37 · 6:40
+### C37 · 6:42
 
 **EN** His own lawyer heard it, and assumed the prosecutor had newer information than he did. Maybe his client had just been picked up.
 
@@ -398,7 +398,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C38 · 6:51
+### C38 · 6:53
 
 **EN** The court had the truth in writing. If Anderson's memory is right, it had the wrong answer out loud. And the wrong answer won.
 
@@ -408,7 +408,7 @@ Nhạc: BGM-INV-002 (Nền chính)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
 
-### C39 · 7:03
+### C39 · 7:05
 
 **EN** In 2005, that appeal failed. After that, for years, he heard nothing from the courts at all.
 
@@ -419,11 +419,11 @@ Nhạc: BGM-INV-002 (Nền chính)
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 1.8 giây sau lời*
 
 
-## 7:13 · Four Thousand Days / Bốn nghìn ngày
+## 7:15 · Four Thousand Days / Bốn nghìn ngày
 
 Nhạc: BGM-WON-003 (Khoảng trống)
 
-### C40 · 7:13
+### C40 · 7:15
 
 **EN** For the first few years, he worried constantly. It was worst in the car, when police pulled in behind him.
 
@@ -433,7 +433,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C41 · 7:23
+### C41 · 7:25
 
 **EN** "Day by day, month by month, year by year, time passed," he said later, "and they never picked me up."
 
@@ -443,7 +443,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [AP trên Las Vegas Review-Journal, 5/2014](https://www.reviewjournal.com/?p=396343)
 
-### C42 · 7:33
+### C42 · 7:35
 
 **EN** Once, he says, an officer looked him up. The system showed he was on probation, or parole. He had never reported for either one.
 
@@ -453,7 +453,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
 
-### C43 · 7:44
+### C43 · 7:47
 
 **EN** He went back to work as a carpenter. Later, he opened a company of his own. He registered it with the state. The same state that believed he was in a cell.
 
@@ -463,7 +463,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C44 · 8:00
+### C44 · 8:02
 
 **EN** He paid taxes. He renewed his driver's license. He never used another name.
 
@@ -473,7 +473,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released) · [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison)
 
-### C45 · 8:07
+### C45 · 8:09
 
 **EN** He married, had a daughter, and divorced. Then he met a woman named LaQonna. In 2007, they married. He built their house from the ground up.
 
@@ -483,7 +483,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [This American Life số 518, phần giới thiệu](https://www.thisamericanlife.org/518/except-for-that-one-thing)
 
-### C46 · 8:19
+### C46 · 8:21
 
 **EN** He ran the video equipment at his church. He coached football.
 
@@ -493,7 +493,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
 
-### C47 · 8:25
+### C47 · 8:27
 
 **EN** And there was one thing he kept from his wife. He never told her. He said later that it was a burden he had to carry, and he didn't want her carrying it, too.
 
@@ -503,7 +503,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 1.8 giây sau lời*
 
-### C48 · 8:42
+### C48 · 8:44
 
 **EN** A prison counts people all the time. In the federal system, it happens at least five times a day. An officer has to see a living person.
 
@@ -513,7 +513,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [OIG 24-047, dẫn quy định đếm tù PS 5500.14 của BOP](https://oig.justice.gov/sites/default/files/reports/24-047.pdf)
 
-### C49 · 8:55
+### C49 · 8:57
 
 **EN** Mike Anderson belonged to the state system, not the federal one. News reports on his case don't explain which list had his name on it, or why no count ever caught the gap.
 
@@ -523,7 +523,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
 
-### C50 · 9:12
+### C50 · 9:14
 
 **EN** What is clear is that the years kept adding up. Two thousand six. Two thousand nine. Two thousand twelve. A man grew older in a house in Missouri. And on paper, a man with the same name was doing his time.
 
@@ -533,7 +533,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C51 · 9:32
+### C51 · 9:34
 
 **EN** After enough time, he let himself wonder if it was over. "Maybe," he thought, "they just wiped the slate clean."
 
@@ -543,7 +543,7 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C52 · 9:42
+### C52 · 9:44
 
 **EN** They hadn't.
 
@@ -554,11 +554,11 @@ Nhạc: BGM-WON-003 (Khoảng trống)
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 2.2 giây sau lời*
 
 
-## 9:45 · Dawn / Rạng sáng
+## 9:48 · Dawn / Rạng sáng
 
 Nhạc: BGM-TEN-001 (Cửa thép)
 
-### C53 · 9:45
+### C53 · 9:48
 
 **EN** Early that summer, the Department of Corrections began preparing for a release. A thirteen-year sentence was ending. That was when it found there was no one to let go.
 
@@ -568,7 +568,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C54 · 10:00
+### C54 · 10:02
 
 **EN** The department contacted the attorney general's office. A warrant went out.
 
@@ -578,7 +578,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C55 · 10:05
+### C55 · 10:08
 
 **EN** July twenty-fifth, 2013. A Thursday, at dawn. LaQonna was away in Oklahoma City on a business trip. Mike was just waking up. Their little girl was in her crib.
 
@@ -588,7 +588,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
 
-### C56 · 10:20
+### C56 · 10:22
 
 **EN** Then came the pounding on the door. U.S. Marshals. Open up, or the door comes down.
 
@@ -598,7 +598,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175)
 
-### C57 · 10:28
+### C57 · 10:30
 
 **EN** He remembers about eight officers, with helmets, shields and rifles. He put his hands up, and told them they had the wrong man.
 
@@ -608,7 +608,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C58 · 10:39
+### C58 · 10:41
 
 **EN** No, they said. It's you. Thirteen years ago. You remember.
 
@@ -618,7 +618,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 2 giây sau lời*
 
-### C59 · 10:46
+### C59 · 10:48
 
 **EN** He was still in his pajamas when he got his wife on the phone. "Baby," he said, "I'm sorry."
 
@@ -628,7 +628,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C60 · 10:56
+### C60 · 10:58
 
 **EN** She had known nothing about it.
 
@@ -638,7 +638,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
 
-### C61 · 11:00
+### C61 · 11:02
 
 **EN** Her mother came to take the children. A few hours later, Mike Anderson walked into Fulton. The same place he had walked out of thirteen years before.
 
@@ -648,7 +648,7 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C62 · 11:13
+### C62 · 11:16
 
 **EN** The prison finally had its prisoner. It just hadn't decided what to do about the thirteen years.
 
@@ -659,11 +659,11 @@ Nhạc: BGM-TEN-001 (Cửa thép)
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 2 giây sau lời*
 
 
-## 11:23 · The Arithmetic / Phép tính
+## 11:25 · The Arithmetic / Phép tính
 
 Nhạc: BGM-TEN-002 (Hai lời kể)
 
-### C63 · 11:23
+### C63 · 11:25
 
 **EN** Everything now came down to counting. Had the sentence been running all that time? Or had it never started?
 
@@ -673,7 +673,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison)
 
-### C64 · 11:33
+### C64 · 11:35
 
 **EN** There was a case for each side. A jury had convicted him. A man had been robbed and threatened with death. A clerk's mistake doesn't erase that.
 
@@ -683,7 +683,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [Văn bản của bang, vụ SC84035, phần sự việc](https://www.courts.mo.gov/sup/index.nsf/9f4cd5a463e4c22386256ac4004a490f/cc10b8c0fe86f42a86256b6b00510275/$FILE/SC84035%20State%20brief.PDF) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C65 · 11:46
+### C65 · 11:48
 
 **EN** And Anderson had known. For thirteen years, he knew there was a sentence waiting. He never walked in and asked for it.
 
@@ -693,7 +693,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C66 · 11:57
+### C66 · 11:59
 
 **EN** On the other side was what he had done with the time. He hadn't run. He hadn't hidden. His lawyer had told a court, in writing, that he was free.
 
@@ -703,7 +703,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
 
-### C67 · 12:11
+### C67 · 12:14
 
 **EN** His new lawyer, Patrick Megaro, called it cruel. The state had let a man believe he'd been spared. It had let him build a family. And then, one morning, it came to the door.
 
@@ -713,7 +713,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [ABA Journal, 2014](https://abajournal.com/news/article/clerical_error_kept_man_out_of_prison_for_13_years_incarceration_is_cruel_a)
 
-### C68 · 12:28
+### C68 · 12:30
 
 **EN** Megaro found a Missouri case where a convicted man had gone free. It was from 1912.
 
@@ -723,7 +723,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison)
 
-### C69 · 12:36
+### C69 · 12:38
 
 **EN** He also asked the governor for mercy. That was a long shot. When a reporter first looked into the case, the governor had shortened one sentence in more than four years.
 
@@ -733,7 +733,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C70 · 12:50
+### C70 · 12:53
 
 **EN** Inside, Anderson said he would not put his family on his visitor list.
 
@@ -743,7 +743,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · *Giữ 1.8 giây sau lời*
 
-### C71 · 12:58
+### C71 · 13:00
 
 **EN** The reporter was Jessica Lussenhop, of the Riverfront Times in St. Louis. After her story, it went out on public radio across the country. More than thirty-five thousand people signed a petition to let him go.
 
@@ -753,7 +753,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
 
-### C72 · 13:15
+### C72 · 13:18
 
 **EN** The attorney general, Chris Koster, argued that locking him up was not cruel and unusual. But in the same filing, he pointed to another door. Don't ask a court to throw out the sentence. Ask for credit for the time.
 
@@ -763,7 +763,7 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 
 *Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison) · [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C73 · 13:35
+### C73 · 13:37
 
 **EN** Don't erase the count. Finish it.
 
@@ -774,11 +774,11 @@ Nhạc: BGM-TEN-002 (Hai lời kể)
 *Nguồn:* [CBS News, 4/2014](https://www.cbsnews.com/news/armed-robber-was-never-told-to-report-to-prison) · *Giữ 2 giây sau lời*
 
 
-## 13:39 · Dennis / Dennis
+## 13:42 · Dennis / Dennis
 
 Nhạc: BGM-RES-001 (Lắng lại)
 
-### C74 · 13:39
+### C74 · 13:42
 
 **EN** There was one more person in this story. For him, the thirteen years had been different.
 
@@ -788,7 +788,7 @@ Nhạc: BGM-RES-001 (Lắng lại)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C75 · 13:47
+### C75 · 13:50
 
 **EN** After the robbery, Dennis was afraid the two men would come back for him. He quit his job. He cut himself off from people. In time, his marriage broke up.
 
@@ -798,7 +798,7 @@ Nhạc: BGM-RES-001 (Lắng lại)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 1.5 giây sau lời*
 
-### C76 · 14:03
+### C76 · 14:05
 
 **EN** He read about Mike Anderson in the paper. And he got in touch. He wanted someone to know what that night had cost him.
 
@@ -808,7 +808,7 @@ Nhạc: BGM-RES-001 (Lắng lại)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C77 · 14:15
+### C77 · 14:17
 
 **EN** Around the same time, his daughter's high school class read the article, too. She came home and told her father about it. A man the state forgot to lock up. She asked him what he thought.
 
@@ -818,7 +818,7 @@ Nhạc: BGM-RES-001 (Lắng lại)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III)
 
-### C78 · 14:32
+### C78 · 14:34
 
 **EN** She didn't know he was in it.
 
@@ -828,7 +828,7 @@ Nhạc: BGM-RES-001 (Lắng lại)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · *Giữ 2.5 giây sau lời*
 
-### C79 · 14:38
+### C79 · 14:40
 
 **EN** Dennis had every reason to want those thirteen years served. What he said, on national radio, was this. "They need to leave the man alone."
 
@@ -838,7 +838,7 @@ Nhạc: BGM-RES-001 (Lắng lại)
 
 *Nguồn:* [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 1.8 giây sau lời*
 
-### C80 · 14:51
+### C80 · 14:53
 
 **EN** It didn't mean the robbery hadn't mattered. He had already told them how much it had.
 
@@ -849,11 +849,11 @@ Nhạc: BGM-RES-001 (Lắng lại)
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [NPR, phỏng vấn Anderson, 7/5/2014](https://www.npr.org/transcripts/310417175) · *Giữ 2.2 giây sau lời*
 
 
-## 15:01 · Ten Minutes / Mười phút
+## 15:03 · Ten Minutes / Mười phút
 
 Nhạc: BGM-RES-002 (Câu trả lời)
 
-### C81 · 15:01
+### C81 · 15:03
 
 **EN** May fifth, 2014. A Monday. A courtroom in Charleston, Missouri. Since the morning of the arrest, two hundred and eighty-four days had gone by.
 
@@ -863,7 +863,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · Tèo tự tính từ các mốc ngày
 
-### C82 · 15:13
+### C82 · 15:15
 
 **EN** The lawyer for the state barely objected. He asked the judge to weigh the crime, the thirteen years that came after it, and what prison would do to the family.
 
@@ -873,7 +873,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
 
-### C83 · 15:27
+### C83 · 15:29
 
 **EN** The whole hearing took about ten minutes.
 
@@ -883,7 +883,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
 
-### C84 · 15:31
+### C84 · 15:33
 
 **EN** Judge Terry Lynn Brown spoke to him directly. "You've been a good father," he said. "You've been a good husband." That told the judge he was "a good man and a changed man."
 
@@ -893,7 +893,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again)
 
-### C85 · 15:47
+### C85 · 15:49
 
 **EN** Then the judge gave him credit for the days. All of them, from the conviction to the arrest. Four thousand, seven hundred and ninety-four.
 
@@ -903,7 +903,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released)
 
-### C86 · 15:59
+### C86 · 16:01
 
 **EN** Count backward from that July morning, and the number lands in June of 2000. The month he walked out of Fulton.
 
@@ -913,7 +913,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* Tèo tự tính từ các mốc ngày · [Riverfront Times, Jessica Lussenhop, 9/2013](https://www.riverfronttimes.com/full/)
 
-### C87 · 16:10
+### C87 · 16:12
 
 **EN** Thirteen years comes to about four thousand, seven hundred and fifty days. He was past it. No parole. No one to report to.
 
@@ -923,7 +923,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* Tèo tự tính từ các mốc ngày · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
 
-### C88 · 16:21
+### C88 · 16:23
 
 **EN** "Go home to your family, Mr. Anderson."
 
@@ -933,7 +933,7 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 
 *Nguồn:* [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · *Giữ 2 giây sau lời*
 
-### C89 · 16:26
+### C89 · 16:29
 
 **EN** Behind him, about ten of his relatives were crying. Then he walked out of the courthouse with his wife and their little girl.
 
@@ -944,11 +944,11 @@ Nhạc: BGM-RES-002 (Câu trả lời)
 *Nguồn:* [AP trên BlackAmericaWeb, 5/5/2014](https://blackamericaweb.com/2014/05/05/missouri-judge-frees-man-state-forgot-to-jail/) · [NPR, tin ngày 5/5/2014](https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp) · *Giữ 2.5 giây sau lời*
 
 
-## 16:39 · One More Time / Thêm một lần nữa
+## 16:42 · One More Time / Thêm một lần nữa
 
 Nhạc: BGM-INV-003 (Giờ điểm danh)
 
-### C90 · 16:39
+### C90 · 16:42
 
 **EN** Six months later, in the early hours of a Sunday, a woman's purse was snatched at a White Castle in St. Louis. About half an hour after that, police stopped a man who was walking to his car. It was Mike Anderson.
 
@@ -958,7 +958,7 @@ Nhạc: BGM-INV-003 (Giờ điểm danh)
 
 *Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403) · [Fox News, 11/2014](https://www.foxnews.com/us/after-avoiding-prison-due-to-clerical-error-changed-man-facing-new-robbery-charge)
 
-### C91 · 17:00
+### C91 · 17:02
 
 **EN** He said he had been at a birthday party, in a bar about a mile away. His lawyer said forty people could back him up. The officers took him to the scene. The woman and a witness said he was the one. He was charged with robbery.
 
@@ -968,7 +968,7 @@ Nhạc: BGM-INV-003 (Giờ điểm danh)
 
 *Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403)
 
-### C92 · 17:22
+### C92 · 17:24
 
 **EN** Once again, the system was sure it knew where Mike Anderson had been.
 
@@ -978,7 +978,7 @@ Nhạc: BGM-INV-003 (Giờ điểm danh)
 
 *Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403) · *Giữ 1.8 giây sau lời*
 
-### C93 · 17:30
+### C93 · 17:32
 
 **EN** This time, his wife went looking. LaQonna found surveillance video. Prosecutors gathered more, and began to have doubts about how he had been identified.
 
@@ -988,7 +988,7 @@ Nhạc: BGM-INV-003 (Giờ điểm danh)
 
 *Nguồn:* [Wikipedia, dẫn lại các bài của Riverfront Times](https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III) · [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403)
 
-### C94 · 17:42
+### C94 · 17:44
 
 **EN** In February of 2015, the charge was dropped. The prosecutor apologized.
 
@@ -998,7 +998,7 @@ Nhạc: BGM-INV-003 (Giờ điểm danh)
 
 *Nguồn:* [AP trên KSL, 2/2015](https://www.ksl.com/article/33373403) · *Giữ 1.5 giây sau lời*
 
-### C95 · 17:48
+### C95 · 17:50
 
 **EN** Mike Anderson's sentence is over. Thirteen years, for what he did to Dennis. Most of it was served in a house he built with his own hands, on job sites, and beside a football field.
 
@@ -1008,7 +1008,7 @@ Nhạc: BGM-INV-003 (Giờ điểm danh)
 
 *Nguồn:* [CBS News, 5/5/2014](https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released) · [This American Life số 518, phần giới thiệu](https://www.thisamericanlife.org/518/except-for-that-one-thing) · [AP trên Fox News, 6/5/2014](https://www.foxnews.com/us/ohio-man-freed-from-prison-despite-never-serving-13-year-sentence.amp)
 
-### C96 · 18:05
+### C96 · 18:08
 
 **EN** The state had counted every one of those days. It just never checked that he was there.
 

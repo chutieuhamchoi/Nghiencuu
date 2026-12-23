@@ -1,6 +1,6 @@
 # Tập 01 · The Man the Prison Forgot to Count
 
-Bản V1.0, chờ duyệt. 2157 từ, khoảng 18:17. Chưa thu âm, chưa tạo hình.
+Bản V1.0, chờ duyệt. 2162 từ, khoảng 18:20. Chưa thu âm, chưa tạo hình.
 
 - [Đọc song ngữ](https://chutieuhamchoi.github.io/Nghiencuu/kenh-nha-tu/tap-01-nguoi-bi-quen/)
 - `kich-ban.md`: lời, hình, nhãn, nhạc và nguồn theo từng cue
@@ -13,6 +13,8 @@ Bản V1.0, chờ duyệt. 2157 từ, khoảng 18:17. Chưa thu âm, chưa tạo
 |---|---|---|
 | Người đi cùng | Văn bản tòa: anh em kế. CBS: anh em họ. Riverfront Times: bạn | Anh em kế, theo văn bản tòa. Không nêu tên. |
 | Vũ khí | Nạn nhân: hai khẩu súng. Anderson: anh em kế có súng hơi | Nêu cả hai lời khai, và việc không tìm thấy súng |
+| Số con | This American Life, NPR: cha của bốn đứa trẻ. CBS: ba con và một con riêng của vợ | "A father of four" |
+| Phiếu 4–3 năm 2002 | Ba thẩm phán chỉ phản đối phần tội dùng vũ khí, không phản đối tội cướp | Nói rõ 4–3 là ở tội dùng vũ khí |
 | Ai đọc biển số | Wikipedia: một nhân chứng. Văn bản tòa: chính nạn nhân | Nạn nhân |
 | Lời công tố viên ở phiên tòa sau | Anderson kể lại. Riverfront Times ghi không có biên bản | Ghi rõ là theo lời Anderson |
 | 4.794 ngày | Báo chí: từ lúc kết án tới lúc bị bắt. Bản án có từ tháng 3/2000, nhưng đếm ngược từ 25/7/2013 rơi vào 9/6/2000, đúng tháng tại ngoại | Giữ cách nói của báo, thêm phép tính của mình |
