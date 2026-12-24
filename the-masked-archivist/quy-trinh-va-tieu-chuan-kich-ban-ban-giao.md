@@ -2,6 +2,8 @@
 
 Tài liệu này có thể dùng trực tiếp khi khởi động project khác. Khi giao việc, cung cấp tên project, chủ đề, khán giả, thời lượng mục tiêu, ngôn ngữ và nơi lưu hồ sơ. Mặc định của The Masked Archivist là lời thu, chữ trên hình và chỉ dẫn dựng bằng tiếng Anh, trao đổi nội bộ và phụ đề bằng tiếng Việt.
 
+Khi chấm, phản biện hoặc nâng cấp, dùng thêm [tiêu chuẩn kịch bản chuyên sâu](../quy-trinh/nang-cap-kich-ban-chuyen-sau.md) để chấm chương, rà trải nghiệm kể và đối chiếu bản trước–sau. Áp dụng cấu hình riêng của từng kênh cho nhận diện, thời lượng, thang điểm và bàn giao.
+
 ## Bộ 10 quy tắc viết và dựng kịch bản
 
 1. **Bắt buộc.** Tiêu đề, câu hỏi trung tâm và câu trả lời ở kết đi cùng một mạch. Kiểm tra câu hỏi trong 30 giây đầu có hỏi đúng điều tiêu đề hỏi.

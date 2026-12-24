@@ -1,6 +1,6 @@
 ---
 name: build-documentary-scripts
-description: Write, revise, audit, or package evidence-led documentary video scripts. Use for The Masked Archivist, The Alien Trail, or another documentary series that adopts the shared script rules, including narrative pacing, source verification, picture and audio cues, subtitles, and handoff checks.
+description: Write, revise, audit, or package evidence-led documentary video scripts. Use for The Masked Archivist, The Alien Trail, The 4 P.M. Count, or another documentary series that adopts the shared script rules, including narrative pacing, source verification, picture and audio cues, subtitles, and handoff checks.
 ---
 
 # Build documentary scripts
@@ -12,6 +12,7 @@ description: Write, revise, audit, or package evidence-led documentary video scr
    - [Shared ten rules and handoff standard](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md)
    - [The Masked Archivist](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-masked-archivist/quy-trinh-kich-ban.md)
    - [The Alien Trail](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/the-alien-trail/QUY-TRINH.md)
+   - For [The 4 P.M. Count](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/phong-cach/PHONG-CACH.md), apply its own style and format.
 3. Apply the user's brief first, then project-specific rules for its format and deliverables, and the shared rules where applicable. Surface meaningful conflicts or unavailable sources. Use the actual requested mode: review-only, draft, revision, or approved handoff. Change statuses, publish, or send externally only when authorized for that action.
 
 ## Execute
@@ -23,6 +24,12 @@ description: Write, revise, audit, or package evidence-led documentary video scr
 - In each production draft and handoff, account for visual seconds by cue. Treat visual type and rights separately, split mixed cues by duration, and report the baseline and potential rights-dependent replacements without adding them together. Mark missing cue duration as unknown. Use a 15% text-only target and a 20% ceiling unless the project brief sets another standard. Document and seek separate approval for any exception above the applicable ceiling.
 - When revising approved narration, identify the version being replaced and synchronize its dependent files. For an approved long-form handoff, check the script, clean narration, cue CSV, chapters, Vietnamese SRT and README, plus project-specific outputs. Verify the archive contents, links, versions and any remaining rights or timing work. Keep provisional subtitle timing labeled until matched to the recording.
 - For The Alien Trail, keep the research documentary and AI-fiction short as separate tracks. Apply its own short brief, fiction label, deliverable checklist and approval flow. Preserve this distinction when reviewing multiple episodes.
+
+## Deep script review and revision
+
+Apply the [advanced script standard](https://github.com/chutieuhamchoi/Nghiencuu/blob/main/quy-trinh/nang-cap-kich-ban-chuyen-sau.md) when scoring, reviewing or upgrading a documentary. Score every chapter separately. Check character depth, audience placement, emotional highs, evidence contradictions, and whether an explanation can become a meaningful choice or test. Review the opening at 3/15/30/60 seconds and the progression in roughly 60–90-second blocks. Use the channel's rubric and distinguish editorial retention forecasts from measured analytics.
+
+Rank AI-video cues by the action, emotional change or consequence that motion actually conveys. Record alternatives and both timeline and billed seconds within the applicable limits. Before upgrading, capture the baseline and goal and record strong passages to keep and any user-locked text verbatim. Save a new version, compare locked passages and score both versions on the same rubric with chapter-level evidence. Synchronize affected outputs after a revision.
 
 ## Reuse rules from other projects
 

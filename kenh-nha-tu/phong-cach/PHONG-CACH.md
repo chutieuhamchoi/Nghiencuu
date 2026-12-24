@@ -138,6 +138,16 @@ Cảnh này là minh họa về một người không tên, gắn nhãn `ILLUSTR
 
 Nguồn: sổ tay trại Ashland (điểm danh đứng lúc 16 giờ, giữ im lặng) và trang phân loại nhà tù của BOP (hàng rào hạn chế hoặc không có).
 
+## Rà và nâng cấp kịch bản chuyên sâu
+
+Áp dụng [tiêu chuẩn nâng cấp kịch bản chuyên sâu](../../quy-trinh/nang-cap-kich-ban-chuyen-sau.md) cùng sổ tay kênh. Chấm riêng từng chương, dẫn câu và mốc, rồi kiểm liệu mỗi đoạn làm người xem hiểu thêm gì về người trong cuộc, quy định và hậu quả thực tế.
+
+- Trải nghiệm nhập vai qua vị trí, thao tác, đồ vật hoặc thời gian chờ. Kể ngôi thứ ba, cho khán giả thấy lựa chọn trong tình huống khi thích hợp. Dùng nhân vật biểu tượng và nhãn theo sổ tay kênh, giữ lời thoại và tâm lý của người thật đúng với nguồn.
+- Biến phần giải thích quy định thành việc cụ thể người trong cuộc phải làm, chờ, chọn hoặc từ bỏ. Đặt văn bản cạnh hồ sơ thực thi và lời kể đã quy nguồn. Kiểm phạm vi của quy định trước khi gọi sự khác nhau là nghịch lý.
+- Sắp xếp phát hiện về quy định, ảnh hưởng đến sinh hoạt và hệ quả với con người thành các điểm nhấn có chức năng rõ. Mở bằng thứ đếm được. Dành chỗ để con số hoặc chi tiết quay lại ở cuối với ý nghĩa mới.
+- Ưu tiên video AI cho cử động có ý nghĩa trong cảnh với trần 100 giây và mỗi clip 3–5 giây theo quy định kênh. Ghi phương án dựng thay, giây trên phim và giây tính phí nếu phát sinh.
+- Khi nâng cấp, đối chiếu nguyên văn đoạn người dùng khóa, giữ phiên bản trước và chấm hai bản bằng cùng thang đã chọn. Ghi những tệp thay đổi và các bước cần kiểm lại.
+
 ## 7. Kiểm trước khi xuất bản
 
 1. Giây đầu tiên đã ở trong câu chuyện chưa? Có câu nào nói về video, kênh hay người kể không?
