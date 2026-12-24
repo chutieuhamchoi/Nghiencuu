@@ -55,7 +55,7 @@
    ],
    "visuals": "Cận mô hình buồng giam trống, căn nhà, dòng đơn dẫn qua báo và sơ đồ tình trạng hồ sơ. Số 4.794 xuất hiện ở khung đầu và được giải nghĩa tại phiên xử. Phương án đang rà dự kiến 0 giây video AI.",
    "todo": [
-    "Tèo rà độc lập V1.4, ưu tiên hook và đoạn từ Fulton sang tranh luận pháp lý.",
+    "Tí rà lại các cue đã sửa trong V1.5; đọc thử thành tiếng trước khi khóa lời",
     "Ông chủ duyệt lời và cho đọc thử tiếng Anh theo mốc dự kiến.",
     "Đối chiếu lá đơn 2004 và lệnh tòa 5/5/2014 nếu tìm được. Căn mốc và phụ đề sau khi có bản thu."
    ],
@@ -77,12 +77,12 @@
      "u": "https://www.youtube.com/watch?v=F3ZDcHZlsYI"
     }
    ],
-   "script": "tap-01-nguoi-bi-quen/v1.4/",
-   "scriptNote": "V1.4 · Chờ rà và duyệt lời · 1.414 từ EN · 11:46 dự kiến · Hook 28,7 giây",
-   "openingLabel": "Hook V1.4 · 28,7 giây dự kiến",
-   "scriptSource": "https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.4/kich-ban.md",
-   "package": "tap-01-nguoi-bi-quen/v1.4/The-4-PM-Count-T01-V1.4-Review.zip",
-   "packageLabel": "Tải ZIP bản rà V1.4"
+   "script": "tap-01-nguoi-bi-quen/v1.5/",
+   "scriptNote": "V1.5 · Tèo sửa sau rà · chờ đọc thử · 1413 từ EN · 11:45 dự kiến",
+   "openingLabel": "Hook V1.5 · 28,7 giây dự kiến",
+   "scriptSource": "https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.5/kich-ban.md",
+   "package": "tap-01-nguoi-bi-quen/v1.5/The-4-PM-Count-T01-V1.5-Review.zip",
+   "packageLabel": "Tải ZIP bản rà V1.5"
   },
   {
    "n": 2,
