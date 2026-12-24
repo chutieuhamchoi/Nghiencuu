@@ -12,57 +12,52 @@
  "episodes": [
   {
    "n": 1,
-   "title": "The Man the Prison Forgot to Count",
-   "vi": "Người đàn ông nhà tù quên đếm",
+   "title": "The Man Missouri Forgot to Call",
+   "vi": "Người đàn ông Missouri quên gọi trình diện",
    "stage": "Viết kịch bản",
    "pilot": true,
    "opener": true,
-   "q": "Nếu nhà tù quên bắt giam một người suốt 13 năm, án đó tính là đã xong hay chưa bắt đầu?",
-   "axis": "Có. Cornealious “Mike” Anderson, bang Missouri. Có hồ sơ tòa và nhiều báo lớn.",
-   "opening": "In July of 2013, a prisoner in Missouri was about to finish a thirteen-year sentence. As far as the prison system knew, he had served every day of it. It was time to let him go. But he wasn't there. He had never been there. No escape. No broken lock. For thirteen years he had lived at home, under his own name, paying his taxes and coaching his son's football team. Now somebody had to go and get him.",
+   "q": "Vì sao Missouri chuẩn bị trả tự do cho Mike Anderson khi ông đang ở nhà, và 4.794 ngày đã được tính thế nào?",
+   "axis": "Cornealious “Mike” Anderson và Dennis. Hồ sơ kháng cáo của Missouri, tường thuật phiên xử và phỏng vấn cho thấy cùng một sự cố đã ảnh hưởng khác nhau tới người trong cuộc.",
+   "opening": "In July of twenty thirteen, Missouri prison officials were preparing to release Mike Anderson. On paper, his thirteen-year sentence was almost over. Anderson had spent nearly all of those years at home.\n\nA court had let him out on bond while he appealed. He lost the appeal. He waited for orders to report back to prison. They never came.",
    "outline": [
-    "Ngày ra tù của một người không có trong tù (7/2013)",
-    "Đêm cướp năm 1999: lỗi của Anderson, và nạn nhân Dennis",
-    "Bản án 13 năm, tại ngoại, rồi chờ một lệnh gọi không bao giờ tới",
-    "4.794 ngày bên ngoài: vợ con, công ty, đội bóng, nhà thờ",
-    "Cảnh sát tới cửa; vợ anh lúc đó mới biết chuyện",
-    "Nhà tù và luật sư tranh cãi: tính ngày thế nào?",
-    "Nạn nhân lên tiếng",
-    "Phiên tòa khoảng 10 phút và câu “You're a free man”",
-    "Đếm lại 4.794 ngày; vụ bắt nhầm năm 2014 khép câu chuyện"
+    "Ngày ra tù của người đang ở nhà",
+    "Chuyến gửi tiền đêm của Dennis",
+    "Tại ngoại và kết quả kháng cáo",
+    "Năm từ trong lá đơn năm 2004",
+    "Một cái tên ngoài đời và trong hồ sơ",
+    "Khoảng 22 giờ trong buồng ở Fulton",
+    "Đề nghị trả tự do và khả năng tính thời gian",
+    "Dennis đọc bài báo và đổi ý",
+    "Mười phút tại tòa, 4.794 ngày được công nhận"
    ],
    "facts": [
     {
-     "t": "Bị kết án 13 năm vì vụ cướp có vũ khí năm 1999. Do lỗi giấy tờ, nhà tù tưởng anh đã ở trong tù; lỗi chỉ lộ ra khi tới ngày thả.",
-     "u": "https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III"
+     "t": "Anderson bị kết án mười năm về tội cướp cấp độ một, cộng ba năm về tội liên quan đến vũ khí. Tòa Tối cao Missouri giữ nguyên hai phán quyết.",
+     "u": "https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html"
     },
     {
-     "t": "Anh không trốn: kết hôn, nuôi con, lập công ty xây dựng, đóng thuế, gia hạn bằng lái, huấn luyện đội bóng của con.",
-     "u": "https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released"
+     "t": "Vướng mắc bị phát hiện khi Missouri chuẩn bị trả tự do. AP dẫn giải thích của phía bang về thông báo bị bỏ sót.",
+     "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
     },
     {
-     "t": "Thẩm phán tính cho anh 4.794 ngày giữa lúc bị kết án và lúc bị bắt.",
-     "u": "https://www.cbsnews.com/news/man-who-went-to-prison-13-years-late-ordered-released"
+     "t": "Jessica Lussenhop dẫn một dòng trong lá đơn năm 2004 ghi rằng Anderson hiện không bị giam.",
+     "u": "https://www.riverfronttimes.com/full/"
     },
     {
-     "t": "Phiên tòa ngày 5/5/2014 kéo dài khoảng 10 phút. Thẩm phán gọi anh là “a good man and a changed man”.",
-     "u": "https://www.npr.org/sections/thetwo-way/2014/05/05/309815886/mo-man-whose-stint-in-prison-was-delayed-by-clerical-error-is-free-again"
+     "t": "Lussenhop thuật rằng khi bà đến thăm Fulton, Anderson ở trong buồng khoảng 22 giờ mỗi ngày. Dennis cũng kể về tác động của vụ cướp và cách ông đổi ý.",
+     "u": "https://www.thisamericanlife.org/518/transcript"
     },
     {
-     "t": "Nạn nhân Dennis nói vụ cướp khiến ông hoang mang, mất việc và góp phần làm tan vỡ hôn nhân.",
-     "u": "https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III"
-    },
-    {
-     "t": "Cuối 2014 anh bị bắt trong một vụ cướp khác. Tháng 2/2015 công tố viên bỏ mọi cáo buộc và xin lỗi.",
-     "u": "https://en.wikipedia.org/wiki/Cornealious_Michael_Anderson_III"
+     "t": "Tại phiên xử ngày 5/5/2014, theo AP, thẩm phán công nhận 4.794 ngày vào án và cho Anderson ra về.",
+     "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
     }
    ],
-   "visuals": "Ngôi nhà và phòng giam trống đặt cạnh nhau trong cùng một mô hình. Áo cam treo trên móc, không có người mặc, cho tới lúc anh bị bắt. Không tạo mặt Anderson bằng AI; ảnh AP và âm thanh This American Life cần mua hoặc xin quyền.",
+   "visuals": "Cận mô hình buồng giam trống, căn nhà, dòng đơn dẫn qua báo và sơ đồ tình trạng hồ sơ. Số 4.794 xuất hiện ở khung đầu và được giải nghĩa tại phiên xử. Phương án đang rà dự kiến 0 giây video AI.",
    "todo": [
-    "Ông chủ duyệt kịch bản V1.0",
-    "Nghe hoặc đọc bản gốc This American Life 518 và bài Riverfront Times ngày 14/2/2014 để kiểm lời Dennis",
-    "Lấy văn bản của Tổng chưởng lý Koster và lệnh tòa ngày 5/5/2014",
-    "Sau khi duyệt: đóng gói bàn giao cho đối tác thu giọng và dựng video (hướng dẫn giọng đọc, prompt hình và video, bảng cảnh, nhạc, phụ đề)"
+    "Tèo rà độc lập V1.4, ưu tiên hook và đoạn từ Fulton sang tranh luận pháp lý.",
+    "Ông chủ duyệt lời và cho đọc thử tiếng Anh theo mốc dự kiến.",
+    "Đối chiếu lá đơn 2004 và lệnh tòa 5/5/2014 nếu tìm được. Căn mốc và phụ đề sau khi có bản thu."
    ],
    "refs": [
     {
@@ -82,8 +77,12 @@
      "u": "https://www.youtube.com/watch?v=F3ZDcHZlsYI"
     }
    ],
-   "script": "tap-01-nguoi-bi-quen/",
-   "scriptNote": "V1.0, chờ duyệt · 2162 từ · khoảng 18:20"
+   "script": "tap-01-nguoi-bi-quen/v1.4/",
+   "scriptNote": "V1.4 · Chờ rà và duyệt lời · 1.414 từ EN · 11:46 dự kiến · Hook 28,7 giây",
+   "openingLabel": "Hook V1.4 · 28,7 giây dự kiến",
+   "scriptSource": "https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.4/kich-ban.md",
+   "package": "tap-01-nguoi-bi-quen/v1.4/The-4-PM-Count-T01-V1.4-Review.zip",
+   "packageLabel": "Tải ZIP bản rà V1.4"
   },
   {
    "n": 2,
