@@ -14,7 +14,7 @@
    "n": 1,
    "title": "The Man Missouri Forgot to Call",
    "vi": "Người đàn ông Missouri quên gọi trình diện",
-   "stage": "Viết kịch bản",
+   "stage": "Đã bàn giao",
    "pilot": true,
    "opener": true,
    "q": "Vì sao Missouri chuẩn bị trả tự do cho Mike Anderson khi ông đang ở nhà, và 4.794 ngày đã được tính thế nào?",
@@ -57,12 +57,7 @@
      "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
     }
    ],
-   "visuals": "Mô hình thu nhỏ: buồng giam trống với áo cam trên móc, căn nhà sáng đèn, khe gửi tiền. Số 4.794 hiện ở khung đầu, trở lại ở C19 và được giải nghĩa tại phiên xử. 108 cảnh, video AI 11 giây, có phương án thay bằng ảnh tĩnh.",
-   "todo": [
-    "Ông chủ duyệt lời V1.6 và quyết đề xuất C14.",
-    "Đọc thử thành tiếng, chú ý C24–C26 và khoảng nghỉ C33–C34.",
-    "Tìm lệnh tòa 5/5/2014, văn bản có câu trích năm 2004 và mở bản Scribd của Tổng chưởng lý Koster."
-   ],
+   "visuals": "Mô hình thu nhỏ: buồng giam trống với áo cam trên móc, căn nhà sáng đèn, khe gửi tiền. Số 4.794 hiện ở khung đầu, trở lại ở C19 và được giải nghĩa tại phiên xử.",
    "refs": [
     {
      "t": "GabeSweats, video ngắn: 454 nghìn lượt xem",
@@ -81,12 +76,50 @@
      "u": "https://www.youtube.com/watch?v=F3ZDcHZlsYI"
     }
    ],
-   "script": "tap-01-nguoi-bi-quen/v1.6/",
-   "scriptNote": "V1.6 · Chờ ông chủ duyệt, chưa khóa lời · 1439 từ EN · 11:55 dự kiến · Hook 28,7 giây",
-   "openingLabel": "Hook V1.6 · 28,7 giây dự kiến",
-   "scriptSource": "https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.6/kich-ban.md",
-   "package": "tap-01-nguoi-bi-quen/v1.6/The-4-PM-Count-T01-V1.6-Handoff.zip",
-   "packageLabel": "Tải ZIP hồ sơ V1.6"
+   "script": "tap-01-nguoi-bi-quen/v1.7/",
+   "openingLabel": "Đoạn mở",
+   "handoff": {
+    "version": "V1.7",
+    "date": "2026-12-24",
+    "status": "Đã khóa lời · chờ đối tác thu giọng và dựng",
+    "type": "Vụ việc có thật, hồ sơ tòa",
+    "duration": "11:45",
+    "words": 1416,
+    "cues": 34,
+    "chapters": 9,
+    "shots": 108,
+    "stills": 81,
+    "videoSec": 11,
+    "subs": 151,
+    "score": "8.1",
+    "zip": "tap-01-nguoi-bi-quen/v1.7/The-4-PM-Count-T01-V1.7-Handoff.zip",
+    "review": "tap-01-nguoi-bi-quen/v1.7/Review.html",
+    "notes": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.7/README.md",
+    "summary": "Năm 2013, Missouri chuẩn bị thả một tù nhân sau mười ba năm, rồi phát hiện gần như suốt thời gian đó ông sống ở nhà. Tập đi từ vụ cướp năm 1999, một lá đơn không ai để ý, tới mười phút tại tòa và 4.794 ngày.",
+    "contains": [
+     "Lời thu tiếng Anh",
+     "Kịch bản song ngữ 34 cue",
+     "Hướng dẫn giọng đọc",
+     "Timeline và chapters",
+     "Phụ đề Việt",
+     "Kế hoạch hình và chuyển động",
+     "Prompt ảnh và video",
+     "Bảng nhất quán nhân vật",
+     "Kế hoạch nhạc",
+     "Ngân sách và nhật ký tạo hình",
+     "Nguồn và quyền",
+     "Phiếu chấm"
+    ],
+    "partner": [
+     "Thu lời theo hướng dẫn giọng, rồi căn lại timeline, phụ đề và chapters.",
+     "Tạo hình, điền nhật ký tạo hình, giữ trong trần 100 giây video AI.",
+     "Làm thumbnail.",
+     "Gửi bản dựng để nghiệm thu theo danh sách trong ghi chú bàn giao."
+    ],
+    "open": [
+     "Chưa có lệnh tòa ngày 5/5/2014 và văn bản có câu trích năm 2004. Không chặn việc thu."
+    ]
+   }
   },
   {
    "n": 2,

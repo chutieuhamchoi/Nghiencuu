@@ -1,6 +1,6 @@
 # Sổ tay phong cách · The 4 PM Count
 
-Trạng thái: cách kể đã theo ý ông chủ (không có nhân vật kể chuyện); giọng nam đã chốt; hình chờ duyệt. Cập nhật ngày 23/12/2026.
+Trạng thái: cách kể đã theo ý ông chủ (không có nhân vật kể chuyện); giọng nam đã chốt; hình phương án A (mô hình thu nhỏ) đã duyệt cùng hồ sơ tập 1. Cập nhật ngày 24/12/2026.
 
 ## 1. Ý tưởng chung
 

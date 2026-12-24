@@ -59,6 +59,9 @@ audio{width:100%;max-width:540px;height:40px}
 .jump{font:inherit;font-weight:650;color:var(--accent);background:none;border:0;padding:0;margin:0 12px 2px 0;text-decoration:underline;text-underline-offset:.18em;cursor:pointer;text-align:left}
 .trk details{border:0;margin:0;background:none}.trk summary{display:block;padding:4px 0;font-weight:650}
 .v{display:grid;gap:3px;padding:8px 0;border-top:1px solid var(--line)}
+.ho{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px 20px 20px;margin-bottom:14px;display:grid;gap:14px}
+.ho .hd{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.ho h3{font-size:1.4rem;line-height:1.2}.ho h3+p{color:var(--muted);margin-top:4px}.ho h4{font-size:.95rem;margin-bottom:4px}
+.ho ul,.ho ol{margin:0;padding-left:20px}.ho li+li{margin-top:4px}.ho .pk{columns:3 200px}.act{display:flex;flex-wrap:wrap;gap:8px}.btn.main{background:var(--steel);color:#fff;border-color:var(--steel)}
 .err{color:var(--accent);font-weight:650}
 footer{border-top:1px solid var(--line);padding:16px 0 30px;font-size:.92rem}
 @media(max-width:720px){.over{grid-template-columns:1fr}.clock{width:64px;height:64px}.id{gap:14px}.in{padding-left:14px}summary{grid-template-columns:28px 1fr auto}}
@@ -83,6 +86,7 @@ tbody th{white-space:nowrap;font-weight:650}
 <div class="tabs" role="tablist" aria-label="Nội dung kênh">
 <button role="tab" id="t-nghien-cuu" aria-controls="nghien-cuu" aria-selected="true">Nghiên cứu</button>
 <button role="tab" id="t-ke-hoach" aria-controls="ke-hoach" aria-selected="false" tabindex="-1">Kế hoạch</button>
+<button role="tab" id="t-ban-giao" aria-controls="ban-giao" aria-selected="false" tabindex="-1">Bàn giao</button>
 <button role="tab" id="t-nhac-nen" aria-controls="nhac-nen" aria-selected="false" tabindex="-1">Nhạc nền</button>
 </div>
 
@@ -106,7 +110,7 @@ tbody th{white-space:nowrap;font-weight:650}
 </div>
 
 <div id="ke-hoach" role="tabpanel" aria-labelledby="t-ke-hoach" hidden>
-<section class="b"><h2>Cách kể và phong cách hình</h2><p class="lead">Không có nhân vật kể chuyện: vào thẳng câu chuyện từ giây đầu. Giọng nam. Hình còn chờ duyệt. Mỗi tập bắt đầu bằng một thứ đếm được, rồi cuối tập đếm lại, và con số mang nghĩa khác.</p>
+<section class="b"><h2>Cách kể và phong cách hình</h2><p class="lead">Không có nhân vật kể chuyện: vào thẳng câu chuyện từ giây đầu. Giọng nam. Hình là mô hình thu nhỏ, duyệt cùng hồ sơ tập 1. Mỗi tập bắt đầu bằng một thứ đếm được, rồi cuối tập đếm lại, và con số mang nghĩa khác.</p>
 <figure><img src="phong-cach/phong-giam-mau.svg" alt="Mô hình phòng giam cắt lớp màu xám, một tù nhân áo cam mang số 1600 đứng cạnh giường tầng, đồng hồ chỉ 4 giờ" width="1600" height="900"><figcaption>Bản phác hướng hình: mô hình thu nhỏ, màu cam chỉ dành cho người trong câu chuyện và kim giờ.</figcaption></figure>
 <div class="scroll"><table><tbody>
 <tr><th>Mạch kể</th><td>Vào thẳng cảnh → quy định → một ngày → vì sao có quy định → hai lời kể → cái giá → đếm lại</td></tr>
@@ -118,7 +122,10 @@ tbody th{white-space:nowrap;font-weight:650}
 </tbody></table></div>
 <p style="margin-top:12px"><a href="https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/phong-cach/PHONG-CACH.md">Sổ tay phong cách đầy đủ</a>: các phương án so sánh, prompt ảnh, prompt giọng và đoạn mẫu 40 giây.</p></section>
 <section class="b"><h2>Đang chuẩn bị và sản xuất</h2><p class="lead" id="ps"></p><div id="eps">Đang tải…</div></section>
-<section class="b"><h2>Đã bàn giao</h2><div id="done"></div></section>
+</div>
+
+<div id="ban-giao" role="tabpanel" aria-labelledby="t-ban-giao" hidden>
+<section class="b"><h2>Hồ sơ bàn giao</h2><p class="lead" id="ds"></p><div id="done">Đang tải…</div></section>
 </div>
 
 <div id="nhac-nen" role="tabpanel" aria-labelledby="t-nhac-nen" hidden>
@@ -166,7 +173,14 @@ get('du-lieu/ke-hoach.json').then(p=>{const di=p.stages.indexOf('Đã bàn giao'
   el('div',{className:'in'},e.script?el('p',{},el('a',{className:'btn',href:e.script,textContent:'Đọc kịch bản'}),'  '+(e.scriptNote||''),e.scriptSource?' · ':null,e.scriptSource?link(e.scriptSource,'Tệp Markdown'):null):null,h4('Câu hỏi trung tâm',el('p',{textContent:e.q})),e.axis?h4('Người thật làm trục câu chuyện',el('p',{textContent:e.axis})):null,e.opening?h4(e.openingLabel||'Đoạn mở nháp, khoảng 30 giây',el('blockquote',{lang:'en',textContent:e.opening})):null,e.outline?h4('Mạch câu chuyện',el('ol',{},...e.outline.map(t=>el('li',{textContent:t})))):null,h4('Dữ kiện đã có nguồn',el('ul',{},...e.facts.map(f=>el('li',{},f.t+' ',link(f.u,'Nguồn'))))),e.refs?h4('Video đã có về vụ này',el('ul',{},...e.refs.map(f=>el('li',{},link(f.u,f.t))))):null,h4('Hình dự kiến',el('p',{textContent:e.visuals})),h4('Việc còn lại',el('ul',{},...e.todo.map(t=>el('li',{textContent:t})))),e.package?el('p',{},link(e.package,e.packageLabel||'Tải gói bàn giao')):null));
  const w=p.episodes.filter(e=>!isDone(e)),d=p.episodes.filter(isDone);
  $('ps').textContent=w.length+' tập, '+w.filter(e=>e.script).length+' tập đã có kịch bản. Cập nhật '+dt(p.updated)+'.';
- $('eps').replaceChildren(...w.map(card));$('done').replaceChildren(...(d.length?d.map(card):[el('p',{className:'empty',textContent:'Chưa có tập nào bàn giao. Khi một tập xong, kịch bản và gói ZIP sẽ nằm ở đây.'})]))}).catch(e=>fail('eps',e));
+ $('eps').replaceChildren(...w.map(card));
+ const ho=e=>{const h=e.handoff||{},btn=(u,t,c='',dl)=>u?el('a',Object.assign({className:'btn '+c,href:u,textContent:t},dl?{download:''}:{})):null,rows=[['Loại chủ đề',h.type],['Bản bàn giao',h.version&&h.version+' · '+dt(h.date)],['Tình trạng',h.status],['Thời lượng',h.duration&&h.duration+' dự kiến, '+num(h.words)+' từ'],['Kịch bản',h.cues&&h.chapters+' chương, '+h.cues+' cue, '+h.subs+' khối phụ đề Việt'],['Hình',h.shots&&h.shots+' cảnh, '+h.stills+' ảnh AI, '+h.videoSec+' giây video AI dự kiến'],['Điểm kịch bản',h.score&&h.score.replace('.',',')+'/10, Tèo tự chấm']].filter(r=>r[1]);
+  return el('article',{className:'ho',id:'tap-'+e.n},el('div',{className:'hd'},el('b',{textContent:'Tập '+String(e.n).padStart(2,'0')}),el('span',{className:'st on',textContent:e.stage})),el('div',{},el('h3',{lang:'en',textContent:e.title}),el('p',{textContent:e.vi})),h.summary?el('p',{textContent:h.summary}):null,
+   el('dl',{},...rows.flatMap(([a,b])=>[el('dt',{textContent:a}),el('dd',{textContent:b})])),
+   el('div',{className:'act'},btn(h.zip,'Tải hồ sơ bàn giao '+(h.version||'')+' (ZIP)','main',1),btn(e.script,'Đọc kịch bản'),btn(h.review,'Xem nhịp dựng'),btn(h.notes,'Đọc ghi chú bàn giao')),
+   h.contains?h4('Gói gồm',el('ul',{className:'pk'},...h.contains.map(t=>el('li',{textContent:t})))):null,h.partner?h4('Phần đối tác thực hiện',el('ol',{},...h.partner.map(t=>el('li',{textContent:t})))):null,h.open?h4('Còn mở',el('ul',{},...h.open.map(t=>el('li',{textContent:t})))):null)};
+ $('ds').textContent=d.length+' tập đã khóa lời và đóng gói. Mỗi hồ sơ có đủ lời thu, kế hoạch hình, nhạc, phụ đề và nguồn.';
+ $('done').replaceChildren(...(d.length?d.map(ho):[el('p',{className:'empty',textContent:'Chưa có tập nào bàn giao. Khi một tập khóa lời, kịch bản và gói ZIP sẽ nằm ở đây.'})]))}).catch(e=>fail('eps',e));
 Promise.all([get('../nhac-nen/catalog.json'),get('du-lieu/nhac-nen.json'),get('du-lieu/ke-hoach.json')]).then(([c,f,p])=>{
  const none={order:99,role:'Chưa gán vai trò',use:'Bài mới trong kho, chưa đánh giá cho kênh này.',cuts:{}};
  const l=c.tracks.map(t=>({...t,from:t.channel==='the-alien-trail'?'The Alien Trail':'The Masked Archivist',r:f.roles[t.code]||none})).sort((a,b)=>a.r.order-b.r.order);
