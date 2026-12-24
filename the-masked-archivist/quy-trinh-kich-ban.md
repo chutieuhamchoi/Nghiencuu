@@ -128,3 +128,7 @@ Với tiêu đề Why, ghi câu hỏi chính, câu trả lời hẹp nhất có 
 Sau mỗi câu trả lời lớn, đọc tiếp hai câu. Người nghe còn muốn biết điều gì, và câu chuyện có trả được điều đó bằng chi tiết mới, hệ quả hoặc chuyển biến cảm xúc không? Chuyển từ mục đích sang cái giá, trải nghiệm hoặc kết quả. Tránh hứa tìm ra thủ phạm, người ra quyết định hay động cơ khi hồ sơ không xác định được. Chỉ trì hoãn câu trả lời nếu có lý do kể chuyện cụ thể. Khi chuyển lời giải lên sớm, bỏ các đoạn giả vờ chưa biết, sửa câu nối và cho lần nhắc sau một chức năng mới. Ghi mốc kiểm tra sau lời giải, tách dự báo khỏi dữ liệu retention thật.
 
 Trong phiếu TMA, ghi theo từng mốc: câu hỏi trên tiêu đề, câu trả lời sớm, nguồn và giới hạn, lý do nghe tiếp, đoạn giải đáp sau. Ví dụ Nautilus V2.6: muốn ghi hình → máy quay trên băng và trong tàu thấy hai điều khác nhau → có xác định được cuộn phim của lần thử ấy không? Phân biệt mục tiêu, kết quả và người đề xuất. Khi sửa lời, đồng bộ Anh–Việt, cue, phụ đề, nhạc, chương, ảnh, nhật ký clip, trang đọc và ZIP. Giữ ngân sách 100 giây.
+
+## Tiêu chuẩn nâng cấp chuyên sâu
+
+Áp dụng [chín tiêu chí và mẫu phiếu](./nang-cap-kich-ban.md) khi chấm, nâng cấp và nghiệm thu. Báo điểm A–E theo từng chương, bảng khóa, điểm trước và sau, các cao trào và ưu tiên cảnh AI. Giữ nguyên thang điểm toàn tập.
