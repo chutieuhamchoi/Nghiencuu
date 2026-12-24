@@ -41,8 +41,12 @@
      "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
     },
     {
-     "t": "Jessica Lussenhop dẫn một dòng trong lá đơn năm 2004 ghi rằng Anderson hiện không bị giam.",
+     "t": "Jessica Lussenhop dẫn một dòng trong văn bản nộp tòa năm 2004 ghi rằng Anderson hiện không bị giam.",
      "u": "https://www.riverfronttimes.com/full/"
+    },
+    {
+     "t": "Tòa sơ thẩm bác yêu cầu xem lại vụ án ngày 31/8/2004. Kháng cáo bị đình chỉ ngày 23/3/2005 vì không hoàn tất thủ tục, theo đơn habeas của Anderson.",
+     "u": "https://www.brownstonelaw.com/wp-content/uploads/2014/01/Michael-Anderson-Cornealious-Petition-for-Writ-of-Habeas-Corpus.pdf#page=5"
     },
     {
      "t": "Lussenhop thuật rằng khi bà đến thăm Fulton, Anderson ở trong buồng khoảng 22 giờ mỗi ngày. Dennis cũng kể về tác động của vụ cướp và cách ông đổi ý.",
@@ -53,11 +57,11 @@
      "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
     }
    ],
-   "visuals": "Cận mô hình buồng giam trống, căn nhà, dòng đơn dẫn qua báo và sơ đồ tình trạng hồ sơ. Số 4.794 xuất hiện ở khung đầu và được giải nghĩa tại phiên xử. Phương án đang rà dự kiến 0 giây video AI.",
+   "visuals": "Mô hình thu nhỏ: buồng giam trống với áo cam trên móc, căn nhà sáng đèn, khe gửi tiền. Số 4.794 hiện ở khung đầu, trở lại ở C19 và được giải nghĩa tại phiên xử. 108 cảnh, video AI 11 giây, có phương án thay bằng ảnh tĩnh.",
    "todo": [
-    "Tí rà lại các cue đã sửa trong V1.5; đọc thử thành tiếng trước khi khóa lời",
-    "Ông chủ duyệt lời và cho đọc thử tiếng Anh theo mốc dự kiến.",
-    "Đối chiếu lá đơn 2004 và lệnh tòa 5/5/2014 nếu tìm được. Căn mốc và phụ đề sau khi có bản thu."
+    "Ông chủ duyệt lời V1.6 và quyết đề xuất C14.",
+    "Đọc thử thành tiếng, chú ý C24–C26 và khoảng nghỉ C33–C34.",
+    "Tìm lệnh tòa 5/5/2014, văn bản có câu trích năm 2004 và mở bản Scribd của Tổng chưởng lý Koster."
    ],
    "refs": [
     {
@@ -77,12 +81,12 @@
      "u": "https://www.youtube.com/watch?v=F3ZDcHZlsYI"
     }
    ],
-   "script": "tap-01-nguoi-bi-quen/v1.5/",
-   "scriptNote": "V1.5 · Tèo sửa sau rà · chờ đọc thử · 1413 từ EN · 11:45 dự kiến",
-   "openingLabel": "Hook V1.5 · 28,7 giây dự kiến",
-   "scriptSource": "https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.5/kich-ban.md",
-   "package": "tap-01-nguoi-bi-quen/v1.5/The-4-PM-Count-T01-V1.5-Review.zip",
-   "packageLabel": "Tải ZIP bản rà V1.5"
+   "script": "tap-01-nguoi-bi-quen/v1.6/",
+   "scriptNote": "V1.6 · Chờ ông chủ duyệt, chưa khóa lời · 1439 từ EN · 11:55 dự kiến · Hook 28,7 giây",
+   "openingLabel": "Hook V1.6 · 28,7 giây dự kiến",
+   "scriptSource": "https://raw.githubusercontent.com/chutieuhamchoi/Nghiencuu/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.6/kich-ban.md",
+   "package": "tap-01-nguoi-bi-quen/v1.6/The-4-PM-Count-T01-V1.6-Handoff.zip",
+   "packageLabel": "Tải ZIP hồ sơ V1.6"
   },
   {
    "n": 2,
