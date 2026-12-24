@@ -2,6 +2,8 @@
 
 Tèo đo ngày 24/12/2026 trên trang tìm kiếm công khai của YouTube.
 
+> **Đính chính cùng ngày:** kết luận chọn K07 Earhart bên dưới không còn hiệu lực. Mẫu 19 video quá nhỏ và chưa tách theo ngày đăng. Xem [đánh giá sâu K07](TMA-Danh-gia-sau-K07-Earhart-2026-12-24.md).
+
 ## Kết luận
 
 - Đề xuất Tập 20: **K07 · Amelia Earhart**. Thay đề xuất K09 Gardner trước đó.
