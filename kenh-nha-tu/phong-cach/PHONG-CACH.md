@@ -41,7 +41,7 @@ Quy tắc lời:
 
 - Nam Mỹ 45–55 tuổi, trầm, tiết chế, tự nhiên. Người nghe chú ý tới câu chuyện, không chú ý tới người đọc.
 - Khác James Whitfield: không khàn gằn, không giọng từng trải, không răn dạy.
-- Khoảng 130 từ/phút, chậm hơn ở con số. Tập 23 phút có khoảng 2.700–2.900 từ, đã trừ khoảng lặng.
+- Khoảng 130 từ/phút, chậm hơn ở con số. Từ ngày 25/12/2026, mỗi tập 14–17 phút: khoảng 1.780–2.080 từ cộng 20–50 giây nghỉ. Bảng mốc ở mục 2 viết cho 23 phút, co lại theo tỷ lệ.
 - Im lặng 1–2 giây sau con số quan trọng, ít nhất 4 giây khi vật chứng hiện lần đầu.
 
 ```
