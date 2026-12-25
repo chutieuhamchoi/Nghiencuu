@@ -1,618 +1,732 @@
-# The Masked Archivist • Tập 20 • Torishima • V0.4
+# Tập 20 · Torishima · V1.0
 
-**Why Did Ships Keep Crashing on This One Island?**
+**How Did He Survive 12 Years on a Volcanic Island?**
 
-Thumbnail • 14 WRECKS • Người mặc áo lông chim đứng trên vách đá đen, nhìn một con tàu gỗ gãy cột lao về phía bãi đá. Không chữ Nhật, không tên riêng.
+Thumbnail **ANOTHER WRECK** · 2499 từ · 20:11 dự kiến ở 130 từ/phút, gồm 58 giây nghỉ · 53 cue · 8 chương · 242 cảnh. Lời đã chốt ngày 26/12/2026. Chưa có bản thu nên mốc là dự kiến. Cue dựng đầy đủ nằm trong kich-ban-san-xuat.md.
 
-2667 từ EN • 21:45 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 8 chương • 53 cue
+## 00:00 · Con tàu phía chân trời
 
-BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
+### C01 · 00:00 – 00:12
 
-## 00:00 · The third ship / Con tàu thứ ba
+**EN** After three years stranded on a volcanic island, this sailor finally saw a ship. But instead of being rescued, he had eleven more men stranded with him.
 
-### C01 · 00:00:00.000 – 00:00:16.954
+**VI** Sau ba năm mắc kẹt trên một hòn đảo núi lửa, cuối cùng người thủy thủ này cũng nhìn thấy một con tàu. Nhưng thay vì được cứu… anh có thêm mười một người cùng mắc kẹt.
 
-- Nguồn: A N • Nhạc: Dry VO • Chữ trên hình: 14 WRECKS • Giữ 0.8 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • A man in a feather coat, seen from behind, stands on a black cliff as a mastless wooden boat drifts toward the rocks below • *Reconstruction*
-  - AI_STILL • Close view of the boat's broken mast stump and loose ropes, surf breaking on lava behind it • *Reconstruction*
+- V01 AI_VIDEO · A lone sailor in a coat of white and grey albatross feathers stands on black lava rock, back three-quarters to camera, as a dismasted Edo coastal vessel drifts toward the shore in front of him. Sailor and vessel share one frame from the first second
+- V02 AI_VIDEO · The dismasted vessel rolls broadside to the surf and shudders as a swell lifts it onto the outer rocks. The hull stays whole
+- P001 AI_STILL · Exhausted soaked sailors come ashore through spray and look up toward the figure in feathers. No wreckage in frame
+- Nguồn: KTB
 
-**EN** A man in a coat made of feathers stands on a black cliff. Below him, a ship is drifting toward the rocks. No mast. No rudder. He's seen this before. It's how he got here.
+### C02 · 00:12 – 00:31
 
-**VI** Một người đàn ông khoác chiếc áo làm bằng lông chim đứng trên vách đá đen. Bên dưới, một con tàu đang trôi về phía bãi đá. Không cột buồm. Không bánh lái. Anh đã thấy cảnh này rồi. Chính anh cũng tới đây như thế.
+**EN** Two years later, another ship came into view. Six more men. Eighteen people. One deserted island. No way home. Yet after twelve years, Chōhei got off that island. And the very shipwrecks that stranded those men helped him escape. How?
 
-### C02 · 00:00:16.954 – 00:00:35.692
+**VI** Hai năm sau, một con tàu khác xuất hiện. Lại thêm sáu người. Mười tám con người. Một hòn đảo hoang. Không có tàu đưa họ về. Vậy mà sau mười hai năm, Chōhei đã rời được hòn đảo ấy. Và chính những vụ đắm tàu kia lại giúp anh thoát thân. Bằng cách nào?
 
-- Nguồn: N • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 14 WRECKS • 98 PEOPLE • Giữ 1.2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Map of the northwest Pacific, one dot far south of Japan, fourteen small wreck marks appear around it one by one • *Schematic • not to scale unless stated*
-  - AI_STILL • Wide aerial-style view of the tiny black island alone in the ocean, white birds circling • *Reconstruction*
+- P002 AI_STILL · A second small dismasted vessel shows as a dark shape beyond white surf, seen over the shoulders of men standing on the ridge
+- P003 AI_STILL · Six men wade out of the shallows holding on to one another, faces lowered against the wind. No wreckage in frame
+- P004 AI_STILL · Eighteen small silhouettes stand along the bare black ridge under a huge pale sky, open ocean behind them
+- P005 AI_STILL · Close view of worn bare feet standing at the very edge of black rock, grey sea beyond
+- P006 AI_STILL · The far-off vessel rests tilted in sea mist, only its outline visible, the feathered sailor watching it from the ridge
+- Nguồn: KTB YAM LTQG
 
-**EN** Fourteen wrecks are on record here. Fourteen, on one speck of rock in a huge ocean. Why did ships keep crashing on this one island? And how do you leave a place the sea only brings people to?
-
-**VI** Hồ sơ ghi lại mười bốn vụ đắm ở đây. Mười bốn vụ, trên một chấm đá giữa đại dương mênh mông. Vì sao tàu cứ đắm vào đúng hòn đảo này? Và làm sao rời khỏi một nơi mà biển chỉ đưa người tới?
-
-### C03 · 00:00:35.692 – 00:00:44.000
-
-- Nguồn: ID • Nhạc: Dry VO • Chữ trên hình: The Masked Archivist
-- Hình:
-  - TEXT_BRAND • The-Masked-Archivist-Official.png • *Channel identity*
+### C03 · 00:31 – 00:39
 
 **EN** I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
 
 **VI** Tôi là Người Lưu Trữ Đeo Mặt Nạ. Kênh này mở những hồ sơ có thật về Trái Đất và khoa học. Cùng mở hồ sơ này.
 
-### C04 · 00:00:44.000 – 00:01:08.538
+- T01 TEXT_BRAND · The-Masked-Archivist-Official.png, uncropped face and hat, gold astrolabe ring behind the head
+- Nguồn: —
 
-- Nguồn: N C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: KUROSHIO CURRENT • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Animated map of the Kuroshio flowing east past Japan, then bending into a large southward meander that touches the island dot • *Schematic • not to scale unless stated*
-  - AI_STILL • Dark fast-moving water beside paler sea, a line of foam and driftwood marking the edge of the current • *Reconstruction*
+### C04 · 00:39 – 00:59
 
-**EN** The first answer is in the water. A great current runs along the coast of Japan. It's called the Kuroshio, the Black Stream. Most of the time it heads east. But every so often it bends far to the south, in a giant loop, and that loop can reach this island.
+**EN** The answer starts long before those other crews arrived. Go back to Chōhei's first day on Torishima. Stand on the shore and turn all the way around. Water in every direction. Now try to find enough fresh water to get you through tomorrow.
 
-**VI** Câu trả lời đầu tiên nằm trong nước. Một dòng hải lưu lớn chảy dọc bờ biển Nhật Bản. Nó tên là Kuroshio, Hắc Triều. Phần lớn thời gian nó chảy về phía đông. Nhưng thỉnh thoảng nó uốn xuống rất xa về phía nam, thành một vòng khổng lồ, và vòng đó có thể chạm tới hòn đảo này.
+**VI** Muốn biết câu trả lời, ta phải quay lại trước khi hai nhóm thủy thủ kia đến. Ngày đầu tiên của Chōhei trên đảo Torishima. Đứng trên bờ, bạn thử xoay một vòng. Nhìn về hướng nào cũng thấy nước. Giờ hãy thử kiếm đủ nước ngọt để uống qua ngày mai.
 
-### C05 · 00:01:08.538 – 00:01:30.369
+- P007 AI_STILL · Empty black shore at first light, one line of fresh footprints coming up from the sea
+- P008 AI_STILL · A young sailor in torn patched cotton, not feathers, stands at the waterline looking out to sea
+- P009 AI_STILL · High view of the tiny island, a single figure on its edge, ocean to every side of the frame
+- P010 AI_STILL · Cracked dry lips and a cupped empty hand above black gravel
+- Nguồn: YAM
 
-- Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO KEEL • ONE SAIL • Giữ 0.6 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A flat-bottomed coastal cargo boat with one square sail working close to a green shore • *Reconstruction*
-  - AI_VIDEO • Sailors in a storm cut down the mast of their small wooden boat as spray crosses the deck • *Reconstruction*
+### C05 · 00:59 – 01:18
 
-**EN** The second answer is in the boats. Japan's rulers had banned large ocean-going ships. What was left was flat-bottomed, with a single sail and no keel. Fine along the shore. In a winter storm, you lost the rudder, you cut down the mast, and you drifted.
+**EN** It rains here. That's the easy part. The hard part comes when the rain stops. On a bare slope, you can watch a whole day's drinking water run past your feet and disappear into the sea. What would you catch it in?
 
-**VI** Câu trả lời thứ hai nằm ở những con tàu. Chính quyền Nhật khi đó cấm đóng tàu lớn đi biển xa. Những tàu còn lại đáy phẳng, một cánh buồm, không có sống tàu. Đi ven bờ thì ổn. Gặp bão mùa đông, bánh lái gãy, người ta phải chặt cột buồm, rồi trôi.
+**VI** Ở đây có mưa. Khi mưa tạnh mới là lúc khó. Trên sườn đá trơ trụi, bạn có thể nhìn lượng nước đủ uống cả ngày chảy qua chân mình rồi đổ xuống biển. Bạn sẽ lấy gì để hứng?
 
-### C06 · 00:01:30.369 – 00:01:50.954
+- P011 AI_STILL · Hard rain hits bare volcanic rock, splashes standing up like pins
+- P012 AI_STILL · Rain has stopped, bright thin streams still run between stones on the slope
+- P013 AI_STILL · Water runs past a man's bare feet and drops over a black ledge toward the sea
+- P014 AI_STILL · Two cupped hands hold a little water that is already leaking between the fingers
+- Nguồn: YAM
 
-- Nguồn: A • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: JANUARY 1785 • Giữ 1.2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A young sailor seen from behind stacks straw rice bales on a small boat in a quiet winter harbor • *Reconstruction*
+### C06 · 01:18 – 01:34
 
-**EN** So that explains how a man could end up here. It doesn't explain how anyone got home. His name was Chōhei. In January of 1785, he was carrying rice along the coast of southern Japan. He was in his early twenties.
+**EN** Go back to early 1785. Chōhei, a sailor in his early twenties, was aboard a rice boat off the southern coast of Japan. The hardest part of the trip ought to have been over.
 
-**VI** Vậy là ta hiểu vì sao một người có thể dạt tới đây. Nhưng điều đó chưa giải thích được làm sao có người trở về. Tên anh là Chōhei. Tháng Một năm 1785, anh đang chở gạo dọc bờ biển miền nam Nhật Bản. Khi đó anh mới ngoài hai mươi tuổi.
+**VI** Trở lại đầu năm 1785. Chōhei, một thủy thủ mới ngoài hai mươi, đang đi trên một chiếc thuyền chở gạo ngoài khơi miền nam Nhật Bản. Lẽ ra chặng vất vả nhất đã qua rồi.
 
-## 01:50 · Twelve days of drifting / Mười hai ngày trôi dạt
+- P015 AI_STILL · A broad wooden Edo coastal cargo boat with one square sail works along a green winter coast
+- P016 AI_STILL · A sailor in his early twenties coils rope at the rail, face turned to the wind, patched indigo cotton jacket
+- P017 AI_STILL · The hold stands empty, only loose straw and a few flattened rice bags on the boards
+- Nguồn: —
 
-### C07 · 00:01:50.954 – 00:02:10.416
+## 01:34 · Mười hai ngày trôi dạt
 
-- Nguồn: A K • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ABOUT 12 DAYS ADRIFT • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • A small mastless boat slides down the face of a dark swell, men crouched low • *Reconstruction*
-  - AI_STILL • The same boat tiny in an empty grey ocean at dawn • *Reconstruction*
+### C07 · 01:34 – 01:52
 
 **EN** They'd delivered the rice. They were on the way back. Then the west wind came down on them, hard, and took the rudder and the mast. For about twelve days, Chōhei and his companions went wherever the water went.
 
 **VI** Họ đã giao gạo xong và đang trên đường về. Rồi gió tây ập xuống, rất mạnh, cuốn mất bánh lái và cột buồm. Suốt khoảng mười hai ngày, nước trôi tới đâu, Chōhei và các bạn anh tới đó.
 
-### C08 · 00:02:10.416 – 00:02:49.762
+- P018 AI_STILL · The lightened boat rides high in the water under a darkening western sky
+- P019 AI_STILL · Crew drag at ropes as the sail goes hard and the first heavy spray comes over the side
+- V03 AI_VIDEO · The mast of the wooden cargo boat cracks and falls over the side in a gale while men drop flat on the deck
+- P020 AI_STILL · Next morning, the bare stump of the mast and a deck of tangled rope, men lying still with exhaustion
+- Nguồn: KTB
 
-- Nguồn: C • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: ABOUT 300 ACCOUNTS SURVIVE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A flat wooden boat with no mast, tiny on an enormous dark swell, seen from above • *Reconstruction*
-  - AI_STILL • An old brush-drawn sea chart with a single dark current line, labels indistinct • *Reconstruction*
-  - AI_STILL • A sailor's hand shades his eyes toward an empty horizon as the deck tilts • *Reconstruction*
+### C08 · 01:52 – 02:07
 
-**EN** Every sailor in Japan had heard about this water. About three hundred accounts written by people who'd drifted away and come back still survive. And those were the lucky ones. A geographer of that time warned that if a boat got caught in the Black Stream, it would be carried toward America, and nobody on it would ever be seen again. So picture the third day. The fourth. You look for land in the direction you came from, and there isn't any.
+**EN** This was a coastal trading boat. Once the storm took its rudder and mast, the men aboard could no longer decide where they were going. They weren't sailing anymore. They were cargo.
 
-**VI** Thủy thủ Nhật nào cũng từng nghe về vùng nước này. Đến nay còn khoảng ba trăm bản kể của những người trôi dạt rồi trở về. Đó là những người may mắn. Một nhà địa lý thời ấy cảnh báo rằng thuyền nào mắc vào Hắc Lưu sẽ bị cuốn về phía châu Mỹ, và không ai còn thấy người trên đó nữa. Hãy hình dung ngày thứ ba. Ngày thứ tư. Bạn nhìn về hướng mình đã đi, và chẳng còn bờ nào cả.
+**VI** Đó là một chiếc thuyền buôn ven biển. Khi bão cuốn mất bánh lái và cột buồm, những người trên thuyền chẳng còn quyết định được mình sẽ đi đâu. Giờ chính họ cũng trôi dạt như những kiện hàng.
 
-### C09 · 00:02:49.762 – 00:03:11.331
+- G01 GRAPHIC · Side-view line drawing of a generic Edo coastal cargo boat. The rudder fades out, then the mast fades out, leaving a hull that only drifts
+- P021 AI_STILL · Men hold the rail of the dismasted boat and watch the water carry them sideways
+- P022 AI_STILL · Men sit packed among tied rice straw bundles in the hold, swaying together like freight
+- Nguồn: KTB
 
-- Nguồn: N A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 4.8 KM² • ACTIVE VOLCANO • Giữ 0.8 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Black volcanic cone rising straight from the sea, thin smoke at the summit, no trees • *Reconstruction*
-  - GRAPHIC • Island outline with a scale bar, 4.8 square kilometers, compared with a small city district • *Schematic • not to scale unless stated*
+### C09 · 02:07 – 02:36
 
-**EN** Then, land. And if you've been praying for land for twelve days, this is what it looked like. A black cone standing in the sea. Less than two square miles. No harbor. No trees. No people. And smoke, because the island was a live volcano.
+**EN** Off Japan runs a powerful current called the Kuroshio, the Black Stream. At times it swings far enough south to reach Torishima. We can't trace Chōhei's exact course. But look where that bend can take a drifting boat, far from the coastal routes. The boats most likely to reach you may be the very ones that can't take you home.
 
-**VI** Rồi họ thấy đất liền. Và nếu bạn đã cầu mong đất liền suốt mười hai ngày, thì nó trông như thế này. Một khối nón đen dựng giữa biển. Chưa tới năm cây số vuông. Không bến đậu. Không cây cối. Không người. Và có khói, vì hòn đảo là một núi lửa đang hoạt động.
+**VI** Ngoài khơi Nhật Bản có một dòng hải lưu mạnh mang tên Kuroshio, tức Hắc Lưu. Có lúc nó uốn xuống phía nam tới tận Torishima. Ta không biết chính xác thuyền Chōhei đã trôi theo đường nào. Nhưng hãy nhìn khúc uốn ấy có thể đưa một chiếc thuyền mất lái đi xa các tuyến buôn bán ven bờ đến đâu. Những con tàu dễ dạt tới chỗ bạn nhất có khi lại chẳng thể đưa bạn về nhà.
 
-### C10 · 00:03:11.331 – 00:03:29.208
+- G02 GRAPHIC · Map of southern Japan with a broad ribbon for the Kuroshio running east along the coast
+- G03 GRAPHIC · The same ribbon bends into a deep southward loop whose lower edge reaches a dot marked Torishima
+- P023 AI_STILL · A rudderless wooden hull seen small from high above, alone on dark fast water with a line of foam
+- P024 AI_STILL · The same hull turns slowly, bow pointing nowhere, black island a faint tooth on the horizon
+- [PAUSE 1.5s] Giữ P024
+- Nguồn: NIP CAM
 
-- Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: ALBATROSS • Giữ 0.8 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • Thousands of albatrosses on a black slope, several lift their heads as a man walks slowly among them • *Reconstruction*
-  - AI_STILL • Close view of a large white albatross on its nest, calm, a human hand resting on rock nearby • *Reconstruction*
+### C10 · 02:36 – 02:53
 
-**EN** But the island was white. From a distance it could have been snow. It was birds. Thousands and thousands of albatrosses, sitting on their nests. They weren't afraid of people. You could walk right up to one.
+**EN** After twelve days, land. Less than two square miles of volcanic rock. No harbor. No trees for timber. No one waiting on shore. And here, of all places, an answer to that question about rainwater. An eggshell.
 
-**VI** Nhưng hòn đảo lại trắng xóa. Nhìn từ xa cứ ngỡ là tuyết. Đó là chim. Hàng nghìn, hàng nghìn con hải âu đang nằm ổ. Chúng không sợ người. Bạn có thể bước tới sát bên một con.
+**VI** Sau mười hai ngày, đất liền hiện ra. Một đảo núi lửa rộng chưa đầy năm kilômét vuông. Không bến cảng. Không cây lấy gỗ. Chẳng có ai đợi trên bờ. Vậy mà ngay ở đây lại có câu trả lời cho chuyện hứng nước mưa. Một chiếc vỏ trứng.
 
-### C11 · 00:03:29.208 – 00:03:54.208
+- P025 AI_STILL · From the low deck of the drifting boat, a black volcanic island rises out of haze, surf at its foot
+- G04 GRAPHIC · Simple outline of the island with a two-kilometre scale bar and its area
+- P026 AI_STILL · Steep black cliffs drop straight into white water, no beach, no trees, nobody
+- P027 AI_STILL · One broken white albatross eggshell sits upright in black sand with a spoonful of rain in it
+- Nguồn: NIP YAM
 
-- Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 11 OF 14 • NOVEMBER–MARCH • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Twelve-month ring, eleven wreck marks fall between November and March, the nesting season shades the same months • *Schematic • not to scale unless stated*
-  - AI_STILL • Storm surf on the black shore in winter with nesting birds unmoved on the slope above • *Reconstruction*
+### C11 · 02:53 – 03:12
 
-**EN** Here's something strange in the records. Eleven of those fourteen wrecks happened between November and March. That's storm season. It's also when the albatrosses are home. The same months that threw men onto this rock were the months that could feed them. Come ashore in July, and there's almost nothing to eat.
+**EN** An albatross egg can be about six times the size of a hen's egg. Now look up the slope. From a distance, that white covering might pass for snow. Get closer and it moves. Thousands of albatrosses, nesting on the island.
 
-**VI** Trong hồ sơ có một điều lạ. Mười một trong số mười bốn vụ đắm xảy ra từ tháng Mười Một tới tháng Ba. Đó là mùa bão. Cũng là lúc hải âu về làm tổ. Đúng những tháng ném người lên tảng đá này lại là những tháng có thể nuôi sống họ. Dạt vào hồi tháng Bảy thì gần như chẳng có gì để ăn.
+**VI** Một quả trứng hải âu lớn có thể to gấp sáu lần trứng gà. Giờ hãy nhìn lên sườn núi. Từ xa, lớp trắng phủ trên đó trông như tuyết. Đến gần, bạn thấy nó chuyển động. Hàng nghìn con hải âu đang làm tổ trên đảo.
 
-## 03:54 · The empty season / Mùa đảo trống
+- G05 GRAPHIC · Outline of a hen's egg beside an outline six times its volume. Both sit on one ground line
+- P028 AI_STILL · Far view of a black volcano slope covered in what seems to be patchy snow
+- V04 AI_VIDEO · The white covering on the slope stirs. Hundreds of large white seabirds with pale yellow heads lift their heads and shuffle on their nests
+- P029 AI_STILL · One nesting albatross at ground level looks past the camera, thousands more out of focus behind it
+- Nguồn: NIP
 
-### C12 · 00:03:54.208 – 00:04:10.239
+### C12 · 03:12 – 03:39
 
-- Nguồn: A N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO FIRE • Giữ 0.8 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Strips of dark meat drying on a line of twisted fiber between two rocks • *Reconstruction*
-  - AI_STILL • A single large empty eggshell in two cupped, scarred hands • *Reconstruction*
+**EN** Here's something strange in the records. Eleven of the landings can be dated. Every one of them falls between November and March. That's storm season. It's also when the albatrosses are home. The same months that threw men onto this rock were the months that could feed them. Come ashore in July, and there's almost nothing to eat.
 
-**EN** So they ate albatross. At first they had no way to make fire, so they ate it raw, or dried in the wind. They ate the eggs. And then they kept the shells.
+**VI** Trong hồ sơ có một điều lạ. Mười một lần dạt vào còn biết được thời điểm. Tất cả đều rơi vào khoảng tháng Mười Một tới tháng Ba. Đó là mùa bão. Cũng là lúc hải âu về làm tổ. Đúng những tháng ném người lên tảng đá này lại là những tháng có thể nuôi sống họ. Dạt vào hồi tháng Bảy thì gần như chẳng có gì để ăn.
 
-**VI** Vậy là họ ăn hải âu. Lúc đầu họ không có gì để nhóm lửa, nên ăn sống, hoặc phơi khô trong gió. Họ ăn trứng. Rồi họ giữ lại vỏ.
+- G06 GRAPHIC · A ring of twelve months on dark paper. Eleven small boat marks drop in, all between November and March
+- G07 GRAPHIC · The same ring of twelve months. November to March turns gold, the other seven months stay dark
+- P030 AI_STILL · Albatrosses sit tight on their nests on a cold slope while winter seas break white below them
+- P031 AI_STILL · Shipwrecked sailors, soaked and shivering, look up at a slope full of birds
+- P032 AI_STILL · The same slope in midsummer, bare black ash, one feather turning in the wind
+- Nguồn: NIP JM
 
-### C13 · 00:04:10.239 – 00:04:38.670
+## 03:39 · Mùa đảo trống
 
-- Nguồn: N A • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 1 EGG = 6 HEN'S EGGS • Giữ 1.2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • Rain begins to fall into long rows of white eggshells set upright in black sand • *Reconstruction*
-  - AI_STILL • Overhead view of the rows of eggshells brimming with water after the rain • *Reconstruction*
+### C13 · 03:39 – 03:58
 
-**EN** Look at what's missing on a bare volcano. No stream. No spring you can count on. No bucket. An albatross egg is about six times the size of a hen's egg. So they used the shells to catch rain. Row after row of little white cups, open to the sky. He allowed himself one shell of water a day.
+**EN** An egg could feed you once. Break it carefully enough, and the shell could catch water every time it rained. The castaways saved the shells. They also ate the birds, drying strips of meat in the wind to put away for later.
 
-**VI** Hãy nghĩ xem một ngọn núi lửa trơ trụi thiếu những gì. Không có suối. Không có mạch nước nào chắc chắn. Không có xô chậu. Trứng hải âu to gấp khoảng sáu lần trứng gà. Vậy là họ dùng vỏ trứng để hứng nước mưa. Hết hàng này tới hàng khác, những chiếc cốc trắng nhỏ ngửa lên trời. Mỗi ngày anh chỉ cho phép mình uống một vỏ.
+**VI** Một quả trứng chỉ đủ ăn một lần. Nhưng nếu đập khéo, bạn có thể dùng vỏ ấy hứng nước hết trận mưa này tới trận mưa khác. Những người dạt vào đảo giữ lại vỏ trứng. Họ còn ăn thịt chim và phơi từng dải thịt trong gió để dành.
 
-### C14 · 00:04:38.670 – 00:04:59.555
+- P033 AI_STILL · Careful fingers tap a large white egg open near the top so the shell stays whole
+- P034 AI_STILL · A single upright shell in a crack of black rock, rain drops breaking its surface
+- P035 AI_STILL · A dozen clean shells stored side by side on a dry cave ledge
+- P036 AI_STILL · Dark strips of meat hang from a cord between two rocks, moving in steady wind. No blood
+- Nguồn: NIP YAM
 
-- Nguồn: A N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE BIRDS LEAVE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • A great flock of albatrosses runs downslope and lifts off over the sea • *Reconstruction*
-  - AI_STILL • The slope empty, a few feathers on black rock, one small figure sitting among abandoned nests • *Reconstruction*
+### C14 · 03:58 – 04:21
+
+**EN** Picture the rain starting. Take one shell and set it upright. Now set out another. And another. A row of little white cups, open to the sky. Remember what that looks like. Long after Chōhei was gone, somebody would come up this slope and find a sight just like it.
+
+**VI** Hãy hình dung trời bắt đầu mưa. Đặt một chiếc vỏ trứng ngửa lên. Rồi thêm một chiếc. Một chiếc nữa. Cả một hàng cốc trắng nhỏ xíu ngửa lên trời. Hãy nhớ hình ảnh ấy. Rất lâu sau khi Chōhei rời đảo, có người sẽ bước lên sườn núi này và bắt gặp một cảnh tượng tương tự.
+
+- P037 AI_STILL · First dark drops spot dry black stone
+- P038 AI_STILL · A weathered hand sets one white shell upright in black grit
+- V05 AI_VIDEO · Rain falls into a long row of upright white eggshells and the water inside them trembles and rises
+- P039 AI_STILL · The full row of shells runs away up the slope under a grey sky, nobody in frame
+- P040 AI_STILL · The same slope and row in later, drier light, the shadow of an unseen person falls across the first shells
+- Nguồn: YAM CAM
+
+### C15 · 04:21 – 04:42
 
 **EN** Then spring ended, and one morning the birds began to leave. They wouldn't be back until autumn. Imagine watching your food, your clothing and your company lift off the island together. And there's nothing you can do but count what you've dried.
 
 **VI** Rồi mùa xuân qua, và một buổi sáng, đàn chim bắt đầu bay đi. Phải đến mùa thu chúng mới trở lại. Hãy hình dung bạn nhìn thức ăn, quần áo và cả bạn đồng hành của mình cùng lúc rời khỏi đảo. Và bạn chẳng làm được gì, ngoài đếm lại chỗ thịt đã phơi.
 
-### C15 · 00:04:59.555 – 00:05:22.786
+- P041 AI_STILL · Albatrosses stand restless on the slope at dawn, wings half open
+- P042 AI_STILL · A man in patched cotton stops with a cord of dried meat in his hand and looks up
+- V06 AI_VIDEO · A great flock of white albatrosses runs downslope into the wind and lifts off over the sea
+- V07 AI_VIDEO · Loose feathers settle on an empty black slope while the last birds shrink into the distance
+- P043 AI_STILL · A thin row of dried meat strips laid out on stone, a finger resting on the last one
+- [PAUSE 1.5s] Giữ P043
+- Nguồn: —
 
-- Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ALONE • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A man alone at the mouth of a shallow lava cave sewing white feathers onto cloth • *Reconstruction*
-  - AI_STILL • A thin crescent moon over the black island, the cave a small dark opening • *Reconstruction*
+### C16 · 04:42 – 05:05
 
 **EN** Within two years, Chōhei's companions were dead. The records don't agree on how many had landed with him. They agree on who was left. One man. He slept in a cave. He sewed feathers into a coat. He kept track of time by the moon.
 
 **VI** Trong vòng hai năm, các bạn của Chōhei đều qua đời. Hồ sơ không thống nhất về số người đã lên đảo cùng anh. Nhưng đều thống nhất về người còn lại. Một mình anh. Anh ngủ trong hang. Anh khâu lông chim thành áo. Và anh nhìn trăng để tính ngày.
 
-### C16 · 00:05:22.786 – 00:05:56.594
+- P044 AI_STILL · Several sleeping places of dry grass lie in a cave, only one still in use
+- P045 AI_STILL · Low mounds of stacked stones on a windy ledge, their number hidden by the edge of frame
+- P046 AI_STILL · One man sits in the cave mouth with his back to camera, sea light around him
+- P047 AI_STILL · Hands push a bone needle through overlapping white and grey feathers
+- P048 AI_STILL · A thin crescent moon above the black rim of the volcano
+- [PAUSE 2s] Giữ P048
+- Nguồn: KTB KON WJ
 
-- Nguồn: W A • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: ONE CRESCENT • ONE MONTH • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A thin crescent moon low over a dark sea, seen from a cave mouth • *Reconstruction*
-  - AI_STILL • A row of small white pebbles on a rock ledge, one hand adding another • *Reconstruction*
-  - AI_STILL • Thick cloud covering the whole evening sky above the island • *Reconstruction*
+### C17 · 05:05 – 05:28
 
-**EN** How do you keep a calendar with nothing to write on? He watched for the thin new moon. Every time that sliver came back in the evening sky, he counted one more month. It sounds easy. But it only works if you never miss. One week of cloud, one fever, one month when you just don't care anymore, and you've lost your place in time. He counted for twelve years.
+**EN** Try keeping that calendar through a week of cloud. How many nights have slipped by? There was a bigger clock on the island, one he could read without ever looking up. Each year, the slopes around his cave went from white to black and back again.
 
-**VI** Không có gì để ghi thì giữ lịch bằng cách nào? Anh chờ vầng trăng non mảnh. Mỗi lần nét cong ấy trở lại trên trời chiều, anh đếm thêm một tháng. Nghe thì dễ. Nhưng chỉ đúng khi bạn không bỏ lỡ lần nào. Một tuần mây mù, một cơn sốt, một tháng bạn chẳng còn thiết gì nữa, và bạn mất chỗ của mình trong thời gian. Anh đã đếm suốt mười hai năm.
+**VI** Thử đếm ngày theo trăng khi mây phủ kín trời cả tuần xem. Đã bao nhiêu đêm trôi qua rồi? Trên đảo còn có một chiếc đồng hồ lớn hơn mà anh chẳng cần ngước lên cũng thấy. Mỗi năm, sườn núi quanh hang từ trắng chuyển sang đen rồi lại trắng.
 
-### C17 · 00:05:56.594 – 00:06:27.671
+- P049 AI_STILL · Solid night cloud over the sea, no moon at all
+- P050 AI_STILL · A row of small scratches on the cave wall stops partway along
+- P051 AI_STILL · The man steps out of the cave and sees the slope around him
+- G08 GRAPHIC · One drawn slope seen across a year. It fills with white in autumn, empties to black in summer and fills again
+- P052 AI_STILL · The real slope half covered as the first birds land in autumn light
+- [PAUSE 1.5s] Giữ P052
+- Nguồn: WJ
 
-- Nguồn: N A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 18 NEVER LEFT • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Small piles of stones in a row on a windy black slope, no names • *Reconstruction*
-  - AI_STILL • Cave mouth at dusk seen from inside, one empty sleeping place beside another • *Reconstruction*
+### C18 · 05:28 – 05:57
 
-**EN** Of the ninety-eight people in those records, eighteen never got off this rock. Some starved. Some got sick. We know the birds could keep a person alive. They couldn't keep everybody alive. And there's another kind of hunger on an empty island, the kind you can't dry and hang in a cave. For more than a year, there was nobody to answer him.
+**EN** The records have a blind spot. A sailor who got home could tell someone how he'd done it. A crew that disappeared at sea might leave no account at all. Even here, where we can follow Chōhei's story, we know far less about the men who came ashore beside him. At some point, he was drying food for one.
 
-**VI** Trong chín mươi tám người có tên trong hồ sơ, mười tám người không bao giờ rời được tảng đá này. Có người chết đói. Có người chết bệnh. Ta biết lũ chim có thể nuôi sống một người. Chúng không nuôi nổi tất cả. Và trên đảo hoang còn một cơn đói khác, thứ không thể phơi khô treo trong hang. Hơn một năm trời, chẳng có ai đáp lời anh.
+**VI** Hồ sơ có một khoảng trống. Người về được nhà còn có thể kể mình đã sống sót ra sao. Cả một đoàn mất tích ngoài biển có khi chẳng để lại lời kể nào. Ngay ở đây, ta lần theo được câu chuyện Chōhei, nhưng biết rất ít về những người lên bờ cùng anh. Đến một ngày, anh chỉ còn phơi thức ăn cho một người.
 
-### C18 · 00:06:27.671 – 00:06:55.056
+- P053 AI_STILL · An old handwritten book lies open, one page full and the facing page blank. The writing is soft and unreadable
+- P054 AI_STILL · A sailor kneels on a mat telling his story while a clerk writes, both seen from behind
+- P055 AI_STILL · Open dark sea with nothing on it
+- P056 AI_STILL · Several faint sets of footprints cross wet black sand, the sea already taking all but one
+- P057 AI_STILL · A single strip of meat hangs on a cord made for many more
+- [PAUSE 2s] Giữ P057
+- Nguồn: —
 
-- Nguồn: N A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: HOW MANY WOULD YOU DRY? • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Dried strips hung in neat counted bundles inside the cave, tally scratches on the wall beside them • *Reconstruction*
-  - GRAPHIC • Calendar bar, birds present in winter and spring, absent in summer and early autumn • *Schematic • not to scale unless stated*
+### C19 · 05:57 – 06:28
 
-**EN** Let me stop here and ask you something. You're alone on that rock. You've got one good season to catch birds, and then half a year without them. How many do you dry? Take too few, and you starve in August. But every bird you take is one that might not come back to nest.
+**EN** Suppose it's midsummer. You open your stores and some of the meat has spoiled. Do you cut today's ration? Eat too little and you may not have the strength to fetch water. Eat too much and you could run out before the birds return. How long could anyone keep that up? On this very island, three men had already given an extraordinary answer.
 
-**VI** Cho tôi dừng lại hỏi bạn một câu. Bạn ở một mình trên tảng đá đó. Bạn có một mùa để bắt chim, rồi nửa năm không có con nào. Bạn sẽ phơi bao nhiêu con? Ít quá, tới tháng Tám bạn chết đói. Nhưng mỗi con bạn bắt là một con có thể không trở lại làm tổ nữa.
+**VI** Giả sử đang giữa mùa hè. Mở kho ra, bạn thấy một phần thịt đã hỏng. Có nên bớt khẩu phần hôm nay không? Ăn ít quá, có khi bạn chẳng còn sức đi lấy nước. Ăn nhiều quá, thức ăn có thể hết trước ngày chim về. Con người có thể cầm cự như thế bao lâu? Ngay trên đảo này, ba người đã từng đưa ra một câu trả lời khó tin.
 
-## 06:55 · Footsteps / Tiếng chân người
+- P058 AI_STILL · Bare hot black slope, heat haze, no birds, a small cave opening
+- P059 AI_STILL · Hands lift a woven cover from a stone pit, some of the dried strips have gone dull and spotted
+- P060 AI_STILL · One hand holds two small portions side by side, unsure
+- P061 AI_STILL · A tired man rests halfway up a steep path with two empty shells beside him
+- P062 AI_STILL · The stone pit empty except for a few crumbs, sunlight moving across it
+- P063 AI_STILL · Pale summer sky over the ridge, not one bird
+- P064 AI_STILL · Three unclear figures stand inside a dark cave mouth, the light not yet reaching them
+- [PAUSE 2s] Giữ P064
+- Nguồn: —
 
-### C19 · 00:06:55.056 – 00:07:17.748
+## 06:28 · Tiếng chân người
 
-- Nguồn: A • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 1720–1739 • 19 YEARS • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - ARCHIVE • National Archives of Japan, document 6, account of Jinpachi and companions, opening page • *Archive • verify original and credit before use*
-  - AI_STILL • Three old men in feather clothing seen from behind looking out to sea • *Reconstruction*
+### C20 · 06:28 – 07:17
 
-**EN** He wasn't the first person to live in these caves. Sixty-five years earlier, in 1720, a twelve-man crew had washed ashore on this same island. Nobody came for them either. And three of those men were still alive nineteen years later, when yet another wreck drifted in.
+**EN** He wasn't the first person to live in these caves. Sixty-five years earlier, in 1720, a twelve-man crew had washed ashore on this same island. Nobody came for them either. And three of those men were still alive nineteen years later, when yet another wreck drifted in. We even know what happened when those two crews met. The newcomers took one look at the three men and ran away. The account in Japan's National Archives describes long hair, untrimmed beards, skin darkened by the sun. All three were dressed in bird skins. For the men who'd just landed, it took a moment to recognize another human being.
 
-**VI** Anh không phải người đầu tiên sống trong những hang này. Sáu mươi lăm năm trước, vào năm 1720, một con tàu mười hai người đã dạt vào chính hòn đảo này. Cũng chẳng ai đến tìm họ. Và ba người trong số đó vẫn còn sống mười chín năm sau, khi lại có một con tàu đắm khác trôi vào.
+**VI** Anh không phải người đầu tiên sống trong những hang này. Sáu mươi lăm năm trước, vào năm 1720, một con tàu mười hai người đã dạt vào chính hòn đảo này. Cũng chẳng ai đến tìm họ. Và ba người trong số đó vẫn còn sống mười chín năm sau, khi lại có một con tàu đắm khác trôi vào. Ta còn biết cả chuyện xảy ra khi hai nhóm gặp nhau. Những người vừa lên bờ nhìn thấy ba người kia liền bỏ chạy. Theo tư liệu ở Lưu trữ Quốc gia Nhật Bản, tóc họ dài, râu không cạo, nước da sạm nắng. Cả ba đều mặc da chim. Phải mất một lúc những người vừa tới mới nhận ra trước mặt mình là con người.
 
-### C20 · 00:07:17.748 – 00:07:57.133
+- P065 AI_STILL · Old smoke stains and a worn sitting stone deep in a cave, clearly used long before
+- G09 GRAPHIC · A plain time line with 1720, 1739 and 1785. The marks light up from right to left
+- P066 AI_STILL · Twelve sailors stand together on the black shore, a boat broken behind the surf line
+- P067 AI_STILL · Empty horizon seen from the cave mouth
+- G10 GRAPHIC · Twelve simple figures. Nine fade and three stay, as the counter runs from 1720 to 1739
+- P068 AI_STILL · New arrivals in 1730s work clothes climb wet rocks, looking for people
+- P069 AI_STILL · One newcomer stops, his arm out to hold back the man behind him
+- V08 AI_VIDEO · A group of shipwrecked sailors stop, recoil and scramble back down the rocks as three long-haired men in bird skins step out of a cave
+- A01 ARCHIVE · National Archives of Japan digital exhibition, page 03, item 6 on the Arai castaways, one page of the original manuscript
+- P070 AI_STILL · Weathered hands, sun-dark skin and long tangled hair over the edge of a bird-skin coat, face out of frame
+- P071 AI_STILL · A newcomer turns back and looks again, his fear giving way
+- Nguồn: LTQG
 
-- Nguồn: N A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 19 YEARS • 3 MONTHS • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A wall of rock with years of tally scratches, the oldest worn smooth • *Reconstruction*
-  - GRAPHIC • Bar of 19 years and 3 months beside a typical stay of about 3 years • *Schematic • not to scale unless stated*
-  - AI_STILL • A child's sandal and a grown man's sandal side by side on a doorstep • *Reconstruction*
+### C21 · 07:17 – 07:45
 
-**EN** Nineteen years and three months. That's the longest anybody is known to have lasted here. Let's put that in a life. If one of them had left a newborn at home, that child would've been grown by the time he got back. Would you still know the way to your own house? Would anyone there still be waiting? They didn't know Chōhei would ever exist. But they'd already proved the thing he most needed to know. It can be survived.
+**EN** Nineteen years and three months. If one of those men had left a newborn at home, that child would have been grown by then. And the seventeen newcomers had brought something extraordinary with them. Their ship still carried a small boat. All twenty men made it to Hachijō in it. Keep that little boat in mind.
 
-**VI** Mười chín năm ba tháng. Đó là quãng thời gian dài nhất từng được biết trên đảo này. Hãy đặt nó vào một đời người. Nếu ai trong số họ có đứa con mới sinh ở nhà, thì khi anh ta về, đứa trẻ đã trưởng thành. Bạn có còn nhớ đường về nhà mình không? Ở đó có còn ai đợi không? Họ chẳng hề biết sẽ có một người tên Chōhei. Nhưng họ đã chứng minh đúng điều anh cần biết nhất. Ở đây, người ta sống sót được.
+**VI** Mười chín năm ba tháng. Nếu một trong ba người có con mới sinh lúc rời nhà thì giờ đứa trẻ ấy đã trưởng thành. Và mười bảy người vừa đến mang theo một thứ quý giá. Trên tàu họ vẫn còn một chiếc thuyền nhỏ. Cả hai mươi người đã đi chiếc thuyền ấy tới Hachijō. Hãy nhớ chiếc thuyền nhỏ đó.
 
-### C21 · 00:07:57.133 – 00:08:18.479
+- G11 GRAPHIC · Counter card that runs to 19 years 3 months above the two dates
+- P072 AI_STILL · A small child's straw sandal and an adult's sandal sit side by side on a clean wooden step
+- P073 AI_STILL · Seventeen sailors on the shore, behind them a small open boat still tied to their stranded ship
+- P074 AI_STILL · The low, crowded open boat pulls away from the black island over a long swell
+- P075 AI_STILL · The small boat alone against pale water
+- [PAUSE 2s] Giữ P075
+- Nguồn: LTQG NIP
 
-- Nguồn: A • Nhạc: Dry VO • Chữ trên hình: JANUARY 1788 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Fresh footprints crossing black sand toward the cave • *Reconstruction*
+### C22 · 07:45 – 08:03
 
-**EN** So a person could last nineteen years here. Or two. Most of the records say the wait was about three years, if you made it at all. And in January of 1788, three years after Chōhei landed, he was no longer alone.
+**EN** Now we're back in 1788, on the shore where our story began. For the first time since his companions died, Chōhei had company. But this time, there was no little boat to take everyone home.
 
-**VI** Vậy là người ta có thể trụ ở đây mười chín năm. Hoặc hai năm. Theo hồ sơ, thường phải đợi khoảng ba năm, nếu còn sống. Và tháng Một năm 1788, đúng ba năm sau ngày dạt vào, Chōhei không còn một mình nữa.
+**VI** Giờ ta trở lại năm 1788, trên bờ biển nơi câu chuyện bắt đầu. Lần đầu tiên kể từ khi những người bạn cùng thuyền qua đời, Chōhei lại có người bầu bạn. Nhưng lần này, chẳng có chiếc thuyền nhỏ nào để đưa tất cả về nhà.
 
-### C22 · 00:08:18.479 – 00:08:37.941
+- P076 AI_STILL · The feathered sailor on the black rock again, now seen from the front with his face in shadow
+- P077 AI_STILL · The feathered man takes a step toward the newcomers on the shore
+- P078 AI_STILL · The stranded vessel lies hard on the outer rocks with no small boat beside it
+- [PAUSE 1.5s] Giữ P078
+- Nguồn: KTB
 
-- Nguồn: A • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 11 MEN FROM OSAKA • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • Shipwrecked sailors stop short on the rocks as a figure in a feather coat slowly rises ahead of them • *Reconstruction*
-  - AI_STILL • The two sides facing each other across black rock, several meters apart • *Reconstruction*
+### C23 · 08:03 – 08:18
 
-**EN** Eleven men from Osaka. Another storm, another ship with no rudder. Picture that meeting from their side. You've just survived a wreck. You're climbing over the rocks looking for help. And something covered in feathers stands up and speaks Japanese.
+**EN** Picture the meeting from the other side. You've just survived a wreck. You're climbing over the rocks looking for help. And a man in a coat of feathers speaks to you in Japanese.
 
-**VI** Mười một người từ Osaka. Lại một trận bão, lại một con tàu mất lái. Hãy hình dung cuộc gặp từ phía họ. Bạn vừa thoát chết. Bạn đang trèo qua bãi đá để tìm người cứu. Và một thứ gì đó phủ đầy lông chim đứng dậy, rồi cất tiếng nói tiếng Nhật.
+**VI** Thử hình dung cuộc gặp từ phía những người vừa đến. Bạn mới thoát chết sau vụ đắm tàu. Bạn trèo qua bãi đá tìm người giúp. Rồi một người khoác áo lông chim cất tiếng nói với bạn bằng tiếng Nhật.
 
-### C23 · 00:08:37.941 – 00:09:10.826
+- P079 AI_STILL · Low view through a newcomer's wet hands gripping black rock
+- P080 AI_STILL · Men climb in single file over sharp lava, looking up
+- V09 AI_VIDEO · A man in a feather coat raises one open hand and speaks, and the climbing sailors freeze, then lean toward him
+- Nguồn: —
 
-- Nguồn: A N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: HE KNEW WHAT AUGUST LOOKED LIKE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Newly arrived men from behind facing a hillside white with birds • *Reconstruction*
-  - AI_STILL • The same hillside bare and black in summer light • *Reconstruction*
+### C24 · 08:18 – 08:46
 
-**EN** Now think about what each side had. They had each other, and whatever they'd saved from the ship. He had three years. It was January. The slopes were covered with birds, and to a new man that must have looked like food forever. Chōhei had watched them leave three times. He knew what August looked like. That may have been the most valuable thing on the island.
+**EN** What could Chōhei offer eleven hungry men? Three years of experience. To a newcomer, a hillside covered in birds might look like food forever. Chōhei knew what that hillside would look like in August. Every strip of meat they put away now was a meal for a day when there wouldn't be a bird in sight.
 
-**VI** Giờ hãy nghĩ xem mỗi bên có gì. Họ có nhau, và có những thứ cứu được từ tàu. Anh có ba năm. Lúc ấy là tháng Giêng. Sườn núi phủ kín chim, và với người mới tới, trông như thức ăn không bao giờ hết. Chōhei đã ba lần nhìn chúng bay đi. Anh biết tháng Tám trông thế nào. Có lẽ đó là thứ quý nhất trên đảo.
+**VI** Chōhei có gì để giúp mười một người đang đói? Ba năm kinh nghiệm. Với người vừa tới, cả sườn núi phủ kín chim trông như một kho thức ăn vô tận. Chōhei biết đến tháng Tám sườn núi ấy sẽ ra sao. Mỗi dải thịt cất đi lúc này là một bữa ăn cho ngày chẳng còn thấy bóng chim nào.
 
-### C24 · 00:09:10.826 – 00:09:34.903
+- P081 AI_STILL · Eleven hungry men sit against rocks while one man in feathers stands facing them
+- P082 AI_STILL · His hands show how to split and lay out a strip of meat to dry
+- P083 AI_STILL · The whole hillside white with birds in winter light
+- P084 AI_STILL · The identical hillside, black and empty in hard summer sun
+- P085 AI_STILL · Several men hang strips on long cords, working side by side
+- P086 AI_STILL · Dried strips are packed down into a stone pit and covered with a flat rock
+- [PAUSE 1.5s] Giữ P086
+- Nguồn: KTB NIP
 
-- Nguồn: A J • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 18 PEOPLE • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Iron pot, flint, a saw and a plane laid out on a flat rock • *Reconstruction*
-  - AI_STILL • First campfire on the island, a ring of men with their backs to us • *Reconstruction*
+### C25 · 08:46 – 09:05
 
-**EN** Two years later, six more arrived from the south. Now there were eighteen people on the rock. And this is where the story turns. Because those ships hadn't only brought mouths to feed. They'd brought pots. Flint for fire. Carpenter's tools. And one of the men had once built ships.
+**EN** When the last six men arrived in 1790, the island had eighteen mouths to feed. Now take inventory. Between them, the three crews had pots, flint to start a fire, and carpenter's tools. And one of those eighteen men had built ships before.
 
-**VI** Hai năm sau, thêm sáu người nữa từ phía nam dạt tới. Giờ trên tảng đá có mười tám người. Và câu chuyện rẽ hướng từ đây. Vì những con tàu ấy không chỉ mang tới thêm miệng ăn. Chúng mang tới nồi. Đá lửa. Dụng cụ thợ mộc. Và một người trong nhóm từng làm nghề đóng tàu.
+**VI** Năm 1790, khi sáu người cuối cùng tới, trên đảo đã có mười tám miệng ăn. Giờ thử kiểm lại xem họ có gì. Gộp cả ba nhóm lại, họ có nồi, đá lửa và dụng cụ làm mộc. Và trong số mười tám người ấy, có một người từng đóng tàu.
 
-### C25 · 00:09:34.903 – 00:10:00.565
+- P087 AI_STILL · Eighteen people sit close around a low fire at dusk
+- P088 AI_STILL · An iron pot, a flint and striker, a saw, a plane and chisels laid out on a mat
+- P089 AI_STILL · An older man lifts a plane and sights along its edge while others watch
+- Nguồn: KTB WJ
 
-- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: ONE LEADER FROM EACH WRECK • Giữ 1.2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A small stone-walled pond brimming with rainwater, low shelters behind it • *Reconstruction*
-  - AI_VIDEO • Steam rises from an iron pot as several hands reach toward its warmth • *Reconstruction*
+### C26 · 09:05 – 09:54
 
-**EN** The island had changed. For three years it was one man counting birds. Now it was a village. They picked three leaders, one from each wreck. They took turns gathering food. They built shelters and dug a pond to hold rain. And for the first time in years, Chōhei ate something hot.
+**EN** Remember that question about rations? We don't know how Chōhei divided up his supplies when he was alone. Now there were eighteen people to feed, and eighteen people to do the work. Each crew had a leader. They shared the work of gathering food, built shelters and dug a pond to hold rainwater. An eggshell makes a good cup. It's a poor place to store water for a village. With a shell in each hand, one man can catch a drink for himself. With eighteen pairs of hands, you can dig a basin that still holds water days after the rain stops.
 
-**VI** Hãy nghĩ xem hòn đảo đã đổi khác thế nào. Suốt ba năm, nó là một người ngồi đếm chim. Giờ nó là một ngôi làng. Họ chọn ba người đứng đầu, mỗi con tàu đắm một người. Họ thay phiên nhau kiếm ăn. Họ dựng chỗ ở và đào ao trữ nước mưa. Và lần đầu tiên sau nhiều năm, Chōhei được ăn đồ nóng.
+**VI** Còn nhớ câu hỏi về khẩu phần không? Ta không biết Chōhei đã chia số thức ăn dự trữ ra sao khi chỉ có một mình. Giờ có mười tám miệng ăn, nhưng cũng có mười tám người cùng làm. Mỗi nhóm có một người đứng đầu. Họ chia nhau đi kiếm thức ăn, dựng chỗ ở, đào ao trữ nước mưa. Vỏ trứng làm cốc uống nước thì tốt. Còn trữ nước cho cả làng thì khó. Mỗi tay một vỏ trứng, một người có thể hứng đủ cho mình uống. Mười tám đôi tay có thể đào một cái ao mà mưa tạnh mấy ngày vẫn còn nước.
 
-## 10:00 · Building a ship from shipwrecks / Đóng tàu từ những con tàu đắm
+- P090 AI_STILL · The covered stone food pit from before, now with several hands resting on its edge
+- P091 AI_STILL · Eighteen bowls and shells of mixed shape set in a loose circle
+- P092 AI_STILL · Three men crouch over lines drawn in black sand, the others standing behind them
+- P093 AI_STILL · Men carry stone and driftwood up a path toward a low shelter
+- P094 AI_STILL · A line of men dig a shallow basin in rocky ground, passing stones by hand
+- P095 AI_STILL · One white shell full of water on a flat stone
+- G12 GRAPHIC · One simple figure with a small cup in each hand. Rain fills both cups, then stops
+- G13 GRAPHIC · Eighteen simple figures around a wide basin. The basin fills and stays full after the rain stops
+- P096 AI_STILL · The finished pond under a clear sky, reflecting clouds, several men drinking at its edge
+- [PAUSE 1.5s] Giữ P096
+- Nguồn: KTB WJ
 
-### C26 · 00:10:00.565 – 00:10:32.103
+## 09:54 · Đóng tàu từ những con tàu đắm
 
-- Nguồn: A C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 7,000 SHIPS A YEAR • NONE HERE • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Coastline of Japan with a dense line of ship marks along the shore, one empty dot far to the south • *Schematic • not to scale unless stated*
-  - AI_STILL • A figure sitting on a lookout rock above an empty sea, seen from far behind • *Reconstruction*
+### C27 · 09:54 – 10:19
 
-**EN** They waited for a passing ship. Years went by. None came. That sounds strange, because Japan's seas were crowded. In that century, something like seven thousand ships a year sailed into Edo, the city we call Tokyo. But every one of them hugged the coast. Nobody sailed out here on purpose. The only way a ship ever reached this island was by being broken.
+**EN** Think back to the twenty men who got away in 1739. A small boat had come to them. Chōhei's group had a shipbuilder and a set of tools. If they wanted a boat, they'd have to build it. Look around the island and you'll see why that might have sounded ridiculous.
 
-**VI** Họ chờ một con tàu đi ngang. Nhiều năm trôi qua. Không có chiếc nào. Nghe thật lạ, vì biển Nhật khi ấy rất đông tàu. Thời đó, mỗi năm có chừng bảy nghìn chuyến tàu vào Edo, tức Tokyo ngày nay. Nhưng tất cả đều men theo bờ. Chẳng ai cố ý đi ra đây. Cách duy nhất để một con tàu tới được hòn đảo này là khi nó đã hỏng.
+**VI** Hãy nhớ lại hai mươi người đã thoát khỏi đảo năm 1739. Họ may mắn có sẵn một chiếc thuyền nhỏ. Nhóm Chōhei có một người từng đóng tàu và một bộ dụng cụ. Muốn có thuyền, họ phải tự đóng. Chỉ cần nhìn quanh đảo, bạn sẽ hiểu vì sao ý định ấy nghe có vẻ viển vông.
 
-### C27 · 00:10:32.103 – 00:10:49.795
+- P097 AI_STILL · The 1739 boat with twenty men, small on the water
+- P098 AI_STILL · Hands close around a chisel and a wooden mallet
+- P099 AI_STILL · The shipbuilder draws a hull shape in black sand with a stick
+- P100 AI_STILL · Bare black slopes in every direction, not one tree
+- [PAUSE 2s] Giữ P100
+- Nguồn: LTQG KTB
 
-- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO TREES • BUILD A BOAT • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Bare volcanic slope from edge to edge, not a single tree • *Reconstruction*
-  - AI_STILL • A hand draws the outline of a boat in black sand with a stick • *Reconstruction*
+### C28 · 10:19 – 10:37
 
 **EN** So here's the problem they set themselves, and I'd like you to try it. You need to build a boat that can cross open ocean. The island has no trees. What would you use?
 
 **VI** Vậy đây là bài toán họ đặt ra cho mình, và tôi muốn bạn thử giải. Bạn cần đóng một con thuyền vượt được biển khơi. Trên đảo không có cây. Bạn sẽ dùng gì?
 
-### C28 · 00:10:49.795 – 00:11:22.218
+- P101 AI_STILL · Men stand around the hull drawing in the sand, nobody speaking
+- P102 AI_STILL · Heavy open-ocean swell beyond the black headland
+- P103 AI_STILL · A chisel and saw lie on bare rock with no wood anywhere near them
+- [PAUSE 2s] Giữ P103
+- Nguồn: —
 
-- Nguồn: W A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: FIVE YEARS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • First light on a wet black shore, one plank rolling in the foam • *Reconstruction*
-  - AI_STILL • A wave slides back and leaves a long broken timber on the rocks • *Reconstruction*
-  - AI_STILL • A growing stack of mismatched planks above the tide line • *Reconstruction*
+### C29 · 10:37 – 11:02
 
-**EN** They made up their minds around 1792. Then it took five years. Think what that did to the weather. Before, a storm was the thing that had ruined their lives. Now, the morning after a storm, somebody would be down on the rocks before it was fully light, looking to see what it had brought. A bad night at sea had become the only lumberyard they had.
+**EN** Start with the very ships that stranded you. Take them apart. Save the sound planks. Then walk the shore for driftwood and pieces of other wrecks. A plank you could lift with one hand might once have been part of a ship big enough to carry a whole cargo of rice.
 
-**VI** Họ quyết định vào khoảng năm 1792. Rồi mất năm năm. Hãy nghĩ xem điều đó làm thời tiết khác đi thế nào. Trước kia, bão là thứ đã phá nát đời họ. Giờ thì sáng hôm sau cơn bão, trời chưa tỏ đã có người xuống bãi đá, xem nó mang gì tới. Một đêm biển động đã thành cái kho gỗ duy nhất họ có.
+**VI** Hãy bắt đầu từ chính những con tàu đã khiến bạn mắc kẹt ở đây. Tháo chúng ra. Giữ lại những tấm ván còn tốt. Rồi đi dọc bờ tìm gỗ trôi và mảnh vỡ của những con tàu khác. Một tấm ván bạn có thể nhấc bằng một tay có khi từng thuộc về một con tàu chở cả khoang gạo.
 
-### C29 · 00:11:22.218 – 00:11:40.333
+- P104 AI_STILL · Close along the side of a stranded hull, sound planks between broken ones
+- P105 AI_STILL · Two men lever a long plank free from a hull rib with a wooden bar
+- P106 AI_STILL · Three men search the tide line of black sand, one carrying a short board
+- V10 AI_VIDEO · Wet hands grip a weathered plank and pull it out of the foam onto black sand
+- P107 AI_STILL · The plank lies on the sand, old nail holes and a worn joint visible in its edge
+- [PAUSE 1.5s] Giữ P107
+- Nguồn: KTB
 
-- Nguồn: A C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: DRIFTWOOD + WRECKAGE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • Two men lift a long weathered plank out of the surf and carry it up the black beach • *Reconstruction*
-  - AI_STILL • A slowly growing stack of mismatched planks under a rock overhang • *Reconstruction*
+### C30 · 11:02 – 11:23
 
-**EN** You'd use the only thing the sea ever brought you. Wrecks. They walked the shore and picked up planks, one at a time. Driftwood. Pieces of their own ships. Pieces of ships whose crews nobody remembered.
+**EN** Think what that does to the morning after a storm. You used to look out to sea, hoping for a sail. Now you look down, at the tide line. A bad night at sea had become the only lumberyard they had.
 
-**VI** Bạn sẽ dùng thứ duy nhất mà biển từng mang tới. Xác tàu. Họ đi dọc bờ, nhặt từng tấm ván một. Gỗ trôi. Mảnh vỡ từ chính tàu của họ. Mảnh vỡ của những con tàu mà không còn ai nhớ thủy thủ là ai.
+**VI** Hãy nghĩ xem điều đó làm buổi sáng sau cơn bão khác đi thế nào. Trước đây, bạn nhìn ra biển, mong một cánh buồm. Giờ bạn nhìn xuống vệt nước triều. Một đêm biển động đã trở thành bãi gỗ duy nhất họ có.
 
-### C30 · 00:11:40.333 – 00:12:00.718
+- P108 AI_STILL · Dawn after a storm, heavy surf still running, sky clearing
+- P109 AI_STILL · A man on the ridge with one hand shading his eyes toward an empty horizon
+- P110 AI_STILL · The same man bends to turn over a board in the seaweed line
+- P111 AI_STILL · Dozens of washed-up boards sorted into rough stacks above the tide
+- [PAUSE 1.5s] Giữ P111
+- Nguồn: —
 
-- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NAILS FROM SCRAP IRON • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • A hammer strikes a glowing nail on a flat stone, sparks scatter • *Reconstruction*
-  - AI_STILL • A patchwork sail of worn cloth spread over rock, hands stitching • *Reconstruction*
+### C31 · 11:23 – 12:04
 
-**EN** Planks need nails. Another man had worked as a blacksmith. They built bellows. They collected every scrap of old iron, melted it down in a fire on a volcano, and hammered out new nails. For a sail, they sewed together their clothes.
+**EN** Now lay two planks side by side. How do you hold them together? A man in the group had worked as a blacksmith. They made bellows and gathered scraps of iron. Think about the hands that picked up a useless piece of metal on the beach. A few steps down the line, another pair of hands could turn it into a nail. Then came the sail. Take a look at the clothes you're wearing. How much of a sail could you make out of them? They stitched their clothes together.
 
-**VI** Có ván thì phải có đinh. Một người khác từng làm thợ rèn. Họ làm ống bễ. Họ gom từng mẩu sắt cũ, nung trên bếp lửa giữa đảo núi lửa, rồi rèn thành đinh mới. Còn buồm, họ khâu từ quần áo của chính mình.
+**VI** Đặt hai tấm ván cạnh nhau. Lấy gì ghép chúng lại? Trong nhóm có người từng làm thợ rèn. Họ làm ống bễ rồi gom sắt vụn. Hãy hình dung một bàn tay nhặt mẩu kim loại tưởng như vô dụng trên bờ. Qua tay người khác, nó có thể trở thành một chiếc đinh. Rồi đến buồm. Thử nhìn bộ quần áo bạn đang mặc xem. Từng ấy vải đủ làm được bao nhiêu phần của một cánh buồm? Họ đã khâu quần áo lại với nhau.
 
-### C31 · 00:12:00.718 – 00:12:26.218
+- P112 AI_STILL · Two old planks laid edge to edge on stone, a dark gap between them
+- P113 AI_STILL · A broad-shouldered man feeds a small charcoal fire between stones
+- P114 AI_STILL · Hands press a rough homemade box bellows, embers brighten
+- P115 AI_STILL · Rusted ship nails, a broken anchor fluke and iron strips in a heap on canvas
+- P116 AI_STILL · A hand lifts a bent rusted nail out of wet black sand
+- P117 AI_STILL · A hammer rests on a glowing straightened nail on an anvil stone
+- P118 AI_STILL · A bare wooden pole lies beside a pile of worn patched jackets
+- P119 AI_STILL · One small worn indigo jacket spread flat on black rock with its sleeves open
+- P120 AI_STILL · Men sit in a row sewing many different patched garments into one wide sheet
+- Nguồn: KTB WJ
 
-- Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 30 FEET LONG • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • The patched hull complete on a high rock shelf far above the sea • *Reconstruction*
-  - GRAPHIC • Side view of the island slope, boat on top, water below, solid rock between • *Schematic • not to scale unless stated*
+### C32 · 12:04 – 12:30
 
 **EN** It took years. Four men died before it was done. The survivors kept going. By the end, the boat was about thirty feet long. And it was sitting in the wrong place. They'd built it up on high ground, so the waves couldn't take it. Now they had to get it down.
 
 **VI** Việc đó mất nhiều năm. Bốn người qua đời trước khi thuyền xong. Những người còn lại vẫn làm tiếp. Cuối cùng, con thuyền dài khoảng chín mét. Và nó nằm sai chỗ. Họ đã đóng nó trên cao để sóng không cuốn mất. Giờ họ phải đưa nó xuống.
 
-### C32 · 00:12:26.218 – 00:12:51.718
+- P121 AI_STILL · Bare hull ribs on the ridge, weathered, with a season's grass around the props
+- P122 AI_STILL · Four low stone mounds on the windward ledge, the hull behind them out of focus
+- P123 AI_STILL · A hand fits one more plank against the ribs
+- G14 GRAPHIC · Side outline of the finished boat with a standing figure for scale and a bar beneath it
+- P124 AI_STILL · The finished boat stands high on the ridge, the sea far below it
+- P125 AI_STILL · Storm waves break white far below the ridge, short of the props under the hull
+- P126 AI_STILL · Men lay their palms on the hull and look down the slope
+- [PAUSE 1.5s] Giữ P126
+- Nguồn: KTB WJ
 
-- Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: STAY? • OR GO? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • The unfinished hull against an evening sky, several men sitting apart from it with their backs turned • *Reconstruction*
+### C33 · 12:30 – 12:55
 
-**EN** There was a harder question than how to build it. Whether to get in. They'd all been in small boats in open water. They knew exactly how that ended. The rock was a bad place, but it was a place. Then again, they'd been waiting for years, and no ship had come.
+**EN** Would you get in? On the island, you know where the water is. You know when the birds come back. In that boat, one bad seam could put the sea at your feet. And the only way to find out how well she'd hold together was to put her in the water.
 
-**VI** Và có một câu hỏi còn khó hơn chuyện đóng thuyền. Đó là có dám bước lên hay không. Ai trong số họ cũng từng ngồi trên con thuyền nhỏ giữa biển khơi. Họ biết rõ chuyện đó kết thúc ra sao. Tảng đá là chỗ khổ, nhưng nó là một chỗ để đứng. Có điều, ngồi đợi thì mãi chẳng có ai tới.
+**VI** Bạn có dám bước lên không? Ở trên đảo, bạn biết chỗ lấy nước. Biết khi nào chim về. Trên thuyền ấy, chỉ một mối ghép hở cũng đủ để nước biển tràn dưới chân. Mà muốn biết thuyền có trụ được hay không, họ phải đưa nó xuống nước.
 
-### C33 · 00:12:51.718 – 00:13:09.833
+- P127 AI_STILL · View along the inside of the empty boat from the stern, rough patched planks
+- P128 AI_STILL · The quiet pond with a shell beside it
+- P129 AI_STILL · First few albatrosses returning over the ridge
+- P130 AI_STILL · A fingertip runs along a tarred seam and stops at a hairline gap
+- P131 AI_STILL · Men look from the hull on the ridge to the surf below
+- [PAUSE 1.5s] Giữ P131
+- Nguồn: —
 
-- Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: A ROAD THROUGH ROCK • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • Men chisel a wide ramp through black rock, chips flying, sea visible below • *Reconstruction*
-  - AI_STILL • The finished cut in the rock seen from the top, leading down to the water • *Reconstruction*
+### C34 · 12:55 – 13:28
 
-**EN** Between the boat and the water was solid rock. So they took up chisels and cut a road through it. A road about sixteen feet wide, on an island with nobody to use it but them.
+**EN** Between the boat and the water was solid rock. They took up chisels and cut a road through it, about sixteen feet wide. Picture looking down that road from the bow. Every inch of rock you can still see sticking up is a place that could catch the hull on the way down. After years of work, they could lose the boat before it ever touched the sea.
 
-**VI** Giữa con thuyền và mặt nước là đá đặc. Thế là họ cầm đục, mở một con đường xuyên qua đá. Một con đường rộng khoảng năm mét, trên hòn đảo chẳng có ai đi ngoài họ.
+**VI** Giữa con thuyền và mặt nước là nền đá cứng. Họ cầm đục khoét một con đường rộng gần năm mét. Thử đứng ở mũi thuyền nhìn xuống con đường ấy. Mỗi mỏm đá còn nhô lên đều có thể mắc vào thân thuyền lúc đưa xuống. Bao nhiêu năm công sức có thể tiêu tan khi con thuyền còn chưa chạm nước biển.
 
-### C34 · 00:13:09.833 – 00:13:43.641
+- P132 AI_STILL · A solid shoulder of black rock blocks the way from the hull to the water
+- V11 AI_VIDEO · Men swing mallets onto chisels and split black rock, chips jumping, the sea visible below them
+- P133 AI_STILL · View from the bow down a rough cut road to white water
+- P134 AI_STILL · A low spur of rock still stands up in the floor of the cut
+- P135 AI_STILL · The boat sits at the top of the cut on log rollers, ropes tight
+- [PAUSE 1.5s] Giữ P135
+- Nguồn: KTB WJ
 
-- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 14 PEOPLE • 30 FEET • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Top view of a thirty-foot hull with fourteen equal spaces marked • *Schematic • not to scale unless stated*
-  - AI_STILL • Rough hand-forged nails laid out on a plank, no two alike • *Reconstruction*
+### C35 · 13:28 – 13:56
 
-**EN** Thirty feet. That's a little shorter than a school bus. Now put fourteen people in it, with water, with dried meat, with everything they owned. Divide it up, and each of them got about two feet. They'd be crossing nearly two hundred miles of open sea in a boat held together with nails they'd made themselves. If one plank had a crack in it, they'd find out in the middle.
+**EN** Try packing that boat. Fourteen adults. Water for the crossing. Food for a voyage whose length you can only guess. Every extra jar of water adds weight. Leave it on the beach, and what happens if the wind dies? And there was one thing they chose to leave behind. The very thing that had made the voyage possible.
 
-**VI** Chín mét. Ngắn hơn chiếc xe buýt một chút. Giờ xếp mười bốn người lên đó, thêm nước, thịt khô, và mọi thứ họ có. Chia đều ra, mỗi người được chừng sáu tấc. Họ sẽ vượt gần ba trăm cây số biển khơi trên con thuyền ghép bằng những chiếc đinh tự rèn. Nếu có tấm ván nào nứt, họ sẽ chỉ biết khi đang ở giữa biển.
+**VI** Thử xếp đồ lên thuyền xem. Mười bốn người lớn. Nước uống. Thức ăn cho một chuyến đi chưa biết kéo dài bao lâu. Thêm một vò nước là thuyền nặng thêm. Nhưng nếu để nó trên bờ mà ra khơi gặp lặng gió thì sao? Và có một thứ họ quyết định để lại. Chính thứ đã giúp họ có được con thuyền.
 
-## 13:43 · What they left behind / Thứ họ để lại
+- P136 AI_STILL · Fourteen people stand beside the hull, more than it seems able to hold
+- P137 AI_STILL · Mixed jars and sealed containers of water in a tight row
+- P138 AI_STILL · A jar passes from one pair of hands to another over the rail, the hull rocks lower
+- P139 AI_STILL · One jar left alone on wet black sand, flat calm sea beyond
+- P140 AI_STILL · A man turns away from the boat carrying a wrapped bundle uphill
+- [PAUSE 1.5s] Giữ P140
+- Nguồn: —
 
-### C35 · 00:13:43.641 – 00:14:16.064
+## 13:56 · Thứ họ để lại
 
-- Nguồn: A • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: JUNE 1797 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Hands place wrapped tools and a wooden tablet with indistinct marks on a cave ledge • *Reconstruction*
-  - AI_VIDEO • The patched boat slides down the rock cut and meets the first wave • *Reconstruction*
+### C36 · 13:56 – 14:14
 
-**EN** In June of 1797, fourteen people pushed off from the island. Chōhei had been there for more than twelve years. But before they left, they did one more thing. They put a set of tools in a cave. They left a small model of the boat. And they left a wooden marker telling the story, so whoever washed up next would know it could be done.
+**EN** Their tools. Later accounts say they put a whole set in a cave, along with a record of what they'd learned about staying alive here. Outside, they put up a sign telling people where to look.
 
-**VI** Tháng Sáu năm 1797, mười bốn người đẩy thuyền rời đảo. Chōhei đã ở đó hơn mười hai năm. Nhưng trước khi đi, họ làm thêm một việc. Họ đặt một bộ dụng cụ trong hang. Họ để lại một mô hình nhỏ của con thuyền. Và họ dựng một tấm gỗ ghi lại câu chuyện, để ai dạt vào sau này biết rằng chuyện đó làm được.
+**VI** Bộ dụng cụ. Các tài liệu về sau kể rằng họ cất cả bộ trong hang, cùng những ghi chép về cách sống sót trên đảo. Bên ngoài, họ dựng biển chỉ chỗ tìm.
 
-### C36 · 00:14:16.064 – 00:14:51.795
+- P141 AI_STILL · Saw, plane, chisels and bellows laid in order on a dry cave shelf
+- P142 AI_STILL · Hands place a flat wooden tablet beside the tools, its marks too soft to read
+- P143 AI_STILL · A rough wooden post with a plain arrow board stands beside the cave mouth
+- [PAUSE 1.5s] Giữ P143
+- Nguồn: KTB WJ
 
-- Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 14 LIVING • 9 CARRIED HOME • Giữ 2.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Nine small cloth-wrapped bundles set side by side in the bottom of a wooden hull • *Reconstruction*
-  - AI_STILL • A quiet temple graveyard under trees on a green island • *Reconstruction*
-  - AI_STILL • The full boat from behind, patched sail rising • *Reconstruction*
+### C37 · 14:14 – 14:40
 
-**EN** There's one more thing I should tell you about what was on that boat. We said fourteen people. Remember how little room there was. About two feet each. And in that space they had also made room for nine who couldn't sit up. Their friends who'd died on the island. They'd gathered the bones. They weren't going to leave anybody there. They were later buried properly, in a temple ground, among people.
+**EN** Who was going to read that sign? Remember the eleven men scrambling over the rocks in 1788. The next crew might come ashore in summer, when the birds were gone. This time there'd be nobody to explain where to find water, or when the birds would come back. So they left instructions.
 
-**VI** Còn một điều nữa về con thuyền ấy mà tôi phải kể với bạn. Ta đã nói mười bốn người. Hãy nhớ lại chỗ ngồi chật thế nào. Mỗi người chừng sáu tấc. Vậy mà trong khoảng ấy, họ còn dành chỗ cho chín người không thể ngồi dậy. Những người bạn đã mất trên đảo. Họ đã gom hài cốt lại. Họ không định bỏ ai ở đó. Về sau, chín người được chôn cất tử tế, trong đất chùa, giữa con người.
+**VI** Ai sẽ đọc tấm biển ấy? Hãy nhớ lại mười một người trèo qua bãi đá năm 1788. Nhóm tiếp theo có thể dạt vào giữa mùa hè, khi chim đã bay đi hết. Lần này chẳng còn ai để hỏi tìm nước ở đâu, bao giờ chim về. Vậy là họ để lại lời chỉ dẫn.
 
-### C37 · 00:14:51.795 – 00:15:08.987
+- P144 AI_STILL · The signpost from behind, facing an empty sea
+- P145 AI_STILL · The 1788 newcomers climbing the rocks, seen again from the ridge
+- P146 AI_STILL · Empty summer shore, no birds, no people
+- P147 AI_STILL · The flat stone where the feathered man used to stand, empty
+- P148 AI_STILL · Late light falls through the cave mouth onto the tools and the tablet
+- [PAUSE 1.5s] Giữ P148
+- Nguồn: —
 
-- Nguồn: N C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: NORTH • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • The patchwork sail fills and the small boat climbs a long swell away from the black island • *Reconstruction*
-  - AI_STILL • The island shrinking behind them, birds still circling it • *Reconstruction*
+### C38 · 14:40 – 15:00
 
-**EN** Then they had to beat the thing that had brought them. The same current. The same wind. A home-made hull with no guarantee it would hold together past the first wave. They headed north.
+**EN** But they didn't leave everything. Men had died on this island. Later accounts say the survivors gathered their bones and took them along. Fourteen living men in a thirty-foot boat, and they found room for the dead.
 
-**VI** Rồi họ phải thắng chính thứ đã đưa họ tới đây. Vẫn hải lưu ấy. Vẫn ngọn gió ấy. Và một thân thuyền tự đóng, chẳng có gì bảo đảm nó sẽ không vỡ ngay sau con sóng đầu tiên. Họ hướng về phía bắc.
+**VI** Nhưng họ không để lại tất cả. Đã có người chết trên đảo này. Các tài liệu về sau kể rằng những người còn sống gom hài cốt của họ mang theo. Mười bốn người sống trên con thuyền dài chín mét, vậy mà họ vẫn tìm được chỗ cho người đã khuất.
 
-### C38 · 00:15:08.987 – 00:15:38.179
+- P149 AI_STILL · The low stone mounds on the ledge, some stones already lifted aside with care
+- P150 AI_STILL · Two men stand with heads bowed beside the stones
+- P151 AI_STILL · Hands tie a plain cloth around a small wrapped bundle. Nothing inside is visible
+- P152 AI_STILL · Wrapped bundles rest in the middle of the narrow hull, men's knees drawn in around them
+- [PAUSE 2.5s] Giữ P152
+- Nguồn: YAM WJ
 
-- Nguồn: C N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE BLACK RAPIDS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Chain of islands north of Torishima with the current narrowing between two of them • *Schematic • not to scale unless stated*
-  - AI_VIDEO • Dark water races and folds into a line of standing waves beside a rock • *Reconstruction*
+### C39 · 15:00 – 15:23
 
-**EN** And reaching other people didn't mean they were safe. The nearest settled islands sit beside a gap in the sea floor where the whole Black Stream squeezes through. Sailors called it the black rapids. In 1644 a government envoy had drowned there. Officials with proper ships were afraid of that water. These men had to face it after everything else.
+**EN** In 1797, all fourteen survivors put to sea. Chōhei had spent more than twelve years on Torishima. The first time he'd left home, he'd been on a short trip along the coast. Now he was heading north across open water under a sail pieced together from clothes.
 
-**VI** Và gặp được người khác chưa có nghĩa là an toàn. Những đảo có dân gần nhất nằm cạnh một khe hẹp dưới đáy biển, nơi cả dòng Hắc Lưu dồn qua. Thủy thủ gọi đó là ghềnh đen. Năm 1644, một sứ giả của chính quyền đã chết đuối ở đó. Quan lại đi tàu tử tế còn sợ vùng nước ấy. Những người này phải đối mặt với nó sau tất cả mọi chuyện.
+**VI** Năm 1797, cả mười bốn người còn sống cùng ra khơi. Chōhei đã ở Torishima hơn mười hai năm. Hồi rời quê, anh chỉ định đi một chuyến ngắn ven bờ. Giờ anh vượt biển về phía bắc dưới cánh buồm chắp bằng quần áo.
 
-### C39 · 00:15:38.179 – 00:16:07.333
+- V12 AI_VIDEO · The patched wooden boat slides down the rock cut on rollers and meets the first wave as men haul and jump aboard
+- V13 AI_VIDEO · A sail stitched from many worn garments snaps open and fills, and the boat leans and begins to move
+- P153 AI_STILL · Chōhei, now in his mid thirties, sits at the stern in his feather coat looking back
+- P154 AI_STILL · The small patched sail alone between sky and sea, the black island low behind
+- [PAUSE 1.5s] Giữ P154
+- Nguồn: KTB CAM
 
-- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: TORISHIMA → HACHIJŌJIMA → EDO • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Route map as separate points only, Torishima, Aogashima, Hachijojima, Edo, no continuous track drawn • *Schematic • not to scale unless stated*
-  - AI_STILL • Fourteen men seen from behind kneeling in a plain official hall, a patched sail folded beside them • *Reconstruction*
+### C40 · 15:23 – 15:46
 
-**EN** It took a few days. After twelve years on that rock, the distance between him and other people turned out to be a few days of sailing. They passed one island and came ashore on the next, Hachijō. Officials there questioned them, and a government ship carried them to the capital for more questions. Then they were allowed to go home.
+**EN** In the National Archives of Japan, there's an account of this voyage from the last of the three crews. Six men. When they first came ashore, they found twelve people already living there. Now, in the record of the journey out, there's a new island name. Aogashima.
 
-**VI** Mất vài ngày. Sau mười hai năm trên tảng đá ấy, khoảng cách giữa anh và những con người khác hóa ra chỉ là vài ngày đi thuyền. Họ đi ngang một hòn đảo rồi lên bờ ở hòn đảo kế tiếp, Hachijō. Quan lại ở đó hỏi cung họ, rồi một con tàu của chính quyền đưa họ về kinh đô để hỏi tiếp. Sau đó họ được phép về nhà.
+**VI** Lưu trữ Quốc gia Nhật Bản có một bản tường thuật chuyến đi của nhóm tới sau cùng trong ba nhóm. Sáu người. Khi lên bờ, họ gặp mười hai người đã sống ở đó. Giờ đây, trong ghi chép về chuyến đi rời đảo, xuất hiện tên một hòn đảo khác. Aogashima.
 
-### C40 · 00:16:07.333 – 00:16:36.225
+- A02 ARCHIVE · Map of Torishima by Sō Han from the account given by the Sumiyoshi-maru crew, National Archives of Japan, digital exhibition page 03, item 7
+- P155 AI_STILL · Six men on the shore look up at twelve waiting on the slope
+- G15 GRAPHIC · Dark map with Torishima lit at the bottom. A second island name appears to the north
+- [PAUSE 1.5s] Giữ G15
+- Nguồn: LTQG
 
-- Nguồn: J A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHERE HAVE YOU BEEN? • Giữ 1.2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • An official's low writing desk with a brush and stacked pages, a feather garment folded in front of it • *Reconstruction*
-  - ARCHIVE • Page from the castaway records, National Archives of Japan digital exhibition • *Archive • verify original and credit before use*
+### C41 · 15:46 – 16:05
 
-**EN** Why all the questions? Because Japan was closed. Going abroad was forbidden, and anybody who came back from the sea had to explain exactly where he'd been and whom he'd met. So their first long conversation with the world, after all those years, was an interrogation. We should be grateful for it. It's one reason we know any of this.
+**EN** It had taken them years to build the boat. It took them just days to reach Aogashima. From there they went on to Hachijō. Officials questioned them, then sent them aboard a government vessel to Edo, the city we now call Tokyo.
 
-**VI** Vì sao hỏi nhiều vậy? Vì Nhật Bản lúc ấy đóng cửa. Ra nước ngoài là điều cấm, và ai từ biển trở về đều phải khai rõ mình đã ở đâu, gặp ai. Vậy là cuộc trò chuyện dài đầu tiên của họ với thế giới, sau ngần ấy năm, là một buổi thẩm vấn. Ta nên biết ơn điều đó. Nhờ vậy mà ta mới biết chuyện này.
+**VI** Họ mất nhiều năm đóng thuyền. Vậy mà chỉ mất vài ngày để tới Aogashima. Từ đó họ đi tiếp đến Hachijō. Quan chức ở đây thẩm vấn họ rồi đưa họ lên tàu của chính quyền tới Edo, tức Tokyo ngày nay.
 
-### C41 · 00:16:36.225 – 00:16:53.494
+- P156 AI_STILL · The patched sail close under a steep green island
+- P157 AI_STILL · Fourteen thin, sunburned men stare at trees
+- G16 GRAPHIC · Four place names light in order: Torishima, Aogashima, Hachijō, Edo. No line joins them
+- P158 AI_STILL · Officials sit behind low writing desks while ragged men kneel on mats, seen from behind
+- P159 AI_STILL · A larger, well-kept coastal vessel with a clean square sail enters a wide bay
+- Nguồn: LTQG KTB
 
-- Nguồn: A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 13 YEARS • Giữ 2.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • A man seen from behind stops at the edge of a village courtyard where people in mourning clothes turn around • *Reconstruction*
-  - AI_STILL • The courtyard still, incense smoke rising, faces turned toward the gate and softened by distance • *Reconstruction*
+### C42 · 16:05 – 16:27
 
-**EN** Chōhei walked into his village in January of 1798. The story told there is that people had gathered that day for a memorial service. It was the thirteenth-year service. For him.
+**EN** In Edo they had to tell their story again. How do you explain where you've been for twelve years? Where would you begin? With the storm? With the men who died? Eventually the questioning ended. Each man was allowed to go back to his own village.
 
-**VI** Chōhei bước vào làng mình vào tháng Một năm 1798. Người ở đó kể lại rằng hôm ấy dân làng đang tụ họp để làm lễ giỗ. Lễ giỗ năm thứ mười ba. Của anh.
+**VI** Tới Edo, họ lại phải kể đầu đuôi câu chuyện. Làm sao giải thích mình đã ở đâu suốt mười hai năm? Bạn sẽ bắt đầu từ đâu? Từ trận bão? Từ những người đã mất? Rồi cuộc thẩm vấn cũng kết thúc. Ai nấy được phép trở về quê.
 
-### C42 · 00:16:53.494 – 00:17:15.302
+- P160 AI_STILL · A plain interview room in Edo, brush and paper ready, morning light through paper screens
+- P161 AI_STILL · A kneeling man opens his mouth to speak and stops, seen from the side in shadow
+- P162 AI_STILL · A drop of ink spreads on wet paper like dark water
+- P163 AI_STILL · Empty places on the mats beside the kneeling men
+- P164 AI_STILL · A screen slides open on a sunlit street
+- P165 AI_STILL · Men bow to one another at a fork in a country road
+- Nguồn: —
 
-- Nguồn: A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: “UNINHABITED ISLAND” • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - ARCHIVE • Photograph of the Chōhei statue and gravestone in Kōnan, Kōchi Prefecture • *Archive • verify original and credit before use*
-  - AI_STILL • An older man seen from behind telling a story to children by a hearth • *Reconstruction*
+### C43 · 16:27 – 16:45
 
-**EN** He was thirty-seven. The lord of his province let him take a family name, which ordinary sailors didn't have. He married. He had children. And he made his living telling people what had happened. Everyone had a nickname for him. It means "uninhabited island."
+**EN** By the time Chōhei reached his village, it was 1798. There's a story still told back home about the day he arrived. People had already gathered for a memorial service. The thirteenth-year service. For him.
 
-**VI** Năm đó anh ba mươi bảy tuổi. Lãnh chúa cho phép anh mang họ, thứ mà thủy thủ thường dân không có. Anh lấy vợ. Anh có con. Và anh kiếm sống bằng cách kể lại chuyện đã xảy ra. Người ta đặt cho anh một biệt danh. Nghĩa của nó là “đảo hoang”.
+**VI** Khi Chōhei về tới làng thì đã sang năm 1798. Ở quê anh, người ta vẫn kể rằng hôm ấy dân làng đã tề tựu làm lễ tưởng niệm năm thứ mười ba. Cho chính anh.
 
-## 17:15 · The next men ashore / Những người tới sau
+- P166 AI_STILL · A thin traveler walks a winter road toward a coastal village in Tosa
+- P167 AI_STILL · Low temple bell and a wisp of incense in a farmhouse courtyard
+- V14 AI_VIDEO · A mourner in plain dark clothes turns around, sees someone at the gate and slowly lowers his hands
+- P168 AI_STILL · The traveler stands at the gate, the gathering all turned toward him, the small altar between them
+- [PAUSE 2.5s] Giữ P168
+- Nguồn: KTB WJ
 
-### C43 · 00:17:15.302 – 00:17:37.271
+### C44 · 16:45 – 17:07
 
-- Nguồn: M C • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 1841 • 143 DAYS • Giữ 1.2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Five thin figures on the cliff waving cloth at a distant three-masted whaling ship • *Reconstruction*
+**EN** In his village, Chōhei came to be known by a nickname that meant “uninhabited island.” It's carved on his gravestone. But there's something missing from the story of his homecoming. Back on Torishima, who would be there to show the next crew how to survive?
 
-**EN** The island wasn't finished. The current kept bending south. In 1841, a boy of fourteen and four fishermen were thrown onto the same rock. They lasted a hundred and forty-three days. Then a ship appeared, and this one wasn't wrecked. It was an American whaler.
+**VI** Ở quê nhà, Chōhei được gọi bằng một biệt danh có nghĩa là “đảo hoang”. Biệt danh ấy được khắc trên bia mộ anh. Nhưng chuyện anh trở về vẫn để ngỏ một câu hỏi. Ở Torishima, ai sẽ chỉ cho những người dạt vào sau cách sống sót?
 
-**VI** Hòn đảo vẫn chưa dừng lại. Hải lưu vẫn tiếp tục uốn về nam. Năm 1841, một cậu bé mười bốn tuổi và bốn ngư dân bị ném lên chính tảng đá này. Họ cầm cự được một trăm bốn mươi ba ngày. Rồi một con tàu xuất hiện, và lần này nó không bị đắm. Đó là một tàu săn cá voi của Mỹ.
+- P169 AI_STILL · An old man sits telling a story to children on a wooden step, seen from behind
+- P170 AI_STILL · A weathered gravestone in grass near the sea, its lettering turned away and out of focus
+- P171 AI_STILL · The man's hand rests on a folded coat of old feathers
+- P172 AI_STILL · The cave mouth and leaning signpost on the empty island
+- [PAUSE 1.5s] Giữ P172
+- Nguồn: KTB
 
-### C44 · 00:17:37.271 – 00:17:54.886
+## 17:07 · Những người tới sau
 
-- Nguồn: M • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: MANJIRŌ • Giữ 1 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - ARCHIVE • Portrait or document of Nakahama Manjirō from a public-domain collection • *Archive • verify original and credit before use*
-  - AI_STILL • A whaling ship approaching a New England harbor at dusk • *Reconstruction*
+### C45 · 17:07 – 17:21
 
-**EN** That boy was Manjirō. He went to Massachusetts, learned English, and later helped Japan talk to the United States. One of the most famous journeys between the two countries began with a wreck on this island.
+**EN** Seventy years later, in the spring of 1868, an American ship approached Torishima. Its crew spotted the remains of a wreck. Then they found seven men alive.
 
-**VI** Cậu bé đó là Manjirō. Cậu tới Massachusetts, học tiếng Anh, và sau này giúp Nhật Bản nói chuyện với nước Mỹ. Một trong những hành trình nổi tiếng nhất giữa hai đất nước bắt đầu từ một vụ đắm tàu trên đảo này.
+**VI** Khoảng bảy mươi năm sau, vào mùa xuân năm 1868, một con tàu Mỹ tới gần Torishima. Thủy thủ đoàn phát hiện một xác tàu. Rồi họ tìm thấy bảy người còn sống.
 
-### C45 · 00:17:54.886 – 00:18:19.463
+- P173 AI_STILL · A three-masted American whaling bark approaches the black island in spring light
+- P174 AI_STILL · Sailors at the rail look at broken timbers on the rocks through a brass telescope
+- P175 AI_STILL · Seven thin men stand together on the slope, one raising an arm
+- [PAUSE 1.5s] Giữ P175
+- Nguồn: CAM
 
-- Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 6 CREWS LEFT RECORDS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • A lantern moves along a carved rock wall, revealing niches with flat stones inside • *Reconstruction*
-  - AI_STILL • Close view of flat stones with worn indistinct marks in a niche • *Reconstruction*
+### C46 · 17:21 – 17:39
 
-**EN** In 1868, another American captain climbed the island. He found rooms cut into the rock, with fireplaces and bunks. And in the walls, small niches, each one holding flat stones with writing on them. A Japanese man with him read them out. They were records left by six different crews.
+**EN** The men had been there for eighteen months. Captain Nye followed them up the valley. Cut into the rock were shelters with fireplaces and bunks. And there, among the shelters, was something we've seen before.
 
-**VI** Năm 1868, một thuyền trưởng Mỹ khác leo lên đảo. Ông thấy những căn phòng khoét trong đá, có bếp lửa và chỗ ngủ. Và trên vách là những hốc nhỏ, mỗi hốc đặt những phiến đá phẳng có chữ viết. Một người Nhật đi cùng đọc lên cho ông nghe. Đó là ghi chép do sáu đoàn thủy thủ khác nhau để lại.
+**VI** Họ đã ở đó mười tám tháng. Thuyền trưởng Nye theo chân họ ngược lên thung lũng. Trong vách đá là những chỗ trú có bếp lửa và giường nằm. Và ở đó, giữa những chỗ trú ấy, là thứ ta từng thấy.
 
-### C46 · 00:18:19.463 – 00:18:51.925
+- P176 AI_STILL · Seven castaways in worn mixed clothing stand in front of the ship's officer
+- P177 AI_STILL · An officer in a dark coat walks up a narrow black valley behind the castaways, seen from behind
+- P178 AI_STILL · Low doorways cut in a rock face, a fireplace and plank bunks visible inside
+- P179 AI_STILL · Something small and white catches the light on the shelter floor
+- [PAUSE 1.5s] Giữ P179
+- Nguồn: CAM
 
-- Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 1868 • SEVEN ALIVE • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Hundreds of large eggshells standing in rows in a rock-cut room, water glinting in each • *Reconstruction*
-  - AI_STILL • Seven distant figures on a ridge wave toward a whaling bark offshore • *Reconstruction*
+### C47 · 17:39 – 18:03
 
-**EN** That Japanese man? He'd just been rescued. The American ship had come looking for bird droppings to sell as fertilizer. Instead, its crew found seven living people. They'd been there about eighteen months, eating albatross and limpets. And next to their shelters stood hundreds of eggshells, filled with water and oil. Seventy years after Chōhei sailed away, the same trick was still keeping people alive.
+**EN** Eggshells. Hundreds of them. Some held water, others oil. We don't know who taught these men to save the shells, or whether they worked it out for themselves. But once again, people owed their lives to the birds. Within a few decades, those birds would be in trouble.
 
-**VI** Còn người Nhật ấy? Ông vừa mới được cứu. Con tàu Mỹ tới đây để tìm phân chim bán làm phân bón. Thay vào đó, thủy thủ thấy bảy người còn sống. Họ đã ở đó khoảng mười tám tháng, ăn hải âu và ốc bám đá. Cạnh chỗ ở của họ là hàng trăm vỏ trứng, đựng nước và dầu. Bảy mươi năm sau khi Chōhei rời đi, vẫn mẹo ấy, vẫn giữ người ta sống.
+**VI** Vỏ trứng. Hàng trăm chiếc. Có chiếc đựng nước, có chiếc đựng dầu. Ta không biết ai đã chỉ họ giữ lại vỏ trứng, hay họ tự tìm ra cách ấy. Một lần nữa, con người lại sống được nhờ đàn chim. Chỉ vài chục năm sau, chính đàn chim ấy lâm nguy.
 
-## 18:51 · The debt / Món nợ
+- P180 AI_STILL · Hundreds of white eggshells stand upright on the floor and ledges of the rock shelter
+- P181 AI_STILL · Two shells side by side, one with clear water and one with dark amber oil
+- P182 AI_STILL · A castaway's hand sets one more shell upright, the same gesture as in C14
+- P183 AI_STILL · Albatrosses nest just outside the shelter, a man passing carefully between them
+- P184 AI_STILL · The colony at dusk, birds as pale shapes against black rock
+- [PAUSE 2s] Giữ P184
+- Nguồn: CAM
 
-### C47 · 00:18:51.925 – 00:19:28.502
+## 18:03 · Món nợ
 
-- Nguồn: N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 400,000 A YEAR • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Small rail track running across a black slope scattered with white feathers • *Reconstruction*
-  - AI_STILL • Bales of white down stacked on a rough pier • *Reconstruction*
-  - GRAPHIC • Yearly count rising to nearly 400,000 birds • *Schematic • not to scale unless stated*
+### C48 · 18:03 – 18:32
 
-**EN** Then people came on purpose. Not for shelter. For feathers. Albatross down sold well in Europe. By 1900 about three hundred people lived on the island just to collect it. There was a school. There were rails to haul the bodies. From around 1890, close to four hundred thousand birds were killed here every year. Remember what these birds were like. They'd never learned to be afraid of us. You could walk right up to one.
+**EN** This time people came to Torishima to make money. There was a market for feathers, and millions of short-tailed albatrosses were killed. Then, in 1902, the volcano erupted. All a hundred and twenty-five people living there died. Think what an eruption like that could do to a bird that nested in such numbers on a single island.
 
-**VI** Rồi người ta tới đây có chủ đích. Không phải để trú. Để lấy lông. Lông tơ hải âu bán rất được ở châu Âu. Tới năm 1900, khoảng ba trăm người sống trên đảo chỉ để làm việc ấy. Có trường học. Có đường ray để chở xác chim. Từ khoảng năm 1890, mỗi năm gần bốn trăm nghìn con bị giết ở đây. Hãy nhớ lại loài chim này. Chúng chưa từng học cách sợ chúng ta. Bạn có thể đi thẳng tới bên một con.
+**VI** Lần này người ta đến Torishima để kiếm tiền. Lông chim bán được giá, hàng triệu con hải âu lớn đuôi ngắn bị giết. Rồi năm 1902, núi lửa phun trào. Cả một trăm hai mươi lăm người sống trên đảo đều thiệt mạng. Hãy hình dung một đợt phun trào như thế có thể làm gì với một loài chim tập trung làm tổ đông đến vậy trên cùng một hòn đảo.
 
-### C48 · 00:19:28.502 – 00:19:57.733
+- P185 AI_STILL · Workers in Meiji-era clothes land crates and tools on the black shore
+- P186 AI_STILL · Large stitched sacks with white down showing at the seams, stacked in a shed
+- P187 AI_STILL · A column of dark ash climbs from the crater above a small settlement seen from far out at sea
+- P188 AI_STILL · Ash falls on an empty path with a single abandoned sandal
+- P189 AI_STILL · The buried slope, grey and silent, where the nests had been
+- P190 AI_STILL · One albatross circles above the grey island
+- [PAUSE 2s] Giữ P190
+- Nguồn: NIP
 
-- Nguồn: N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 1902 • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • Dark ash plume over the island seen from far out at sea, no people • *Reconstruction*
-  - AI_STILL • A single albatross on an empty ash slope • *Reconstruction*
+### C49 · 18:32 – 19:00
 
-**EN** By 1902, one expert estimated, five million had been killed. And that same year, the volcano erupted. A hundred and twenty-five people were living there. None of them survived. Nobody has lived on the island since. The bird that had fed all those castaways, that had clothed them, that had held their water, was almost gone from the earth.
+**EN** How do you persuade a seabird to call another island home? In 2008, a team flew ten chicks from Torishima to Mukojima by helicopter. The researchers fed them by hand until the young birds could fly out to sea. Then came the long wait. When the time came to return to land, which island would they choose?
 
-**VI** Theo ước tính của một chuyên gia, tới năm 1902 đã có năm triệu con bị giết. Và đúng năm ấy, núi lửa phun trào. Khi đó có một trăm hai mươi lăm người đang sống trên đảo. Không ai sống sót. Từ đó tới nay không còn ai ở đó. Còn loài chim từng nuôi bao người đắm tàu, từng cho họ áo mặc, từng giữ nước cho họ, thì gần như biến mất khỏi Trái Đất.
+**VI** Làm sao để một con chim biển coi một hòn đảo khác là nhà? Năm 2008, một nhóm nghiên cứu dùng trực thăng đưa mười con chim non từ Torishima tới Mukojima. Họ tự tay cho chúng ăn đến khi chúng có thể bay ra biển. Rồi bắt đầu quãng chờ đợi đằng đẵng. Đến ngày trở lại đất liền, chúng sẽ chọn hòn đảo nào?
 
-### C49 · 00:19:57.733 – 00:20:32.964
+- P191 AI_STILL · A single downy albatross chick sits on grass and looks up
+- V15 AI_VIDEO · Field workers carry ventilated crates across short grass, a chick visible through one opening, a helicopter with slowing rotor beyond
+- P192 AI_STILL · A gloved hand offers food to a large downy chick on open grass
+- P193 AI_STILL · A dark young albatross opens long wings into the wind at a cliff edge
+- P194 AI_STILL · Empty grass clifftop with a few painted decoy birds facing the sea
+- G17 GRAPHIC · Map with two dots, Torishima and Mukojima, and one bird mark waiting out at sea between them
+- [PAUSE 2s] Giữ G17
+- Nguồn: NIP YI
 
-- Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 2008 • TEN CHICKS • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_STILL • A pair of gloved hands sets a downy albatross chick into a padded crate beside a helicopter door • *Reconstruction*
-  - AI_STILL • Researchers from behind kneeling on a grassy slope, feeding a large chick • *Reconstruction*
-
-**EN** But a few came back. Japan protected them. And there was one danger left, the oldest one. Nearly the whole species was nesting on a live volcano. So in 2008, scientists tried something. They took ten chicks, put them in a helicopter, and flew them two hundred miles to a safer island. They stayed there and fed them by hand until May, when the chicks were big enough to go to sea.
-
-**VI** Nhưng vài con đã trở lại. Nhật Bản bảo vệ chúng. Và còn một mối nguy, mối nguy cũ nhất. Gần như cả loài đang làm tổ trên một ngọn núi lửa còn hoạt động. Vậy là năm 2008, các nhà khoa học thử một việc. Họ đưa mười chú chim non lên trực thăng, bay ba trăm năm mươi cây số tới một hòn đảo an toàn hơn. Họ ở lại đó đút cho từng con ăn tới tháng Năm, khi chúng đủ lớn để ra biển.
-
-### C50 · 00:20:32.964 – 00:20:58.964
-
-- Nguồn: N • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: PEOPLE CARRIED THE BIRDS • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • An adult albatross with golden head lands and folds its long wings on green grass • *Reconstruction*
-  - AI_STILL • Two albatrosses facing each other on a grassy cliff, a chick between them • *Reconstruction*
+### C50 · 19:00 – 19:26
 
 **EN** Three years later, the first of them found its way back to the new island. In 2016, one of those hand-raised birds hatched a chick of its own there. For two hundred years, the birds had carried people off this rock, one meal at a time. Now people were carrying the birds.
 
-**VI** Ba năm sau, con đầu tiên tìm được đường về hòn đảo mới. Năm 2016, một trong những con chim được nuôi bằng tay ấy đã nở được chim non ở đó. Hãy nghĩ xem điều đó có nghĩa gì với nơi này. Suốt hai trăm năm, lũ chim đã đưa con người rời khỏi tảng đá này, từng bữa ăn một. Giờ tới lượt con người đưa lũ chim đi.
+**VI** Ba năm sau, con đầu tiên tìm được đường về hòn đảo mới. Năm 2016, một con trong đàn chim được nuôi bằng tay năm ấy đã có con ngay trên đảo mới. Suốt hai trăm năm, đàn chim đã nuôi sống những người mắc kẹt ở đây, từng bữa một. Giờ tới lượt con người đưa lũ chim đi.
 
-### C51 · 00:20:58.964 – 00:21:21.733
+- P195 AI_STILL · A young albatross stands on the green clifftop, wings still half folded from landing
+- P196 AI_STILL · Two adult albatrosses stand over one small grey chick on grass
+- P197 AI_STILL · The feathered sailor on the black slope among thousands of birds
+- P198 AI_STILL · Two gloved hands steady a transport crate on a helicopter seat, soft down at the air holes
+- [PAUSE 2s] Giữ P198
+- Nguồn: NIP YI
 
-- Nguồn: N C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 80 OF 98 RESCUED • Giữ 2 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Ninety-eight small figures, eighty stay lit • *Schematic • not to scale unless stated*
-  - AI_STILL • The island at sunset with birds returning • *Reconstruction*
+### C51 · 19:26 – 19:47
 
-**EN** So why did ships keep crashing here? Because a current bent, and boats were built too weak to fight it. That's the science. But of ninety-eight people stranded on this rock, eighty made it home. The sea explains why they arrived. It doesn't explain that.
+**EN** The old records count at least ninety-eight people stranded on Torishima. Eighty made it home. As for Chōhei, think back to the eleven men, then the six. We counted the people who came ashore. Now look at what came ashore with them.
 
-**VI** Vậy vì sao tàu cứ đắm ở đây? Vì một dòng hải lưu đổi hướng, còn tàu thì quá yếu để chống lại nó. Đó là phần khoa học. Nhưng trong chín mươi tám người mắc kẹt trên tảng đá này, tám mươi người đã về được nhà. Biển giải thích vì sao họ tới. Biển không giải thích được điều đó.
+**VI** Theo ghi chép xưa, ít nhất chín mươi tám người từng mắc kẹt trên Torishima. Tám mươi người trở về. Còn Chōhei, hãy nhớ lại mười một người đến trước, rồi sáu người đến sau. Ta đã đếm những người dạt vào bờ. Giờ hãy nhìn xem thứ gì đã dạt vào cùng họ.
 
-### C52 · 00:21:21.733 – 00:21:39.464
+- G18 GRAPHIC · Ninety-eight small figures in rows. Eighty stay lit and the rest dim
+- P199 AI_STILL · The 1788 group and the feathered man on the shore
+- P200 AI_STILL · Six men wade in, the same frame as in the opening
+- P201 AI_STILL · The view drops from the men to the waterline, where dark shapes roll in the foam
+- [PAUSE 2s] Giữ P201
+- Nguồn: NIP JM
 
-- Nguồn: A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - AI_VIDEO • The man in the feather coat climbs down toward the wreck and wades in with one arm out to help • *Reconstruction*
-  - AI_STILL • Planks washing ashore at his feet • *Reconstruction*
+### C52 · 19:47 – 20:05
 
 **EN** A man in a feather coat watches a ship come apart on the rocks. The first time, it looks like the end of somebody's voyage. Look again. It's timber. It's nails. It's company.
 
-**VI** Một người khoác áo lông chim nhìn con tàu vỡ trên bãi đá. Lần đầu nhìn, ta tưởng đó là đoạn kết của một chuyến đi. Hãy nhìn lại. Đó là gỗ. Là đinh. Là người bầu bạn.
+**VI** Một người khoác áo lông chim nhìn con tàu vỡ trên bãi đá. Lần đầu nhìn, ta tưởng đó là đoạn kết của một chuyến đi. Hãy nhìn lại. Đó là gỗ. Là đinh. Là những người bạn đồng hành.
 
-### C53 · 00:21:39.464 – 00:21:45.926
+- V16 AI_VIDEO · A man in a feather coat watches from black rock as a wooden vessel comes apart in the surf in front of him
+- P202 AI_STILL · The feathered man does not run or wave. He watches the shore below the wreck
+- V17 AI_VIDEO · Planks and iron nails roll up the black sand in clean foam and come to rest near the camera
+- P203 AI_STILL · The feathered man reaches down and grips the forearm of a man climbing out of the water
+- [PAUSE 2.5s] Giữ P203
+- Nguồn: —
 
-- Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
-- Hình:
-  - TEXT_BRAND • The-Masked-Archivist-Official.png • *Channel identity*
+### C53 · 20:05 – 20:11
 
 **EN** If you want the next file opened, subscribe. The archive is far from empty.
 
 **VI** Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
 
+- T02 TEXT_BRAND · The-Masked-Archivist-Official.png beside a closed archive drawer. The right half stays clear for the end screen
+- Nguồn: —
+
 ## Nguồn
 
-- A • Kotobus Express, cột Shikoku, “Nomura Chōhei”, 2018. Dòng thời gian chi tiết, nguồn thứ cấp địa phương. https://www.kotobus-express.jp/column/2018/12/post-84.html
-- K • Thành phố Kōnan, trang mộ và tượng Chōhei. Ghi năm bạn đồng hành, khác nguồn A. https://www.city.kochi-konan.lg.jp/soshikikarasagasu/shokokankoka/kankojoho/5/2516.html
-- N • Nippon.com, “An Island of Shipwrecks and Birds”. 14 vụ đắm, 98 người, 80 người được cứu, luật đóng tàu, hải lưu. https://www.nippon.com/en/articles/-/13516
-- J • Lưu trữ Quốc gia Nhật Bản, triển lãm số về người trôi dạt, tài liệu 6 và 7. https://www.archives.go.jp/exhibition/digital/hyoryu/contents/03.html
-- C • J. Rüegg, The Kuroshio Frontier, Cambridge University Press, chương 1. Vòng uốn lớn của Kuroshio, báo cáo của thuyền trưởng Nye năm 1868. https://www.cambridge.org/core/product/E437A5B5A81C3D1CCB1C1B6767B7F041/core-reader
-- M • Bộ Đất đai Nhật Bản, tờ giới thiệu John Manjirō, 143 ngày trên đảo. https://www.mlit.go.jp/tagengo-db/common/001548085.docx
-- W • Wikipedia tiếng Nhật, “野村長平”. Ngày rời đảo 8/6/1797, vài ngày trên biển, hài cốt chín người, đếm trăng lưỡi liềm, năm năm đóng thuyền. Bản tổng hợp. https://ja.wikipedia.org/wiki/野村長平
+- [LTQG] https://www.archives.go.jp/exhibition/digital/hyoryu/contents/03.html
+- [NIP] https://www.nippon.com/ja/features/c03904/
+- [JM] http://mungero.net/shiryo/torishima.html
+- [YAM] https://www.yamashina.or.jp/hp/yomimono/chouhei_and_albatross.html
+- [KON] https://www.city.kochi-konan.lg.jp/soshikikarasagasu/shokokankoka/kankojoho/5/2516.html
+- [KTB] https://www.kotobus-express.jp/column/2018/12/post-84.html
+- [CAM] https://www.cambridge.org/core/books/kuroshio-frontier/geophysics-of-japans-terraqueous-metabolism/E437A5B5A81C3D1CCB1C1B6767B7F041
+- [WJ] https://ja.wikipedia.org/wiki/野村長平
+- [YI] https://www.yamashina.or.jp/hp/p_release/images/20240611_prelease.pdf
