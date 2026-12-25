@@ -1,0 +1,45 @@
+# The Masked Archivist • Tập 22 • Star Dust • V0.2
+
+**The Plane Said It Would Land in 4 Minutes. It Took 51 Years to Find.**
+
+Thumbnail • 4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa sông băng trên núi cao.
+
+**BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
+
+1387 từ EN • 11:20 dự kiến • 6 chương • 31 cue • 179 mục SRT • 52 cảnh
+
+**Câu hỏi trung tâm:** Phi hành đoàn Star Dust báo sắp hạ cánh. Vậy vì sao máy bay lại nằm trong sông băng phía bên kia dãy núi, và vì sao không ai tìm thấy?
+
+**Trả lời sớm:** Phút 2. Họ không ở nơi họ tưởng. Khi báo sắp tới Santiago, máy bay vẫn ở phía bên kia dãy Andes.
+
+**Trả lời cuối:** Gió ngược mạnh trên cao, thứ ít ai hiểu năm 1947, nhiều khả năng khiến họ hạ độ cao quá sớm. Sông băng chôn máy bay rồi tự mang nó ra. Từ STENDEC đến nay vẫn chưa có lời giải chắc chắn.
+
+**Mô tả video (nháp):** August 1947. An airliner radios that it's four minutes from landing, then sends one strange word three times and disappears. Half a century later, a glacier starts giving it back.
+
+## Tệp trong gói
+
+- `kich-ban.md` kịch bản song ngữ kèm cue • `Tap22-loi-dan.txt` lời thu EN • `Tap22-loi-doc-VI.txt` bản Việt để duyệt
+- `Tap22-moc-dung.csv` • `Tap22-chapters.txt` • `Tap22-phu-de-vi.srt` mốc dự kiến, căn lại sau khi thu
+- `Visual-Input.json`, `Visual-Plan.csv`, `Motion-Map.csv`, `Budget.md`, `AI-Still-Prompts.md`, `AI-Video-Prompts.md`, `Render-Log.csv`, `Visual-Audit.md`, `Character-Consistency.md`
+- `Music.md` • `nguon-va-quyen.md` • `Phieu-cham.md` điểm trước và sau nâng cấp • `Review.html` đọc duyệt nhanh
+
+## Phân bổ hình
+
+| Loại | Giây | Tỷ lệ |
+|---|---:|---:|
+| AI_STILL | 513.4 | 75.4% |
+| AI_VIDEO | 50.0 | 7.3% |
+| GRAPHIC | 91.8 | 13.5% |
+| ARCHIVE | 10.7 | 1.6% |
+| TEXT_BRAND | 14.8 | 2.2% |
+
+## Phải kiểm trước khi thu
+
+- Nguồn chính của tập là bản tổng hợp. Trước khi thu cần đối chiếu báo cáo Bộ Hàng không Anh 1948 và báo cáo Argentina 2000.
+- Giờ phát tin: 17:41 giờ địa phương, dự kiến hạ cánh 17:45. Lời thu dùng “four minutes”.
+- Kết luận chính thức của Argentina năm 2000 nhấn vào bão tuyết và mây dày. Dòng xiết trên cao là cách giải thích được chấp nhận rộng nhưng vẫn là suy luận.
+- Tốc độ gió khoảng 100 dặm/giờ theo nguồn N, chưa thấy dữ liệu gốc. Lời thu ghi “by one estimate”.
+- Số người được nhận dạng: năm trong tám nạn nhân người Anh theo W. Không nêu tên người đã nhận dạng.
+- Đã kiểm bằng bảng mã: STENDEC và SCTI AR cho cùng một chuỗi chấm gạch. AR là tín hiệu kết thúc bản tin. Giả thuyết khoảng ngắt vẫn chưa được chứng minh.
+- Bản tin ghi dự kiến tới Santiago 17.45, rồi STENDEC, từ này được nhắc lại hai lần (tổng cộng ba lần).
+- Phát âm: Tupungato (too-poon-GAH-toh), STENDEC đọc STEN-dek.

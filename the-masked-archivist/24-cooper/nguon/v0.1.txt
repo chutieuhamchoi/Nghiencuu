@@ -1,0 +1,172 @@
+$ep=24
+$short=D. B. Cooper
+$title=How Did D.B. Cooper's Money End Up on This Beach?
+$thumb=IT SHOULDN'T BE HERE • Ba xấp tiền 20 đô mục nát còn dây chun, nửa vùi trong cát sông.
+$question=5.800 đô tiền chuộc của D. B. Cooper tới bãi cát Tena Bar bằng cách nào và vào lúc nào?
+$early=Phút 2. Con sông hiển nhiên có thể mang tiền tới, nhưng đường bay và dòng chảy không khớp nhau.
+$answer=Chưa ai chứng minh được đường đi. Bằng chứng cho thấy tiền chỉ ngập nước sông vào mùa xuân, nhiều tháng hoặc nhiều năm sau cú nhảy tháng Mười Một. Danh tính Cooper vẫn chưa rõ.
+$desc=In 1980 a boy smoothing sand for a campfire uncovered the only ransom money ever recovered from the D.B. Cooper hijacking. It raised a question that 40 years of tests still haven't settled. How did it get there?
+$env=Columbia River sandbar in Washington State, 1980, and a Boeing 727 cabin on a rainy night, November 1971
+$light=Flat grey river light by day, dim warm cabin light and black rain at night
+$cont=1971 airline interiors and clothing, 1980 family picnic clothes. The hijacker only from behind, or as a dark tie and hands. Banknotes blurred and marked as props. No identifiable faces.
+$negative=No watermark, no readable lettering, no legible serial numbers, no portrait of the hijacker, no named suspect likeness, no weapon close-up, no gore
+$src=H • HistoryLink.org, bài 23059, “$5,800 of airplane hijacker D. B. Cooper's ransom money is found…”. Diễn biến phát hiện, độ sâu, giả thuyết Himmelsbach và Washougal, chia tiền. https://www.historylink.org/file/23059
+$src=C • Citizen Sleuths, “Tena Bar Money Find”. Dây chun còn nguyên, lớp đất sét, kết luận về nạo vét 1974. https://www.citizensleuths.com/tena-bar-money-find/
+$src=N • Citizen Sleuths, “DB Cooper what you need to know”. Báo cáo Palmer và nạo vét 1974. https://www.citizensleuths.com/db-cooper-what-you-need-to-know/
+$src=D • The Sealed Docket, tóm tắt phân tích tảo cát năm 2020 của nhóm Kaye. Cần đọc bài gốc trên Scientific Reports. https://thesealeddocket.com/blog/db-cooper-true-story-what-happened/
+$src=Y • Yahoo News, 10/2/2026, xác nhận số sê-ri qua vi phim. https://www.yahoo.com/news/articles/46-years-ago-today-boy-200748316.html
+$note=Phân tích tảo cát: hiện chỉ có nguồn tóm lược. Phải đọc bài gốc (Kaye và Meltzer, Scientific Reports, 2020) trước khi khóa lời.
+$note=Độ sâu tìm thấy tiền: các nguồn ghi từ vài inch tới 3 feet. Lời thu nói “just under the surface” cho ba xấp và “about three feet down” cho mảnh vụn.
+$note=Tuổi Brian Ingram: 8 theo H, C ghi 9. Lời thu dùng 8.
+$note=Không nêu tên hay gợi ý bất kỳ nghi phạm nào. Không nói vụ án đã được giải.
+$note=Tên “Tena” hay “Tina” Bar đều có dùng. Lời thu dùng Tena Bar.
+$note=FBI ngừng ưu tiên điều tra năm 2016: chi tiết phổ biến nhưng chưa có trong nguồn kèm theo, cần thêm nguồn FBI.
+## Three bundles | Ba xấp tiền
+@H Y|DRY|1
+E A boy pushes his arm through the sand to clear a place for a campfire. Something's in the way. He pulls it out. It's a stack of twenty-dollar bills, black at the edges, rotting. The rubber band is still on it.
+V Một cậu bé đưa tay gạt cát, dọn chỗ nhóm lửa trại. Có gì đó vướng tay. Cậu lôi nó ra. Đó là một xấp tiền hai mươi đô, đen viền, đang mục. Sợi dây chun vẫn còn quấn quanh.
+M A child's forearm sweeps through river sand and uncovers a rotting stack of banknotes
+I Three decayed bundles side by side on sand, a rubber band still around one
+T FEBRUARY 10, 1980
+@H Y|MYS|1.5
+E There were three stacks. The FBI checked the serial numbers, and every bill matched. This was the ransom money D.B. Cooper had tied to his body when he jumped out of an airliner, eight years before. It's still the only piece of it ever found. And it was on a beach where it had no business being. So how did it get there?
+V Có ba xấp như vậy. FBI đối chiếu số sê-ri, và tờ nào cũng khớp. Đây là tiền chuộc mà D. B. Cooper mang theo người khi nhảy khỏi một chiếc máy bay chở khách, tám năm trước đó. Đến nay đây vẫn là phần duy nhất được tìm thấy. Và nó nằm trên một bãi cát chẳng liên quan gì tới nó. Vậy làm sao nó tới được đó?
+I The beach seen wide, river behind, small family group far off
+T $5,800
+@ID|DRY
+E INTRO
+V INTRO
+@H|INV|1.5
+E You'd think it's easy. It's a beach. There's a river. The money fell in the river, and the river dropped it off. For years, that was pretty much the theory. There's just one problem. Nobody can find a way for the river to do it.
+V Bạn sẽ nghĩ chuyện này dễ. Đó là bãi cát. Bên cạnh là sông. Tiền rơi xuống sông, sông đưa nó tới. Suốt nhiều năm, giả thuyết gần như chỉ có vậy. Chỉ vướng một chỗ. Không ai tìm được cách nào để con sông làm được việc đó.
+G Simple map, Columbia River flowing past Vancouver and Portland to Tena Bar, question mark on the upstream side
+T THE RIVER DID IT?
+@H C D|MYS|1.5
+E This isn't a video about who Cooper was. I can't tell you that, and I'd be careful with anybody who says they can. This is about three things you can actually put on a table. The sand. The rubber bands. And something so small that you need a microscope to see it.
+V Video này không nói Cooper là ai. Tôi không thể trả lời điều đó, và bạn nên dè chừng với bất kỳ ai nói rằng họ biết. Video này nói về ba thứ thật sự đặt được lên bàn. Cát. Dây chun. Và một thứ nhỏ tới mức phải có kính hiển vi mới thấy.
+I Three small evidence trays on a table, sand, a brittle rubber band, a glass slide
+T SAND • RUBBER BANDS • ?
+## The jump | Cú nhảy
+@H|TEN|1
+E November twenty-fourth, 1971. The day before Thanksgiving. A man in a dark suit buys a one-way ticket from Portland to Seattle. He gives his name as Dan Cooper. A wire service would get it wrong later, and the wrong name would stick. D.B.
+V Ngày 24 tháng 11 năm 1971. Hôm trước lễ Tạ ơn. Một người đàn ông mặc vest sẫm mua vé một chiều từ Portland đi Seattle. Ông ta xưng tên là Dan Cooper. Sau đó một hãng tin ghi nhầm, và cái tên nhầm ấy ở lại mãi. D. B.
+I A man in a dark suit and narrow tie seen from behind at an airline counter, 1971
+T “DAN COOPER”
+@H|TEN|1
+E On the plane, he says he has a bomb. He wants two hundred thousand dollars and four parachutes. In Seattle, he gets them. He lets the passengers go. Then he tells the crew to take off again, heading for Mexico. Low and slow.
+V Trên máy bay, ông ta nói mình có bom. Ông ta đòi hai trăm nghìn đô và bốn chiếc dù. Tới Seattle, ông ta nhận đủ. Ông ta thả hành khách. Rồi ông ta yêu cầu phi hành đoàn cất cánh lần nữa, bay về hướng Mexico. Bay thấp và chậm.
+M Passengers cross a wet runway at night away from a parked Boeing 727 with its rear stairs down
+I A canvas bank bag and folded parachutes on an airliner seat
+T $200,000 • 4 PARACHUTES
+@H|TEN|2
+E Around eight that night, somewhere over southwest Washington, he goes down the back stairs of the plane and steps off into the rain. In a business suit. With the money. The pilots feel the plane twitch. When they land, he's gone.
+V Khoảng tám giờ tối, đâu đó trên bầu trời tây nam bang Washington, ông ta bước xuống cầu thang phía đuôi máy bay và lao vào màn mưa. Trong bộ vest công sở. Mang theo tiền. Phi công cảm thấy máy bay giật nhẹ. Khi họ hạ cánh, ông ta đã biến mất.
+M Rear stairs of an airliner hang open over black clouds, rain streaking past, a dark tie whips once across the frame
+I The empty stairs seen from inside the cabin
+T ABOUT 8 P.M.
+@H|MYS|1.2
+E The search found no body. No parachute. No bag. But the bank had done one useful thing. Before the money was handed over, every bill had been photographed. Ten thousand twenties, ten thousand serial numbers. So all anybody had to do was wait for one to turn up.
+V Cuộc tìm kiếm không thấy thi thể. Không thấy dù. Không thấy túi tiền. Nhưng ngân hàng đã làm được một việc có ích. Trước khi giao tiền, từng tờ đều được chụp lại. Mười nghìn tờ hai mươi đô, mười nghìn số sê-ri. Nên người ta chỉ cần chờ một tờ xuất hiện.
+I A microfilm reader glowing in a dark office, frames of banknotes blurred
+G Grid of ten thousand tiny bill icons, all dark
+T 10,000 BILLS • ALL RECORDED
+@H Y|MYS|2
+E Nothing turned up. Not in 1972. Not in 1975. Not one bill, spent anywhere. And then, eight years later, a kid wants to build a campfire.
+V Chẳng có tờ nào xuất hiện. Năm 1972 không. Năm 1975 không. Không một tờ nào được tiêu ở bất cứ đâu. Rồi tám năm sau, một cậu bé muốn nhóm lửa trại.
+G The same grid, 290 icons light up together in one corner
+T 290 BILLS FOUND • 9,710 MISSING
+## First clue, the sand | Manh mối một, cát
+@H N|INV|1
+E Brian Ingram was eight years old. His family was having a picnic on Tena Bar, a strip of sand on the Washington side of the Columbia River. The bundles were just under the surface. Within days, the FBI was there with shovels, then a backhoe, then scientists.
+V Brian Ingram tám tuổi. Gia đình cậu đang dã ngoại ở Tena Bar, một dải cát bên phía Washington của sông Columbia. Ba xấp tiền nằm ngay dưới mặt cát. Chỉ vài ngày sau, FBI có mặt với xẻng, rồi máy xúc, rồi các nhà khoa học.
+A Photograph of the FBI excavation at Tena Bar, February 1980
+I A trench across a sandy riverbank with survey string and flags
+T TENA BAR
+@H|INV|1.2
+E And they found more. Not whole bills. Fragments. Little crumbs of twenty-dollar bills, about five feet from the first spot, some of them three feet down. So part of the money had been here long enough to fall apart and get buried.
+V Và họ tìm thấy thêm. Không phải tờ nguyên. Chỉ là mảnh vụn. Những mẩu nhỏ của tờ hai mươi đô, cách chỗ đầu tiên khoảng một mét rưỡi, có mẩu nằm sâu gần một mét. Vậy một phần số tiền đã ở đây đủ lâu để rã ra và bị vùi xuống.
+G Cross-section of the beach, three bundles near the surface, fragments deeper and to one side
+T FRAGMENTS 3 FEET DOWN
+@N C|INV|1.5
+E Then a geologist, Leonard Palmer, looked at the layers. He knew something about this beach. In 1974, machines had dredged the river bottom and dumped the sand right here. And that would be a neat answer. The money sinks to the riverbed in 1971. The dredge sucks it up in 1974, and spits it out on Tena Bar.
+V Rồi nhà địa chất Leonard Palmer xem các lớp cát. Ông biết một chuyện về bãi này. Năm 1974, người ta nạo vét đáy sông và đổ cát đúng ở đây. Đó sẽ là một lời giải gọn gàng. Năm 1971 tiền chìm xuống đáy sông. Năm 1974 máy nạo vét hút nó lên, rồi nhả ra Tena Bar.
+M A dredge pipe pours grey slurry of sand and water onto a riverbank
+G Timeline, 1971 jump, 1974 dredging, 1980 discovery
+T THE 1974 DREDGE
+@N C|INV|2
+E Neat. But look at where the money was. Palmer saw a layer of clay that he took for the dredged material, and the bundles were above it. So they'd arrived after the dredge, not with it. Later investigators went over it again and also ruled the dredge out. So the sand gives us our first date. The money probably came to this spot after 1974.
+V Gọn thật. Nhưng hãy nhìn chỗ tiền nằm. Palmer thấy một lớp đất sét mà ông cho là vật liệu nạo vét, và ba xấp tiền nằm phía trên nó. Vậy chúng tới sau đợt nạo vét, chứ không phải cùng đợt đó. Về sau, những người điều tra khác xem lại và cũng loại trừ máy nạo vét. Vậy cát cho ta mốc thời gian đầu tiên. Tiền có lẽ tới đây sau năm 1974.
+G Layer diagram, clay layer labeled 1974 dredge, bundles drawn above it, arrow “came later”
+T AFTER 1974
+## Second clue, the rubber bands | Manh mối hai, dây chun
+@C H|INV|2
+E Now the second thing on the table. You've got rubber bands in a drawer somewhere. Leave one in the sun, in the rain, for a summer. What happens to it? It goes hard, it cracks, it falls apart.
+V Giờ tới vật thứ hai trên bàn. Chắc trong ngăn kéo nhà bạn cũng có dây chun. Để một sợi ngoài nắng mưa suốt một mùa hè. Chuyện gì xảy ra? Nó cứng lại, nứt ra, rồi rã.
+M Fingers pull gently on an old rubber band and it snaps into brittle pieces
+T TRY IT
+@C|INV|1.5
+E Cooper jumped in November of 1971. The boy found the money in February of 1980. That's more than eight years. And the bands were still around the bundles. Which tells us something about those years. This money wasn't rolling around loose on a riverbed the whole time. Something was protecting it. A bag, maybe. Or the ground.
+V Cooper nhảy vào tháng Mười Một năm 1971. Cậu bé tìm thấy tiền vào tháng Hai năm 1980. Hơn tám năm. Vậy mà dây chun vẫn quanh xấp tiền. Điều đó cho ta biết đôi điều về quãng thời gian ấy. Số tiền này không lăn lóc dưới đáy sông suốt tám năm. Có gì đó che chở nó. Có thể là chiếc túi. Hoặc lòng đất.
+I The three bundles, focus on the bands biting into the soft paper
+T MORE THAN 8 YEARS
+@H C|MYS|1.5
+E And it tells us something else. Three separate bundles, and they'd stayed together. If they'd floated down a big river one by one, why would all three stop on the same yard of sand? Bundles don't travel in a group. Unless they came in something. Or somebody.
+V Và nó còn cho biết thêm một điều. Ba xấp tiền rời nhau, mà vẫn nằm cạnh nhau. Nếu chúng trôi theo con sông lớn từng xấp một, vì sao cả ba lại dừng trên cùng một mét cát? Các xấp tiền không rủ nhau trôi thành nhóm. Trừ khi chúng tới trong một thứ gì đó. Hoặc cùng một ai đó.
+G Three dots drifting apart on a river animation, then the same three dots inside one outline moving together
+T TOGETHER
+## The wrong river | Sai dòng sông
+@H|INV|1.5
+E So let's give the river its best chance. The FBI agent on the case, Ralph Himmelsbach, thought the bag had come down near a stream. High water picked it up, it tumbled along, it broke open. An Army hydrologist looked at the map and said only one tributary could have done it. The Washougal.
+V Vậy hãy cho con sông cơ hội tốt nhất. Đặc vụ FBI phụ trách vụ án, Ralph Himmelsbach, cho rằng chiếc túi rơi gần một con suối. Nước lớn cuốn nó đi, nó lăn theo dòng, rồi bục ra. Một chuyên gia thủy văn của Lục quân xem bản đồ và nói chỉ có một nhánh sông làm được điều đó. Sông Washougal.
+G Map, flight path band, jump zone about 20 miles north of Portland, Washougal River joining the Columbia upstream of Tena Bar
+T THE WASHOUGAL?
+@H|TEN|2
+E Here's the trouble. The place where most people thought he'd landed drains the other way. Water falling there joins the Columbia below Tena Bar, not above it. And money doesn't float upstream. So either he came down somewhere else, or the river didn't do this. Which one would you give up?
+V Rắc rối nằm ở đây. Khu vực mà phần lớn mọi người cho rằng ông ta đáp xuống lại thoát nước về hướng khác. Nước ở đó đổ vào sông Columbia phía dưới Tena Bar, không phải phía trên. Mà tiền thì không trôi ngược dòng. Vậy hoặc ông ta rơi ở chỗ khác, hoặc không phải con sông làm việc này. Bạn sẽ bỏ vế nào?
+G Watershed map, drainage from the presumed landing zone enters below Tena Bar, arrow blocked at “upstream”
+I River current sliding past the sandbar, a leaf moving one way
+T MONEY DOESN'T FLOAT UPSTREAM
+## Third clue, the glass shells | Manh mối ba, những vỏ thủy tinh
+@D|WON|1.5
+E For forty years, that's where it sat. Then a team of scientists asked if the bills themselves had been keeping a diary. River water is full of diatoms. They're algae, too small to see, and each one lives in a tiny shell made of glass. Wet something in a river, and they stick to it.
+V Suốt bốn mươi năm, mọi chuyện dừng ở đó. Rồi một nhóm khoa học tự hỏi, phải chăng chính những tờ tiền đã ghi nhật ký. Nước sông đầy tảo cát. Chúng là loài tảo nhỏ tới mức mắt không thấy, mỗi con sống trong một chiếc vỏ tí hon bằng thủy tinh. Nhúng thứ gì xuống sông, chúng sẽ bám vào.
+I Microscope view of delicate geometric glass-like diatom shells
+T DIATOMS
+@D|WON|1.5
+E And here's the beautiful part. Different kinds bloom at different times of year. So if you know which ones are stuck to a bill, you know the season it went into the water. In 2020, they looked.
+V Và đây là điều đẹp nhất. Mỗi loài nở rộ vào một thời điểm khác nhau trong năm. Nên nếu biết loài nào bám trên tờ tiền, bạn biết nó xuống nước vào mùa nào. Năm 2020, họ đã soi thử.
+M A technician slides a glass slide under a microscope lens and turns the focus wheel
+G Calendar ring with different diatom shapes appearing in different seasons
+T A CALENDAR IN THE WATER
+@D|INV|2.5
+E Cooper jumped at the end of November. If the money went straight into the river, you'd expect to find winter. They found spring. Only species that bloom in spring. So the money didn't get wet the night he jumped. It was somewhere dry. For months, at the very least. Maybe for years.
+V Cooper nhảy vào cuối tháng Mười Một. Nếu tiền rơi thẳng xuống sông, ta phải thấy dấu vết mùa đông. Họ lại thấy mùa xuân. Chỉ có những loài nở vào mùa xuân. Vậy đêm ông ta nhảy, tiền không hề ướt. Nó ở nơi nào đó khô ráo. Ít nhất là vài tháng. Có thể là nhiều năm.
+G Calendar ring, November jump mark on one side, spring diatoms light on the other, gap labeled “dry”
+T NOT NOVEMBER • SPRING
+## What fits | Điều gì khớp
+@C D H|MYS|1.5
+E Let's put the table together. The sand says it probably got here after 1974. The rubber bands say it was protected for most of that time. The diatoms say it went into the river in spring, not in November. And three bundles together say it traveled as a group.
+V Hãy ghép mọi thứ trên bàn lại. Cát nói rằng tiền có lẽ tới đây sau năm 1974. Dây chun nói rằng phần lớn thời gian nó được che chở. Tảo cát nói rằng nó xuống sông vào mùa xuân, không phải tháng Mười Một. Và ba xấp nằm cạnh nhau nói rằng chúng đi cùng nhau.
+G Four evidence cards align in a row, sand, bands, diatoms, three together
+T FOUR CLUES
+@H D|TEN|2
+E Two stories can carry all that. In one, the bag comes down in the woods. It lies there, dry, under the leaves, until some spring flood reaches it and starts it moving. In the other, somebody puts it there. I have to be honest with you. Nothing on the table can tell those two apart.
+V Có hai câu chuyện chứa được tất cả những điều đó. Trong câu chuyện thứ nhất, chiếc túi rơi xuống rừng. Nó nằm khô ráo dưới lớp lá, tới khi một mùa nước xuân nào đó chạm tới và cuốn nó đi. Trong câu chuyện thứ hai, có người đặt nó ở đó. Tôi phải thành thật với bạn. Không có gì trên bàn phân biệt được hai câu chuyện này.
+I A canvas bag half-covered by wet leaves in a dark forest
+I A person's shadow falling across a sandbar at dusk, holding nothing visible
+T NATURE? • OR A PERSON?
+@H|RES|1.5
+E The money was split up in 1986. The FBI kept a few bills. The insurance company got a share. And Brian Ingram, the kid with the campfire, got two thousand seven hundred and sixty dollars in rotten twenties.
+V Năm 1986, số tiền được chia. FBI giữ lại vài tờ. Công ty bảo hiểm nhận một phần. Còn Brian Ingram, cậu bé nhóm lửa trại, nhận hai nghìn bảy trăm sáu mươi đô, bằng những tờ hai mươi đô mục nát.
+I A small stack of decayed notes in a clear sleeve on a kitchen table
+T 1986
+@H D|RES|2.5
+E So how did it get to that beach? We can't prove it yet. But we can say this much. For eight years, people pictured that money at the bottom of a river. It wasn't there. For most of that time it was somewhere dry, still in its rubber bands. And ninety-seven percent of it may still be.
+V Vậy làm sao nó tới được bãi cát ấy? Ta chưa chứng minh được. Nhưng ta nói được chừng này. Suốt tám năm, người ta hình dung số tiền nằm dưới đáy sông. Nó không ở đó. Phần lớn thời gian, nó ở nơi nào đó khô ráo, vẫn còn nguyên dây chun. Và chín mươi bảy phần trăm số tiền có thể vẫn đang ở đó.
+M Wind moves dry leaves across a forest floor and uncovers nothing but earth
+I The sandbar empty at dusk, one shallow hollow where the boy dug
+T $194,200 STILL MISSING
+@ID|RES
+E If you want the next file opened, subscribe. The archive is far from empty.
+V Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
+B The-Masked-Archivist-Official.png

@@ -1,0 +1,179 @@
+$ep=21
+$short=Lone Woman
+$title=She Spent 18 Years on an Island. We Got Her Story Wrong.
+$thumb=NOT ALONE • Dấu chân một người lớn và dấu chân nhỏ hơn trên cát, túp lều xương cá voi phía sau. Không dựng mặt nhân vật.
+$question=Người phụ nữ ở lại đảo San Nicolas đã kể điều gì, và vì sao câu chuyện của bà bị kể sai suốt hơn một thế kỷ?
+$early=Phút 2. Bà không hề “không ai hiểu được”. Có người ở Santa Barbara nói chuyện được với bà ở một mức nào đó.
+$answer=Bà ở lại vì con trai. Người ta ghi nhầm vì những người viết chuyện không hỏi những người bản địa đã nghe bà kể.
+$desc=In 1853, hunters found a woman living on an island off California. For more than a century, the story said nobody could understand her. Notes in an archive say otherwise, and what she told people changes everything.
+$env=Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853
+$light=Low coastal sun through fog, muted gold and grey
+$cont=Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+$negative=No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+$src=S • Smithsonian Magazine, “What Archaeologists and Historians Are Finding…”. Steven Schwartz, ghi chép Harrington, hang, khai quật dừng. https://www.smithsonianmag.com/history/what-archaeologists-and-historians-are-finding-about-heroine-beloved-young-adult-novel-180967401/
+$src=P • National Park Service, thông cáo 15/11/2018, “New Discovery in the Story of the Lone Woman”. https://www.nps.gov/chis/learn/news/pr111518.htm
+$src=G • National Geographic, “Who was the Native American mystery woman of San Nicolas Island?”, 2022. Bốn từ, nhánh Takic, Harrington, cộng đồng ở Los Angeles. https://www.nationalgeographic.com/history/history-magazine/article/native-american-lone-woman-san-nicolas-island
+$src=I • Santa Barbara Independent, 11/12/2018, phỏng vấn Schwartz. https://www.independent.com/2018/12/11/islands-lone-woman-not-so-lonely-after-all/
+$src=D • JSTOR Daily, bài 2016 kèm ghi chú đính chính về sau. https://daily.jstor.org/juana-maria-blue-dolphins
+$src=T • NPS, hồ sơ Melquiades María, Fernando Librado và Aravio, đường truyền của bài Toki Toki. https://home.nps.gov/subjects/islandofthebluedolphins/fernando-librado.htm
+$src=W • ICT News, bốn từ được ghi lại và xác định liên hệ với Pechanga Band. https://ictnews.org/archive/island-of-the-blue-dolphins-woman-connected-to-pechanga-band-says-navy/?redir=1
+$note=Nguyên nhân người con mất: NPS ghi tai nạn thuyền, JSTOR ghi cá mập hoặc cá voi sát thủ, Schwartz nói “possibly”. Lời thu giữ cả hai và nói rõ chưa chắc.
+$note=Mức độ giao tiếp: Schwartz nói “in some degree”. Không viết là có người nói trôi chảy tiếng của bà.
+$note=Năm vụ thảm sát: G ghi 1814, D ghi 1811, S chỉ ghi khoảng 21 năm trước 1835. Lời thu nói “about twenty years before”.
+$note=Năm dừng khai quật: nguồn ghi 2012 và 2015. Lời thu không nêu năm.
+$note=Bài hát Toki Toki và hiện vật: hỏi ý kiến cộng đồng và NPS trước khi dùng âm thanh. Bản nháp không dùng bài hát.
+$note=Không dùng bức ảnh thường được gọi là “Juana Maria”, vì danh tính trong ảnh không chắc.
+$note=Nên có một người đọc từ cộng đồng Luiseño hoặc Chumash xem kịch bản trước khi thu.
+## A dress made of birds | Chiếc váy bằng lông chim
+@D|DRY|0.8
+E Footprints. That's what the hunters noticed first. A line of footprints, on an island where nobody was supposed to live. They followed them to a hut built from the ribs of a whale. And there was a woman sitting there, working.
+V Dấu chân. Đó là thứ đầu tiên nhóm thợ săn để ý. Một hàng dấu chân, trên hòn đảo được cho là không có ai ở. Họ lần theo tới một túp lều dựng bằng xương sườn cá voi. Và ở đó, một người phụ nữ đang ngồi làm việc.
+M Hunters' boots stop beside a line of small bare footprints crossing pale sand
+I A hut of curved whale ribs and brush on a windy dune, a woman seen from behind working beside it
+T 1853
+@D S|MYS|1
+E It was 1853. She'd been there for eighteen years. And for more than a century, the story ended the same way. She had been forgotten. She was alone. And when she tried to explain, nobody alive could understand a word. So who wrote that down? And did anyone ask the people she talked to?
+V Đó là năm 1853. Bà đã ở đó mười tám năm. Và suốt hơn một thế kỷ, câu chuyện luôn kết thúc giống nhau. Bà bị bỏ quên. Bà chỉ có một mình. Và khi bà cố giải thích, không còn ai trên đời hiểu nổi một lời. Vậy ai đã viết ra điều đó? Và có ai hỏi những người từng trò chuyện với bà chưa?
+I A dress of iridescent green-black cormorant feathers laid flat, sunlight moving over it
+T 18 YEARS
+@ID|DRY
+E INTRO
+V INTRO
+@P I|INV|1.2
+E Let's settle the biggest claim right away. It isn't true that nobody understood her. Researchers went back through old notes and found people in Santa Barbara who could talk with her, at least to a degree. And she told them why she'd been on that island. Her reason wasn't that a ship forgot her.
+V Hãy giải quyết ngay lời kể lớn nhất. Không đúng là chẳng ai hiểu bà. Các nhà nghiên cứu đã lần lại những ghi chép cũ và tìm ra những người ở Santa Barbara nói chuyện được với bà, ít nhất ở một mức nào đó. Và bà đã kể cho họ vì sao bà ở trên đảo. Lý do không phải là một con tàu bỏ quên bà.
+I A stack of handwritten field notebooks opened under a desk lamp, writing indistinct
+T “NOBODY UNDERSTOOD HER” • NOT TRUE
+@P|MYS|1.5
+E So here's what I want to do. First I'll tell you the story the way it was told. The way millions of American kids read it at school. Then we'll go back and find the place where it breaks.
+V Vậy ta sẽ làm thế này. Trước tiên, tôi kể câu chuyện đúng như người ta vẫn kể. Đúng như hàng triệu trẻ em Mỹ từng đọc ở trường. Rồi ta quay lại, và tìm chỗ nó vỡ ra.
+I A worn school paperback with a plain blank cover on a classroom desk by a window
+T THE LEGEND
+## The story everyone knew | Câu chuyện ai cũng biết
+@D S G|TEN|1
+E San Nicolas is the most remote of California's Channel Islands. More than fifty miles of open water from the coast. People had lived there for thousands of years. Then the fur hunters came. About twenty years before our story, a party of hunters brought in for sea otters attacked the islanders. Most of the people died.
+V San Nicolas là hòn đảo xa bờ nhất trong quần đảo Channel của California. Cách đất liền hơn tám mươi cây số biển khơi. Con người đã sống ở đó hàng nghìn năm. Rồi những toán săn lông thú kéo tới. Khoảng hai mươi năm trước câu chuyện của chúng ta, một nhóm thợ săn được đưa tới săn rái cá biển đã tấn công cư dân đảo. Phần lớn dân đảo đã chết.
+G Map of southern California and the Channel Islands, San Nicolas highlighted, distance line to the coast
+I Empty circular house depressions in dune grass, wind moving through
+T SAN NICOLAS ISLAND
+@D S|TEN|1
+E In 1835, a schooner came for the few who were left. It was called the Peor es Nada. In English, roughly, "worse than nothing." It took them to the mainland. And one woman stayed behind.
+V Năm 1835, một chiếc thuyền buồm tới đón vài người còn sót lại. Tên nó là Peor es Nada. Dịch nôm na là “có còn hơn không”. Con thuyền đưa họ vào đất liền. Và một người phụ nữ ở lại.
+M A small schooner sails away from the island as wind tears at its sail
+I The beach after the departure, one set of footprints leading inland
+T 1835 • PEOR ES NADA
+@S|MYS|1
+E Why? The legend had an answer ready. She'd been on board. She realized her child was missing. She jumped into the surf and swam back, and the ship couldn't wait. By 1847, a Boston newspaper was already printing a version with the leap in it.
+V Vì sao? Truyền thuyết có sẵn câu trả lời. Bà đã lên tàu. Bà nhận ra thiếu đứa con. Bà nhảy xuống sóng bơi ngược vào bờ, còn con tàu không thể đợi. Tới năm 1847, một tờ báo ở Boston đã in một phiên bản có cú nhảy đó.
+I An 1840s printing press bed with blank type, ink roller passing
+M A figure seen from far away wades through surf toward a foggy shore
+T THE LEAP
+@D G|TEN|1.2
+E And then the legend got darker. The child, people said, was a baby, and wild dogs had killed it. So she'd gone back for nothing. She lived alone for eighteen years. And when hunters finally brought her to the mainland, she was the last of her people, and her language had died before she did.
+V Rồi truyền thuyết tối hơn nữa. Người ta nói đứa trẻ còn ẵm ngửa, và bị chó hoang giết. Vậy là bà quay lại chỉ để nhận về tay trắng. Bà sống một mình mười tám năm. Và khi nhóm thợ săn đưa bà vào đất liền, bà là người cuối cùng của dân tộc mình, còn tiếng nói của bà đã chết trước cả bà.
+I A lone distant figure on a ridge under heavy cloud, seen from behind
+T THE LAST OF HER PEOPLE
+@S|RES|2
+E In 1960 it became a novel. Island of the Blue Dolphins. It's still one of the best-selling children's books in the country. It's a beautiful story. And it left out the person who mattered most to her.
+V Năm 1960, câu chuyện thành một cuốn tiểu thuyết. Island of the Blue Dolphins. Đến nay nó vẫn là một trong những cuốn sách thiếu nhi bán chạy nhất nước Mỹ. Đó là một câu chuyện đẹp. Và nó bỏ sót người quan trọng nhất với bà.
+I The school paperback closing, a second smaller shadow falls beside the desk
+T 1960
+## Seven weeks | Bảy tuần
+@D S|WON|1
+E Let's go back to that hut in 1853. The men were otter hunters, led by George Nidever. They expected fear. What they described was a woman who smiled at them and went on with her work.
+V Hãy trở lại túp lều năm 1853. Đó là nhóm thợ săn rái cá do George Nidever dẫn đầu. Họ tưởng sẽ gặp một người hoảng sợ. Họ kể lại rằng bà mỉm cười với họ, rồi làm tiếp việc của mình.
+M Hands scrape a sealskin steadily while the shadows of several men fall across the sand
+I The inside of the whale-rib shelter, baskets and cord neatly hung
+T GEORGE NIDEVER
+@I S|MYS|1
+E She went with them. Willingly. That's an odd detail if you believe the legend. Eighteen years on the island, and she packs up and leaves with strangers. Hold on to that. We'll need it.
+V Bà đi theo họ. Tự nguyện. Nếu tin vào truyền thuyết thì chi tiết này thật lạ. Mười tám năm trên đảo, vậy mà bà thu xếp đồ đạc rồi đi với những người xa lạ. Hãy nhớ chi tiết đó. Ta sẽ cần tới nó.
+I Woven baskets and a rolled bundle carried down to a waiting boat, hands only
+T SHE CHOSE TO GO
+@S D|TEN|2
+E In Santa Barbara, people came to see her. She sang. She used gestures to tell her story. And within seven weeks of arriving, she was dead, of dysentery. A priest baptized her conditionally and gave her a name. Juana Maria. Nobody wrote down the name she already had.
+V Ở Santa Barbara, người ta kéo tới xem bà. Bà hát. Bà dùng cử chỉ để kể chuyện của mình. Và chỉ trong vòng bảy tuần sau khi tới nơi, bà mất vì bệnh lỵ. Một linh mục rửa tội có điều kiện cho bà và đặt cho bà một cái tên. Juana Maria. Không ai ghi lại cái tên bà vốn đã có.
+I A mission courtyard at dusk, a simple adobe house with a lit doorway
+I Blank line in a parish register, pen resting beside it
+T 7 WEEKS
+@W G|INV|1.2
+E They did write down four words. Four. The word for hide. For man. For sky. For body. For a long time, that was all that seemed to be left of what she'd said.
+V Người ta có ghi lại bốn từ. Bốn từ. Từ chỉ tấm da. Từ chỉ người đàn ông. Từ chỉ bầu trời. Từ chỉ thân thể. Suốt một thời gian dài, dường như đó là tất cả những gì còn lại từ lời bà.
+G Four empty index cards appear, each labeled only in English, hide, man, sky, body
+T 4 WORDS
+## The notebooks | Những cuốn sổ
+@S P T|MYS|1
+E Now for the place where it breaks. In the early nineteen hundreds, a linguist named John Peabody Harrington was traveling through California. He was trying to record native languages before their last speakers died. He filled page after page with notes. A mountain of notes. Much of it sat in archives for decades.
+V Giờ tới chỗ câu chuyện vỡ ra. Đầu những năm 1900, một nhà ngôn ngữ học tên John Peabody Harrington đi khắp California. Ông cố ghi lại các ngôn ngữ bản địa trước khi những người cuối cùng còn nói chúng qua đời. Ông viết hết trang này tới trang khác. Một núi ghi chép. Phần lớn nằm trong kho lưu trữ suốt nhiều thập kỷ.
+A Portrait of J. P. Harrington or page of field notes from Smithsonian National Anthropological Archives
+I Rows of archive boxes on steel shelves, one box pulled halfway out
+T J. P. HARRINGTON
+@T P|INV|1
+E One of the men he talked to was Fernando Librado, a Chumash elder. Librado hadn't met her. But he'd known a man who had. Melquiades had been on that 1853 hunting trip. He remembered a song she sang. Librado learned it from him. So the line runs from her, to Melquiades, to Librado, to a page in Harrington's notes.
+V Một trong những người ông trò chuyện là Fernando Librado, một bậc cao niên người Chumash. Librado chưa từng gặp bà. Nhưng ông quen một người đã gặp. Melquiades có mặt trong chuyến săn năm 1853. Ông ấy nhớ một bài bà từng hát. Librado học lại bài đó. Vậy là đường truyền đi từ bà, tới Melquiades, tới Librado, rồi tới một trang trong sổ của Harrington.
+G Four-link chain diagram, The Lone Woman, Melquiades, Fernando Librado, Harrington's notes
+A Portrait of Fernando Librado, National Park Service page, credit to be verified
+T HOW THE STORY SURVIVED
+@P I S|INV|2
+E And when a team of researchers finally put those pages together, they found what the newspapers had left out. Some native people in Santa Barbara did know something of her language. They used common words. They used gestures. And they passed on what she'd told them. She'd stayed because of her son.
+V Và khi một nhóm nghiên cứu cuối cùng ghép những trang ấy lại, họ thấy điều báo chí đã bỏ qua. Vài người bản địa ở Santa Barbara có biết đôi chút tiếng của bà. Họ dùng những từ chung. Họ dùng cử chỉ. Và họ truyền lại điều bà đã kể. Bà ở lại vì con trai mình.
+M A hand turns a notebook page and stops, a finger resting under one line
+I The smaller set of footprints beside hers in the sand
+T HER SON
+## Not alone | Không chỉ một mình
+@D G I|WON|1.5
+E Not a baby. The boy was old enough to hide. When the schooner came in 1835, he didn't get on. In one account he refused. In another he was missing. Either way, the ship was leaving, and he wasn't on it. So she stayed.
+V Không phải một đứa bé ẵm ngửa. Cậu bé đủ lớn để đi trốn. Khi thuyền tới năm 1835, cậu không lên. Có lời kể nói cậu không chịu đi. Có lời kể nói không tìm thấy cậu. Dù thế nào, con thuyền sắp nhổ neo, mà cậu không có trên đó. Nên bà ở lại.
+M A boy seen from behind crouches in dune grass watching a schooner offshore
+I A woman and a boy, small and distant, walking together along the tide line
+T HE WASN'T ON THE SHIP
+@P D|WON|1.5
+E Think about what that does to the eighteen years. For a good part of them, there were two people on that island. A mother and a son. Fishing. Building. Talking to each other in a language that hadn't died, because two people were still speaking it.
+V Hãy nghĩ xem điều đó làm thay đổi mười tám năm ấy ra sao. Trong một phần dài quãng thời gian đó, trên đảo có hai người. Một người mẹ và một người con trai. Câu cá. Dựng lều. Trò chuyện với nhau bằng một ngôn ngữ chưa hề chết, vì vẫn còn hai người đang nói nó.
+I Two fishing lines drying side by side on whale bone, evening light
+I Firelight inside the hut, two shadows on the wall
+T TWO PEOPLE
+@I D P|TEN|2.5
+E He grew up. And one day he went out in a canoe, and it went over. Some versions of the account say a shark, or a killer whale. The park service calls it a boating accident. We can't tell from here. What the accounts agree on is that he didn't come back. And that's when she was alone.
+V Cậu lớn lên. Rồi một ngày cậu chèo xuồng ra biển, và chiếc xuồng lật. Có bản kể nói là cá mập, hoặc cá voi sát thủ. Cơ quan Công viên gọi đó là tai nạn thuyền. Từ đây ta không thể biết chắc. Điều các lời kể thống nhất là cậu không trở về. Và đó mới là lúc bà chỉ còn một mình.
+M An empty reed-and-plank canoe rolls in a gentle swell, no person visible
+I One fishing line on the whale bone, the second hook empty
+T —
+@I|RES|2
+E Now go back to that odd detail. Why would she leave with strangers after eighteen years? The archaeologist Steven Schwartz has a simple answer. Her son wasn't there anymore. She had no reason to stay.
+V Giờ hãy trở lại chi tiết lạ kia. Vì sao sau mười tám năm, bà lại đi theo những người xa lạ? Nhà khảo cổ Steven Schwartz có một câu trả lời đơn giản. Con trai bà không còn ở đó nữa. Bà không còn lý do để ở lại.
+I The packed baskets at the waterline again, the hut small behind them
+T WHY SHE LEFT
+## Not the last | Không phải người cuối cùng
+@G|INV|1.2
+E One more piece of the legend. That she was the last of her people. Some of the islanders who'd left on that schooner were living in Los Angeles. They had families there. At least one, a man called Tomás, outlived her. Her people hadn't vanished. Nobody writing about her had gone to look for them.
+V Còn một mảnh nữa của truyền thuyết. Rằng bà là người cuối cùng của dân tộc mình. Vài người dân đảo rời đi trên con thuyền ấy đang sống ở Los Angeles. Họ có gia đình ở đó. Ít nhất một người, ông Tomás, còn sống lâu hơn bà. Dân tộc bà không biến mất. Những người viết về bà đã không đi tìm họ.
+I Adobe street in 1850s Los Angeles, families in doorways seen at a distance
+G Distance bar, Santa Barbara to Los Angeles, about 90 miles
+T TOMÁS OUTLIVED HER
+@S G|WON|1.2
+E So can the island itself tell us more? A Navy archaeologist spent decades there. He found a cave buried in sand that may have been hers. Others found two redwood boxes on a cliff, packed with tools and ornaments. It looked like the ground was about to speak.
+V Vậy bản thân hòn đảo có thể kể thêm gì không? Một nhà khảo cổ của Hải quân đã làm việc ở đó hàng chục năm. Ông tìm thấy một hang bị cát lấp, có thể là hang của bà. Những người khác tìm thấy hai chiếc hộp gỗ đỏ trên vách đá, xếp đầy dụng cụ và đồ trang sức. Tưởng như lòng đất sắp lên tiếng.
+I Sand being brushed from the rim of a cave opening, tools beside it
+I Two weathered redwood boxes on a cliff ledge, closed
+T THE CAVE • THE BOXES
+@S|TEN|1.5
+E Then the digging stopped. A Luiseño nation, the Pechanga Band, objected to how human remains and burial objects were being handled. The Navy agreed that they had a claim. Some archaeologists were upset. But look at it from the other side. For a century and a half, everyone had told this woman's story except her own relatives.
+V Rồi việc khai quật dừng lại. Một cộng đồng người Luiseño, Pechanga Band, phản đối cách xử lý hài cốt và đồ tùy táng. Hải quân công nhận quyền của họ. Vài nhà khảo cổ thất vọng. Nhưng hãy nhìn từ phía bên kia. Suốt một thế kỷ rưỡi, ai cũng kể chuyện về người phụ nữ này, trừ chính những người có họ hàng với bà.
+I The cave mouth covered again, wind smoothing the sand
+T THE DIG STOPPED
+@P S|RES|2.5
+E So did we get her story wrong? Yes. She wasn't abandoned by a ship. She turned one down. She wasn't silent. She talked, and people heard her. It just took us more than a hundred and fifty years to check who.
+V Vậy chúng ta đã kể sai chuyện của bà sao? Đúng vậy. Bà không bị một con tàu bỏ rơi. Bà đã từ chối lên nó. Bà không câm lặng. Bà đã nói, và có người nghe. Chỉ là chúng ta mất hơn một trăm năm mươi năm mới chịu tìm xem đó là ai.
+I The open notebook beside the closed school paperback on one table
+T SHE STAYED
+@D P|RES|3
+E There's a line of footprints on a beach. For a long time we saw one woman, forgotten. Look at the sand a little earlier. There were two.
+V Có một hàng dấu chân trên bãi biển. Suốt một thời gian dài, ta chỉ thấy một người phụ nữ bị bỏ quên. Hãy nhìn bãi cát sớm hơn một chút. Ở đó có hai hàng.
+M A wave slides up the sand toward two lines of footprints, one large and one small
+I The two lines of footprints continuing out of frame
+T —
+@ID|RES
+E If you want the next file opened, subscribe. The archive is far from empty.
+V Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
+B The-Masked-Archivist-Official.png

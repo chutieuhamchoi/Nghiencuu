@@ -1,0 +1,145 @@
+$ep=29
+$short=Kola
+$title=Why Did They Seal the Deepest Hole on Earth?
+$thumb=7.6 MILES DOWN • Một nắp thép gỉ nhỏ bằng chiếc đĩa trên nền bê tông vỡ, giữa công trường bỏ hoang phủ tuyết.
+$question=Vì sao Liên Xô dừng khoan ở độ sâu 12.262 mét, và cái hố ấy đã tìm thấy gì khiến các nhà địa chất phải sửa bản đồ lòng đất?
+$early=Phút 2. Đá quá nóng nên không còn cứng. Nó chảy như nhựa dẻo và tự khép cái hố lại.
+$answer=Nhiệt gần gấp đôi dự đoán làm đá biến dạng, còn tiền thì hết khi Liên Xô tan rã. Trên đường đi, họ thấy nước ở nơi phải khô, hóa thạch vi sinh, và không thấy lớp bazan được mong đợi.
+$desc=For twenty years, Soviet scientists drilled straight down through the Arctic. They got 7.6 miles. Then the planet pushed back. What they found on the way changed the map under our feet, and what people claimed they heard came from a horror movie.
+$env=Kola Peninsula in the Russian Arctic, snowy tundra, tall enclosed drilling tower, abandoned concrete site
+$light=Low blue Arctic light, sodium lamps, polar night
+$cont=1970s to 1980s Soviet industrial workwear and laboratory interiors, core samples in trays. No identifiable faces, no propaganda portraits.
+$negative=No watermark, no readable lettering, no flames or demons from the hole, no giant open pit, no person beside a wide shaft, no gore, no modern drilling rig
+$src=N • Nautilus, “The Soviets Drilled the Deepest Hole Ever”. Mốc thời gian, bazan, nước, hóa thạch, nhiệt, gãy ống 1984, tin đồn Well to Hell. https://nautil.us/the-soviets-drilled-the-deepest-hole-ever-1283561
+$src=E • EarthDate, “Kola Superdeep”. Đá dẻo chảy lại vào hố, nước khoáng nóng, hóa thạch, khí. https://www.earthdate.org/episodes/kola-superdeep
+$src=G • Daily Galaxy, 10/2026, nhiệt, ống khoan bỏ lại, nhánh khoan mới, nước trong khe nứt. https://dailygalaxy.com/2026/10/kola-7-miles-deep-borehole-why-drilling-stopped/
+$src=A • Scientific American, “How Deep Is the Deepest Hole in the World?”. Đường kính 9 inch. https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/
+$src=Z • ZME Science, nắp kim loại, bùn sủi hydro. https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole
+$note=Kola là hố sâu nhất tính theo chiều thẳng đứng. Có giếng dầu dài hơn vì khoan chéo. Lời thu phải nói rõ.
+$note=Nguyên nhân “niêm phong”: khoan dừng năm 1992, công trường đóng 2008. Không gộp hai mốc thành một.
+$note=Nguồn gốc tin đồn: âm thanh lấy từ phim Baron Blood (1972) theo N. Không dùng đoạn âm thanh gốc.
+$note=Tốc độ và số liệu nhiệt quy đổi: 180°C bằng 356°F.
+$note=Đối chiếu Kozlovsky (biên tập), The Superdeep Well of the Kola Peninsula, trước khi khóa lời phần bazan.
+$note=Phát âm: Kola (KOH-lah), Murmansk (moor-MAHNSK).
+## The lid | Chiếc nắp
+@A Z N|DRY|1.2
+E This is the deepest hole on Earth. It's this lid. Rusty steel, nine inches across, bolted to a slab of broken concrete. You could cover it with your hand spread out. And if you dropped a stone down it, that stone would have more than seven miles to go.
+V Đây là cái hố sâu nhất Trái Đất. Chính là chiếc nắp này. Thép gỉ, rộng chừng hai mươi ba phân, bắt vít vào một mảng bê tông vỡ. Xòe bàn tay ra là gần che kín. Và nếu bạn thả một hòn đá xuống đó, nó sẽ phải rơi hơn mười hai cây số.
+M Snow blows across a small rusty steel cap bolted to cracked concrete
+I A spread gloved hand held just above the cap for scale
+T 9 INCHES WIDE
+@N G|MYS|1.5
+E Mount Everest would fit in there, with a mile and a half to spare. People drilled for almost twenty years to make it. They wanted to go deeper. And then they stopped, and closed it up. If you've heard of this place, you've probably heard why. Something down there was screaming. So why did they really seal it?
+V Đỉnh Everest nằm gọn trong đó, còn thừa hơn ba cây số. Người ta khoan suốt gần hai mươi năm mới có nó. Họ còn muốn xuống sâu hơn nữa. Rồi họ dừng lại, và đậy nó lại. Nếu từng nghe về nơi này, hẳn bạn đã nghe lý do. Có thứ gì đó gào thét dưới ấy. Vậy thật ra vì sao họ bịt nó lại?
+G Vertical scale, the borehole at 40,230 feet beside an inverted Mount Everest at 29,032 feet
+T 40,230 FEET • 7.6 MILES
+@ID|DRY
+E INTRO
+V INTRO
+@N E G|INV|1.5
+E Nothing was screaming. What stopped them was heat. At the bottom it was three hundred and fifty-six degrees, almost twice what they'd expected. And rock that hot, under that much weight, doesn't behave like rock. It gets soft. It oozes. Every time they pulled up the drill, the hole started closing behind it. The planet was healing.
+V Chẳng có gì gào thét. Thứ chặn họ lại là nhiệt. Ở dưới đáy là một trăm tám mươi độ C, gần gấp đôi họ dự tính. Và đá nóng tới mức đó, bị đè nặng tới mức đó, không còn cư xử như đá nữa. Nó mềm ra. Nó rỉ chảy. Mỗi lần họ rút mũi khoan lên, cái hố lại bắt đầu khép phía sau. Hành tinh đang tự lành vết thương.
+M A thin rod is pulled out of thick warm putty and the narrow hole slowly squeezes shut
+G Temperature line, expected 212°F, actual 356°F at the bottom
+T 356°F
+@N|MYS|1.5
+E But that's only how it ended. On the way down, the drill passed through things that weren't supposed to be there. Water, where geologists were sure it was bone dry. Traces of life in rock two billion years old. And one thing every textbook promised that never showed up at all.
+V Nhưng đó chỉ là đoạn kết. Trên đường xuống, mũi khoan đi qua những thứ không ai nghĩ sẽ có. Nước, ở nơi các nhà địa chất tin chắc là khô khốc. Dấu vết sự sống trong đá hai tỷ năm tuổi. Và một thứ mà sách giáo khoa nào cũng hứa hẹn, lại chẳng hề xuất hiện.
+I Rows of cylindrical stone cores in wooden trays under a lamp
+T WHAT THE DRILL FOUND
+## A race the other way | Cuộc đua theo hướng ngược lại
+@N E|INV|1.2
+E You know about the space race. This was the other one. Down. In the nineteen sixties, American scientists tried to drill through the ocean floor to reach the layer underneath the crust. They ran out of money. The Soviets thought they could do it from land. They picked a spot in the far north, near Norway, where the old rocks come right up to the surface.
+V Bạn đã biết cuộc chạy đua lên vũ trụ. Đây là cuộc đua kia. Đi xuống. Thập niên 1960, các nhà khoa học Mỹ thử khoan xuyên đáy đại dương để chạm tới lớp nằm dưới vỏ Trái Đất. Họ hết tiền. Liên Xô nghĩ mình có thể làm từ đất liền. Họ chọn một nơi ở tận phía bắc, gần Na Uy, nơi đá cổ trồi lên sát mặt đất.
+G Split map, Pacific drilling site off Mexico and Kola Peninsula site near Norway
+I A tall enclosed drilling tower on snowy tundra under low Arctic light
+T THE RACE DOWN
+@N|INV|1
+E Drilling began on May twenty-fourth, 1970. The goal was fifteen thousand meters. More than nine miles. Nobody had any idea what it was like down there. That's worth stopping on. In 1970 we'd already walked on the moon. We had pieces of it in a lab. And no one had seen a rock from nine miles under their own feet.
+V Việc khoan bắt đầu ngày 24 tháng 5 năm 1970. Mục tiêu là mười lăm nghìn mét. Mười lăm cây số. Không ai biết dưới đó ra sao. Đáng để dừng lại nghĩ một chút. Năm 1970, con người đã đi trên Mặt Trăng. Đã có mẫu đá của nó trong phòng thí nghiệm. Vậy mà chưa ai từng thấy một hòn đá ở mười lăm cây số ngay dưới chân mình.
+M A drill pipe section is lowered by chain into a dark opening on a rig floor
+T MAY 24, 1970
+@N E|INV|1.5
+E Here's how you make a hole like that. You don't spin seven miles of pipe. It would twist apart. You put a small turbine at the bottom, right behind the bit, and you pump mud down to turn it. When the bit wears out, you pull up everything. All of it, piece by piece. You change the bit, and you put it all back. That can take most of a day. Then you do it again. For years.
+V Đây là cách tạo ra một cái hố như thế. Bạn không thể quay cả mười hai cây số ống. Nó sẽ xoắn đứt. Bạn đặt một tua-bin nhỏ dưới đáy, ngay sau mũi khoan, rồi bơm bùn xuống để quay nó. Khi mũi khoan mòn, bạn kéo hết lên. Tất cả, từng đoạn một. Thay mũi khoan, rồi thả hết xuống lại. Có thể mất gần cả ngày. Rồi làm lại từ đầu. Suốt nhiều năm.
+G Animated drill string, mud flows down, turbine turns only at the bottom, pipe stays still
+I Racks of steel pipe standing upright inside the tower, reaching out of sight
+T THE PIPE DOESN'T TURN
+## What wasn't there | Thứ không có ở đó
+@N G|INV|2
+E For decades, scientists had been sending vibrations into the ground and listening to the echoes. And a few miles down, there was a line. The waves sped up. So they drew a map. Above the line, granite. Below it, a different rock, basalt. It was in every textbook. Now they had a drill headed right for it. Would you bet against the textbook?
+V Suốt nhiều thập kỷ, các nhà khoa học truyền rung động xuống đất rồi lắng nghe tiếng vọng. Và ở độ sâu vài cây số, có một đường ranh. Sóng chạy nhanh hơn. Vậy là họ vẽ bản đồ. Trên đường đó là đá granit. Dưới đó là loại đá khác, bazan. Sách giáo khoa nào cũng ghi thế. Giờ họ có một mũi khoan đang tiến thẳng tới đó. Bạn có dám cược ngược với sách giáo khoa không?
+G Cross-section with waves bending at a boundary, labels granite above and basalt below
+T GRANITE / BASALT?
+@N G|WON|2
+E The drill reached the line. It came up with granite. They kept going. More granite. There was no basalt. The echoes hadn't lied. The rock really did change there. But it changed because of the pressure and the heat, not because it was some other kind of rock. The map was right about where. It was wrong about what.
+V Mũi khoan tới đường ranh. Nó mang lên granit. Họ khoan tiếp. Vẫn granit. Không hề có bazan. Tiếng vọng không nói dối. Đá ở đó đúng là có thay đổi. Nhưng nó đổi vì áp suất và nhiệt, chứ không phải vì là loại đá khác. Bản đồ đúng về vị trí. Nó sai về thứ nằm ở đó.
+M A grey-pink stone core slides from a steel tube into a wooden tray
+G The label “basalt” in the cross-section fades and is replaced by “same rock, under pressure”
+T NO BASALT
+@N G|WON|1.5
+E Then it got stranger. Below three miles, everyone expected dry, solid rock, squeezed so hard that nothing could move through it. Instead it was cracked. And there was hot, salty water in the cracks. It hadn't come down from the rain. It had been squeezed out of the minerals themselves, and it had nowhere to go.
+V Rồi mọi chuyện lạ hơn nữa. Dưới năm cây số, ai cũng nghĩ sẽ gặp đá khô, đặc, bị nén chặt tới mức không gì đi qua được. Thực tế nó nứt nẻ. Và trong khe nứt có nước nóng, mặn. Nước đó không thấm từ mưa xuống. Nó bị ép ra từ chính các khoáng vật, và không có lối thoát.
+G Close cross-section of rock with cracks, water forming from mineral grains and trapped under a tight layer
+I Cloudy hot water dripping from a freshly raised core
+T WATER, WHERE IT SHOULD BE DRY
+@Z N|WON|1.2
+E The mud came back up fizzing with hydrogen, as if it were boiling. And around four miles down, in rock more than two billion years old, they found fossils. Not bones. Plankton, too small to see. About two dozen kinds. It was mud from the floor of an ancient sea. And here it was, at the bottom of a hole in the Arctic.
+V Bùn khoan trở lên sủi bọt hydro, như thể đang sôi. Và ở độ sâu chừng sáu, bảy cây số, trong lớp đá hơn hai tỷ năm tuổi, họ thấy hóa thạch. Không phải xương. Là sinh vật phù du, nhỏ tới mức mắt không thấy. Khoảng hai mươi tư loài. Đó từng là bùn dưới đáy một vùng biển cổ. Giờ nó nằm đây, dưới đáy một cái hố ở Bắc Cực.
+M Grey drilling mud bubbles vigorously in an open steel channel
+I Microscope view of tiny round fossil shapes in dark stone
+T 2 BILLION YEARS OLD
+## The hole fights back | Cái hố chống trả
+@N G|TEN|1.5
+E By 1984 they were past thirty-nine thousand feet. The bosses were proud. Visitors came to see it. On September twenty-seventh, the crew went back to work, and three miles of pipe snapped off in the dark. Seven years of digging, blocked by their own steel. There was no way to fish it out.
+V Tới năm 1984, họ đã qua mốc mười hai nghìn mét. Cấp trên tự hào. Khách tới tham quan. Ngày 27 tháng 9, đội khoan trở lại làm việc, và năm cây số ống gãy rời trong bóng tối. Nhiều năm đào bới bị chính thép của họ chặn lại. Không có cách nào vớt nó lên.
+M A heavy drill cable jerks and goes slack on a rig floor as gauges drop
+G The borehole with a broken section lodged near the bottom
+T 3 MILES OF PIPE LOST
+@N G|TEN|1.5
+E So they went back up to twenty-three thousand feet, and started a new branch around it. It took five years to get back to where they'd been. Five years, to stand still. In 1989, they passed their old record by a few hundred feet. Forty thousand, two hundred and thirty. And there, the rock turned to putty.
+V Vậy là họ lùi lên bảy nghìn mét, rồi mở một nhánh mới vòng qua. Mất năm năm mới trở lại chỗ cũ. Năm năm, để đứng yên. Năm 1989, họ vượt kỷ lục cũ thêm hơn hai trăm mét. Mười hai nghìn hai trăm sáu mươi hai mét. Và ở đó, đá mềm ra như bột nhão.
+G Branching borehole path, old hole blocked, new branch to 40,230 feet in 1989
+T 1989 • 40,230 FEET
+@N|TEN|1.5
+E They wanted nine miles. They'd planned for the heat. But they had planned for the wrong number. And before anyone could figure out how to drill through rock that flows, the country paying for it disappeared. The Soviet Union broke up in 1991. The drilling was called off in 1992.
+V Họ muốn mười lăm cây số. Họ đã tính tới nhiệt. Nhưng họ tính sai con số. Và trước khi ai kịp nghĩ ra cách khoan qua thứ đá biết chảy, đất nước trả tiền cho nó đã không còn nữa. Liên Xô tan rã năm 1991. Việc khoan dừng hẳn năm 1992.
+I An empty control room with switched-off panels and a chair pushed back
+T 1992
+## The scream | Tiếng gào thét
+@N|MYS|1.5
+E Now for the story you've probably heard. In the late eighties, an American religious TV network told its viewers that Soviet scientists had drilled into Hell. They'd lowered a microphone. The temperature was over eighteen hundred degrees. And there were millions of voices, screaming. They even had a tape.
+V Giờ tới câu chuyện hẳn bạn từng nghe. Cuối thập niên 80, một kênh truyền hình tôn giáo ở Mỹ kể rằng các nhà khoa học Liên Xô đã khoan trúng Địa ngục. Họ thả micro xuống. Nhiệt độ hơn một nghìn độ C. Và có hàng triệu tiếng người gào thét. Họ còn có cả băng ghi âm.
+I An old cathode-ray television glowing in a dark living room, screen a blur
+T “THE WELL TO HELL”
+@N|INV|2
+E The tape was a loop from a horror movie made in 1972. A schoolteacher from Norway had heard the program and thought it was so ridiculous that he sent them a made-up detail of his own, a winged creature flying out of the hole. He wanted to see if they'd check. They put it on the air.
+V Cuốn băng là một đoạn lặp lấy từ phim kinh dị làm năm 1972. Một giáo viên người Na Uy nghe chương trình và thấy nó nực cười tới mức ông gửi cho họ một chi tiết tự bịa, một sinh vật có cánh bay ra khỏi hố. Ông muốn xem họ có kiểm tra không. Họ phát sóng luôn.
+M A cassette tape turns in a player, the same short section rewinding and repeating
+T A HORROR MOVIE • 1972
+@N A|INV|1.5
+E And think about that microphone. The hole is nine inches wide. It was full of heavy mud, to keep the walls from caving in. There was no open pit with a glow at the bottom. If you'd been there in person, what you'd have heard was an engine, a pump, and the wind.
+V Và hãy nghĩ về cái micro đó. Cái hố rộng hai mươi ba phân. Trong hố đầy bùn đặc, để thành hố khỏi sập. Không có miệng vực nào với ánh lửa dưới đáy. Nếu bạn có mặt ở đó, thứ bạn nghe được là tiếng động cơ, tiếng bơm, và tiếng gió.
+G Cross-section of the narrow hole filled with drilling mud, a crossed-out drawing of a wide open pit beside it
+T 9 INCHES • FULL OF MUD
+## How far did we get? | Ta đã đi được bao xa?
+@N E|WON|2
+E Seven and a half miles. How far is that? If the Earth were an apple, we didn't get through the skin. We got about a third of the way into it. All the mining, all the drilling, everything people have ever dug. The rest of the planet, almost four thousand miles of it, nobody has ever touched.
+V Mười hai cây số. Vậy là bao xa? Nếu Trái Đất là một quả táo, ta còn chưa qua lớp vỏ. Ta mới vào được khoảng một phần ba lớp vỏ ấy. Tất cả hầm mỏ, tất cả giếng khoan, mọi thứ con người từng đào. Phần còn lại của hành tinh, hơn sáu nghìn cây số, chưa ai từng chạm tới.
+G An apple cut in half beside Earth in cross-section, a tiny line one third into the skin
+M A needle tip presses into the skin of a red apple and stops
+T ONE THIRD OF THE CRUST
+@N Z|RES|1.5
+E The station closed for good in 2008. The tower's gone. The windows are broken. Some oil wells are longer now, because they run sideways. But nobody's ever gone deeper, straight down, than the people who worked here.
+V Trạm khoan đóng cửa hẳn năm 2008. Tòa tháp không còn. Cửa sổ vỡ nát. Giờ có những giếng dầu dài hơn, vì chúng khoan chéo ngang. Nhưng theo chiều thẳng đứng, chưa ai xuống sâu hơn những người từng làm việc ở đây.
+I Ruined concrete buildings on the tundra under a pink polar sky
+T CLOSED 2008
+@N E|RES|2.5
+E Why did they seal it? People wanted it to be because of what was trying to get out. Look at that lid again. It isn't holding anything in. It's marking the place where the ground wouldn't let us go any farther.
+V Vì sao họ bịt nó lại? Người ta muốn tin rằng vì có thứ gì đó cố chui ra. Hãy nhìn lại chiếc nắp ấy. Nó không giam giữ thứ gì cả. Nó đánh dấu nơi mặt đất không cho ta đi xa hơn nữa.
+M Slow pull back from the rusty cap until it's a dot in a snowy ruin
+T —
+@ID|RES
+E If you want the next file opened, subscribe. The archive is far from empty.
+V Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
+B The-Masked-Archivist-Official.png

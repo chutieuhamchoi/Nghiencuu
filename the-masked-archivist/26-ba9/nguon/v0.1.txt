@@ -1,0 +1,155 @@
+$ep=26
+$short=Speedbird 9
+$title=Why Did All Four Engines Stop at Once?
+$thumb=4 ENGINES OUT • Máy bay 747 trong đêm, viền cánh phát sáng xanh trắng, cả bốn động cơ tối om.
+$question=Vì sao cả bốn động cơ của một chiếc 747 cùng tắt giữa đêm quang mây trên Ấn Độ Dương, rồi lại nổ máy trở lại?
+$early=Phút 2. Máy bay đã bay vào một đám tro núi lửa mà mắt thường và radar đều không thấy.
+$answer=Tro nóng chảy trong động cơ rồi bịt kín đường khí. Khi máy bay rơi xuống vùng không khí sạch, lớp thủy tinh nguội, vỡ ra và động cơ nổ lại. Radar thời tiết không thấy tro vì tro khô.
+$desc=June 24, 1982. A jumbo jet with 262 people aboard loses all four engines over the Indian Ocean on a clear night. The crew has no idea why. The answer came from a mountain, and it changed how every airline watches the sky.
+$env=Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark
+$light=Near-black sky, electric blue-white glow, amber instruments
+$cont=1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+$negative=No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+$src=C • Code7700, James Albright, “Case Study: British Airways 9”. Trình tự hỏng động cơ, độ cao, khởi động lại, hạ cánh, khuyến cáo ICAO 1984. https://code7700.com/case_study_british_airways_9.htm
+$src=S • SKYbrary, hồ sơ B742 1982. Không có điều tra độc lập theo Phụ ước 13. https://skybrary.aero/accidents-and-incidents/b742-en-route-south-southeast-jakarta-indonesia-1982
+$src=A • Airline Ratings, “Miracle escape”, lời kể của cơ trưởng Moody. https://www.airlineratings.com/articles/miracle-escape
+$src=R • RNZ, 22/6/2022, hành khách kể lại sau 40 năm, Betty Tootell. https://www.rnz.co.nz/news/national/469560/forty-years-on-passengers-remember-aviation-miracle-after-mt-galunggung-eruption
+$src=W • The Watchers, bài tổng hợp có ảnh phun trào Galunggung. https://watchers.news/epicenter/british-airways-flight-9-galunggung-volcanic-ash-1982/
+$note=Thứ tự tắt động cơ: C ghi số 4, rồi 2, 3, rồi cả bốn. Nguồn khác ghi 4, 2, rồi 1 và 3 gần như cùng lúc. Lời thu không nêu thứ tự sau động cơ số 4.
+$note=Lời thông báo của cơ trưởng có nhiều bản hơi khác nhau. Chỉ trích tối đa một câu ngắn, phần còn lại thuật lại.
+$note=Độ cao khởi động lại: C ghi khoảng 12.000–13.500 ft. Lời thu ghi “around twelve thousand feet”.
+$note=Cơ chế thủy tinh nguội và vỡ ra: cần thêm nguồn của Rolls-Royce hoặc USGS trước khi khóa.
+$note=Lý do radar không thấy tro là kiến thức chuẩn, cần một nguồn USGS hoặc SKYbrary kèm theo.
+$note=Phát âm: Galunggung (gah-LOONG-goong).
+## The blue light | Ánh sáng xanh
+@C|DRY|1
+E The windshield is glowing. It's the middle of the night, thirty-seven thousand feet over the Indian Ocean, and tiny blue-white sparks are crawling across the glass. There isn't a cloud on the radar. Then somebody looks out at the engines. They're lit up from the inside.
+V Kính chắn gió đang phát sáng. Giữa đêm, ở độ cao hơn mười một nghìn mét trên Ấn Độ Dương, những tia lửa li ti màu xanh trắng bò khắp mặt kính. Radar không có lấy một đám mây. Rồi có người nhìn ra phía động cơ. Chúng sáng rực từ bên trong.
+M Fine blue-white sparks crawl over a dark cockpit windshield
+I A jet engine intake at night glowing pale from within
+T JUNE 24, 1982
+@C S|TEN|1.5
+E Engine number four stops. The crew starts the checklist. Before they can finish it, the others go. All four. Two hundred and sixty-two people are now sitting in the largest glider in the world. A Boeing 747 has four engines so that this can never happen. So why did they all stop at once?
+V Động cơ số bốn tắt. Phi hành đoàn bắt đầu đọc danh mục kiểm tra. Chưa kịp xong thì những chiếc còn lại cũng tắt. Cả bốn. Hai trăm sáu mươi hai con người giờ đang ngồi trong chiếc tàu lượn lớn nhất thế giới. Boeing 747 có bốn động cơ chính là để chuyện này không bao giờ xảy ra. Vậy vì sao cả bốn cùng tắt?
+G Four engine icons on a 747 outline go dark one after another
+I Wide shot of the dark aircraft over a black sea, faint glow along the wing edges
+T 262 PEOPLE • 0 ENGINES
+@ID|DRY
+E INTRO
+V INTRO
+@C W|INV|1.5
+E I'm going to tell you something the crew wouldn't find out for two days. They'd flown into a mountain. Not the rock. The dust of it. Off to their left, in the dark, a volcano on Java was erupting. The wind had carried the ash straight across their path. And they couldn't see it, because it was night. So their radar should have warned them. It showed nothing.
+V Tôi sẽ kể một điều mà hai ngày sau phi hành đoàn mới biết. Họ đã bay vào một ngọn núi. Không phải vào đá. Vào bụi của nó. Trong bóng tối, một núi lửa trên đảo Java đang phun. Gió mang tro bay thẳng qua đường bay của họ. Họ không nhìn thấy, vì là ban đêm. Vậy đáng ra radar phải cảnh báo. Radar chẳng hiện gì.
+G Map of Java, volcano marked, ash plume drifting southwest across the flight path
+M A volcano erupts at night, a grey column rising with faint orange at its base
+T MOUNT GALUNGGUNG
+@C|TEN|1.5
+E So put yourself in the cockpit. You don't know about any volcano. As far as you can tell, a perfect airplane on a perfect night has just died for no reason at all. And you're falling.
+V Vậy hãy đặt mình vào buồng lái. Bạn không biết gì về núi lửa nào cả. Theo những gì bạn thấy, một chiếc máy bay hoàn hảo trong một đêm hoàn hảo vừa chết máy mà không có lý do. Và bạn đang rơi.
+I Cockpit from behind, two silhouettes, every engine gauge sinking toward zero
+T NO REASON AT ALL
+## Speedbird 9 | Speedbird 9
+@C S|TEN|1
+E The flight was British Airways nine, on its way from Kuala Lumpur to Perth. Its call sign was Speedbird Nine. The captain was Eric Moody. Dinner was finished. It was so quiet up front that he'd stepped out for a minute. When he came back, his crew was staring at the glass.
+V Đó là chuyến bay số chín của British Airways, đang từ Kuala Lumpur tới Perth. Hô hiệu là Speedbird Chín. Cơ trưởng là Eric Moody. Bữa tối đã xong. Trong buồng lái yên ắng tới mức ông ra ngoài một lát. Khi ông quay lại, đồng đội đang nhìn trân trân vào mặt kính.
+I Quiet dim cabin, a few reading lights, passengers asleep under blankets, seen from the aisle
+G Route line as a simple schematic, Kuala Lumpur to Perth, position south of Jakarta
+T KUALA LUMPUR → PERTH
+@C A|MYS|1.2
+E They knew the glow. Sailors called it Saint Elmo's fire. You get it inside thunderclouds, where the air is full of electricity. But there weren't any thunderclouds. In the cabin, a haze was coming out of the vents near the floor. It smelled like something electrical burning. People took it for cigarette smoke. This was 1982.
+V Họ biết thứ ánh sáng ấy. Thủy thủ gọi nó là lửa Thánh Elmo. Nó xuất hiện trong mây dông, nơi không khí đầy điện. Nhưng quanh đó chẳng có mây dông nào. Trong khoang khách, một làn khói mờ tỏa ra từ khe gió gần sàn. Mùi như đồ điện bị cháy. Nhiều người tưởng là khói thuốc lá. Khi đó là năm 1982.
+M Thin grey haze curls out of floor-level air vents along a dim airliner cabin
+T ST. ELMO'S FIRE
+@R C|TEN|1.5
+E Passengers by the windows saw something worse. Long yellow flames were trailing out behind the engines. Then the sound changed. If you've flown at night, you know that steady roar you stop noticing after ten minutes. It stopped. And you could hear the wind.
+V Hành khách ngồi cạnh cửa sổ thấy điều đáng sợ hơn. Những vệt lửa vàng dài kéo ra sau động cơ. Rồi âm thanh thay đổi. Nếu từng bay đêm, bạn biết tiếng ì ì đều đều mà sau mười phút ta không còn để ý nữa. Nó tắt. Và người ta nghe thấy tiếng gió.
+I View through a cabin window toward an engine trailing a long pale flame, reflection of a hand on the glass
+T THE SOUND STOPPED
+@C|TEN|1.5
+E They sent out a Mayday. Jakarta had trouble understanding it. All four engines? That doesn't happen. There's a saying the crew must have had in their heads. Four engines do not fail.
+V Họ phát tín hiệu cấp cứu Mayday. Jakarta khó mà hiểu nổi. Cả bốn động cơ ư? Chuyện đó đâu có xảy ra. Có một câu mà hẳn ai trong nghề cũng từng nghe. Bốn động cơ thì không bao giờ cùng hỏng.
+I A headset microphone lit by amber dials
+T “ALL FOUR ENGINES?”
+## Twenty-five thousand feet | Bảy nghìn sáu trăm mét
+@C|INV|2
+E A 747 with no power doesn't drop like a stone. It glides. For every mile it falls, it travels maybe fifteen. So they had a little time. The mountains on Java are higher than ten thousand feet. If they weren't above that when they reached the coast, they'd have to turn around and put a jumbo jet down in the ocean, at night. Nobody had ever done that. Turn for land? Or stay over the water?
+V Một chiếc 747 mất động cơ không rơi như hòn đá. Nó lượn. Cứ rơi một cây số, nó bay tới được chừng mười lăm cây số. Vậy là họ có chút thời gian. Núi trên đảo Java cao hơn ba nghìn mét. Nếu tới bờ biển mà không còn ở trên độ cao đó, họ phải quay lại và đáp chiếc máy bay khổng lồ xuống biển, giữa đêm. Chưa ai từng làm vậy. Rẽ vào đất liền? Hay ở lại trên mặt nước?
+G Glide profile from 37,000 feet, mountain height line on Java, two choices, coast or ocean
+T LAND? • OR WATER?
+@C|TEN|1.5
+E They kept trying to restart. Over and over, the same drill. Fuel, ignition, wait. Nothing. Then the air began to thin in the cabin, and the masks came down for the crew. The first officer's came apart in his hands. So the captain had to choose. Stay high and keep the distance. Or dive, so that his copilot could breathe.
+V Họ liên tục thử khởi động lại. Lặp đi lặp lại một quy trình. Nhiên liệu, đánh lửa, chờ. Không có gì. Rồi không khí trong khoang loãng dần, và phi hành đoàn phải đeo mặt nạ. Mặt nạ của cơ phó rời ra trên tay anh. Vậy là cơ trưởng phải chọn. Giữ độ cao để bay được xa. Hay bổ nhào, để cơ phó còn thở được.
+M Hands fumble with an oxygen mask whose hose has come away, dials turning behind
+I An altimeter needle moving down through 26,000
+T 26,000 FEET
+@C|TEN|2
+E He dived. He gave up thousands of feet they couldn't get back. And then he picked up the microphone and spoke to the passengers. What he said has become famous for how calm it was. We have a small problem. All four engines have stopped.
+V Ông bổ nhào. Ông bỏ đi hàng nghìn mét độ cao không thể lấy lại. Rồi ông cầm micro và nói với hành khách. Lời ông nói nổi tiếng vì quá đỗi bình thản. Chúng ta gặp một vấn đề nhỏ. Cả bốn động cơ đã ngừng.
+I Rows of yellow oxygen masks hanging still in a dim cabin
+T “A SMALL PROBLEM”
+@R|RES|2.5
+E In the cabin, people held hands with strangers. Some wrote notes to their families, in the dark, on whatever paper they had. Betty Tootell was sitting there with her mother. Years later she'd track down about two hundred of the others and write their story.
+V Trong khoang khách, người ta nắm tay những người không quen. Có người viết thư cho gia đình, trong bóng tối, trên bất cứ mảnh giấy nào có được. Betty Tootell ngồi đó cùng mẹ. Nhiều năm sau, bà tìm lại được khoảng hai trăm người đi cùng chuyến và viết lại câu chuyện của họ.
+M A hand writes slowly on the back of a boarding card by the glow of a small light
+I Two hands clasped across an armrest
+T —
+## Clean air | Không khí sạch
+@C|WON|2
+E Then, somewhere around twelve thousand feet, engine number four coughed. And caught. After all those tries, doing nothing new. About ninety seconds later, the other three came back. Try to explain that. They had failed together for no reason. Now they were running again, for no reason.
+V Rồi, ở khoảng ba nghìn bảy trăm mét, động cơ số bốn khục khặc. Và nổ máy. Sau ngần ấy lần thử, mà chẳng làm gì khác đi. Chừng chín mươi giây sau, ba chiếc kia cũng trở lại. Thử giải thích xem. Chúng đã cùng tắt mà không có lý do. Giờ chúng lại chạy, cũng không có lý do.
+G Four engine icons light up again, number four first
+M An engine intake in the dark spins up, a brief orange flicker then a steady blur
+T 12,000 FEET
+@C|TEN|1.5
+E Relieved, they climbed, to get well clear of the mountains. And at fifteen thousand feet the blue light came back. One engine began to bang so hard that they had to shut it down. Whatever had done this was still up there. They went down, and this time they stayed down.
+V Nhẹ người, họ cho máy bay lên cao để tránh hẳn các ngọn núi. Và ở hơn bốn nghìn năm trăm mét, ánh sáng xanh trở lại. Một động cơ bắt đầu nổ rung dữ dội tới mức họ phải tắt nó. Thứ gây ra chuyện này vẫn ở trên đó. Họ hạ xuống, và lần này ở lại dưới thấp.
+M Blue sparks spread again across the windshield as the nose dips
+T 15,000 FEET • IT CAME BACK
+@C A|TEN|2
+E Jakarta was ahead. The weather was good. But the runway lights were just a smear. The pilots turned on the wipers. It didn't help. The glass itself had been sanded until it was nearly white. Moody found a strip at the edge of the window, a couple of inches wide, that was still clear. He landed a jumbo jet looking through that.
+V Jakarta ở phía trước. Trời quang. Nhưng đèn đường băng chỉ còn là một vệt nhòe. Phi công bật cần gạt nước. Không ăn thua. Chính mặt kính đã bị mài tới gần như trắng đục. Moody tìm được một dải hẹp ở mép kính, rộng chừng vài phân, còn trong. Ông hạ cánh chiếc máy bay khổng lồ khi nhìn qua dải kính ấy.
+M A pilot leans toward the side edge of a frosted windshield where a thin clear strip shows blurred runway lights
+I The touchdown seen from the ground, landing lights off, smoke from tires
+T SANDBLASTED
+@C|RES|2
+E Everybody walked off. Two hundred and sixty-two people. And on the ground, in the lights, they saw their airplane. The paint was gone from its front edges. It looked as if somebody had taken a sander to it.
+V Mọi người đều tự bước xuống. Hai trăm sáu mươi hai người. Và dưới ánh đèn mặt đất, họ nhìn thấy máy bay của mình. Lớp sơn ở các mép trước đã biến mất. Trông như có ai lấy máy chà nhám chà lên nó.
+I Close view of a wing leading edge stripped to bare dull metal
+T EVERYONE SURVIVED
+## What was inside the engines | Thứ nằm trong động cơ
+@C|INV|1.5
+E When mechanics opened up the engines, the blade tips had been ground down. And at the back, where it's hottest, there was something that had no business in a jet. Glass. Black, melted, stuck to the metal.
+V Khi thợ máy mở động cơ, đầu các cánh quạt đã bị mài mòn. Và ở phía sau, nơi nóng nhất, có một thứ không đời nào nên ở trong động cơ phản lực. Thủy tinh. Đen, nóng chảy, bám cứng vào kim loại.
+I A mechanic's gloved hand holds a turbine blade crusted with dark glassy deposits
+T GLASS
+@C W|WON|2
+E Volcanic ash isn't like the ash from a campfire. It's rock, blown into tiny, sharp pieces. Suck it into a jet engine and it melts. Then it lands on cooler parts and sets, like sugar burning onto a pan. Layer after layer, until the air can't get through. That's how four engines die together. They were all breathing the same thing.
+V Tro núi lửa không giống tro bếp. Nó là đá, bị nổ tung thành những mảnh li ti, sắc cạnh. Hút vào động cơ phản lực, nó chảy ra. Rồi nó dính lên những phần nguội hơn và đông lại, như đường cháy bám vào chảo. Lớp này chồng lớp khác, tới khi không khí không qua nổi. Bốn động cơ cùng chết là vì thế. Chúng cùng hít một thứ.
+G Cutaway of a jet engine, grains enter, melt in the hot core, set as glass on the vanes and close the gaps
+M Sugar in a hot pan melts, darkens and hardens onto the metal
+T ROCK → MELT → GLASS
+@C|WON|2
+E And that's why they came back. When the airplane fell out of the cloud, the engines were cold. The glass cooled down, cracked, and enough of it broke away. So the thing that looked like the disaster, falling out of the sky, was what saved them.
+V Và chúng sống lại cũng vì thế. Khi máy bay rơi khỏi đám tro, động cơ đang nguội. Lớp thủy tinh nguội đi, nứt ra, và vỡ rời vừa đủ. Vậy thứ trông như thảm họa, việc rơi từ trên trời xuống, lại chính là thứ cứu họ.
+G The same cutaway cooling, cracks run through the glass, fragments blow out, air flows again
+T FALLING SAVED THEM
+@C W|INV|1.5
+E One question left. Why was the radar blank? Weather radar looks for water. Raindrops. Ash is dry. To that radar, a cloud of flying rock was a clear night.
+V Còn một câu hỏi. Vì sao radar trống trơn? Radar thời tiết tìm nước. Tìm hạt mưa. Tro thì khô. Với chiếc radar đó, một đám mây đá bay chỉ là một đêm quang đãng.
+G Radar sweep, raindrops return bright echoes, ash grains return nothing
+T RADAR SEES RAIN, NOT ASH
+@C|RES|1.5
+E After this, the rules changed. If your engines are choking on ash, don't push them harder. Pull the power back. Go down. Get out. And today, specialists watch the world's volcanoes around the clock and warn airplanes where the ash is heading. In 1982, there was nobody to make that call.
+V Sau chuyện này, quy tắc đã đổi. Nếu động cơ đang nghẹt tro, đừng tăng công suất. Hãy giảm ga. Hạ độ cao. Thoát ra. Và ngày nay, các chuyên gia theo dõi núi lửa trên thế giới suốt ngày đêm, báo cho máy bay biết tro đang trôi về đâu. Năm 1982, chẳng có ai gọi cho họ cuộc gọi đó.
+I A control room wall showing a satellite image with a grey plume, operators from behind
+T POWER BACK • DESCEND • GET OUT
+@C|RES|2.5
+E A windshield glows in the dark. The crew thought it was lightning, looking for a storm. Now we know what those sparks were. A mountain, one grain at a time, hitting the glass.
+V Một mặt kính phát sáng trong đêm. Phi hành đoàn tưởng đó là điện, nên đi tìm cơn dông. Giờ ta biết những tia sáng ấy là gì. Là một ngọn núi, từng hạt một, đang đập vào mặt kính.
+M Blue-white sparks on dark glass, camera drifts closer until single grains flash as they strike
+I The volcano at dawn, quiet, a thin grey plume
+T —
+@ID|RES
+E If you want the next file opened, subscribe. The archive is far from empty.
+V Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
+B The-Masked-Archivist-Official.png

@@ -1,0 +1,145 @@
+$ep=28
+$short=Lady Be Good
+$title=Their Bomber Landed Without Them. Then the Desert Kept Them for 17 Years.
+$thumb=NOBODY INSIDE • Chiếc B-24 gần như nguyên vẹn nằm giữa sa mạc trống trơn, không một dấu chân.
+$question=Phi hành đoàn Lady Be Good đã đi đâu, và vì sao họ nhảy dù xuống sa mạc mà cứ tưởng mình ở gần biển?
+$early=Phút 2. Họ đã bay qua căn cứ trong đêm mà không biết, rồi bay tiếp khoảng hai giờ vào sa mạc.
+$answer=Họ nhảy dù khi hết xăng, đi bộ về phía tây bắc vì tin rằng bờ biển ở gần. Nhật ký cho thấy họ đi xa hơn mọi ước tính về sức chịu đựng khi đó. Một người đến nay chưa tìm thấy.
+$desc=In 1959, oil geologists reached a World War II bomber sitting almost intact in the Libyan desert, with nobody aboard. A year later, a small pocket diary explained where the crew had gone.
+$env=Flat gravel plain and high dunes of the Calanscio Sand Sea, Libya, April 1943 and 1959 to 1960
+$light=Blinding white midday, deep blue desert night, long gold evening
+$cont=US Army Air Forces 1943 flight jackets, boots, parachute harness. B-24D Liberator in desert paint without readable nose art. Men only from behind or as distant figures. No bodies ever.
+$negative=No watermark, no readable lettering, no legible nose art, no remains, no skeletons, no gore, no swastikas, no jets, no palm oasis
+$src=A • Air & Space Forces Magazine, “Lady Be Good”. Mission, bailout, tìm kiếm 1959, nhật ký Toner, quãng đường Shelley và Ripslinger, kết luận của hội đồng. https://www.airandspaceforces.com/article/0214lady/
+$src=H • Historic Mysteries, bài tổng hợp, nhật ký Toner và Ripslinger. https://www.historicmysteries.com/unexplained-mysteries/lady-be-good/40161/
+$src=W • War History Online, cuộc gọi xin phương hướng lúc nửa đêm. https://www.warhistoryonline.com/war-articles/lady-be-good-disappearance-and-discovery.html
+$src=D • Detecting.org.uk, vị trí xác máy bay, 440 dặm phía đông nam Soluch. https://www.detecting.org.uk/aviation_archaeology/Lady-Be-Good_B-24D_Liberator_Rediscovered.html
+$src=Q • Queens Chronicle, về Toner và phi hành đoàn. https://www.qchron.com/editions/queenswide/the-wreck-of-the-lady-be-good/article_80e9342b-87ad-581a-9f54-ef3f761f2109.html
+$note=Khoảng cách: A ghi 440 dặm tính từ Benghazi, D ghi từ Soluch. Lời thu ghi “more than four hundred miles”.
+$note=Cuộc gọi vô tuyến lúc nửa đêm và lời đáp: nguồn W và D nói Hatton gọi xin hướng. Chi tiết trạm định vị trả lời theo hướng ngược cần nguồn báo cáo Không quân trước khi đưa vào.
+$note=Nhật ký Toner: chỉ trích một câu đã có trong nguồn A. Các ngày khác thuật lại. Đối chiếu bản chụp nhật ký ở bảo tàng lục quân.
+$note=Quãng đường của nhóm năm người: nguồn khác nhau từ khoảng 65 tới 85 dặm. Lời thu ghi “more than sixty miles”.
+$note=Không dựng hài cốt. Không kể truyền thuyết “phụ tùng bị nguyền”.
+$note=Phát âm: Soluch (SOH-luke), Hatton (HAT-un), Woravka (wor-AHV-kah), Calanscio (kah-LAHN-shoh).
+## Nobody inside | Không ai bên trong
+@A D|DRY|1.2
+E There's a bomber on the sand. Its belly is on the ground, its nose is up, and it looks as if it landed. The geologists walk around it. They look for footprints. They look for graves. They climb inside. There's nobody there. There's no blood. And there isn't one parachute.
+V Trên cát có một chiếc máy bay ném bom. Bụng nó áp xuống đất, mũi ngẩng lên, trông như vừa hạ cánh. Các nhà địa chất đi một vòng quanh nó. Họ tìm dấu chân. Họ tìm mộ. Họ leo vào trong. Không có ai. Không có máu. Và không còn một chiếc dù nào.
+M Two geologists from behind walk toward an almost intact B-24 lying on a flat empty desert plain
+I Inside the fuselage, empty crew stations, light falling through a gap in the skin
+T FEBRUARY 1959 • LIBYA
+@A D|MYS|1.5
+E It was 1959. The plane had been missing since 1943. The Army thought it had gone down in the sea. It was more than four hundred miles inland. So who landed it? Where were the nine men who'd been flying it? And what were they doing in the middle of the Sahara?
+V Đó là năm 1959. Chiếc máy bay mất tích từ năm 1943. Quân đội nghĩ nó đã rơi xuống biển. Vậy mà nó nằm sâu trong đất liền hơn sáu trăm cây số. Ai đã hạ cánh nó? Chín người lái nó ở đâu? Và họ làm gì giữa sa mạc Sahara?
+G Map of Libya, coast at top, base marked near Benghazi, wreck marked more than 400 miles southeast
+T 9 MEN MISSING
+@ID|DRY
+E INTRO
+V INTRO
+@A|INV|2
+E Nobody landed it. The crew had jumped two miles up, in the dark, when the fuel was almost gone. They left one engine running. And the bomber flew on by itself, sank lower and lower, and slid to a stop on the sand. The empty plane made it down in better shape than anyone could have planned. So the real question is about the men. They'd jumped thinking they were almost home.
+V Không ai hạ cánh nó cả. Phi hành đoàn đã nhảy dù trong đêm tối, khi xăng gần cạn. Họ để lại một động cơ còn chạy. Và chiếc máy bay tự bay tiếp, thấp dần, thấp dần, rồi trượt dừng trên cát. Chiếc máy bay trống không đáp xuống còn nguyên vẹn hơn bất cứ ai tính được. Vậy câu hỏi thật sự là về những con người ấy. Họ nhảy mà cứ nghĩ mình gần về tới nhà.
+M A B-24 with a single propeller turning glides low over moonlit flat desert and settles in a cloud of dust
+I Nine small parachutes drifting far behind in a night sky
+T THE PLANE LANDED ITSELF
+@A H|MYS|1.5
+E They weren't almost home. They'd flown right over home two hours earlier, and kept going. We know what they thought, and we know when they stopped thinking it. Because one of them had a pocket diary. And he wrote in it every day.
+V Họ không hề gần nhà. Họ đã bay ngang qua nhà mình từ hai tiếng trước, rồi bay tiếp. Ta biết họ đã nghĩ gì, và biết khi nào họ thôi nghĩ như thế. Vì một người trong số họ có cuốn nhật ký bỏ túi. Và ngày nào anh cũng viết.
+I A small worn pocket diary lying closed on sand, pencil tucked in its spine
+T A POCKET DIARY
+## The first mission | Chuyến bay đầu tiên
+@A Q|TEN|1.2
+E April fourth, 1943. An airfield scraped out of the Libyan desert, near the coast. The bomber is brand new. Her name's painted on the side. Lady Be Good. Nine young men climb in. For almost all of them, it's the first combat mission of their lives. The target is Naples, across the Mediterranean.
+V Ngày 4 tháng 4 năm 1943. Một sân bay dã chiến trên sa mạc Libya, gần bờ biển. Chiếc máy bay ném bom còn mới tinh. Tên nó sơn bên hông. Lady Be Good. Chín chàng trai trẻ leo lên. Với hầu hết bọn họ, đây là lần đầu tiên trong đời ra trận. Mục tiêu là Naples, bên kia Địa Trung Hải.
+M A line of B-24 bombers taxis through blowing sand at a desert airstrip
+A US Air Force photograph of the Lady Be Good crew, 1943
+T APRIL 4, 1943
+@A|TEN|1.2
+E It went wrong early. A sandstorm. Planes scattered. By the time Lady Be Good got near Italy, it was too dark to bomb anything. So they turned around for home. Alone. At night. Over the sea, with thick cloud underneath.
+V Mọi chuyện trục trặc từ sớm. Bão cát. Các máy bay lạc nhau. Khi Lady Be Good tới gần Ý thì trời đã quá tối để ném bom. Vậy là họ quay về. Một mình. Trong đêm. Trên mặt biển, với mây dày bên dưới.
+I A single bomber above an unbroken moonlit cloud deck
+T ALONE • AT NIGHT
+@W D|INV|1.5
+E Around midnight, the pilot, William Hatton, radioed the base. His direction finder wasn't working. He asked which way to go. Now, picture this on a map. If you're coming in from the sea, home is in front of you. If you've already passed it, home is behind you. To a simple direction finder, those two can look the same.
+V Khoảng nửa đêm, cơ trưởng William Hatton gọi về căn cứ. Máy định hướng của anh không hoạt động. Anh hỏi phải bay hướng nào. Hãy hình dung trên bản đồ. Nếu bạn đang từ biển bay vào, nhà ở phía trước. Nếu bạn đã bay qua rồi, nhà ở phía sau. Với một máy định hướng đơn giản, hai trường hợp ấy có thể trông y như nhau.
+G One bearing line through the base, a plane icon on the sea side and another on the desert side, both sit on the same line
+I A radio operator at a field station, headset on, one hand on a dial, from behind
+T IN FRONT? • OR BEHIND?
+@A|TEN|2
+E They believed they were still over the water. So they held their heading and watched for the coast. Somewhere below the cloud, they crossed it. They crossed the airfield too. Then there was nothing under them but sand. And from the air, at night, the desert looks a lot like the sea.
+V Họ tin mình vẫn đang ở trên biển. Nên họ giữ nguyên hướng bay và chờ thấy bờ. Đâu đó bên dưới lớp mây, họ đã vượt qua nó. Họ vượt qua cả sân bay. Rồi dưới họ chẳng còn gì ngoài cát. Và nhìn từ trên không, giữa đêm, sa mạc trông rất giống biển.
+M View down through broken cloud at night, pale ripples below that could be waves or dunes
+T SEA? • OR SAND?
+@A|TEN|2
+E At two in the morning, the fuel was nearly gone. They put on their parachutes, and their life vests too, in case of water. One after another they stepped out into the dark. They were waiting for a splash.
+V Hai giờ sáng, xăng gần cạn. Họ mặc dù, mặc cả áo phao, phòng khi rơi xuống nước. Từng người một bước ra khoảng tối. Họ chờ nghe tiếng nước bắn lên.
+M A figure in parachute harness steps backward out of a dark bomb bay
+I Boots landing in soft sand, a yellow life vest across the chest
+T 2:00 A.M.
+## The walk | Cuộc đi bộ
+@A|INV|1.5
+E They hit sand. They found each other by shouting and firing flares. Eight of them. The ninth, John Woravka, didn't answer. They looked for him and couldn't find him. And in the morning light, there was no plane, no road, no water. What would you do? Stay put, or walk?
+V Họ rơi xuống cát. Họ gọi nhau và bắn pháo sáng để tìm nhau. Tám người. Người thứ chín, John Woravka, không trả lời. Họ đi tìm mà không thấy. Và khi trời sáng, không có máy bay, không có đường, không có nước. Bạn sẽ làm gì? Ở yên, hay đi?
+I Eight small figures standing close together on an endless flat plain at dawn
+T STAY? • OR WALK?
+@A|TEN|1.5
+E They walked. Northwest, toward the base. It was the right direction. They figured the coast was maybe a hundred miles off. It was more than four hundred. Between the eight of them they had a few scraps of food. And one canteen of water, about a pint. They measured it out by the capful.
+V Họ đi. Về phía tây bắc, hướng căn cứ. Hướng đó đúng. Họ tính bờ biển cách chừng một trăm sáu mươi cây số. Thật ra là hơn sáu trăm. Tám người có vài mẩu thức ăn. Và một bi đông nước, chừng nửa lít. Họ chia nhau từng nắp một.
+M A trembling hand pours water into a canteen cap in harsh sunlight
+G Distance bar, what they believed, what it was
+T THOUGHT: ABOUT 100 MILES • ACTUAL: MORE THAN 400
+@A|TEN|1.5
+E They left a trail. Boots, set down with the toes pointing the way they were going. Strips of parachute, laid out as arrows and held with stones. They weren't lost and wandering. They were telling whoever came after them where to look. Nobody came. The Army was searching the sea.
+V Họ để lại dấu. Những đôi giày, đặt mũi hướng về phía họ đi. Những dải dù, xếp thành mũi tên, chặn đá lên. Họ không lạc lối đi lang thang. Họ đang chỉ đường cho người tới sau. Không ai tới. Quân đội đang tìm trên biển.
+I A pair of flight boots side by side on gravel, toes pointing to the horizon
+M Hands lay a strip of white parachute silk into an arrow and set a stone on it
+T TOES POINTING NORTH
+@A H|TEN|2
+E The copilot, Robert Toner, was the one with the diary. A few pencil lines a day. The sand blew into their eyes until they could barely see. The nights were freezing. They rested, they prayed, they got up again. Doctors at the time would have told you a man could make it maybe thirty miles, with so little water. After five days, they'd done more than sixty.
+V Cơ phó Robert Toner là người giữ cuốn nhật ký. Mỗi ngày vài dòng bút chì. Cát thổi vào mắt tới khi họ gần như không nhìn thấy gì. Đêm lạnh cóng. Họ nghỉ, họ cầu nguyện, họ lại đứng dậy. Bác sĩ thời đó sẽ nói rằng với ít nước như vậy, một người đi được chừng năm mươi cây số. Sau năm ngày, họ đã đi hơn một trăm.
+I A pencil moving across a tiny page held against a knee, writing indistinct
+G Line of march growing day by day, a mark at 30 miles labeled “expected limit”, continuing past 60
+T PAST THE LIMIT
+@A|RES|2.5
+E On the ninth of April, five of them couldn't go on. So the other three went ahead for help. Guy Shelley. Harold Ripslinger. Vernon Moore. They walked into the dunes. The five who stayed kept waiting. Toner's last entry is dated Monday, April twelfth. "No help yet, very cold nite."
+V Ngày 9 tháng 4, năm người không đi nổi nữa. Vậy là ba người kia đi tiếp để tìm người cứu. Guy Shelley. Harold Ripslinger. Vernon Moore. Họ bước vào vùng cồn cát. Năm người ở lại tiếp tục chờ. Dòng cuối cùng của Toner đề thứ Hai, ngày 12 tháng 4. Vẫn chưa có ai tới cứu, đêm rất lạnh.
+M Three figures climb a tall dune in low light and grow small
+I Five figures sitting close together in the shelter of a rise, seen from far behind
+T APRIL 12, 1943
+## Finding them | Tìm thấy họ
+@A|MYS|1.5
+E Sixteen years later, there's a bomber in the desert, and the Air Force comes to look for its crew. They find the boots. They find the arrows. They follow them to the edge of the dunes, and there the trail stops. They search all summer. The heat breaks their trucks. They write a report. The desert has covered them.
+V Mười sáu năm sau, có một chiếc máy bay ném bom giữa sa mạc, và Không quân tới tìm phi hành đoàn. Họ thấy những đôi giày. Họ thấy những mũi tên. Họ lần theo tới rìa vùng cồn cát, và dấu vết dừng ở đó. Họ tìm suốt mùa hè. Cái nóng làm hỏng cả xe. Họ viết báo cáo. Sa mạc đã vùi họ rồi.
+I A 1959 truck stopped at the foot of an enormous dune, two men looking up
+A US Air Force photograph of the 1959 search or of a parachute arrow marker
+T SUMMER 1959
+@A|RES|2
+E Five months after they gave up, an oil crew that wasn't looking for anybody drove across that sand. And there they were. Five men, together. With the diary still in Toner's pocket. That's when everyone learned about the pint of water.
+V Năm tháng sau khi họ bỏ cuộc, một đội dầu khí chẳng hề đi tìm ai lái xe ngang vùng cát đó. Và họ ở đó. Năm người, bên nhau. Cuốn nhật ký vẫn trong túi áo Toner. Tới lúc ấy mọi người mới biết về nửa lít nước.
+I Canteens, a flashlight and a folded flight jacket on the sand
+T FEBRUARY 1960
+@A|WON|2
+E And the three who'd gone ahead? They found Ripslinger twenty-six miles farther on. They found Shelley eleven miles past him. He'd walked more than a hundred and fifteen miles from the place where he landed. In dunes. With no water. It doesn't seem possible. The board that reviewed it said it went beyond what anyone thought a human being could do.
+V Còn ba người đi trước? Họ tìm thấy Ripslinger cách đó hơn bốn mươi cây số. Họ tìm thấy Shelley xa hơn nữa, thêm gần hai mươi cây số. Anh đã đi hơn một trăm tám mươi cây số từ chỗ mình đáp xuống. Trong cồn cát. Không có nước. Nghe như không thể. Hội đồng xem xét vụ việc nói điều đó vượt quá mọi ước tính về sức người.
+G Final map of the walk, five marked, Ripslinger at 26 miles beyond, Shelley at 37.5 miles beyond
+T SHELLEY • 115 MILES
+@A|TEN|2
+E They found Woravka, too. The ninth man. He was twelve miles from the plane. His parachute hadn't opened all the way. He'd never been part of the walk. And in his canteen there was still almost a quart of water. More than the other eight had put together.
+V Họ cũng tìm thấy Woravka. Người thứ chín. Anh nằm cách máy bay chưa tới hai mươi cây số. Dù của anh không mở hết. Anh chưa từng có mặt trong cuộc đi bộ ấy. Và trong bi đông của anh vẫn còn gần một lít nước. Nhiều hơn cả tám người kia cộng lại.
+I A single canteen standing upright on sand, evening light
+T ALMOST A QUART
+@A|RES|1.5
+E One man is still out there. Vernon Moore. He was twenty-one. Nobody's ever found him.
+V Còn một người vẫn ở ngoài đó. Vernon Moore. Đến nay chưa ai tìm thấy anh.
+I An empty dune ridge, wind smoothing it
+T VERNON MOORE
+@A D|RES|2.5
+E For a while the headline was the plane that landed by itself. A ghost ship. It's a good story. But look at the sand north of it. A pair of boots, side by side, toes pointing home. They were going the right way. They just had no way of knowing how far.
+V Có một thời, người ta chỉ nói về chiếc máy bay tự hạ cánh. Một con tàu ma. Đó là một câu chuyện hay. Nhưng hãy nhìn vùng cát phía bắc nó. Một đôi giày, đặt cạnh nhau, mũi hướng về nhà. Họ đi đúng hướng. Chỉ là họ không có cách nào biết còn bao xa.
+M Sand slides grain by grain past a pair of old boots pointing to the horizon
+I The bomber tiny in the far distance behind them
+T —
+@ID|RES
+E If you want the next file opened, subscribe. The archive is far from empty.
+V Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
+B The-Masked-Archivist-Official.png

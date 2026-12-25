@@ -1,0 +1,27 @@
+# Nguồn, giới hạn và quyền • Tập 29
+
+## Nguồn
+
+- N • Nautilus, “The Soviets Drilled the Deepest Hole Ever”. Mốc thời gian, bazan, nước, hóa thạch, nhiệt, gãy ống 1984, tin đồn Well to Hell. https://nautil.us/the-soviets-drilled-the-deepest-hole-ever-1283561
+- E • EarthDate, “Kola Superdeep”. Đá dẻo chảy lại vào hố, nước khoáng nóng, hóa thạch, khí. https://www.earthdate.org/episodes/kola-superdeep
+- G • Daily Galaxy, 10/2026, nhiệt, ống khoan bỏ lại, nhánh khoan mới, nước trong khe nứt. https://dailygalaxy.com/2026/10/kola-7-miles-deep-borehole-why-drilling-stopped/
+- A • Scientific American, “How Deep Is the Deepest Hole in the World?”. Đường kính 9 inch. https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/
+- Z • ZME Science, nắp kim loại, bùn sủi hydro. https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole
+- F • GFZ Potsdam, kỷ niệm 30 năm KTB. https://www.gfz.de/en/press/news/details/der-tiefpunkt-in-deutschland-feierte-jubilaeum
+
+## Điểm phải kiểm trước khi thu
+
+- Kola là hố sâu nhất tính theo chiều thẳng đứng. Có giếng dầu dài hơn vì khoan chéo. Lời thu phải nói rõ.
+- Nguyên nhân “niêm phong”: khoan dừng năm 1992, công trường đóng 2008. Không gộp hai mốc thành một.
+- Nguồn gốc tin đồn: âm thanh lấy từ phim Baron Blood (1972) theo N. Không dùng đoạn âm thanh gốc.
+- Tốc độ và số liệu nhiệt quy đổi: 180°C bằng 356°F.
+- Đối chiếu Kozlovsky (biên tập), The Superdeep Well of the Kola Peninsula, trước khi khóa lời phần bazan.
+- KTB ở Đức: sâu 9.101 m, khoảng 265°C, dừng 10/1994. Đã có nguồn GFZ (nguồn F). Dữ liệu cho thấy hố chạm vùng đá chuyển từ giòn sang dẻo.
+- “Mười một năm” trong đoạn đối thoại là ví dụ tưởng tượng về một năm giữa chừng, không phải lời nhân vật thật.
+- Everest cao 29.032 ft, hố sâu 40.230 ft, chênh khoảng 11.200 ft, tức hơn hai dặm.
+- Thị trấn, phòng thí nghiệm và xưởng tại công trường: đối chiếu Kozlovsky.
+- Phát âm: Kola (KOH-lah), Murmansk (moor-MAHNSK).
+
+## Quyền hình ảnh
+
+Chưa xin hoặc xác nhận quyền cho tư liệu nào. Mọi cue ARCHIVE có hình vẽ lại làm phương án thay thế, gắn nhãn rõ, không trình bày như bản gốc.
