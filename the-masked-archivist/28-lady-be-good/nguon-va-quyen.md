@@ -12,6 +12,12 @@
 
 ## Điểm phải kiểm trước khi thu
 
+- Trang nhật ký của Ripslinger: chỉ dựa vào bản tổng hợp. Đọc bản chép đầy đủ trước khi khóa câu mô tả nội dung.
+- Mức 25 dặm và hai ngày là ước tính y khoa thời đó, theo nguồn A. V0.2 ghi 30 dặm, đã sửa.
+- Shelley mang giấy tờ của Ripslinger: theo nguồn A. Lý do (định đưa về cho gia đình) là suy đoán của tác giả bài báo, lời thu nói “most likely”.
+- Bản đồ lụa kết thúc cách ốc đảo Kufra 20 dặm, Kufra cách 130 dặm về phía nam: theo nguồn A.
+- Phép tính tốc độ dùng con số tròn 200 dặm một giờ, không phải tốc độ đo được.
+- Vết bánh xe: nguồn A ghi năm xe lớn đi về tây bắc, không rõ của ai và từ bao giờ.
 - Khoảng cách: A ghi 440 dặm tính từ Benghazi, D ghi từ Soluch. Lời thu ghi “more than four hundred miles”.
 - Cuộc gọi vô tuyến lúc nửa đêm và lời đáp: nguồn W và D nói Hatton gọi xin hướng. Chi tiết trạm định vị trả lời theo hướng ngược cần nguồn báo cáo Không quân trước khi đưa vào.
 - Nhật ký Toner: chỉ trích một câu đã có trong nguồn A. Các ngày khác thuật lại. Đối chiếu bản chụp nhật ký ở bảo tàng lục quân.

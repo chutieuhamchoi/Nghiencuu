@@ -459,7 +459,7 @@ footer{border-top:1px solid var(--line);padding:16px 0;color:var(--muted);font-s
 
 <section class="catalogue" aria-labelledby="cat">
   <div class="section-head"><h2 id="cat">Danh mục <span id="total">62</span> đề tài</h2><p>Tập 18 · Santa Claus đã xuất bản trên YouTube. Chọn một tập để đọc kịch bản hoặc tải hồ sơ.</p></div>
-  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã xuất bản trên <a href="https://youtu.be/YyQdPgr1Ctk?si=Hu5WVI4lauHsUFgN" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-13">Tập 13 · G20</a> đã xuất bản trên YouTube. <a href="#tap-14">Tập 14 · MH370</a> đã xuất bản trên YouTube. <a href="#tap-15">Tập 15 · Hiệu ứng Mandela</a> đã xuất bản trên <a href="https://youtu.be/irtRwgMWYaY?si=347ZPNI13Q59hEXh" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-16">Tập 16 · Sodder Children</a> đã xuất bản trên <a href="https://youtu.be/Tr1ieu8bM2g?si=aY1Mem1_SNnK0564" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-17">Tập 17 · Ran</a> đã xuất bản trên <a href="https://youtu.be/f1yI4pQ_7v0?si=V85q128hT564hHZR" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-18">Tập 18 · Santa Claus</a> đã xuất bản trên <a href="https://youtu.be/dIC2zNb4qHk?si=doimydBaembMuMu5" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-19">Tập 19 · Alcatraz</a> đã bàn giao V4. <a href="#tap-20">Tập 20</a> đến <a href="#tap-29">Tập 29</a> đang ở bản nháp V0.2, có <a href="review/TMA-Tong-hop-Tap20-29-V0.2.html">bảng tổng hợp mười kịch bản</a>. Kho đề tài dùng mã K01–K44, trong đó K10 là tập 19. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
+  <p><a href="#tap-11">Tập 11 · Titanic</a> đã xuất bản trên YouTube. <a href="#tap-12">Tập 12 · Nautilus</a> đã xuất bản trên <a href="https://youtu.be/YyQdPgr1Ctk?si=Hu5WVI4lauHsUFgN" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-13">Tập 13 · G20</a> đã xuất bản trên YouTube. <a href="#tap-14">Tập 14 · MH370</a> đã xuất bản trên YouTube. <a href="#tap-15">Tập 15 · Hiệu ứng Mandela</a> đã xuất bản trên <a href="https://youtu.be/irtRwgMWYaY?si=347ZPNI13Q59hEXh" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-16">Tập 16 · Sodder Children</a> đã xuất bản trên <a href="https://youtu.be/Tr1ieu8bM2g?si=aY1Mem1_SNnK0564" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-17">Tập 17 · Ran</a> đã xuất bản trên <a href="https://youtu.be/f1yI4pQ_7v0?si=V85q128hT564hHZR" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-18">Tập 18 · Santa Claus</a> đã xuất bản trên <a href="https://youtu.be/dIC2zNb4qHk?si=doimydBaembMuMu5" target="_blank" rel="noopener">YouTube</a>. <a href="#tap-19">Tập 19 · Alcatraz</a> đã bàn giao V4. <a href="#tap-20">Tập 20</a> đến <a href="#tap-29">Tập 29</a> đang ở bản nháp V0.3, mỗi tập khoảng 20 phút, có <a href="review/TMA-Tong-hop-Tap20-29.html">bảng tổng hợp mười kịch bản</a>. Kho đề tài dùng mã K01–K44, trong đó K10 là tập 19. Số Tập được cấp khi chính thức bắt đầu xây dựng kịch bản. K40 là <a href="#danh-muc-antarctica-pyramid">Kim tự tháp Nam Cực</a>. Frigorifique cần kiểm tra thêm nguồn đương thời. Mayotte và Mặt Trời đã xuất bản và được loại khỏi định hướng hồ sơ bí ẩn. Mariana được lưu trong lịch sử khám phá.</p>
   <div class="progress">
     <div class="progress-line"><span><strong id="done-count">0</strong> đề tài từ giai đoạn Viết kịch bản trở đi</span><span id="pending-count"></span></div>
     <div class="track" id="track" role="img"></div>
@@ -664,16 +664,16 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
-  'kola-29': {href:'29-kola/Masked-Archivist-Tap29-Kola-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'archive-16': {href:'28-lady-be-good/Masked-Archivist-Tap28-LadyBeGood-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'mystery-18': {href:'27-molasses/Masked-Archivist-Tap27-Molasses-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'ba9-26': {href:'26-ba9/Masked-Archivist-Tap26-Ba9-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'mystery-05': {href:'25-peigneur/Masked-Archivist-Tap25-Peigneur-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'archive-18': {href:'24-cooper/Masked-Archivist-Tap24-Cooper-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'archive-27': {href:'23-nyos/Masked-Archivist-Tap23-Nyos-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'archive-9': {href:'22-star-dust/Masked-Archivist-Tap22-StarDust-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'lone-woman-21': {href:'21-lone-woman/Masked-Archivist-Tap21-LoneWoman-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
-  'torishima-20': {href:'20-torishima/Masked-Archivist-Tap20-Torishima-V0.2-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.2 · ZIP'},
+  'kola-29': {href:'29-kola/Masked-Archivist-Tap29-Kola-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'archive-16': {href:'28-lady-be-good/Masked-Archivist-Tap28-LadyBeGood-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'mystery-18': {href:'27-molasses/Masked-Archivist-Tap27-Molasses-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'ba9-26': {href:'26-ba9/Masked-Archivist-Tap26-Ba9-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'mystery-05': {href:'25-peigneur/Masked-Archivist-Tap25-Peigneur-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'archive-18': {href:'24-cooper/Masked-Archivist-Tap24-Cooper-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'archive-27': {href:'23-nyos/Masked-Archivist-Tap23-Nyos-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'archive-9': {href:'22-star-dust/Masked-Archivist-Tap22-StarDust-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'lone-woman-21': {href:'21-lone-woman/Masked-Archivist-Tap21-LoneWoman-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
+  'torishima-20': {href:'20-torishima/Masked-Archivist-Tap20-Torishima-V0.3-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.3 · ZIP'},
   'mystery-02': {href:'19-alcatraz/Masked-Archivist-Tap19-Alcatraz-V4.zip', label:'Hồ sơ bàn giao V4 · ZIP'},
   'santa-18': {href:'18-santa/Masked-Archivist-Tap18-Santa-V1.2.zip', label:'Hồ sơ bàn giao V1.2 · ZIP'},
   'ran-17': {href:'17-ran/Masked-Archivist-Tap17-Ran-V1.2.zip', label:'Hồ sơ bàn giao V1.2 · ZIP'},
@@ -695,16 +695,16 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
-  'kola-29': {path:'29-kola/kich-ban.md?v=0.2'},
-  'archive-16': {path:'28-lady-be-good/kich-ban.md?v=0.2'},
-  'mystery-18': {path:'27-molasses/kich-ban.md?v=0.2'},
-  'ba9-26': {path:'26-ba9/kich-ban.md?v=0.2'},
-  'mystery-05': {path:'25-peigneur/kich-ban.md?v=0.2'},
-  'archive-18': {path:'24-cooper/kich-ban.md?v=0.2'},
-  'archive-27': {path:'23-nyos/kich-ban.md?v=0.2'},
-  'archive-9': {path:'22-star-dust/kich-ban.md?v=0.2'},
-  'lone-woman-21': {path:'21-lone-woman/kich-ban.md?v=0.2'},
-  'torishima-20': {path:'20-torishima/kich-ban.md?v=0.2'},
+  'kola-29': {path:'29-kola/kich-ban.md?v=0.3'},
+  'archive-16': {path:'28-lady-be-good/kich-ban.md?v=0.3'},
+  'mystery-18': {path:'27-molasses/kich-ban.md?v=0.3'},
+  'ba9-26': {path:'26-ba9/kich-ban.md?v=0.3'},
+  'mystery-05': {path:'25-peigneur/kich-ban.md?v=0.3'},
+  'archive-18': {path:'24-cooper/kich-ban.md?v=0.3'},
+  'archive-27': {path:'23-nyos/kich-ban.md?v=0.3'},
+  'archive-9': {path:'22-star-dust/kich-ban.md?v=0.3'},
+  'lone-woman-21': {path:'21-lone-woman/kich-ban.md?v=0.3'},
+  'torishima-20': {path:'20-torishima/kich-ban.md?v=0.3'},
   'mystery-02': {path:'19-alcatraz/kich-ban.md?v=4'},
   'santa-18': {path:'18-santa/kich-ban.md?v=1.2'},
   'ran-17': {path:'17-ran/kich-ban.md?v=1.2'},
@@ -740,7 +740,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://www.kotobus-express.jp/column/2018/12/post-84.html",
     "due": "",
-    "notes": "Tập 20 · K41 · Bản nháp V0.2 · 13:13 dự kiến · 1615 từ. Tự chấm 8,1 → 8,3 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nĐối chiếu sử liệu Tosa và số người theo từng lần dạt vào."
+    "notes": "Tập 20 · K41 · Bản nháp V0.3 · 19:57 dự kiến · 2444 từ · video AI 90 giây. Tự chấm 8,3 → 8,4. Chưa duyệt, chưa thu.\n\nĐối chiếu sử liệu Tosa và số người theo từng lần dạt vào."
   },
   {
     "id": "lone-woman-21",
@@ -748,7 +748,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://www.smithsonianmag.com/history/what-archaeologists-and-historians-are-finding-about-heroine-beloved-young-adult-novel-180967401/",
     "due": "",
-    "notes": "Tập 21 · K42 · Bản nháp V0.2 · 12:18 dự kiến · 1504 từ. Tự chấm 7,7 → 8,1 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nNhờ người trong cộng đồng Luiseño hoặc Chumash đọc trước khi thu."
+    "notes": "Tập 21 · K42 · Bản nháp V0.3 · 19:29 dự kiến · 2394 từ · video AI 80 giây. Tự chấm 8,1 → 8,3. Chưa duyệt, chưa thu.\n\nNhờ người trong cộng đồng Luiseño hoặc Chumash đọc trước khi thu."
   },
   {
     "id": "ba9-26",
@@ -756,7 +756,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://code7700.com/case_study_british_airways_9.htm",
     "due": "",
-    "notes": "Tập 26 · K43 · Bản nháp V0.2 · 10:53 dự kiến · 1322 từ. Tự chấm 8,3 → 8,6 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nKiểm độ cao khởi động lại và chuyến KLM năm 1989."
+    "notes": "Tập 26 · K43 · Bản nháp V0.3 · 19:56 dự kiến · 2443 từ · video AI 85 giây. Tự chấm 8,6 → 8,7. Chưa duyệt, chưa thu.\n\nKiểm độ cao khởi động lại và chuyến KLM năm 1989."
   },
   {
     "id": "kola-29",
@@ -764,7 +764,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://nautil.us/the-soviets-drilled-the-deepest-hole-ever-1283561",
     "due": "",
-    "notes": "Tập 29 · K44 · Bản nháp V0.2 · 11:56 dự kiến · 1465 từ. Tự chấm 8,1 → 8,4 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nĐối chiếu Kozlovsky về bazan và đời sống ở công trường."
+    "notes": "Tập 29 · K44 · Bản nháp V0.3 · 19:34 dự kiến · 2414 từ · video AI 75 giây. Tự chấm 8,4 → 8,5. Chưa duyệt, chưa thu.\n\nĐối chiếu Kozlovsky về bazan và đời sống ở công trường."
   },
   {
     "id": "archive-1",
@@ -897,7 +897,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident",
     "due": "",
-    "notes": "Tập 22 · K02 · Bản nháp V0.2 · 11:20 dự kiến · 1387 từ. Tự chấm 8,1 → 8,4 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nĐối chiếu báo cáo Anh 1948 và báo cáo Argentina 2000."
+    "notes": "Tập 22 · K02 · Bản nháp V0.3 · 20:08 dự kiến · 2472 từ · video AI 85 giây. Tự chấm 8,4 → 8,5. Chưa duyệt, chưa thu.\n\nĐối chiếu báo cáo Anh 1948 và báo cáo Argentina 2000."
   },
   {
     "id": "archive-13",
@@ -929,7 +929,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://www.airandspaceforces.com/article/0214lady/",
     "due": "",
-    "notes": "Tập 28 · K06 · Bản nháp V0.2 · 11:10 dự kiến · 1363 từ. Tự chấm 8,1 → 8,5 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nĐối chiếu bản chụp nhật ký Toner và vị trí tìm thấy từng người."
+    "notes": "Tập 28 · K06 · Bản nháp V0.3 · 19:27 dự kiến · 2388 từ · video AI 90 giây. Tự chấm 8,5 → 8,7. Chưa duyệt, chưa thu.\n\nĐối chiếu bản chụp nhật ký Toner và vị trí tìm thấy từng người."
   },
   {
     "id": "archive-17",
@@ -945,7 +945,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://www.historylink.org/file/23059",
     "due": "",
-    "notes": "Tập 24 · K08 · Bản nháp V0.2 · 12:14 dự kiến · 1491 từ. Tự chấm 7,6 → 8,0 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nĐọc toàn văn Kaye và Meltzer 2020. Tóm tắt ghi mùa hè, báo chí ghi mùa xuân."
+    "notes": "Tập 24 · K08 · Bản nháp V0.3 · 20:09 dự kiến · 2475 từ · video AI 70 giây. Tự chấm 8,0 → 8,1. Chưa duyệt, chưa thu.\n\nĐọc toàn văn Kaye và Meltzer 2020. Tóm tắt ghi mùa hè, báo chí ghi mùa xuân."
   },
   {
     "id": "mystery-01",
@@ -985,7 +985,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://en.wikipedia.org/wiki/Lake_Peigneur",
     "due": "",
-    "notes": "Tập 25 · K13 · Bản nháp V0.2 · 11:51 dự kiến · 1453 từ. Tự chấm 8,1 → 8,3 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nTìm bản gốc báo cáo MSHA 1981. Nguyên nhân chính thức chưa xác định."
+    "notes": "Tập 25 · K13 · Bản nháp V0.3 · 19:23 dự kiến · 2382 từ · video AI 85 giây. Tự chấm 8,3 → 8,4. Chưa duyệt, chưa thu.\n\nTìm bản gốc báo cáo MSHA 1981. Nguyên nhân chính thức chưa xác định."
   },
   {
     "id": "mystery-06",
@@ -1089,7 +1089,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
     "due": "",
-    "notes": "Tập 27 · K26 · Bản nháp V0.2 · 11:03 dự kiến · 1349 từ. Tự chấm 7,9 → 8,1 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nĐối chiếu Dark Tide và danh sách nạn nhân."
+    "notes": "Tập 27 · K26 · Bản nháp V0.3 · 19:12 dự kiến · 2354 từ · video AI 75 giây. Tự chấm 8,1 → 8,2. Chưa duyệt, chưa thu.\n\nĐối chiếu Dark Tide và danh sách nạn nhân."
   },
   {
     "id": "mystery-19",
@@ -1137,7 +1137,7 @@ const initialTopics = [
     "stage": "Viết kịch bản",
     "source": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
     "due": "",
-    "notes": "Tập 23 · K32 · Bản nháp V0.2 · 12:22 dự kiến · 1513 từ. Tự chấm 8,2 → 8,4 sau một lượt nâng cấp. Chưa duyệt, chưa thu.\n\nĐối chiếu Kling 1987 và Baxter 1989 về lượng khí, tầm lan."
+    "notes": "Tập 23 · K32 · Bản nháp V0.3 · 19:49 dự kiến · 2422 từ · video AI 85 giây. Tự chấm 8,4 → 8,6. Chưa duyệt, chưa thu.\n\nĐối chiếu Kling 1987 và Baxter 1989 về lượng khí, tầm lan."
   },
   {
     "id": "archive-28",
@@ -1234,10 +1234,10 @@ const initialTopics = [
 }
 ];
 const catalogueReviews = {
-  "torishima-20": {"vi": "Vì sao tàu cứ đắm vào đúng một hòn đảo này?", "summary": "Từ năm 1785, Chōhei sống hơn mười hai năm trên đảo núi lửa Torishima. Mười bốn người đóng một con thuyền từ xác những con tàu đắm để về nhà.", "rank": "Tập 20 · Bản nháp V0.2", "check": "Đối chiếu sử liệu Tosa và số người theo từng lần dạt vào."},
-  "lone-woman-21": {"vi": "Bà sống 18 năm trên đảo. Chuyện của bà bị kể sai", "summary": "Suốt hơn một thế kỷ, người ta nói không ai hiểu người phụ nữ trên đảo San Nicolas. Những cuốn sổ trong kho lưu trữ kể khác, và bà không chỉ có một mình.", "rank": "Tập 21 · Bản nháp V0.2", "check": "Nhờ người trong cộng đồng Luiseño hoặc Chumash đọc trước khi thu."},
-  "ba9-26": {"vi": "Vì sao cả bốn động cơ cùng tắt một lúc?", "summary": "Năm 1982, chuyến bay British Airways 9 mất cả bốn động cơ giữa đêm quang mây. Thứ làm chúng tắt cũng giải thích vì sao chúng nổ máy lại.", "rank": "Tập 26 · Bản nháp V0.2", "check": "Kiểm độ cao khởi động lại và chuyến KLM năm 1989."},
-  "kola-29": {"vi": "Vì sao họ bịt cái hố sâu nhất Trái Đất?", "summary": "Liên Xô khoan suốt gần hai mươi năm và xuống được 12.262 mét. Tập đi tìm điều chặn họ lại, và cách một đoạn băng phim kinh dị thành tiếng địa ngục.", "rank": "Tập 29 · Bản nháp V0.2", "check": "Đối chiếu Kozlovsky về bazan và đời sống ở công trường."},
+  "torishima-20": {"vi": "Vì sao tàu cứ đắm vào đúng một hòn đảo này?", "summary": "Từ năm 1785, Chōhei sống hơn mười hai năm trên đảo núi lửa Torishima. Mười bốn người đóng một con thuyền từ xác những con tàu đắm để về nhà.", "rank": "Tập 20 · Bản nháp V0.3", "check": "Đối chiếu sử liệu Tosa và số người theo từng lần dạt vào."},
+  "lone-woman-21": {"vi": "Bà sống 18 năm trên đảo. Chuyện của bà bị kể sai", "summary": "Suốt hơn một thế kỷ, người ta nói không ai hiểu người phụ nữ trên đảo San Nicolas. Những cuốn sổ trong kho lưu trữ kể khác, và bà không chỉ có một mình.", "rank": "Tập 21 · Bản nháp V0.3", "check": "Nhờ người trong cộng đồng Luiseño hoặc Chumash đọc trước khi thu."},
+  "ba9-26": {"vi": "Vì sao cả bốn động cơ cùng tắt một lúc?", "summary": "Năm 1982, chuyến bay British Airways 9 mất cả bốn động cơ giữa đêm quang mây. Thứ làm chúng tắt cũng giải thích vì sao chúng nổ máy lại.", "rank": "Tập 26 · Bản nháp V0.3", "check": "Kiểm độ cao khởi động lại và chuyến KLM năm 1989."},
+  "kola-29": {"vi": "Vì sao họ bịt cái hố sâu nhất Trái Đất?", "summary": "Liên Xô khoan suốt gần hai mươi năm và xuống được 12.262 mét. Tập đi tìm điều chặn họ lại, và cách một đoạn băng phim kinh dị thành tiếng địa ngục.", "rank": "Tập 29 · Bản nháp V0.3", "check": "Đối chiếu Kozlovsky về bazan và đời sống ở công trường."},
   "santa-18": {"vi":"Vì sao chúng ta cùng giả vờ rằng ông già Noel có thật?","summary":"Một đứa trẻ nhận ra nét chữ quen trên thẻ quà. Em có mười giây để quyết định có nên kể cho em trai nghe. Năm 1939, Wilson cũng từng nghi ngờ, rồi vẫn viết thư cho ông già Noel.","rank":"Tập 18 · Đã xuất bản · V1.2","check":"Xem video trên YouTube hoặc tải hồ sơ V1.2. Chưa rõ Wilson có nhận được hồi âm."},
   "ran-17": {"vi":"Vì sao chiếc tàu ngầm này không bao giờ trở về từ Nam Cực?","summary":"Năm 2019, Anna đợi một chấm cam giữa những mảng băng. Năm năm sau, Ran lại trễ hẹn ở Dotson.","rank":"Tập 17 · Đã xuất bản · V1.2","check":"Xem video trên YouTube hoặc tải hồ sơ V1.2. Chưa xác định nguyên nhân mất tích."},
   "sodder-16": {"vi":"Đêm Giáng sinh năm đứa trẻ nhà Sodder không trở về","summary":"Sau vụ cháy đêm Giáng sinh năm 1945, Jennie Sodder dành hơn 43 năm tìm con. Một bức ảnh từ Kentucky khiến gia đình thay đổi tấm biển trên đường 16.","rank":"Tập 16 · Đã xuất bản · V3","check":"Xem video trên YouTube hoặc tải hồ sơ V3."},
@@ -1249,7 +1249,7 @@ const catalogueReviews = {
     "summary": "Năm 1900, tàu tiếp tế cập hải đăng Flannan Isles và phát hiện ba người gác đèn không còn ở đó. Tập đối chiếu báo cáo thăm trạm và dấu vết tại bến với câu chuyện được kể về sau.",
     "rank": "Ưu tiên viết đề cương"
   },
-  "archive-9": {"vi": "Máy bay báo còn bốn phút là hạ cánh. 51 năm sau mới tìm thấy", "summary": "Năm 1947, Star Dust gửi một từ lạ ba lần rồi biến mất. Nửa thế kỷ sau, một sông băng trả nó lại. Tập giải thích cơn gió không ai biết và mời người xem tự gõ STENDEC.", "rank": "Tập 22 · Bản nháp V0.2", "check": "Đối chiếu báo cáo Anh 1948 và báo cáo Argentina 2000."},
+  "archive-9": {"vi": "Máy bay báo còn bốn phút là hạ cánh. 51 năm sau mới tìm thấy", "summary": "Năm 1947, Star Dust gửi một từ lạ ba lần rồi biến mất. Nửa thế kỷ sau, một sông băng trả nó lại. Tập giải thích cơn gió không ai biết và mời người xem tự gõ STENDEC.", "rank": "Tập 22 · Bản nháp V0.3", "check": "Đối chiếu báo cáo Anh 1948 và báo cáo Argentina 2000."},
   "archive-13": {
     "en": "Where Did the Training Ship København Disappear?",
     "vi": "Tàu huấn luyện København đã mất tích ở đâu?",
@@ -1268,14 +1268,14 @@ const catalogueReviews = {
     "summary": "Hai tàu của đoàn Franklin mất dấu ở Bắc Cực. Tập lần theo những ghi chép và tri thức Inuit đã góp phần tìm được hai xác tàu, rồi nêu điều cuộc tìm kiếm chưa làm sáng tỏ.",
     "rank": "Ưu tiên viết đề cương"
   },
-  "archive-16": {"vi": "Chiếc máy bay tự đáp xuống. Phi hành đoàn thì không ở đó", "summary": "Chín người nhảy dù xuống Sahara vì tưởng mình gần biển. Chiếc máy bay đáp xuống gần như nguyên vẹn, còn nước, cách họ chừng hai mươi cây số.", "rank": "Tập 28 · Bản nháp V0.2", "check": "Đối chiếu bản chụp nhật ký Toner và vị trí tìm thấy từng người."},
+  "archive-16": {"vi": "Chiếc máy bay tự đáp xuống. Phi hành đoàn thì không ở đó", "summary": "Chín người nhảy dù xuống Sahara vì tưởng mình gần biển. Chiếc máy bay đáp xuống gần như nguyên vẹn, còn nước, cách họ chừng hai mươi cây số.", "rank": "Tập 28 · Bản nháp V0.3", "check": "Đối chiếu bản chụp nhật ký Toner và vị trí tìm thấy từng người."},
   "archive-17": {
     "en": "What Did Amelia Earhart’s Last Radio Calls Reveal?",
     "vi": "Những liên lạc cuối của Amelia Earhart hé lộ điều gì?",
     "summary": "Tập bám nhật ký radio gần đảo Howland năm 1937 để dựng lại những gì đội tìm kiếm biết vào thời điểm đó. Cần kiểm chứng riêng các tuyên bố tìm thấy máy bay trước khi viết.",
     "rank": "Giữ để phát triển"
   },
-  "archive-18": {"vi": "Tiền chuộc của D. B. Cooper tới bãi cát này bằng cách nào?", "summary": "Năm 1980, một cậu bé đào thấy ba xấp tiền còn nguyên dây chun. Cát, dây chun và loài tảo nhỏ xíu kể ba phần của câu chuyện.", "rank": "Tập 24 · Bản nháp V0.2", "check": "Đọc toàn văn Kaye và Meltzer 2020. Tóm tắt ghi mùa hè, báo chí ghi mùa xuân."},
+  "archive-18": {"vi": "Tiền chuộc của D. B. Cooper tới bãi cát này bằng cách nào?", "summary": "Năm 1980, một cậu bé đào thấy ba xấp tiền còn nguyên dây chun. Cát, dây chun và loài tảo nhỏ xíu kể ba phần của câu chuyện.", "rank": "Tập 24 · Bản nháp V0.3", "check": "Đọc toàn văn Kaye và Meltzer 2020. Tóm tắt ghi mùa hè, báo chí ghi mùa xuân."},
   "archive-4": {
     "en": "What Silenced Voyager 1’s Science Data?",
     "vi": "Vì sao Voyager 1 gửi về dữ liệu không đọc được?",
@@ -1294,7 +1294,7 @@ const catalogueReviews = {
     "summary": "Tập dự kiến đối chiếu ghi chép về vụ va chạm Frigorifique–Rumney với chuyện con tàu tiếp tục di chuyển sau khi thủy thủ rời nó. Cần thêm hồ sơ đương thời để xác nhận trình tự.",
     "rank": "Chờ xác minh nguồn đương thời"
   },
-  "archive-27": {"vi": "Một cái hồ đã giết 1.746 người như thế nào khi không có lũ?", "summary": "Đêm 21 tháng 8 năm 1986, hồ Nyos thả ra một đám khí vô hình. Tập đọc lại từng dấu vết giả, rồi kể về chiếc ống giúp hồ thở.", "rank": "Tập 23 · Bản nháp V0.2", "check": "Đối chiếu Kling 1987 và Baxter 1989 về lượng khí, tầm lan."},
+  "archive-27": {"vi": "Một cái hồ đã giết 1.746 người như thế nào khi không có lũ?", "summary": "Đêm 21 tháng 8 năm 1986, hồ Nyos thả ra một đám khí vô hình. Tập đọc lại từng dấu vết giả, rồi kể về chiếc ống giúp hồ thở.", "rank": "Tập 23 · Bản nháp V0.3", "check": "Đối chiếu Kling 1987 và Baxter 1989 về lượng khí, tầm lan."},
   "archive-28": {
     "en": "How Did Tonga’s Eruption Send a Signal Around the World?",
     "vi": "Vụ phun trào Tonga phát tín hiệu vòng quanh Trái Đất thế nào?",
@@ -1356,7 +1356,7 @@ const catalogueReviews = {
     "rank": "Ưu tiên viết đề cương",
     "check": "Đối chiếu hai lần gián đoạn phát sóng. Kiểm quyền sử dụng đoạn ghi hình trước khi dựng."
   },
-  "mystery-05": {"vi": "Một cái lỗ 14 inch đã nuốt cả hồ như thế nào?", "summary": "Một mũi khoan kẹt, cái hồ chảy xuống mỏ muối, và 55 người chờ một chiếc thang máy. Tất cả đều trở lên.", "rank": "Tập 25 · Bản nháp V0.2", "check": "Tìm bản gốc báo cáo MSHA 1981. Nguyên nhân chính thức chưa xác định."},
+  "mystery-05": {"vi": "Một cái lỗ 14 inch đã nuốt cả hồ như thế nào?", "summary": "Một mũi khoan kẹt, cái hồ chảy xuống mỏ muối, và 55 người chờ một chiếc thang máy. Tất cả đều trở lên.", "rank": "Tập 25 · Bản nháp V0.3", "check": "Tìm bản gốc báo cáo MSHA 1981. Nguyên nhân chính thức chưa xác định."},
   "mystery-06": {
     "vi": "Vì sao chín người leo núi rời lều giữa tuyết?",
     "summary": "Đội tìm kiếm phát hiện lều của đoàn Dyatlov trên một sườn tuyết ở Urals năm 1959. Tập đối chiếu dấu vết quanh lều với giả thuyết tuyết tấm trượt và những câu hỏi còn lại.",
@@ -1429,7 +1429,7 @@ const catalogueReviews = {
     "rank": "Giữ để phát triển",
     "check": "Theo chuỗi chứng cứ dẫn đến phá án. Chiếc mũ là đầu mối mở câu chuyện."
   },
-  "mystery-18": {"vi": "Họ sơn cái bồn để giấu vết rò. Rồi nó vỡ", "summary": "Tháng Giêng năm 1919, gần chín triệu lít mật rỉ tràn qua Boston. Công ty nói có bom. Những vết rò kể chuyện khác.", "rank": "Tập 27 · Bản nháp V0.2", "check": "Đối chiếu Dark Tide và danh sách nạn nhân."},
+  "mystery-18": {"vi": "Họ sơn cái bồn để giấu vết rò. Rồi nó vỡ", "summary": "Tháng Giêng năm 1919, gần chín triệu lít mật rỉ tràn qua Boston. Công ty nói có bom. Những vết rò kể chuyện khác.", "rank": "Tập 27 · Bản nháp V0.3", "check": "Đối chiếu Dark Tide và danh sách nạn nhân."},
   "mystery-19": {
     "vi": "Một mẩu giấy viết tay đã dẫn đội cứu hộ tới chuyến bay 571 thế nào?",
     "summary": "Năm 1972, máy bay mất tích trên dãy Andes. Tập kể hành trình của hai người sống sót đi tìm trợ giúp và cách mẩu giấy cầu cứu bên bờ sông mở đường cho cuộc cứu hộ.",
@@ -1509,6 +1509,7 @@ const previousTopicFields = {
     "notes": "Một sai lệch đơn vị đã đi qua các bước trao đổi dữ liệu như thế nào trước khi ảnh hưởng quỹ đạo?"
   }
 };
+const draftEpisode = id => ["torishima-20", "lone-woman-21", "archive-9", "archive-27", "archive-18", "mystery-05", "ba9-26", "mystery-18", "archive-16", "kola-29"].includes(id);
 let topics = initialTopics;
 let editing = null;
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : 'id-' + Date.now().toString(36) + Math.random().toString(36).slice(2));
@@ -1548,6 +1549,7 @@ try {
   const initialIds = new Set(initialTopics.map(item => item.id));
   topics = [...initialTopics.map(item => {
     const savedItem = savedById.get(item.id);
+    if (draftEpisode(item.id) && savedItem && /^Tập \d+ · K\d+ · Bản nháp V0\./.test(savedItem.notes || '')) savedItem.notes = item.notes;
     if (item.id === 'mystery-02' && savedItem) {
       const merged = {...savedItem};
       if (stages.indexOf(merged.stage) < stages.indexOf(item.stage)) merged.stage = item.stage;
@@ -1977,7 +1979,7 @@ function inline(s) {
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
 }
-const draftEnds = {'torishima-20':'13:13','lone-woman-21':'12:18','archive-9':'11:20','archive-27':'12:22','archive-18':'12:14','mystery-05':'11:51','ba9-26':'10:53','mystery-18':'11:03','archive-16':'11:10','kola-29':'11:56'};
+const draftEnds = {'torishima-20':'19:57','lone-woman-21':'19:29','archive-9':'20:08','archive-27':'19:49','archive-18':'20:09','mystery-05':'19:23','ba9-26':'19:56','mystery-18':'19:12','archive-16':'19:27','kola-29':'19:34'};
 function renderScript(md, id) {
   const wrap = el('div');
   const toc = el('ul', null, 'toc');
@@ -2161,7 +2163,7 @@ function buildFeaturedCard(item, type, status) {
     card.append(top, el('h3'), meta, actions);
   }
 
-  const previewPath = {'torishima-20':'20-torishima/Review.html?v=0.2','lone-woman-21':'21-lone-woman/Review.html?v=0.2','archive-9':'22-star-dust/Review.html?v=0.2','archive-27':'23-nyos/Review.html?v=0.2','archive-18':'24-cooper/Review.html?v=0.2','mystery-05':'25-peigneur/Review.html?v=0.2','ba9-26':'26-ba9/Review.html?v=0.2','mystery-18':'27-molasses/Review.html?v=0.2','archive-16':'28-lady-be-good/Review.html?v=0.2','kola-29':'29-kola/Review.html?v=0.2','mystery-02':'19-alcatraz/Review.html?v=4','nautilus-12':'12-nautilus/Review.html?v=2.6','ran-17':'17-ran/Review.html?v=1.2','santa-18':'18-santa/Review.html?v=1.2'}[item.id];
+  const previewPath = {'torishima-20':'20-torishima/Review.html?v=0.3','lone-woman-21':'21-lone-woman/Review.html?v=0.3','archive-9':'22-star-dust/Review.html?v=0.3','archive-27':'23-nyos/Review.html?v=0.3','archive-18':'24-cooper/Review.html?v=0.3','mystery-05':'25-peigneur/Review.html?v=0.3','ba9-26':'26-ba9/Review.html?v=0.3','mystery-18':'27-molasses/Review.html?v=0.3','archive-16':'28-lady-be-good/Review.html?v=0.3','kola-29':'29-kola/Review.html?v=0.3','mystery-02':'19-alcatraz/Review.html?v=4','nautilus-12':'12-nautilus/Review.html?v=2.6','ran-17':'17-ran/Review.html?v=1.2','santa-18':'18-santa/Review.html?v=1.2'}[item.id];
   if (previewPath) {
     const preview = el('a', 'Xem nhịp dựng ↗', 'sub');
     preview.href = previewPath;

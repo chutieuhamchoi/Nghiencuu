@@ -73,43 +73,97 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 Fallback • Labeled pencil storyboard of the same scene • A flight attendant's hands setting a cup on a small tray, face out of frame
 
 ## P09 • C09
-Realistic editorial still. View from the cockpit over an unbroken white cloud deck to the horizon, no peaks visible. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+Realistic editorial still. A small wrapped urn held on a woman's lap, gloved hands resting on it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
-Fallback • Labeled pencil storyboard of the same scene • View from the cockpit over an unbroken white cloud deck to the horizon, no peaks visible
+Fallback • Labeled pencil storyboard of the same scene • A small wrapped urn held on a woman's lap, gloved hands resting on it
 
-## P10 • C10
-Realistic editorial still. A paper chart of South America with a straight pencil line ending at the mountains. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
-
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • A paper chart of South America with a straight pencil line ending at the mountains
-
-## P11 • C11
-Realistic editorial still. Ice crystals streaming past the airliner window, wing barely visible. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Ice crystals streaming past the airliner window, wing barely visible
-
-## P12 • C12
-Realistic editorial still. Long torn streaks of high cloud racing across a deep blue sky above snow peaks. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P10 • C09
+Realistic editorial still. The lining of a wool jacket with one careful line of new stitches. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
+Fallback • Labeled pencil storyboard of the same scene • The lining of a wool jacket with one careful line of new stitches
+
+## P11 • C10
+Realistic editorial still. Polished metal airliner with a bomber's narrow body on a sunny runway, crew walking toward it from behind. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Polished metal airliner with a bomber's narrow body on a sunny runway, crew walking toward it from behind
+
+## P12 • C10
+Realistic editorial still. A small radio table with a Morse key and headphones. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A small radio table with a Morse key and headphones
+
+## P13 • C11
+Realistic editorial still. View from the cockpit over an unbroken white cloud deck to the horizon, no peaks visible. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • View from the cockpit over an unbroken white cloud deck to the horizon, no peaks visible
+
+## P14 • C12
+Realistic editorial still. A paper chart of South America with a straight pencil line ending at the mountains. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A paper chart of South America with a straight pencil line ending at the mountains
+
+## P15 • C13
+Realistic editorial still. Ice crystals streaming past the airliner window, wing barely visible. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Ice crystals streaming past the airliner window, wing barely visible
+
+## P16 • C14
+Realistic editorial still. Long torn streaks of high cloud racing across a deep blue sky above snow peaks. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
 Fallback • Labeled pencil storyboard of the same scene • Long torn streaks of high cloud racing across a deep blue sky above snow peaks
 
-## P13 • C13
-Realistic editorial still. Instrument panel in amber light, all needles steady, blank white windscreen above. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P17 • C15
+Realistic editorial still. A cockpit clock glowing in cloud-grey light, second hand moving. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A cockpit clock glowing in cloud-grey light, second hand moving
+
+## P18 • C16
+Realistic editorial still. Old hand-drawn weather charts spread under a desk lamp, curved pressure lines. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Old hand-drawn weather charts spread under a desk lamp, curved pressure lines
+
+## P19 • C17
+Realistic editorial still. Instrument panel in amber light, all needles steady, blank white windscreen above. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
@@ -117,8 +171,8 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • Instrument panel in amber light, all needles steady, blank white windscreen above
 
-## P14 • C14
-Realistic editorial still. Close view of one airspeed dial, needle steady, everything around it in darkness. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P20 • C18
+Realistic editorial still. Close view of one airspeed dial, needle steady, everything around it in darkness. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
@@ -126,8 +180,8 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Close view of one airspeed dial, needle steady, everything around it in darkness
 
-## P15 • C15
-Realistic editorial still. The radio operator from behind, one hand lifting off the key, amber light. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P21 • C19
+Realistic editorial still. The radio operator from behind, one hand lifting off the key, amber light. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
@@ -135,26 +189,53 @@ Edit • Layered parallax, foreground drifts slower than background. Cut to a wi
 
 Fallback • Labeled pencil storyboard of the same scene • The radio operator from behind, one hand lifting off the key, amber light
 
-## P16 • C16
-Realistic editorial still. A small search plane crossing below an immense snow face. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P22 • C20
+Realistic editorial still. Pure white view through a windshield, no horizon, faint frame of the cockpit window. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
-Fallback • Labeled pencil storyboard of the same scene • A small search plane crossing below an immense snow face
+Fallback • Labeled pencil storyboard of the same scene • Pure white view through a windshield, no horizon, faint frame of the cockpit window
 
-## P17 • C17
-Realistic editorial still. Newspaper pages with blurred headlines spread across a table. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P23 • C21
+Realistic editorial still. A small search plane crossing below an immense snow face. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
+Fallback • Labeled pencil storyboard of the same scene • A small search plane crossing below an immense snow face
+
+## P24 • C22
+Realistic editorial still. A pilot's gloved hand holding binoculars at a side window, snow glare outside. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A pilot's gloved hand holding binoculars at a side window, snow glare outside
+
+## P25 • C23
+Realistic editorial still. Newspaper pages with blurred headlines spread across a table. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
 Fallback • Labeled pencil storyboard of the same scene • Newspaper pages with blurred headlines spread across a table
 
-## P18 • C18
-Realistic editorial still. An empty chair beside a 1940s radio set and a folded telegram on a side table. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P26 • C24
+Realistic editorial still. An empty airline counter with three blank slots on the arrivals board. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • An empty airline counter with three blank slots on the arrivals board
+
+## P27 • C25
+Realistic editorial still. An empty chair beside a 1940s radio set and a folded telegram on a side table. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
@@ -162,61 +243,115 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • An empty chair beside a 1940s radio set and a folded telegram on a side table
 
-## P19 • C19
-Realistic editorial still. Torn fabric and bent aluminum on grey ice, no remains. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P28 • C26
+Realistic editorial still. An old woman's chair by a window with a framed photograph turned away from us. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • An old woman's chair by a window with a framed photograph turned away from us
+
+## P29 • C26
+Realistic editorial still. A front gate left on the latch at dusk. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
+Fallback • Labeled pencil storyboard of the same scene • A front gate left on the latch at dusk
+
+## P30 • C27
+Realistic editorial still. Torn fabric and bent aluminum on grey ice, no remains. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
 Fallback • Labeled pencil storyboard of the same scene • Torn fabric and bent aluminum on grey ice, no remains
 
-## P20 • C20
-Realistic editorial still. A bent propeller half-buried in ice, soldiers' boots beside it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P31 • C28
+Realistic editorial still. A narrow path cut into scree with soldiers from behind, single file, huge peak above. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A narrow path cut into scree with soldiers from behind, single file, huge peak above
+
+## P32 • C28
+Realistic editorial still. Supplies stacked on wet gravel where the mules were left behind. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Supplies stacked on wet gravel where the mules were left behind
+
+## P33 • C29
+Realistic editorial still. A wide line of small figures searching a grey field of rock and ice. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A wide line of small figures searching a grey field of rock and ice
+
+## P34 • C30
+Realistic editorial still. A bent propeller half-buried in ice, soldiers' boots beside it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A bent propeller half-buried in ice, soldiers' boots beside it
 
-## P21 • C21
-Realistic editorial still. The inflated tire standing in ice, a gloved hand pressing it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P35 • C31
+Realistic editorial still. The inflated tire standing in ice, a gloved hand pressing it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The inflated tire standing in ice, a gloved hand pressing it
 
-## P22 • C22
-Realistic editorial still. Pure white fills the frame, then the faint grey shape of rock. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P36 • C32
+Realistic editorial still. Pure white fills the frame, then the faint grey shape of rock. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Pure white fills the frame, then the faint grey shape of rock
 
-## P23 • C23
-Realistic editorial still. A vast smooth snow slope under Tupungato, not a mark on it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P37 • C33
+Realistic editorial still. A vast smooth snow slope under Tupungato, not a mark on it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A vast smooth snow slope under Tupungato, not a mark on it
 
-## P24 • C24
-Realistic editorial still. Blue layered ice inside a glacier wall, dark fragments suspended deep within. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P38 • C34
+Realistic editorial still. Blue layered ice inside a glacier wall, dark fragments suspended deep within. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Blue layered ice inside a glacier wall, dark fragments suspended deep within
+
+## P39 • C35
+Realistic editorial still. A shaft of blue ice going straight down into darkness, a ladder on one side. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
-Fallback • Labeled pencil storyboard of the same scene • Blue layered ice inside a glacier wall, dark fragments suspended deep within
+Fallback • Labeled pencil storyboard of the same scene • A shaft of blue ice going straight down into darkness, a ladder on one side
 
-## P25 • C25
+## P40 • C36
 Realistic editorial still. Meltwater running past fragments of aluminum at the foot of a glacier. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
@@ -225,8 +360,26 @@ Edit • Layered parallax, foreground drifts slower than background. Cut to a wi
 
 Fallback • Labeled pencil storyboard of the same scene • Meltwater running past fragments of aluminum at the foot of a glacier
 
-## P26 • C26
-Realistic editorial still. A pencilled radio log page under a lamp, letters indistinct, a finger resting under the last word. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P41 • C37
+Realistic editorial still. A single wheel resting on grey ice at the glacier's melting edge. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A single wheel resting on grey ice at the glacier's melting edge
+
+## P42 • C37
+Realistic editorial still. A crumpled strip of aluminum rising from melting ice. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A crumpled strip of aluminum rising from melting ice
+
+## P43 • C38
+Realistic editorial still. A pencilled radio log page under a lamp, letters indistinct, a finger resting under the last word. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
@@ -234,29 +387,92 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • A pencilled radio log page under a lamp, letters indistinct, a finger resting under the last word
 
-## P27 • C27
-Realistic editorial still. The Morse key at rest in the empty amber cockpit. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
-
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • The Morse key at rest in the empty amber cockpit
-
-## P28 • C29
-Realistic editorial still. A simple wreath of flowers on snow at the foot of the mountain. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
-
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • A simple wreath of flowers on snow at the foot of the mountain
-
-## P29 • C30
-Realistic editorial still. The peak clearing from cloud at evening. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+## P44 • C39
+Realistic editorial still. A cork board of handwritten guesses, each a different reading of seven letters, text indistinct. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
 
 Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A cork board of handwritten guesses, each a different reading of seven letters, text indistinct
+
+## P45 • C39
+Realistic editorial still. A radio operator's calm hands sorting papers as if packing up at the end of a shift. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A radio operator's calm hands sorting papers as if packing up at the end of a shift
+
+## P46 • C40
+Realistic editorial still. The Morse key at rest in the empty amber cockpit. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • The Morse key at rest in the empty amber cockpit
+
+## P47 • C42
+Realistic editorial still. A row of small labeled glass tubes in a laboratory rack, labels indistinct. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A row of small labeled glass tubes in a laboratory rack, labels indistinct
+
+## P48 • C42
+Realistic editorial still. A drop of blood on a square of white card beside an old family photograph turned face down. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A drop of blood on a square of white card beside an old family photograph turned face down
+
+## P49 • C43
+Realistic editorial still. A small stone memorial on a high grassy slope with the glacier far behind. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A small stone memorial on a high grassy slope with the glacier far behind
+
+## P50 • C44
+Realistic editorial still. Dark cloth folded deep inside clear blue ice, one stitched seam visible. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Dark cloth folded deep inside clear blue ice, one stitched seam visible
+
+## P51 • C45
+Realistic editorial still. A modern seat-back screen with a simple flight map, one number glowing, brand-free. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A modern seat-back screen with a simple flight map, one number glowing, brand-free
+
+## P52 • C45
+Realistic editorial still. Night lights of a coastline far below a modern wing. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Night lights of a coastline far below a modern wing
+
+## P53 • C46
+Realistic editorial still. The peak clearing from cloud at evening. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The peak clearing from cloud at evening

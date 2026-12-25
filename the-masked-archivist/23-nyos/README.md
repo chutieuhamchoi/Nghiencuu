@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 23 • Lake Nyos • V0.2
+# The Masked Archivist • Tập 23 • Lake Nyos • V0.3
 
 **How Did a Lake Kill 1,746 People Without a Flood?**
 
@@ -6,7 +6,7 @@ Thumbnail • THE LAKE TURNED RED • Mặt hồ đỏ nâu tĩnh lặng giữa 
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1513 từ EN • 12:22 dự kiến • 5 chương • 30 cue • 185 mục SRT • 50 cảnh
+2422 từ EN • 19:49 dự kiến • 7 chương • 45 cue • 288 mục SRT • 82 cảnh
 
 **Câu hỏi trung tâm:** Hồ Nyos đã giết 1.746 người trong một đêm như thế nào khi không có lũ, không lửa, không dấu thương tích?
 
@@ -27,14 +27,18 @@ Thumbnail • THE LAKE TURNED RED • Mặt hồ đỏ nâu tĩnh lặng giữa 
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 567.8 | 76.5% |
-| AI_VIDEO | 55.0 | 7.4% |
-| GRAPHIC | 104.4 | 14.1% |
+| AI_STILL | 970.0 | 81.5% |
+| AI_VIDEO | 85.0 | 7.1% |
+| GRAPHIC | 119.8 | 10.1% |
 | ARCHIVE | 0.0 | 0.0% |
-| TEXT_BRAND | 14.8 | 2.0% |
+| TEXT_BRAND | 14.8 | 1.2% |
 
 ## Phải kiểm trước khi thu
 
+- Che và Suley: lời kể theo nguồn C. Giữ kín đáo. Không dùng chi tiết bà xé áo, không nhắc các ca tự vẫn sau thảm họa.
+- Che thấy sương trắng, trong khi khí CO2 không màu. Lời thu giải thích là hơi nước bị cuốn theo, cần xác nhận với nguồn khoa học.
+- Số bò 40 và năm người con mới là tại thời điểm bài báo, hiện đã cũ. Lời thu nói “years later”.
+- Giả thuyết của Sigurdsson bị một tạp chí từ chối năm 1986 theo nguồn C.
 - Trang Wikipedia tự mâu thuẫn về tầm chết người (23–25 km) và lượng khí (100.000–300.000 tấn, có chỗ nói khoảng 1,2 km³). Lời thu dùng “about fifteen miles” và “hundreds of thousands of tons at the high end”. Đối chiếu Kling 1987 trước khi thu.
 - Giờ xảy ra: nguồn đang có không ghi rõ. Lời thu chỉ nói “that night”.
 - Lời Joseph Nkwain: chỉ thuật lại, không trích dài. Kiểm bản gốc của lời kể trước khi thu.

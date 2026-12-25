@@ -1,10 +1,10 @@
-# The Masked Archivist • Tập 20 • Torishima • V0.2
+# The Masked Archivist • Tập 20 • Torishima • V0.3
 
 **Why Did Ships Keep Crashing on This One Island?**
 
 Thumbnail • 14 WRECKS • Người mặc áo lông chim đứng trên vách đá đen, nhìn một con tàu gỗ gãy cột lao về phía bãi đá. Không chữ Nhật, không tên riêng.
 
-1615 từ EN • 13:13 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 7 chương • 38 cue
+2444 từ EN • 19:57 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 8 chương • 50 cue
 
 BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
@@ -87,7 +87,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ đã giao gạo xong và đang trên đường về. Rồi gió tây ập xuống, rất mạnh, cuốn mất bánh lái và cột buồm. Suốt khoảng mười hai ngày, nước trôi tới đâu, Chōhei và các bạn anh tới đó.
 
-### C08 · 00:02:10.416 – 00:02:31.985
+### C08 · 00:02:10.416 – 00:02:49.762
+
+- Nguồn: C • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: ABOUT 300 ACCOUNTS SURVIVE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A flat wooden boat with no mast, tiny on an enormous dark swell, seen from above • *Reconstruction*
+  - AI_STILL • An old brush-drawn sea chart with a single dark current line, labels indistinct • *Reconstruction*
+  - AI_STILL • A sailor's hand shades his eyes toward an empty horizon as the deck tilts • *Reconstruction*
+
+**EN** Every sailor in Japan had heard about this water. About three hundred accounts written by people who'd drifted away and come back still survive. And those were the lucky ones. A geographer of that time warned that if a boat got caught in the Black Stream, it would be carried toward America, and nobody on it would ever be seen again. So picture the third day. The fourth. You look for land in the direction you came from, and there isn't any.
+
+**VI** Thủy thủ Nhật nào cũng từng nghe về vùng nước này. Đến nay còn khoảng ba trăm bản kể của những người trôi dạt rồi trở về. Đó là những người may mắn. Một nhà địa lý thời ấy cảnh báo rằng thuyền nào mắc vào Hắc Lưu sẽ bị cuốn về phía châu Mỹ, và không ai còn thấy người trên đó nữa. Hãy hình dung ngày thứ ba. Ngày thứ tư. Bạn nhìn về hướng mình đã đi, và chẳng còn bờ nào cả.
+
+### C09 · 00:02:49.762 – 00:03:11.331
 
 - Nguồn: N A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 4.8 KM² • ACTIVE VOLCANO • Giữ 0.8 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -98,7 +110,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi họ thấy đất liền. Và nếu bạn đã cầu mong đất liền suốt mười hai ngày, thì nó trông như thế này. Một khối nón đen dựng giữa biển. Chưa tới năm cây số vuông. Không bến đậu. Không cây cối. Không người. Và có khói, vì hòn đảo là một núi lửa đang hoạt động.
 
-### C09 · 00:02:31.985 – 00:02:49.862
+### C10 · 00:03:11.331 – 00:03:29.208
 
 - Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: ALBATROSS • Giữ 0.8 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -109,7 +121,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nhưng hòn đảo lại trắng xóa. Nhìn từ xa cứ ngỡ là tuyết. Đó là chim. Hàng nghìn, hàng nghìn con hải âu đang nằm ổ. Chúng không sợ người. Bạn có thể bước tới sát bên một con.
 
-### C10 · 00:02:49.862 – 00:03:14.862
+### C11 · 00:03:29.208 – 00:03:54.208
 
 - Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 11 OF 14 • NOVEMBER–MARCH • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -120,9 +132,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trong hồ sơ có một điều lạ. Mười một trong số mười bốn vụ đắm xảy ra từ tháng Mười Một tới tháng Ba. Đó là mùa bão. Cũng là lúc hải âu về làm tổ. Đúng những tháng ném người lên tảng đá này lại là những tháng có thể nuôi sống họ. Dạt vào hồi tháng Bảy thì gần như chẳng có gì để ăn.
 
-## 03:14 · The empty season / Mùa đảo trống
+## 03:54 · The empty season / Mùa đảo trống
 
-### C11 · 00:03:14.862 – 00:03:30.893
+### C12 · 00:03:54.208 – 00:04:10.239
 
 - Nguồn: A N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO FIRE • Giữ 0.8 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -133,7 +145,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy là họ ăn hải âu. Lúc đầu họ không có gì để nhóm lửa, nên ăn sống, hoặc phơi khô trong gió. Họ ăn trứng. Rồi họ giữ lại vỏ.
 
-### C12 · 00:03:30.893 – 00:03:59.324
+### C13 · 00:04:10.239 – 00:04:38.670
 
 - Nguồn: N A • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 1 EGG = 6 HEN'S EGGS • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -144,7 +156,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hãy nghĩ xem một ngọn núi lửa trơ trụi thiếu những gì. Không có suối. Không có mạch nước nào chắc chắn. Không có xô chậu. Trứng hải âu to gấp khoảng sáu lần trứng gà. Vậy là họ dùng vỏ trứng để hứng nước mưa. Hết hàng này tới hàng khác, những chiếc cốc trắng nhỏ ngửa lên trời. Mỗi ngày anh chỉ cho phép mình uống một vỏ.
 
-### C13 · 00:03:59.324 – 00:04:20.209
+### C14 · 00:04:38.670 – 00:04:59.555
 
 - Nguồn: A N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE BIRDS LEAVE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -155,7 +167,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi mùa xuân qua, và một buổi sáng, đàn chim bắt đầu bay đi. Phải đến mùa thu chúng mới trở lại. Hãy hình dung bạn nhìn thức ăn, quần áo và cả bạn đồng hành của mình cùng lúc rời khỏi đảo. Và bạn chẳng làm được gì, ngoài đếm lại chỗ thịt đã phơi.
 
-### C14 · 00:04:20.209 – 00:04:43.901
+### C15 · 00:04:59.555 – 00:05:23.247
 
 - Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ALONE • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -166,7 +178,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trong vòng hai năm, các bạn của Chōhei đều qua đời. Hồ sơ không thống nhất về số người đã lên đảo cùng anh. Nhưng đều thống nhất về người còn lại. Một mình anh. Anh ngủ trong hang. Anh khâu lông chim thành áo. Và anh nhìn trăng để tính ngày.
 
-### C15 · 00:04:43.901 – 00:05:11.286
+### C16 · 00:05:23.247 – 00:05:54.324
+
+- Nguồn: N A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 18 NEVER LEFT • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Small piles of stones in a row on a windy black slope, no names • *Reconstruction*
+  - AI_STILL • Cave mouth at dusk seen from inside, one empty sleeping place beside another • *Reconstruction*
+
+**EN** Of the ninety-eight people in those records, eighteen never got off this rock. Some starved. Some got sick. We know the birds could keep a person alive. They couldn't keep everybody alive. And there's another kind of hunger on an empty island, the kind you can't dry and hang in a cave. For more than a year, there was nobody to answer him.
+
+**VI** Trong chín mươi tám người có tên trong hồ sơ, mười tám người không bao giờ rời được tảng đá này. Có người chết đói. Có người chết bệnh. Ta biết lũ chim có thể nuôi sống một người. Chúng không nuôi nổi tất cả. Và trên đảo hoang còn một cơn đói khác, thứ không thể phơi khô treo trong hang. Hơn một năm trời, chẳng có ai đáp lời anh.
+
+### C17 · 00:05:54.324 – 00:06:21.709
 
 - Nguồn: N A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: HOW MANY WOULD YOU DRY? • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -177,9 +200,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cho tôi dừng lại hỏi bạn một câu. Bạn ở một mình trên tảng đá đó. Bạn có một mùa để bắt chim, rồi nửa năm không có con nào. Bạn sẽ phơi bao nhiêu con? Ít quá, tới tháng Tám bạn chết đói. Nhưng mỗi con bạn bắt là một con có thể không trở lại làm tổ nữa.
 
-## 05:11 · Footsteps / Tiếng chân người
+## 06:21 · Footsteps / Tiếng chân người
 
-### C16 · 00:05:11.286 – 00:05:33.978
+### C18 · 00:06:21.709 – 00:06:44.401
 
 - Nguồn: A • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 1720–1739 • 19 YEARS • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -190,7 +213,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Anh không phải người đầu tiên sống trong những hang này. Sáu mươi lăm năm trước, vào năm 1720, một con tàu mười hai người đã dạt vào chính hòn đảo này. Cũng chẳng ai đến tìm họ. Và ba người trong số đó vẫn còn sống mười chín năm sau, khi lại có một con tàu đắm khác trôi vào.
 
-### C17 · 00:05:33.978 – 00:05:55.324
+### C19 · 00:06:44.401 – 00:07:23.786
+
+- Nguồn: N A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 19 YEARS • 3 MONTHS • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A wall of rock with years of tally scratches, the oldest worn smooth • *Reconstruction*
+  - GRAPHIC • Bar of 19 years and 3 months beside a typical stay of about 3 years • *Schematic • not to scale unless stated*
+  - AI_STILL • A child's sandal and a grown man's sandal side by side on a doorstep • *Reconstruction*
+
+**EN** Nineteen years and three months. That's the longest anybody is known to have lasted here. Let's put that in a life. If one of them had left a newborn at home, that child would've been grown by the time he got back. Would you still know the way to your own house? Would anyone there still be waiting? They didn't know Chōhei would ever exist. But they'd already proved the thing he most needed to know. It can be survived.
+
+**VI** Mười chín năm ba tháng. Đó là quãng thời gian dài nhất từng được biết trên đảo này. Hãy đặt nó vào một đời người. Nếu ai trong số họ có đứa con mới sinh ở nhà, thì khi anh ta về, đứa trẻ đã trưởng thành. Bạn có còn nhớ đường về nhà mình không? Ở đó có còn ai đợi không? Họ chẳng hề biết sẽ có một người tên Chōhei. Nhưng họ đã chứng minh đúng điều anh cần biết nhất. Ở đây, người ta sống sót được.
+
+### C20 · 00:07:23.786 – 00:07:45.132
 
 - Nguồn: A • Nhạc: Dry VO • Chữ trên hình: JANUARY 1788 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -200,7 +235,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy là người ta có thể trụ ở đây mười chín năm. Hoặc hai năm. Theo hồ sơ, thường phải đợi khoảng ba năm, nếu còn sống. Và tháng Một năm 1788, đúng ba năm sau ngày dạt vào, Chōhei không còn một mình nữa.
 
-### C18 · 00:05:55.324 – 00:06:14.786
+### C21 · 00:07:45.132 – 00:08:04.594
 
 - Nguồn: A • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 11 MEN FROM OSAKA • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -211,7 +246,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Mười một người từ Osaka. Lại một trận bão, lại một con tàu mất lái. Hãy hình dung cuộc gặp từ phía họ. Bạn vừa thoát chết. Bạn đang trèo qua bãi đá để tìm người cứu. Và một thứ gì đó phủ đầy lông chim đứng dậy, rồi cất tiếng nói tiếng Nhật.
 
-### C19 · 00:06:14.786 – 00:06:38.863
+### C22 · 00:08:04.594 – 00:08:37.479
+
+- Nguồn: A N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: HE KNEW WHAT AUGUST LOOKED LIKE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Newly arrived men from behind facing a hillside white with birds • *Reconstruction*
+  - AI_STILL • The same hillside bare and black in summer light • *Reconstruction*
+
+**EN** Now think about what each side had. They had each other, and whatever they'd saved from the ship. He had three years. It was January. The slopes were covered with birds, and to a new man that must have looked like food forever. Chōhei had watched them leave three times. He knew what August looked like. That may have been the most valuable thing on the island.
+
+**VI** Giờ hãy nghĩ xem mỗi bên có gì. Họ có nhau, và có những thứ cứu được từ tàu. Anh có ba năm. Lúc ấy là tháng Giêng. Sườn núi phủ kín chim, và với người mới tới, trông như thức ăn không bao giờ hết. Chōhei đã ba lần nhìn chúng bay đi. Anh biết tháng Tám trông thế nào. Có lẽ đó là thứ quý nhất trên đảo.
+
+### C23 · 00:08:37.479 – 00:09:01.556
 
 - Nguồn: A J • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 18 PEOPLE • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -222,7 +268,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hai năm sau, thêm sáu người nữa từ phía nam dạt tới. Giờ trên tảng đá có mười tám người. Và câu chuyện rẽ hướng từ đây. Vì những con tàu ấy không chỉ mang tới thêm miệng ăn. Chúng mang tới nồi. Đá lửa. Dụng cụ thợ mộc. Và một người trong nhóm từng làm nghề đóng tàu.
 
-### C20 · 00:06:38.863 – 00:07:05.448
+### C24 · 00:09:01.556 – 00:09:28.141
 
 - Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: ONE LEADER FROM EACH WRECK • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -233,19 +279,31 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hãy nghĩ xem hòn đảo đã đổi khác thế nào. Suốt ba năm, nó là một người ngồi đếm chim. Giờ nó là một ngôi làng. Họ chọn ba người đứng đầu, mỗi con tàu đắm một người. Họ thay phiên nhau kiếm ăn. Họ dựng chỗ ở và đào ao trữ nước mưa. Và lần đầu tiên sau nhiều năm, Chōhei được ăn đồ nóng.
 
-## 07:05 · Building a ship from shipwrecks / Đóng tàu từ những con tàu đắm
+## 09:28 · Building a ship from shipwrecks / Đóng tàu từ những con tàu đắm
 
-### C21 · 00:07:05.448 – 00:07:28.217
+### C25 · 00:09:28.141 – 00:10:00.141
 
-- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO TREES • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Nguồn: A C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 7,000 SHIPS A YEAR • NONE HERE • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
-  - AI_STILL • Eighteen people's worth of footprints around a bare patch of rock, a stick drawing of a hull scratched into sand • *Reconstruction*
+  - GRAPHIC • Coastline of Japan with a dense line of ship marks along the shore, one empty dot far to the south • *Schematic • not to scale unless stated*
+  - AI_STILL • A figure sitting on a lookout rock above an empty sea, seen from far behind • *Reconstruction*
 
-**EN** They waited for a passing ship. Years went by. None came. So here's the problem they set themselves, and I'd like you to try it. You need to build a boat that can cross open ocean. The island has no trees. What would you use?
+**EN** They waited for a passing ship. Years went by. None came. And that sounds strange, because Japan's seas were crowded. In that century, something like seven thousand ships a year sailed into Edo, the city we call Tokyo. But every one of them hugged the coast. Nobody sailed out here on purpose. The only way a ship ever reached this island was by being broken.
 
-**VI** Họ đợi một con tàu đi ngang qua. Năm này sang năm khác. Không có con tàu nào. Thế là họ tự đặt ra một bài toán, và tôi muốn bạn thử giải. Bạn phải đóng một con thuyền đủ sức vượt biển. Trên đảo không có cây. Bạn sẽ dùng gì?
+**VI** Họ chờ một con tàu đi ngang. Nhiều năm trôi qua. Không có chiếc nào. Nghe thật lạ, vì biển Nhật khi ấy rất đông tàu. Thời đó, mỗi năm có chừng bảy nghìn chuyến tàu vào Edo, tức Tokyo ngày nay. Nhưng tất cả đều men theo bờ. Chẳng ai cố ý đi ra đây. Cách duy nhất để một con tàu tới được hòn đảo này là khi nó đã hỏng.
 
-### C22 · 00:07:28.217 – 00:07:46.332
+### C26 · 00:10:00.141 – 00:10:17.833
+
+- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO TREES • BUILD A BOAT • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Bare volcanic slope from edge to edge, not a single tree • *Reconstruction*
+  - AI_STILL • A hand draws the outline of a boat in black sand with a stick • *Reconstruction*
+
+**EN** So here's the problem they set themselves, and I'd like you to try it. You need to build a boat that can cross open ocean. The island has no trees. What would you use?
+
+**VI** Vậy đây là bài toán họ đặt ra cho mình, và tôi muốn bạn thử giải. Bạn cần đóng một con thuyền vượt được biển khơi. Trên đảo không có cây. Bạn sẽ dùng gì?
+
+### C27 · 00:10:17.833 – 00:10:35.948
 
 - Nguồn: A C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: DRIFTWOOD + WRECKAGE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -256,7 +314,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Bạn sẽ dùng thứ duy nhất mà biển từng mang tới. Xác tàu. Họ đi dọc bờ, nhặt từng tấm ván một. Gỗ trôi. Mảnh vỡ từ chính tàu của họ. Mảnh vỡ của những con tàu mà không còn ai nhớ thủy thủ là ai.
 
-### C23 · 00:07:46.332 – 00:08:06.717
+### C28 · 00:10:35.948 – 00:10:56.333
 
 - Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NAILS FROM SCRAP IRON • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -267,7 +325,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Có ván thì phải có đinh. Một người khác từng làm thợ rèn. Họ làm ống bễ. Họ gom từng mẩu sắt cũ, nung trên bếp lửa giữa đảo núi lửa, rồi rèn thành đinh mới. Còn buồm, họ khâu từ quần áo của chính mình.
 
-### C24 · 00:08:06.717 – 00:08:32.217
+### C29 · 00:10:56.333 – 00:11:21.833
 
 - Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 30 FEET LONG • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -278,7 +336,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Việc đó mất nhiều năm. Bốn người qua đời trước khi thuyền xong. Những người còn lại vẫn làm tiếp. Cuối cùng, con thuyền dài khoảng chín mét. Và nó nằm sai chỗ. Họ đã đóng nó trên cao để sóng không cuốn mất. Giờ họ phải đưa nó xuống.
 
-### C25 · 00:08:32.217 – 00:08:58.179
+### C30 · 00:11:21.833 – 00:11:47.795
 
 - Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: STAY? • OR GO? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -288,7 +346,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và có một câu hỏi còn khó hơn chuyện đóng thuyền. Đó là có dám bước lên hay không. Ai trong số họ cũng từng ngồi trên con thuyền nhỏ giữa biển khơi. Họ biết rõ chuyện đó kết thúc ra sao. Tảng đá là chỗ khổ, nhưng nó là một chỗ để đứng. Có điều, ngồi đợi thì mãi chẳng có ai tới.
 
-### C26 · 00:08:58.179 – 00:09:16.294
+### C31 · 00:11:47.795 – 00:12:05.910
 
 - Nguồn: A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: A ROAD THROUGH ROCK • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -299,9 +357,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Giữa con thuyền và mặt nước là đá đặc. Thế là họ cầm đục, mở một con đường xuyên qua đá. Một con đường rộng khoảng năm mét, trên hòn đảo chẳng có ai đi ngoài họ.
 
-## 09:16 · What they left behind / Thứ họ để lại
+### C32 · 00:12:05.910 – 00:12:39.718
 
-### C27 · 00:09:16.294 – 00:09:48.717
+- Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 14 PEOPLE • 30 FEET • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Top view of a thirty-foot hull with fourteen equal spaces marked • *Schematic • not to scale unless stated*
+  - AI_STILL • Rough hand-forged nails laid out on a plank, no two alike • *Reconstruction*
+
+**EN** Thirty feet. That's a little shorter than a school bus. Now put fourteen people in it, with water, with dried meat, with everything they owned. Divide it up, and each of them got about two feet. They'd be crossing nearly two hundred miles of open sea in a boat held together with nails they'd made themselves. If one plank had a crack in it, they'd find out in the middle.
+
+**VI** Chín mét. Ngắn hơn chiếc xe buýt một chút. Giờ xếp mười bốn người lên đó, thêm nước, thịt khô, và mọi thứ họ có. Chia đều ra, mỗi người được chừng sáu tấc. Họ sẽ vượt gần ba trăm cây số biển khơi trên con thuyền ghép bằng những chiếc đinh tự rèn. Nếu có tấm ván nào nứt, họ sẽ chỉ biết khi đang ở giữa biển.
+
+## 12:39 · What they left behind / Thứ họ để lại
+
+### C33 · 00:12:39.718 – 00:13:12.141
 
 - Nguồn: A • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: JUNE 1797 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -312,7 +381,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Tháng Sáu năm 1797, mười bốn người đẩy thuyền rời đảo. Chōhei đã ở đó hơn mười hai năm. Nhưng trước khi đi, họ làm thêm một việc. Họ đặt một bộ dụng cụ trong hang. Họ để lại một mô hình nhỏ của con thuyền. Và họ dựng một tấm gỗ ghi lại câu chuyện, để ai dạt vào sau này biết rằng chuyện đó làm được.
 
-### C28 · 00:09:48.717 – 00:10:06.371
+### C34 · 00:13:12.141 – 00:13:29.795
 
 - Nguồn: N C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: NORTH • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -323,7 +392,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi họ phải thắng chính thứ đã đưa họ tới đây. Vẫn hải lưu ấy. Vẫn ngọn gió ấy. Và một thân thuyền tự đóng, chẳng có gì bảo đảm nó sẽ không vỡ ngay sau con sóng đầu tiên. Họ hướng về phía bắc.
 
-### C29 · 00:10:06.371 – 00:10:21.217
+### C35 · 00:13:29.795 – 00:13:58.987
+
+- Nguồn: C N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE BLACK RAPIDS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Chain of islands north of Torishima with the current narrowing between two of them • *Schematic • not to scale unless stated*
+  - AI_VIDEO • Dark water races and folds into a line of standing waves beside a rock • *Reconstruction*
+
+**EN** And reaching other people didn't mean they were safe. The nearest settled islands sit beside a gap in the sea floor where the whole Black Stream squeezes through. Sailors called it the black rapids. In 1644 a government envoy had drowned there. Officials with proper ships were afraid of that water. These men had to face it after everything else.
+
+**VI** Và gặp được người khác chưa có nghĩa là an toàn. Những đảo có dân gần nhất nằm cạnh một khe hẹp dưới đáy biển, nơi cả dòng Hắc Lưu dồn qua. Thủy thủ gọi đó là ghềnh đen. Năm 1644, một sứ giả của chính quyền đã chết đuối ở đó. Quan lại đi tàu tử tế còn sợ vùng nước ấy. Những người này phải đối mặt với nó sau tất cả mọi chuyện.
+
+### C36 · 00:13:58.987 – 00:14:13.833
 
 - Nguồn: A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: TORISHIMA → HACHIJŌJIMA → EDO • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -334,7 +414,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ tới được những hòn đảo có người ở phía bắc. Quan chức thẩm vấn họ, rồi một con tàu của chính quyền đưa họ về kinh đô để thẩm vấn tiếp. Sau đó họ được phép về nhà.
 
-### C30 · 00:10:21.217 – 00:10:38.486
+### C37 · 00:14:13.833 – 00:14:42.725
+
+- Nguồn: J A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHERE HAVE YOU BEEN? • Giữ 1.2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • An official's low writing desk with a brush and stacked pages, a feather garment folded in front of it • *Reconstruction*
+  - ARCHIVE • Page from the castaway records, National Archives of Japan digital exhibition • *Archive • verify original and credit before use*
+
+**EN** Why all the questions? Because Japan was closed. Going abroad was forbidden, and anybody who came back from the sea had to explain exactly where he'd been and whom he'd met. So their first long conversation with the world, after all those years, was an interrogation. We should be grateful for it. It's one reason we know any of this.
+
+**VI** Vì sao hỏi nhiều vậy? Vì Nhật Bản lúc ấy đóng cửa. Ra nước ngoài là điều cấm, và ai từ biển trở về đều phải khai rõ mình đã ở đâu, gặp ai. Vậy là cuộc trò chuyện dài đầu tiên của họ với thế giới, sau ngần ấy năm, là một buổi thẩm vấn. Ta nên biết ơn điều đó. Nhờ vậy mà ta mới biết chuyện này.
+
+### C38 · 00:14:42.725 – 00:14:59.994
 
 - Nguồn: A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 13 YEARS • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -345,7 +436,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Chōhei bước vào làng mình vào tháng Một năm 1798. Người ở đó kể lại rằng hôm ấy dân làng đang tụ họp để làm lễ giỗ. Lễ giỗ năm thứ mười ba. Của anh.
 
-### C31 · 00:10:38.486 – 00:11:00.294
+### C39 · 00:14:59.994 – 00:15:21.802
 
 - Nguồn: A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: “UNINHABITED ISLAND” • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -356,9 +447,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Năm đó anh ba mươi bảy tuổi. Lãnh chúa cho phép anh mang họ, thứ mà thủy thủ thường dân không có. Anh lấy vợ. Anh có con. Và anh kiếm sống bằng cách kể lại chuyện đã xảy ra. Người ta đặt cho anh một biệt danh. Nghĩa của nó là “đảo hoang”.
 
-## 11:00 · The next men ashore / Những người tới sau
+## 15:21 · The next men ashore / Những người tới sau
 
-### C32 · 00:11:00.294 – 00:11:22.263
+### C40 · 00:15:21.802 – 00:15:43.771
 
 - Nguồn: M C • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 1841 • 143 DAYS • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -368,7 +459,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hòn đảo vẫn chưa dừng lại. Hải lưu vẫn tiếp tục uốn về nam. Năm 1841, một cậu bé mười bốn tuổi và bốn ngư dân bị ném lên chính tảng đá này. Họ cầm cự được một trăm bốn mươi ba ngày. Rồi một con tàu xuất hiện, và lần này nó không bị đắm. Đó là một tàu săn cá voi của Mỹ.
 
-### C33 · 00:11:22.263 – 00:11:39.878
+### C41 · 00:15:43.771 – 00:16:01.386
 
 - Nguồn: M • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: MANJIRŌ • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -379,7 +470,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cậu bé đó là Manjirō. Cậu tới Massachusetts, học tiếng Anh, và sau này giúp Nhật Bản nói chuyện với nước Mỹ. Một trong những hành trình nổi tiếng nhất giữa hai đất nước bắt đầu từ một vụ đắm tàu trên đảo này.
 
-### C34 · 00:11:39.878 – 00:12:04.455
+### C42 · 00:16:01.386 – 00:16:25.963
 
 - Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 6 CREWS LEFT RECORDS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -390,17 +481,65 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Năm 1868, một thuyền trưởng Mỹ khác leo lên đảo. Ông thấy những căn phòng khoét trong đá, có bếp lửa và chỗ ngủ. Và trên vách là những hốc nhỏ, mỗi hốc đặt những phiến đá phẳng có chữ viết. Một người Nhật đi cùng đọc lên cho ông nghe. Đó là ghi chép do sáu đoàn thủy thủ khác nhau để lại.
 
-### C35 · 00:12:04.455 – 00:12:26.724
+### C43 · 00:16:25.963 – 00:16:58.886
 
-- Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 1902 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 1868 • SEVEN ALIVE • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Hundreds of large eggshells standing in rows in a rock-cut room, water glinting in each • *Reconstruction*
+  - AI_STILL • Seven distant figures on a ridge wave toward a whaling bark offshore • *Reconstruction*
+
+**EN** And that Japanese man? He'd just been rescued. The American ship had come looking for bird droppings to sell as fertilizer. Instead, its crew found seven living people. They'd been there about eighteen months, eating albatross and limpets. And next to their shelters stood hundreds of eggshells, filled with water and oil. Seventy years after Chōhei sailed away, the same trick was still keeping people alive.
+
+**VI** Còn người Nhật ấy? Ông vừa mới được cứu. Con tàu Mỹ tới đây để tìm phân chim bán làm phân bón. Thay vào đó, thủy thủ thấy bảy người còn sống. Họ đã ở đó khoảng mười tám tháng, ăn hải âu và ốc bám đá. Cạnh chỗ ở của họ là hàng trăm vỏ trứng, đựng nước và dầu. Bảy mươi năm sau khi Chōhei rời đi, vẫn mẹo ấy, vẫn giữ người ta sống.
+
+## 16:58 · The debt / Món nợ
+
+### C44 · 00:16:58.886 – 00:17:35.463
+
+- Nguồn: N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 400,000 A YEAR • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Small rail track running across a black slope scattered with white feathers • *Reconstruction*
+  - AI_STILL • Bales of white down stacked on a rough pier • *Reconstruction*
+  - GRAPHIC • Yearly count rising to nearly 400,000 birds • *Schematic • not to scale unless stated*
+
+**EN** Then people came on purpose. Not for shelter. For feathers. Albatross down sold well in Europe. By 1900 about three hundred people lived on the island just to collect it. There was a school. There were rails to haul the bodies. From around 1890, close to four hundred thousand birds were killed here every year. Remember what these birds were like. They'd never learned to be afraid of us. You could walk right up to one.
+
+**VI** Rồi người ta tới đây có chủ đích. Không phải để trú. Để lấy lông. Lông tơ hải âu bán rất được ở châu Âu. Tới năm 1900, khoảng ba trăm người sống trên đảo chỉ để làm việc ấy. Có trường học. Có đường ray để chở xác chim. Từ khoảng năm 1890, mỗi năm gần bốn trăm nghìn con bị giết ở đây. Hãy nhớ lại loài chim này. Chúng chưa từng học cách sợ chúng ta. Bạn có thể đi thẳng tới bên một con.
+
+### C45 · 00:17:35.463 – 00:18:05.155
+
+- Nguồn: N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 1902 • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • Dark ash plume over the island seen from far out at sea, no people • *Reconstruction*
+  - AI_STILL • A single albatross on an empty ash slope • *Reconstruction*
 
-**EN** People did move to the island after that. They came for the feathers, and they killed albatrosses in huge numbers. Then, in 1902, the volcano erupted. A hundred and twenty-five people were living there. None of them survived. Nobody has lived on the island since.
+**EN** By 1902, one expert estimated, five million had been killed. And that same year, the volcano erupted. A hundred and twenty-five people were living there. None of them survived. Nobody has lived on the island since. And the bird that had fed all those castaways, that had clothed them, that had held their water, was almost gone from the earth.
 
-**VI** Sau đó quả thật có người tới sống trên đảo. Họ tới vì lông chim, và giết hải âu với số lượng khổng lồ. Rồi năm 1902, núi lửa phun trào. Khi ấy có một trăm hai mươi lăm người đang sống ở đó. Không ai sống sót. Từ đó tới nay không còn ai ở trên đảo.
+**VI** Theo ước tính của một chuyên gia, tới năm 1902 đã có năm triệu con bị giết. Và đúng năm ấy, núi lửa phun trào. Khi đó có một trăm hai mươi lăm người đang sống trên đảo. Không ai sống sót. Từ đó tới nay không còn ai ở đó. Còn loài chim từng nuôi bao người đắm tàu, từng cho họ áo mặc, từng giữ nước cho họ, thì gần như biến mất khỏi Trái Đất.
 
-### C36 · 00:12:26.724 – 00:12:49.493
+### C46 · 00:18:05.155 – 00:18:40.386
+
+- Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 2008 • TEN CHICKS • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A pair of gloved hands sets a downy albatross chick into a padded crate beside a helicopter door • *Reconstruction*
+  - AI_STILL • Researchers from behind kneeling on a grassy slope, feeding a large chick • *Reconstruction*
+
+**EN** But a few came back. Japan protected them. And there was one danger left, the oldest one. Nearly the whole species was nesting on a live volcano. So in 2008, scientists tried something. They took ten chicks, put them in a helicopter, and flew them two hundred miles to a safer island. They stayed there and fed them by hand until May, when the chicks were big enough to go to sea.
+
+**VI** Nhưng vài con đã trở lại. Nhật Bản bảo vệ chúng. Và còn một mối nguy, mối nguy cũ nhất. Gần như cả loài đang làm tổ trên một ngọn núi lửa còn hoạt động. Vậy là năm 2008, các nhà khoa học thử một việc. Họ đưa mười chú chim non lên trực thăng, bay ba trăm năm mươi cây số tới một hòn đảo an toàn hơn. Họ ở lại đó đút cho từng con ăn tới tháng Năm, khi chúng đủ lớn để ra biển.
+
+### C47 · 00:18:40.386 – 00:19:10.540
+
+- Nguồn: N • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: PEOPLE CARRIED THE BIRDS • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • An adult albatross with golden head lands and folds its long wings on green grass • *Reconstruction*
+  - AI_STILL • Two albatrosses facing each other on a grassy cliff, a chick between them • *Reconstruction*
+
+**EN** Three years later, the first of them found its way back to the new island. In 2016, one of those hand-raised birds hatched a chick of its own there. So think about what that means for this place. For two hundred years, the birds had carried people off this rock, one meal at a time. Now people were carrying the birds.
+
+**VI** Ba năm sau, con đầu tiên tìm được đường về hòn đảo mới. Năm 2016, một trong những con chim được nuôi bằng tay ấy đã nở được chim non ở đó. Hãy nghĩ xem điều đó có nghĩa gì với nơi này. Suốt hai trăm năm, lũ chim đã đưa con người rời khỏi tảng đá này, từng bữa ăn một. Giờ tới lượt con người đưa lũ chim đi.
+
+### C48 · 00:19:10.540 – 00:19:33.309
 
 - Nguồn: N C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 80 OF 98 RESCUED • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -411,7 +550,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy vì sao tàu cứ đắm ở đây? Vì một dòng hải lưu đổi hướng, còn tàu thì quá yếu để chống lại nó. Đó là phần khoa học. Nhưng trong chín mươi tám người mắc kẹt trên tảng đá này, tám mươi người đã về được nhà. Biển giải thích vì sao họ tới. Biển không giải thích được điều đó.
 
-### C37 · 00:12:49.493 – 00:13:07.224
+### C49 · 00:19:33.309 – 00:19:51.040
 
 - Nguồn: A • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -422,7 +561,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Một người khoác áo lông chim nhìn con tàu vỡ trên bãi đá. Lần đầu nhìn, ta tưởng đó là đoạn kết của một chuyến đi. Hãy nhìn lại. Đó là gỗ. Là đinh. Là người bầu bạn.
 
-### C38 · 00:13:07.224 – 00:13:13.686
+### C50 · 00:19:51.040 – 00:19:57.502
 
 - Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
 - Hình:

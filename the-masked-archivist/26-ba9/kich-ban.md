@@ -1,10 +1,10 @@
-# The Masked Archivist • Tập 26 • Speedbird 9 • V0.2
+# The Masked Archivist • Tập 26 • Speedbird 9 • V0.3
 
 **Why Did All Four Engines Stop at Once?**
 
 Thumbnail • 4 ENGINES OUT • Máy bay 747 trong đêm, viền cánh phát sáng xanh trắng, cả bốn động cơ tối om.
 
-1322 từ EN • 10:53 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 5 chương • 28 cue
+2443 từ EN • 19:56 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 6 chương • 44 cue
 
 BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
@@ -76,7 +76,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Đó là chuyến bay số chín của British Airways, đang từ Kuala Lumpur tới Perth. Hô hiệu là Speedbird Chín. Cơ trưởng là Eric Moody. Bữa tối đã xong. Trong buồng lái yên ắng tới mức ông ra ngoài một lát. Khi ông quay lại, đồng đội đang nhìn trân trân vào mặt kính.
 
-### C07 · 00:02:12.962 – 00:02:40.008
+### C07 · 00:02:12.962 – 00:02:47.393
+
+- Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THREE IN THE COCKPIT • Giữ 1.2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • 1980s jumbo jet cockpit from behind, three crew seats, a wall of small round dials at the side • *Reconstruction*
+  - AI_STILL • A 747 high above a dark sea under a moonless field of stars • *Reconstruction*
+
+**EN** There were three of them up front. Moody. The first officer, Roger Greaves. And the flight engineer, Barry Townley-Freeman, who sat behind them facing a wall of dials. In those days a big jet needed a third person just to look after the engines. There was no moon. The air was smooth. Five hours to Perth. It was the kind of night that pilots call boring, and mean it as a compliment.
+
+**VI** Phía trước có ba người. Moody. Cơ phó Roger Greaves. Và kỹ sư bay Barry Townley-Freeman, ngồi phía sau, quay mặt vào cả bức tường đồng hồ. Thời đó một chiếc máy bay lớn cần thêm người thứ ba chỉ để trông động cơ. Đêm không trăng. Không khí êm. Năm tiếng nữa tới Perth. Kiểu đêm mà phi công gọi là buồn tẻ, và đó là lời khen.
+
+### C08 · 00:02:47.393 – 00:03:14.439
 
 - Nguồn: C A • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: ST. ELMO'S FIRE • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -87,7 +98,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ biết thứ ánh sáng ấy. Thủy thủ gọi nó là lửa Thánh Elmo. Nó xuất hiện trong mây dông, nơi không khí đầy điện. Nhưng quanh đó chẳng có mây dông nào. Trong khoang khách, một làn khói mờ tỏa ra từ khe gió gần sàn. Mùi như đồ điện bị cháy. Nhiều người tưởng là khói thuốc lá. Khi đó là năm 1982.
 
-### C08 · 00:02:40.008 – 00:03:01.816
+### C09 · 00:03:14.439 – 00:03:40.862
+
+- Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHAT'S RUBBING AGAINST US? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • A finger reaches for a brass doorknob in a dark room and a spark jumps • *Reconstruction*
+  - AI_STILL • Fine blue-white threads of light creeping over a curved windshield • *Reconstruction*
+
+**EN** You've made this stuff yourself. Rub a balloon on your sweater, or shuffle across a carpet in winter and touch a doorknob. When things rub together, they pick up a charge. So here's a question the crew had no time to ask. If there's no storm out there, then what's rubbing against the airplane?
+
+**VI** Chính bạn cũng từng tạo ra thứ này. Cọ quả bóng bay vào áo len, hoặc lê chân trên thảm mùa đông rồi chạm tay nắm cửa. Khi các vật cọ vào nhau, chúng tích điện. Vậy đây là câu hỏi mà phi hành đoàn không có thời gian để hỏi. Nếu ngoài kia không có bão, thì thứ gì đang cọ vào máy bay?
+
+### C10 · 00:03:40.862 – 00:04:02.670
 
 - Nguồn: R C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE SOUND STOPPED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -97,7 +119,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hành khách ngồi cạnh cửa sổ thấy điều đáng sợ hơn. Những vệt lửa vàng dài kéo ra sau động cơ. Rồi âm thanh thay đổi. Nếu từng bay đêm, bạn biết tiếng ì ì đều đều mà sau mười phút ta không còn để ý nữa. Nó tắt. Và người ta nghe thấy tiếng gió.
 
-### C09 · 00:03:01.816 – 00:03:18.085
+### C11 · 00:04:02.670 – 00:04:36.939
+
+- Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 4 … 2 … 3 … 1 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • Four engine gauges side by side, their needles fall to zero one after another • *Reconstruction*
+  - GRAPHIC • Top view of a 747, engines going dark in order, four, two, three, one • *Schematic • not to scale unless stated*
+
+**EN** In the cockpit, it was the engineer who called them out. Number four's gone. They ran the drill for number four. Then two. Then three. And then he said the thing nobody in that seat had ever had to say. They'd lost all of them. From the first one to the last, it was a few minutes. Imagine reading that off a wall of dials and not trusting your own eyes.
+
+**VI** Trong buồng lái, người kỹ sư là người báo từng cái một. Số bốn tắt. Họ làm quy trình cho số bốn. Rồi số hai. Rồi số ba. Rồi anh nói ra điều mà chưa ai ngồi ghế ấy từng phải nói. Mất hết cả rồi. Từ cái đầu tới cái cuối chỉ vài phút. Hãy hình dung bạn đọc điều đó trên bức tường đồng hồ, mà không tin nổi mắt mình.
+
+### C12 · 00:04:36.939 – 00:04:53.208
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: “ALL FOUR ENGINES?” • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -107,20 +140,33 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ phát tín hiệu cấp cứu Mayday. Jakarta khó mà hiểu nổi. Cả bốn động cơ ư? Chuyện đó đâu có xảy ra. Có một câu mà hẳn ai trong nghề cũng từng nghe. Bốn động cơ thì không bao giờ cùng hỏng.
 
-## 03:18 · Twenty-five thousand feet / Bảy nghìn sáu trăm mét
+## 04:53 · Twenty-five thousand feet / Bảy nghìn sáu trăm mét
 
-### C10 · 00:03:18.085 – 00:03:55.162
+### C13 · 00:04:53.208 – 00:05:30.285
 
 - Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: LAND? • OR WATER? • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - GRAPHIC • Glide profile from 37,000 feet, mountain height line on Java, two choices, coast or ocean • *Schematic • not to scale unless stated*
   - AI_STILL • The dark coastline of Java far ahead under stars, mountains as a black edge • *Reconstruction*
+  - AI_STILL • A paper glider drifting down a dark stairwell • *Reconstruction*
 
 **EN** A 747 with no power doesn't drop like a stone. It glides. For every mile it falls, it travels maybe fifteen. So they had a little time. The mountains on Java are higher than ten thousand feet. If they weren't above that when they reached the coast, they'd have to turn around and put a jumbo jet down in the ocean, at night. Nobody had ever done that. Turn for land? Or stay over the water?
 
 **VI** Một chiếc 747 mất động cơ không rơi như hòn đá. Nó lượn. Cứ rơi một cây số, nó bay tới được chừng mười lăm cây số. Vậy là họ có chút thời gian. Núi trên đảo Java cao hơn ba nghìn mét. Nếu tới bờ biển mà không còn ở trên độ cao đó, họ phải quay lại và đáp chiếc máy bay khổng lồ xuống biển, giữa đêm. Chưa ai từng làm vậy. Rẽ vào đất liền? Hay ở lại trên mặt nước?
 
-### C11 · 00:03:55.162 – 00:04:19.439
+### C14 · 00:05:30.285 – 00:06:10.593
+
+- Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE RULE • 12,000 FEET • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Descent line toward Java's mountains with a decision mark at 12,000 feet, one arrow inland, one out to sea • *Schematic • not to scale unless stated*
+  - AI_STILL • Black ocean seen from above with one faint line of surf • *Reconstruction*
+  - AI_STILL • A navigation display showing nothing useful, three faces lit by it from behind • *Reconstruction*
+
+**EN** So they turned north, toward Jakarta, and made themselves a rule. If they got down to twelve thousand feet and nothing had changed, they'd turn back out to sea. And one more decision. Do you put the wheels down? It slows you, it's what you do before you land. But without power they might not be able to get them up again. And you don't want wheels hanging down when you hit water. They left them up. They were planning for the ocean.
+
+**VI** Vậy là họ quay về phía bắc, hướng Jakarta, và tự đặt ra một quy tắc. Nếu xuống tới ba nghìn sáu trăm mét mà không có gì thay đổi, họ sẽ quay ra biển. Và còn một quyết định nữa. Có thả bánh xe không? Nó giúp giảm tốc, và trước khi hạ cánh thì ai cũng làm vậy. Nhưng không có động cơ, có thể họ không thu lên được nữa. Mà bạn không muốn bánh xe thò ra lúc chạm nước. Họ để nguyên. Họ đang tính cho đại dương.
+
+### C15 · 00:06:10.593 – 00:06:34.870
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: TWO SPEEDS • WHICH ONE? • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -131,7 +177,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hãy thử gánh tất cả cùng lúc. Bạn đang lái máy bay bằng tay. Bạn lặp đi lặp lại đúng một danh mục khởi động. Bạn nhìn độ cao cạn dần. Các đồng hồ không khớp nhau về tốc độ. Và bạn vẫn không biết mình đã làm sai điều gì.
 
-### C12 · 00:04:19.439 – 00:04:48.631
+### C16 · 00:06:34.870 – 00:07:13.293
+
+- Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 270 • OR 320? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Two airspeed dials, 270 and 320, and a small tube blocked with grey dust • *Schematic • not to scale unless stated*
+  - AI_STILL • A slim metal probe on an aircraft's nose, its opening packed with grey powder • *Reconstruction*
+  - AI_STILL • A hand hovering between two instruments, choosing • *Reconstruction*
+
+**EN** Take the speed. The captain's dial said two hundred and seventy knots. The first officer's said three hundred and twenty. Same airplane, same moment. If you're gliding, speed is everything. Too slow, and the wings let go. Too fast, and you throw away height. One of those numbers was wrong, and there was nobody to ask. Moody picked the higher one. Much later they'd find out why the dials disagreed. The little tubes that measure air were stuffed with dust.
+
+**VI** Lấy ví dụ tốc độ. Đồng hồ của cơ trưởng chỉ hai trăm bảy mươi hải lý. Của cơ phó chỉ ba trăm hai mươi. Cùng máy bay, cùng một lúc. Khi lượn không động cơ, tốc độ là tất cả. Chậm quá, cánh không đỡ nổi. Nhanh quá, bạn phí mất độ cao. Một trong hai con số ấy sai, và chẳng có ai để hỏi. Moody chọn số cao hơn. Mãi sau họ mới biết vì sao hai đồng hồ lệch nhau. Những chiếc ống nhỏ đo gió đã bị bụi nhét kín.
+
+### C17 · 00:07:13.293 – 00:07:42.485
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 26,000 FEET • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -142,7 +200,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ liên tục thử khởi động lại. Lặp đi lặp lại một quy trình. Nhiên liệu, đánh lửa, chờ. Không có gì. Rồi không khí trong khoang loãng dần, và phi hành đoàn phải đeo mặt nạ. Mặt nạ của cơ phó rời ra trên tay anh. Vậy là cơ trưởng phải chọn. Giữ độ cao để bay được xa. Hay bổ nhào, để cơ phó còn thở được.
 
-### C13 · 00:04:48.631 – 00:05:11.400
+### C18 · 00:07:42.485 – 00:08:05.254
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: “A SMALL PROBLEM” • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -152,7 +210,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ông bổ nhào. Ông bỏ đi hàng nghìn mét độ cao không thể lấy lại. Rồi ông cầm micro và nói với hành khách. Lời ông nói nổi tiếng vì quá đỗi bình thản. Chúng ta gặp một vấn đề nhỏ. Cả bốn động cơ đã ngừng.
 
-### C14 · 00:05:11.400 – 00:05:34.669
+### C19 · 00:08:05.254 – 00:08:28.523
 
 - Nguồn: R • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -163,9 +221,31 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trong khoang khách, người ta nắm tay những người không quen. Có người viết thư cho gia đình, trong bóng tối, trên bất cứ mảnh giấy nào có được. Betty Tootell ngồi đó cùng mẹ. Nhiều năm sau, bà tìm lại được khoảng hai trăm người đi cùng chuyến và viết lại câu chuyện của họ.
 
-## 05:34 · Clean air / Không khí sạch
+### C20 · 00:08:28.523 – 00:09:00.023
 
-### C15 · 00:05:34.669 – 00:05:58.361
+- Nguồn: R • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: “FINE” • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • Yellow oxygen masks drop and swing in a dim cabin • *Reconstruction*
+  - AI_STILL • Two hands briefly touching on a seat back in near darkness • *Reconstruction*
+
+**EN** Not everyone heard the captain. The speakers were failing. So for some of them there was no announcement at all, only the dark, and the quiet, and the masks dropping. A member of the crew stopped by Betty's seat and asked if she was all right. She said she was fine. She wasn't. Neither was the person asking, I'd guess. They were both being kind.
+
+**VI** Không phải ai cũng nghe được lời cơ trưởng. Loa đang chập chờn. Nên với một số người, chẳng có thông báo nào cả, chỉ có bóng tối, sự im lặng, và những chiếc mặt nạ rơi xuống. Một tiếp viên dừng lại bên ghế của Betty và hỏi bà có ổn không. Bà nói mình ổn. Bà không ổn. Người hỏi có lẽ cũng vậy. Cả hai chỉ đang tử tế với nhau.
+
+### C21 · 00:09:00.023 – 00:09:29.215
+
+- Nguồn: R • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: REMEMBER JAMES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A 1980s compact camera raised in a dim cabin, flash just firing, faces hidden by glare • *Reconstruction*
+  - AI_STILL • A row of passengers in masks lit by one reading lamp, seen from behind • *Reconstruction*
+
+**EN** A few rows were full of New Zealanders on their way home. One of them, James Ferguson, had been an aircraft engineer during the war. So he knew exactly what that silence meant. And you know what he did? He got out his camera and took a picture of his wife in her oxygen mask. Remember James. He comes back.
+
+**VI** Có mấy hàng ghế toàn người New Zealand đang về nhà. Một người trong số đó, James Ferguson, từng là kỹ sư máy bay thời chiến. Nên ông biết chính xác sự im lặng ấy nghĩa là gì. Bạn biết ông làm gì không? Ông lấy máy ảnh ra chụp vợ mình đang đeo mặt nạ dưỡng khí. Hãy nhớ James. Ông sẽ còn xuất hiện.
+
+## 09:29 · Clean air / Không khí sạch
+
+### C22 · 00:09:29.215 – 00:09:52.907
 
 - Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 12,000 FEET • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -177,7 +257,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi, ở khoảng ba nghìn bảy trăm mét, động cơ số bốn khục khặc. Và nổ máy. Sau ngần ấy lần thử, mà chẳng làm gì khác đi. Chừng chín mươi giây sau, ba chiếc kia cũng trở lại. Thử giải thích xem. Chúng đã cùng tắt mà không có lý do. Giờ chúng lại chạy, cũng không có lý do.
 
-### C16 · 00:05:58.361 – 00:06:23.399
+### C23 · 00:09:52.907 – 00:10:24.869
+
+- Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 13 MINUTES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A kitchen timer on a counter, its dial turned to thirteen • *Reconstruction*
+  - AI_VIDEO • An engine gauge needle trembles, then climbs from zero • *Reconstruction*
+
+**EN** It had been around thirteen minutes. Try it sometime. Set a timer for thirteen minutes and just sit there. Boil an egg, boil another one, and you've still got time left. That's how long they'd kept repeating the same steps, with nothing at all to show that it was doing any good. They'd reached the height where they'd promised themselves they'd give up on the land.
+
+**VI** Đã khoảng mười ba phút. Có dịp bạn thử xem. Đặt đồng hồ mười ba phút rồi chỉ ngồi đó. Luộc một quả trứng, luộc thêm quả nữa, mà vẫn còn thừa giờ. Suốt quãng ấy, họ lặp đi lặp lại những bước cũ, chẳng có gì cho thấy nó có ích. Và họ đã xuống tới đúng độ cao mà họ tự hẹn sẽ bỏ hướng đất liền.
+
+### C24 · 00:10:24.869 – 00:10:49.907
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 15,000 FEET • IT CAME BACK • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -188,18 +279,43 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nhẹ người, họ cho máy bay lên cao để tránh hẳn các ngọn núi. Và ở hơn bốn nghìn năm trăm mét, ánh sáng xanh trở lại. Một động cơ bắt đầu nổ rung dữ dội tới mức họ phải tắt nó. Thứ gây ra chuyện này vẫn ở trên đó. Họ hạ xuống, và lần này ở lại dưới thấp.
 
-### C17 · 00:06:23.399 – 00:06:54.014
+### C25 · 00:10:49.907 – 00:11:24.176
 
-- Nguồn: C A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: SANDBLASTED • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: THEY KNEW WHERE IT WAS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
-  - AI_VIDEO • A pilot leans toward the side edge of a frosted windshield where a thin clear strip shows blurred runway lights • *Reconstruction*
-  - AI_STILL • The touchdown seen from the ground, landing lights off, smoke from tires • *Reconstruction*
+  - GRAPHIC • Side view, glowing layer above, clear air below, the plane's path dipping, rising into it, dipping again • *Schematic • not to scale unless stated*
+  - AI_STILL • The 747 dropping below a faint grey veil toward clear dark air • *Reconstruction*
 
-**EN** Jakarta was ahead. The weather was good. But the runway lights were just a smear. The pilots turned on the wipers. It didn't help. The glass itself had been sanded until it was nearly white. Moody found a strip at the edge of the window, a couple of inches wide, that was still clear. He landed a jumbo jet looking through that.
+**EN** So now they had something to work with, and it's worth noticing how they got it. Up high, blue light, engines die. Down low, no light, engines run. Back up, light's back, engine's banging. They still had no idea what it was. But they knew where it was. Sometimes that's enough to save your life. You don't need the name of the thing. You need to know which way is out.
 
-**VI** Jakarta ở phía trước. Trời quang. Nhưng đèn đường băng chỉ còn là một vệt nhòe. Phi công bật cần gạt nước. Không ăn thua. Chính mặt kính đã bị mài tới gần như trắng đục. Moody tìm được một dải hẹp ở mép kính, rộng chừng vài phân, còn trong. Ông hạ cánh chiếc máy bay khổng lồ khi nhìn qua dải kính ấy.
+**VI** Vậy là giờ họ có một manh mối, và đáng để ý xem họ có nó bằng cách nào. Lên cao, ánh sáng xanh, động cơ chết. Xuống thấp, không ánh sáng, động cơ chạy. Lên lại, ánh sáng trở lại, động cơ nổ lụp bụp. Họ vẫn không biết đó là gì. Nhưng họ biết nó ở đâu. Đôi khi chừng ấy đủ cứu mạng bạn. Bạn không cần biết tên nó. Bạn cần biết lối ra ở phía nào.
 
-### C18 · 00:06:54.014 – 00:07:13.552
+## 11:24 · Two inches of glass / Một dải kính còn trong
+
+### C26 · 00:11:24.176 – 00:11:54.753
+
+- Nguồn: C A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: DON'T TOUCH THE THROTTLES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • City lights as a glowing blur through a frosted windshield • *Reconstruction*
+  - AI_VIDEO • Windshield wipers sweep across milky glass and change nothing • *Reconstruction*
+
+**EN** Jakarta was ahead. The weather was good. But by now nobody trusted those engines, and Moody didn't want to touch the throttles. Every time you move them, something might quit. So he flew the approach by making the airplane drag. Flaps. Wheels. Brakes on top of the wing. And then he looked up at the runway, and the lights were just a smear.
+
+**VI** Jakarta ở phía trước. Trời đẹp. Nhưng lúc này chẳng ai còn tin mấy động cơ ấy, và Moody không muốn đụng vào cần ga. Mỗi lần gạt cần là một lần có thứ gì đó có thể tắt. Nên ông hạ dần bằng cách làm máy bay cản gió. Cánh tà. Bánh xe. Phanh trên mặt cánh. Rồi ông ngẩng nhìn đường băng, và ánh đèn chỉ là một vệt nhòe.
+
+### C27 · 00:11:54.753 – 00:12:33.215
+
+- Nguồn: C A • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: HOW HIGH? • HOW FAR? • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • Runway lights slide into a narrow clear strip at the edge of a frosted window • *Reconstruction*
+  - AI_STILL • Two silhouettes leaning toward glowing dials, mouths open, calling numbers • *Reconstruction*
+  - AI_STILL • Close view of frosted glass scratched to white, one clear edge • *Reconstruction*
+
+**EN** The wipers did nothing. The glass itself had been sanded until it was nearly white. And the runway's guide beam, the one that tells you if you're too high or too low, wasn't available that night. So the other two men called out numbers. How high. How far. How high. How far. Moody found a strip at the edge of the window, a couple of inches wide, that was still clear. He landed a jumbo jet looking through that.
+
+**VI** Gạt nước chẳng ăn thua. Chính tấm kính đã bị mài tới gần như trắng đục. Và chùm tín hiệu dẫn đường, thứ cho biết bạn đang quá cao hay quá thấp, đêm đó lại không dùng được. Vậy là hai người kia đọc to các con số. Cao bao nhiêu. Còn bao xa. Cao bao nhiêu. Còn bao xa. Moody tìm được một dải ở mép cửa kính, rộng chừng vài phân, còn trong. Ông hạ chiếc máy bay khổng lồ bằng cách nhìn qua đó.
+
+### C28 · 00:12:33.215 – 00:12:52.753
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: EVERYONE SURVIVED • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -209,7 +325,29 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Mọi người đều tự bước xuống. Hai trăm sáu mươi hai người. Và dưới ánh đèn mặt đất, họ nhìn thấy máy bay của mình. Lớp sơn ở các mép trước đã biến mất. Trông như có ai lấy máy chà nhám chà lên nó.
 
-### C19 · 00:07:13.552 – 00:07:42.744
+### C29 · 00:12:52.753 – 00:13:23.791
+
+- Nguồn: R C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: A DAY LATE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A jumbo jet parked under floodlights, stairs against its side, passengers small at the bottom • *Reconstruction*
+  - AI_STILL • A crumpled handwritten note left in a seat pocket, words indistinct • *Reconstruction*
+
+**EN** They applauded. Of course they did. A cabin full of people who'd been writing goodbye notes, clapping on a runway in Indonesia in the middle of the night. James Ferguson and his wife got home a day late. Their daughter met them at the airport and had no idea anything had happened. They told her about it as if it had been an adventure.
+
+**VI** Họ vỗ tay. Tất nhiên rồi. Cả khoang đầy những người vừa viết thư từ biệt, giờ vỗ tay trên một đường băng ở Indonesia giữa đêm khuya. Vợ chồng James Ferguson về nhà trễ một ngày. Con gái ra sân bay đón mà chẳng hề hay biết chuyện gì. Họ kể cho cô nghe như thể đó là một chuyến phiêu lưu.
+
+### C30 · 00:13:23.791 – 00:13:59.022
+
+- Nguồn: R • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: FORTY YEARS LATER • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A captain's cap on a shelf among family photographs turned from the light • *Reconstruction*
+  - AI_STILL • An old man's hand resting on the edge of a small christening gown • *Reconstruction*
+
+**EN** Eric Moody was asked about it for the rest of his life. In one interview, forty years on, he said he'd felt calm. His mind had slowed down and gone clear. But he also talked about a family christening. He'd been standing there, and it came over him that he could have missed this. All of it. He was past eighty when he told that story, and it still got to him.
+
+**VI** Người ta hỏi Eric Moody về chuyện ấy suốt nhiều năm. Trong một lần trả lời phỏng vấn, bốn mươi năm sau, ông nói lúc đó mình bình tĩnh. Đầu óc ông chậm lại và trong hẳn ra. Nhưng ông cũng kể về một lễ rửa tội trong gia đình. Ông đang đứng đó, và chợt nhận ra mình đã có thể lỡ mất điều này. Lỡ tất cả. Khi kể chuyện này ông đã ngoài tám mươi, và nó vẫn làm ông xúc động.
+
+### C31 · 00:13:59.022 – 00:14:28.214
 
 - Nguồn: C S • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: WHAT IF IT WAS US? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -220,9 +358,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và không ai cho họ biết vì sao. Hãy nghĩ về đêm đó. Bạn vừa cứu mọi người trên máy bay của mình. Và đâu đó trong đầu có một câu hỏi không chịu buông. Cả bốn động cơ đã hỏng. Cả bốn lại chạy được. Lỡ lỗi là do mình thì sao? Họ phải chờ tới khi có người mở lớp kim loại ấy ra.
 
-## 07:42 · What was inside the engines / Thứ nằm trong động cơ
+## 14:28 · What was inside the engines / Thứ nằm trong động cơ
 
-### C20 · 00:07:42.744 – 00:08:01.321
+### C32 · 00:14:28.214 – 00:14:46.791
 
 - Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: GLASS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -232,7 +370,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Khi thợ máy mở động cơ, đầu các cánh quạt đã bị mài mòn. Và ở phía sau, nơi nóng nhất, có một thứ không đời nào nên ở trong động cơ phản lực. Thủy tinh. Đen, nóng chảy, bám cứng vào kim loại.
 
-### C21 · 00:08:01.321 – 00:08:31.475
+### C33 · 00:14:46.791 – 00:15:21.983
+
+- Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NUMBER 4 • LEAST DAMAGED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • An open palm under a lamp, fine black dust in every line of the skin • *Reconstruction*
+  - GRAPHIC • Four engines ranked by damage, number four the least • *Schematic • not to scale unless stated*
+  - AI_STILL • A white uniform shirt over a chair, grey along the cuffs • *Reconstruction*
+
+**EN** The first clue was on the engineer's hands. Townley-Freeman had noticed fine black dust on his skin and his clothes. He'd been sitting in it. They all had. And there's a twist in those engines, too. Number four, the first one to fail, was in the best shape of all. It had stopped first, so it had swallowed the least. The one that looked weakest had been the one that got out early.
+
+**VI** Manh mối đầu tiên nằm trên tay người kỹ sư. Townley-Freeman để ý thấy lớp bụi đen mịn trên da và quần áo mình. Anh đã ngồi giữa nó. Tất cả bọn họ đều vậy. Và mấy động cơ ấy còn một điều bất ngờ. Số bốn, cái hỏng đầu tiên, lại là cái còn tốt nhất. Nó tắt trước nên nuốt ít nhất. Cái trông có vẻ yếu nhất lại là cái thoát ra sớm nhất.
+
+### C34 · 00:15:21.983 – 00:15:52.137
 
 - Nguồn: C W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: ROCK → MELT → GLASS • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -244,7 +394,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Tro núi lửa không giống tro bếp. Nó là đá, bị nổ tung thành những mảnh li ti, sắc cạnh. Hút vào động cơ phản lực, nó chảy ra. Rồi nó dính lên những phần nguội hơn và đông lại, như đường cháy bám vào chảo. Lớp này chồng lớp khác, tới khi không khí không qua nổi. Bốn động cơ cùng chết là vì thế. Chúng cùng hít một thứ.
 
-### C22 · 00:08:31.475 – 00:08:54.706
+### C35 · 00:15:52.137 – 00:16:15.368
 
 - Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: FALLING SAVED THEM • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -255,7 +405,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và chúng sống lại cũng vì thế. Khi máy bay rơi khỏi đám tro, động cơ đang nguội. Lớp thủy tinh nguội đi, nứt ra, và vỡ rời vừa đủ. Vậy thứ trông như thảm họa, việc rơi từ trên trời xuống, lại chính là thứ cứu họ.
 
-### C23 · 00:08:54.706 – 00:09:11.898
+### C36 · 00:16:15.368 – 00:16:32.560
 
 - Nguồn: C W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: RADAR SEES RAIN, NOT ASH • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -266,7 +416,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Còn một câu hỏi. Vì sao radar trống trơn? Radar thời tiết tìm nước. Tìm hạt mưa. Tro thì khô, hạt lại quá nhỏ. Với chiếc radar đó, một đám mây đá bay chỉ là một đêm quang đãng.
 
-### C24 · 00:09:11.898 – 00:09:38.321
+### C37 · 00:16:32.560 – 00:17:07.329
+
+- Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: THE 9TH ERUPTION THAT YEAR • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A satellite weather print with one pale smudge over Java, circled in pencil • *Reconstruction*
+  - AI_STILL • Villagers from behind with umbrellas under falling grey ash, daytime dim as dusk • *Reconstruction*
+
+**EN** And did anybody know? That's the part that stays with me. This was the ninth time that volcano had erupted that year. It wasn't a secret on the ground. You could even find the cloud on the weather satellite pictures, once somebody thought to go back and look. One group of people knew about the mountain. Another group was sending airplanes past it. There just wasn't a phone line between them.
+
+**VI** Vậy có ai biết không? Đó là phần làm tôi nghĩ mãi. Đây là lần thứ chín ngọn núi ấy phun trong năm. Dưới mặt đất, đó chẳng phải bí mật. Bạn còn tìm được cả đám mây trên ảnh vệ tinh thời tiết, khi rốt cuộc có người nghĩ tới việc xem lại. Một nhóm người biết về ngọn núi. Một nhóm khác cho máy bay đi ngang qua nó. Chỉ là giữa họ không có đường dây nào.
+
+### C38 · 00:17:07.329 – 00:17:33.752
 
 - Nguồn: M K U • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ALASKA • DECEMBER 1989 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -277,7 +438,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Bảy năm sau, chuyện đó lặp lại. Tháng 12 năm 1989. Lần này là Alaska. Một chiếc 747 khác, hãng khác, núi lửa khác. Phi hành đoàn thấy tro và làm đúng điều mà bản năng phi công mách bảo. Tăng hết ga. Lên cao. Vượt lên trên nó. Và như vậy, họ đút thêm tro vào động cơ, còn làm nó nóng hơn. Cả bốn cùng tắt.
 
-### C25 · 00:09:38.321 – 00:10:03.821
+### C39 · 00:17:33.752 – 00:17:59.252
 
 - Nguồn: M • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: MORE POWER = MORE GLASS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -287,17 +448,39 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ cũng nổ máy lại được, và hạ cánh ở Anchorage. Mọi người đều sống. Nhưng hãy xem điều đó dạy ta gì. Bản năng cứu bạn trong hầu hết mọi tình huống khác, thêm ga, bay lên, lại đúng là thứ làm bạn tắt máy trong tro. Năm 1982, Speedbird Chín làm đúng nhờ rơi xuống.
 
-### C26 · 00:10:03.821 – 00:10:28.859
+### C40 · 00:17:59.252 – 00:18:33.983
+
+- Nguồn: K U • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: APRIL 2010 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Travelers sleeping on an airport floor beside suitcases, departures board full of cancellations, text indistinct • *Reconstruction*
+  - AI_STILL • Clear blue sky over an empty runway • *Reconstruction*
+
+**EN** You may have lived through the other half of this story. In April of 2010, a volcano in Iceland started throwing ash into the sky, and most of Europe stopped flying. For days. People slept on airport floors. They missed weddings. And plenty of them were furious, because they looked up and the sky was blue. That's just it. The sky was clear for Speedbird Nine, too. It was full of stars.
+
+**VI** Có thể bạn từng sống qua nửa còn lại của câu chuyện này. Tháng 4 năm 2010, một núi lửa ở Iceland phun tro lên trời, và phần lớn châu Âu ngừng bay. Nhiều ngày liền. Người ta ngủ trên sàn sân bay. Lỡ cả đám cưới. Nhiều người giận dữ, vì họ ngẩng lên và thấy trời vẫn xanh. Chính là chỗ đó. Với Speedbird Chín, bầu trời cũng trong veo. Đầy sao.
+
+### C41 · 00:18:33.983 – 00:18:59.483
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: POWER BACK • DESCEND • GET OUT • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A control room wall showing a satellite image with a grey plume, operators from behind • *Reconstruction*
 
-**EN** After this, the rules changed. If your engines are choking on ash, don't push them harder. Pull the power back. Go down. Get out. And today, specialists watch the world's volcanoes around the clock and warn airplanes where the ash is heading. In 1982, there was nobody to make that call.
+**EN** After Speedbird Nine, the rules changed. If your engines are choking on ash, don't push them harder. Pull the power back. Go down. Get out. And today, specialists watch the world's volcanoes around the clock and warn airplanes where the ash is heading. In 1982, there was nobody to make that call.
 
 **VI** Sau chuyện này, quy tắc đã đổi. Nếu động cơ đang nghẹt tro, đừng tăng công suất. Hãy giảm ga. Hạ độ cao. Thoát ra. Và ngày nay, các chuyên gia theo dõi núi lửa trên thế giới suốt ngày đêm, báo cho máy bay biết tro đang trôi về đâu. Năm 1982, chẳng có ai gọi cho họ cuộc gọi đó.
 
-### C27 · 00:10:28.859 – 00:10:46.590
+### C42 · 00:18:59.483 – 00:19:31.945
+
+- Nguồn: R • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: THE GALUNGGUNG GLIDING CLUB • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A reunion table with place cards and a model jumbo jet as the centerpiece, guests from behind • *Reconstruction*
+  - AI_STILL • Two older hands holding boarding passes side by side • *Reconstruction*
+
+**EN** And the passengers? They stayed in touch. They formed a club. They called it the Galunggung Gliding Club, after the volcano, and after what the airplane had turned into. They met for years. Betty wrote the book. James's wife died in 1992. And some time after that, James and Betty, who'd fallen out of the sky in the same airplane, got married. They had twenty years.
+
+**VI** Còn hành khách? Họ vẫn giữ liên lạc. Họ lập một câu lạc bộ. Họ đặt tên là Câu lạc bộ Tàu lượn Galunggung, theo tên ngọn núi lửa, và theo thứ mà chiếc máy bay đã biến thành. Họ gặp nhau nhiều năm. Betty viết sách. Vợ James mất năm 1992. Một thời gian sau, James và Betty, hai người từng rơi khỏi bầu trời trên cùng một chuyến bay, đã cưới nhau. Họ có hai mươi năm bên nhau.
+
+### C43 · 00:19:31.945 – 00:19:49.676
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -308,7 +491,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Một mặt kính phát sáng trong đêm. Phi hành đoàn tưởng đó là điện, nên đi tìm cơn dông. Giờ ta biết những tia sáng ấy là gì. Là một ngọn núi, từng hạt một, đang đập vào mặt kính.
 
-### C28 · 00:10:46.590 – 00:10:53.052
+### C44 · 00:19:49.676 – 00:19:56.138
 
 - Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
 - Hình:

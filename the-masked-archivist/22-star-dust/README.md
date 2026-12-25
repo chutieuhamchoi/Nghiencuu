@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 22 • Star Dust • V0.2
+# The Masked Archivist • Tập 22 • Star Dust • V0.3
 
 **The Plane Said It Would Land in 4 Minutes. It Took 51 Years to Find.**
 
@@ -6,7 +6,7 @@ Thumbnail • 4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa 
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1387 từ EN • 11:20 dự kiến • 6 chương • 31 cue • 179 mục SRT • 52 cảnh
+2472 từ EN • 20:08 dự kiến • 6 chương • 47 cue • 308 mục SRT • 89 cảnh
 
 **Câu hỏi trung tâm:** Phi hành đoàn Star Dust báo sắp hạ cánh. Vậy vì sao máy bay lại nằm trong sông băng phía bên kia dãy núi, và vì sao không ai tìm thấy?
 
@@ -27,11 +27,11 @@ Thumbnail • 4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa 
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 513.4 | 75.4% |
-| AI_VIDEO | 50.0 | 7.3% |
-| GRAPHIC | 91.8 | 13.5% |
-| ARCHIVE | 10.7 | 1.6% |
-| TEXT_BRAND | 14.8 | 2.2% |
+| AI_STILL | 955.5 | 79.0% |
+| AI_VIDEO | 85.0 | 7.0% |
+| GRAPHIC | 126.8 | 10.5% |
+| ARCHIVE | 26.9 | 2.2% |
+| TEXT_BRAND | 14.8 | 1.2% |
 
 ## Phải kiểm trước khi thu
 
@@ -42,4 +42,9 @@ Thumbnail • 4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa 
 - Số người được nhận dạng: năm trong tám nạn nhân người Anh theo W. Không nêu tên người đã nhận dạng.
 - Đã kiểm bằng bảng mã: STENDEC và SCTI AR cho cùng một chuỗi chấm gạch. AR là tín hiệu kết thúc bản tin. Giả thuyết khoảng ngắt vẫn chưa được chứng minh.
 - Bản tin ghi dự kiến tới Santiago 17.45, rồi STENDEC, từ này được nhắc lại hai lần (tổng cộng ba lần).
+- Phép tính gió ngược dùng số tròn để minh họa, không phải tốc độ thật của Star Dust.
+- Greenland: nguồn V chỉ nói một chiếc tiêm kích Thế chiến ở độ sâu khoảng 250 feet. Năm 1942 và nhóm P-38 là kiến thức chung, thêm nguồn Glacier Girl.
+- Mẹ của Peter Young: nguồn V kể qua lời cháu gái Stacy Marking về “grandmother”. Xác nhận quan hệ trước khi thu.
+- 2/8/1947 là thứ Bảy, đã kiểm bằng lịch.
+- Không nói viên kim cương chắc chắn còn trong băng. Lời thu dùng “may”.
 - Phát âm: Tupungato (too-poon-GAH-toh), STENDEC đọc STEN-dek.

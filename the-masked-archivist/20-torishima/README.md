@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 20 • Torishima • V0.2
+# The Masked Archivist • Tập 20 • Torishima • V0.3
 
 **Why Did Ships Keep Crashing on This One Island?**
 
@@ -6,7 +6,7 @@ Thumbnail • 14 WRECKS • Người mặc áo lông chim đứng trên vách đ
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1615 từ EN • 13:13 dự kiến • 7 chương • 38 cue • 202 mục SRT • 68 cảnh
+2444 từ EN • 19:57 dự kiến • 8 chương • 50 cue • 292 mục SRT • 97 cảnh
 
 **Câu hỏi trung tâm:** Vì sao tàu cứ dạt vào đúng một hòn đảo, và làm sao có người rời được nơi biển chỉ đưa tới?
 
@@ -27,11 +27,11 @@ Thumbnail • 14 WRECKS • Người mặc áo lông chim đứng trên vách đ
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 611.9 | 77.1% |
-| AI_VIDEO | 80.0 | 10.1% |
-| GRAPHIC | 56.0 | 7.1% |
-| ARCHIVE | 31.1 | 3.9% |
-| TEXT_BRAND | 14.8 | 1.9% |
+| AI_STILL | 939.0 | 78.4% |
+| AI_VIDEO | 90.0 | 7.5% |
+| GRAPHIC | 108.2 | 9.0% |
+| ARCHIVE | 45.5 | 3.8% |
+| TEXT_BRAND | 14.8 | 1.2% |
 
 ## Phải kiểm trước khi thu
 
@@ -39,4 +39,7 @@ Thumbnail • 14 WRECKS • Người mặc áo lông chim đứng trên vách đ
 - Năm nhóm cuối tới đảo: nguồn A ghi 1790, Lưu trữ Quốc gia ghi tàu rời bến 1789 và tới đảo 1790. Lời thu dùng 1790.
 - Việc Manjirō dùng lại dụng cụ của nhóm Chōhei là theo nguồn A, chưa có nguồn gốc xác nhận. Lời thu không khẳng định.
 - Bản đồ đảo của Sō Han: chỉ dùng khi Lưu trữ Quốc gia Nhật Bản xác nhận điều kiện sử dụng.
+- Đoạn Nhật Bản đóng cửa và lý do thẩm vấn: kiến thức lịch sử chung, thêm nguồn sakoku. Đoạn Chōhei biết mùa chim đi là suy luận từ ba năm anh đã ở đó, lời thu có chữ “may”.
+- Số chuyến tàu vào Edo (hơn 7.000 mỗi năm) là ước tính của Louis Cullen, dẫn trong nguồn C.
+- Hải âu: số chim bị giết, năm 1902, chương trình năm 2008 và chim non năm 2016 theo nguồn N. Ichirō ghép đôi với chim hoang Yuki, đảo Mukojima.
 - Phát âm: Torishima (TOH-ree-shee-mah), Chōhei (CHOH-hay), Kuroshio (koo-ROH-shee-oh), Manjirō (MAHN-jee-roh).

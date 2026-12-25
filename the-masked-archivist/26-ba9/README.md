@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 26 • Speedbird 9 • V0.2
+# The Masked Archivist • Tập 26 • Speedbird 9 • V0.3
 
 **Why Did All Four Engines Stop at Once?**
 
@@ -6,7 +6,7 @@ Thumbnail • 4 ENGINES OUT • Máy bay 747 trong đêm, viền cánh phát sá
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1322 từ EN • 10:53 dự kiến • 5 chương • 28 cue • 166 mục SRT • 48 cảnh
+2443 từ EN • 19:56 dự kiến • 6 chương • 44 cue • 298 mục SRT • 85 cảnh
 
 **Câu hỏi trung tâm:** Vì sao cả bốn động cơ của một chiếc 747 cùng tắt giữa đêm quang mây trên Ấn Độ Dương, rồi lại nổ máy trở lại?
 
@@ -27,14 +27,19 @@ Thumbnail • 4 ENGINES OUT • Máy bay 747 trong đêm, viền cánh phát sá
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 501.4 | 76.8% |
-| AI_VIDEO | 60.0 | 9.2% |
-| GRAPHIC | 76.9 | 11.8% |
+| AI_STILL | 962.2 | 80.4% |
+| AI_VIDEO | 85.0 | 7.1% |
+| GRAPHIC | 134.2 | 11.2% |
 | ARCHIVE | 0.0 | 0.0% |
-| TEXT_BRAND | 14.8 | 2.3% |
+| TEXT_BRAND | 14.8 | 1.2% |
 
 ## Phải kiểm trước khi thu
 
+- Núi lửa Eyjafjallajökull tháng 4/2010 là kiến thức chung, thêm nguồn trước khi khóa. Lời thu không nêu tên núi.
+- Thứ tự hỏng (4, 2, 3 rồi 1), hai đồng hồ 320 và 270 knot, không thả càng, thiếu đường trượt hạ cánh ở đường băng 24, động cơ 4 ít hỏng nhất: theo nguồn C.
+- Thời gian không có động cơ: nguồn C ghi khoảng 13 phút, nguồn R ghi khoảng 15 phút. Lời thu nói “around thirteen minutes”.
+- Ông James Ferguson chụp ảnh vợ và về sau cưới Betty Tootell: nguồn R. Bà đổi họ thành Betty Ferguson.
+- Lần phun ngày 24/6 là lần thứ chín trong năm, theo khuyến cáo ICAO 1984 dẫn ở nguồn C.
 - Thứ tự tắt động cơ: C ghi số 4, rồi 2, 3, rồi cả bốn. Nguồn khác ghi 4, 2, rồi 1 và 3 gần như cùng lúc. Lời thu không nêu thứ tự sau động cơ số 4.
 - Lời thông báo của cơ trưởng có nhiều bản hơi khác nhau. Chỉ trích tối đa một câu ngắn, phần còn lại thuật lại.
 - Độ cao khởi động lại: C ghi khoảng 12.000–13.500 ft. Lời thu ghi “around twelve thousand feet”.

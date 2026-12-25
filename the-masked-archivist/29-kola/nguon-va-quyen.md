@@ -8,9 +8,16 @@
 - A • Scientific American, “How Deep Is the Deepest Hole in the World?”. Đường kính 9 inch. https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/
 - Z • ZME Science, nắp kim loại, bùn sủi hydro. https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole
 - F • GFZ Potsdam, kỷ niệm 30 năm KTB. https://www.gfz.de/en/press/news/details/der-tiefpunkt-in-deutschland-feierte-jubilaeum
+- W • Wikipedia, “Kola Superdeep Borehole”. Các nhánh khoan, giàn Uralmash, hố Bertha Rogers, Kola-92, nhánh 1994, hố ở Tarim và Qatar. Bản tổng hợp. https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole
 
 ## Điểm phải kiểm trước khi thu
 
+- Độ sâu lúc gãy ống: nguồn N ghi khoảng 39.521 ft vào tháng 8/1984, nguồn W ghi 12.066 m lúc gãy. Lời thu chỉ nói “past thirty-nine thousand feet”.
+- Khoan dừng: N ghi 1992, W ghi nhánh cuối năm 1994 và đóng năm 1995. Lời thu tách riêng hai mốc.
+- Nguồn nước: N ghi nước sinh ra từ khoáng vật và phản ứng với đá giàu sắt, W ghi nước thấm qua granit. Lời thu theo N, cần bài khoa học.
+- Voyager 1 phóng 9/1977, qua sao Thổ 11/1980. Kiến thức chung, thêm nguồn NASA.
+- Ống nhôm vì trọng lượng: N xác nhận ống nhôm. Lý do trọng lượng là kiến thức kỹ thuật chung, đối chiếu Kozlovsky.
+- Hydro tự nhiên làm nhiên liệu là hướng đang tìm kiếm, thêm nguồn khi khóa.
 - Kola là hố sâu nhất tính theo chiều thẳng đứng. Có giếng dầu dài hơn vì khoan chéo. Lời thu phải nói rõ.
 - Nguyên nhân “niêm phong”: khoan dừng năm 1992, công trường đóng 2008. Không gộp hai mốc thành một.
 - Nguồn gốc tin đồn: âm thanh lấy từ phim Baron Blood (1972) theo N. Không dùng đoạn âm thanh gốc.

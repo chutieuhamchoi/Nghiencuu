@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 24 • D. B. Cooper • V0.2
+# The Masked Archivist • Tập 24 • D. B. Cooper • V0.3
 
 **How Did D.B. Cooper's Money End Up on This Beach?**
 
@@ -6,7 +6,7 @@ Thumbnail • IT SHOULDN'T BE HERE • Ba xấp tiền 20 đô mục nát còn d
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1491 từ EN • 12:14 dự kiến • 7 chương • 31 cue • 186 mục SRT • 55 cảnh
+2475 từ EN • 20:09 dự kiến • 7 chương • 44 cue • 299 mục SRT • 90 cảnh
 
 **Câu hỏi trung tâm:** 5.800 đô tiền chuộc của D. B. Cooper tới bãi cát Tena Bar bằng cách nào và vào lúc nào?
 
@@ -27,14 +27,18 @@ Thumbnail • IT SHOULDN'T BE HERE • Ba xấp tiền 20 đô mục nát còn d
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 540.7 | 73.6% |
-| AI_VIDEO | 55.0 | 7.5% |
-| GRAPHIC | 112.5 | 15.3% |
-| ARCHIVE | 11.3 | 1.5% |
-| TEXT_BRAND | 14.8 | 2.0% |
+| AI_STILL | 972.8 | 80.4% |
+| AI_VIDEO | 70.0 | 5.8% |
+| GRAPHIC | 140.5 | 11.6% |
+| ARCHIVE | 11.3 | 0.9% |
+| TEXT_BRAND | 14.8 | 1.2% |
 
 ## Phải kiểm trước khi thu
 
+- Chi tiết trên máy bay (ghế 18-E, bourbon, cà vạt, dù giả) theo nguồn T. Đối chiếu biên bản FBI trước khi thu.
+- Hai xấp 100 tờ và một xấp 90 tờ, còn đúng thứ tự gốc: theo nguồn H. Lời thu không suy ra ai lấy mười tờ kia.
+- Bất đồng ai tìm thấy tiền trước giữa hai anh em họ: nguồn H ghi cả hai lời kể. Denise khi ấy 5 tuổi, không dựng mặt trẻ em.
+- Đoạn “hai bên tranh luận” là lập luận của kịch bản, không phải kết luận của FBI.
 - Tảo cát: tóm tắt bài gốc ghi loài nở mùa hè, còn báo chí trích lời Kaye ghi mùa xuân. Lời thu nói “the warmer part of the year” và “not November”. Đọc toàn văn trước khi khóa.
 - Kết quả chỉ nói tiền bị ngâm nước nhiều tháng sau vụ cướp. Không chứng minh được nó nằm khô ở đâu, trong bao lâu.
 - Độ sâu tìm thấy tiền: các nguồn ghi từ vài inch tới 3 feet. Lời thu nói “just under the surface” cho ba xấp và “about three feet down” cho mảnh vụn.

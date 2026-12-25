@@ -1,10 +1,10 @@
-# The Masked Archivist • Tập 27 • Molasses Flood • V0.2
+# The Masked Archivist • Tập 27 • Molasses Flood • V0.3
 
 **They Painted the Tank to Hide the Leaks. Then It Burst.**
 
 Thumbnail • THEY KNEW • Bồn thép khổng lồ màu nâu, những vệt mật rỉ chảy xuống mặt tường, một đứa trẻ hứng bằng lon bên dưới.
 
-1349 từ EN • 11:03 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 6 chương • 28 cue
+2354 từ EN • 19:12 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 6 chương • 43 cue
 
 BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
@@ -86,7 +86,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy là họ dựng một cái ở North End, một trong những khu dân cư đông đúc nhất nước Mỹ. Phần lớn là các gia đình gốc Ý. Cao mười lăm mét. Rộng hơn hai mươi bảy mét. Nó che cả ánh sáng. Người phụ trách là Arthur Jell. Ông làm việc bên tài chính. Ông không phải kỹ sư, và cũng không nhờ kỹ sư nào kiểm tra bản vẽ.
 
-### C08 · 00:02:38.824 – 00:03:04.324
+### C08 · 00:02:38.824 – 00:03:11.709
+
+- Nguồn: D • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NEXT TO THEIR KITCHENS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Laundry lines between crowded brick tenements with a huge steel tank closing the end of the street • *Reconstruction*
+  - AI_STILL • A fruit cart and flat caps from behind, the tank's shadow across the pavement • *Reconstruction*
+
+**EN** You might wonder why nobody in the neighborhood stopped it. Ask who they were. Most had come from Italy in the last twenty years. They worked on the docks, they laid brick, they sold fruit. Many weren't citizens, so they couldn't vote. If you're going to put something ugly and dangerous next to people's kitchens, it's easier to put it where nobody at city hall has to listen.
+
+**VI** Có thể bạn thắc mắc vì sao không ai trong khu phố ngăn lại. Hãy hỏi họ là ai. Phần lớn từ Ý sang trong hai mươi năm trước đó. Họ làm ở bến cảng, xây gạch, bán trái cây. Nhiều người chưa có quốc tịch nên không được bầu cử. Nếu định đặt một thứ xấu xí và nguy hiểm cạnh gian bếp của người ta, thì dễ nhất là đặt ở nơi mà tòa thị chính chẳng cần phải nghe.
+
+### C09 · 00:03:11.709 – 00:03:37.209
 
 - Nguồn: W N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE TEST • A FEW INCHES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -97,7 +108,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trước khi dùng một cái bồn như thế, người ta đổ đầy nước. Đầy tới tận miệng. Nếu nó phải hỏng, hãy để nó hỏng với nước. Phép thử đó mất thời gian. Theo cuộc điều tra sau này, Jell chỉ cho đổ vài phân nước. Bồn không sao. Và mật rỉ được bơm vào.
 
-### C09 · 00:03:04.324 – 00:03:31.832
+### C10 · 00:03:37.209 – 00:04:04.717
 
 - Nguồn: W N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: ≈ 30 POUNDS PER SQUARE INCH • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -108,18 +119,65 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Đây là thứ mà bức thành ấy phải chống lại. Mật rỉ rất nặng. Chất cao mười lăm mét, ở dưới đáy nó đẩy ra với lực khoảng hai ký trên mỗi xăng-ti-mét vuông. Từng xăng-ti-mét, khắp vòng tròn, ngày cũng như đêm. Gần bằng áp suất trong lốp ô tô. Giờ hãy hình dung một chiếc lốp rộng hai mươi bảy mét, giữ lại bằng đinh tán.
 
-### C10 · 00:03:31.832 – 00:04:00.563
+### C11 · 00:04:04.717 – 00:04:40.371
+
+- Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: LOOK AT THE HOOPS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A wooden rooftop water tank against the sky, iron hoops crowding together toward the base • *Reconstruction*
+  - GRAPHIC • Hoop spacing wide at the top, tight at the bottom, pressure arrows beside it • *Schematic • not to scale unless stated*
+  - AI_STILL • A cooper’s hammer tapping an iron hoop into place near the base of a barrel • *Reconstruction*
+
+**EN** If you've ever looked up at one of those old wooden water tanks on a New York rooftop, you've seen how to do it right. Look at the iron hoops. Near the top, they're far apart. Near the bottom, they're almost touching. Whoever built it knew where the push was. That's all this disaster is, really. The bottom of that wall had to be the strongest part. And nobody had checked that it was.
+
+**VI** Nếu từng ngước nhìn những bồn nước gỗ cũ trên nóc nhà ở New York, bạn đã thấy cách làm đúng. Hãy nhìn các đai sắt. Gần đỉnh, chúng cách xa nhau. Gần đáy, chúng sát tới gần như chạm nhau. Người làm ra nó biết lực đẩy nằm ở đâu. Thật ra thảm họa này chỉ có thế. Chân tường phải là phần chắc nhất. Và chẳng ai kiểm tra xem có đúng vậy không.
+
+### C12 · 00:04:40.371 – 00:04:55.256
 
 - Nguồn: N B • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: STEEL FLAKES ON THE DESK • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_VIDEO • Rusty flakes of steel are tipped from a worker's palm onto a polished office desk • *Reconstruction*
   - AI_STILL • Tenement window at night, the dark tank outside filling the glass • *Reconstruction*
 
-**EN** It started leaking right away. People in the neighborhood heard it groan when it was being filled. One worker was so worried that he brought pieces of steel that had flaked off the inside to the office and put them in front of his boss. The tank stayed full. And in August of 1918, out came the brown paint.
+**EN** It started leaking right away. People in the neighborhood heard it groan when it was being filled. And one of the men who worked there couldn't stop hearing it.
 
-**VI** Nó rò ngay từ đầu. Người trong khu phố nghe thấy nó rền rĩ mỗi lần bơm đầy. Một người thợ lo tới mức mang những mảnh thép bong ra từ bên trong tới văn phòng, đặt trước mặt sếp. Cái bồn vẫn đầy. Và tháng 8 năm 1918, người ta mang sơn nâu ra.
+**VI** Nó rò ngay từ đầu. Người trong khu phố nghe nó rên lên mỗi khi được bơm đầy. Và có một người thợ làm ở đó cứ nghe mãi tiếng ấy trong đầu.
 
-### C11 · 00:04:00.563 – 00:04:26.986
+### C13 · 00:04:55.256 – 00:05:29.525
+
+- Nguồn: D N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ISAAC GONZALES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • A man's running silhouette passes under one gas lamp after another on an empty night street • *Reconstruction*
+  - AI_STILL • A thin blanket and a lantern on the ground against a curved steel wall • *Reconstruction*
+  - AI_STILL • A valve wheel at the foot of the tank, dark syrup slipping into black harbor water • *Reconstruction*
+
+**EN** His name was Isaac Gonzales. He told people the tank sounded alive, like a hungry animal growling. He started having nightmares. He'd get up, and run across Boston in the middle of the night, just to make sure it was still standing. Some nights he slept beside it. He's said to have gone down there and quietly let some of the molasses out into the harbor, to take the weight off.
+
+**VI** Anh tên là Isaac Gonzales. Anh bảo mọi người rằng cái bồn nghe như vật sống, như con thú đói đang gầm gừ. Anh bắt đầu gặp ác mộng. Nửa đêm, anh bật dậy chạy xuyên thành phố Boston, chỉ để chắc rằng nó vẫn còn đứng đó. Có đêm anh ngủ ngay bên cạnh. Người ta kể anh từng lén xả bớt mật rỉ ra cảng cho nhẹ bồn.
+
+### C14 · 00:05:29.525 – 00:06:04.294
+
+- Nguồn: D N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: FLAKES OF THE TANK • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • Rust flakes pour from one rough palm into a clean one above an office desk • *Reconstruction*
+  - AI_STILL • A tidy desk with a scatter of brown steel flakes on the blotter • *Reconstruction*
+  - AI_STILL • A worker’s cap held in both hands outside an office door • *Reconstruction*
+
+**EN** And he did go to the boss. He picked up the flakes of rusty steel that had been falling off the inside, carried them to Arthur Jell's office, and put them in the man's hands. What would you do, if somebody handed you pieces of your own tank? Jell told him some leaking was normal. The tank was strong. It was standing, wasn't it? The one he worried about was Gonzales.
+
+**VI** Và anh đã tới gặp sếp. Anh nhặt những mảnh thép gỉ rơi ra từ mặt trong bồn, mang tới văn phòng Arthur Jell, đặt vào tay ông ta. Nếu có người trao cho bạn những mảnh vỡ của chính cái bồn của bạn, bạn sẽ làm gì? Jell bảo rò một chút là bình thường. Bồn rất chắc. Nó vẫn đứng đó, phải không? Người mà ông ta thấy lo là Gonzales.
+
+### C15 · 00:06:04.294 – 00:06:33.025
+
+- Nguồn: D B • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: AUGUST 1918 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A wall telephone with the receiver hanging off its hook in a wooden shed • *Reconstruction*
+  - AI_STILL • Painters on a scaffold rolling brown paint down a leaking steel wall, from behind • *Reconstruction*
+
+**EN** There was one more thing. One day the telephone rang at the tank, and Gonzales picked it up. A man told him they were going to blow it up with dynamite. Maybe it was a crank. Maybe it wasn't. Hold on to that phone call, because the company did. And in August of 1918, out came the brown paint.
+
+**VI** Còn một chuyện nữa. Một hôm, điện thoại ở chỗ bồn reo, Gonzales nhấc máy. Một người đàn ông bảo họ sẽ dùng thuốc nổ phá cái bồn. Có thể là trò quấy rối. Có thể không. Hãy nhớ cuộc gọi ấy, vì công ty đã nhớ. Và tháng 8 năm 1918, lớp sơn nâu xuất hiện.
+
+### C16 · 00:06:33.025 – 00:06:59.448
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: FULL ONLY 8 TIMES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -129,9 +187,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Phần lớn thời gian, bồn chỉ đầy một phần. Trong hơn ba năm, nó chỉ được bơm đầy tám lần. Nên mỗi lần nó trụ được, trông như một bằng chứng. Thấy chưa? Có sao đâu. Hôm qua cũng có sao đâu. Trong đời bạn, có bao nhiêu thứ bạn đang tin chỉ vì lý do ấy?
 
-## 04:26 · Half past twelve / Mười hai giờ rưỡi
+## 06:59 · Half past twelve / Mười hai giờ rưỡi
 
-### C12 · 00:04:26.986 – 00:04:53.109
+### C17 · 00:06:59.448 – 00:07:25.571
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: JANUARY 15, 1919 • 40°F • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -142,7 +200,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ngày 15 tháng 1 năm 1919. Sau nhiều ngày rét đậm, trời ấm lên hơn bốn độ C. Người ta ngồi ăn trưa ngoài trời. Công nhân thành phố. Vài đứa trẻ nhặt củi bên chân bồn. Mới vài hôm trước, một con tàu vừa bơm thêm mật rỉ mới, được làm ấm cho dễ chảy. Cái bồn gần đầy.
 
-### C13 · 00:04:53.109 – 00:05:06.186
+### C18 · 00:07:25.571 – 00:08:00.302
+
+- Nguồn: D Y G • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: A WEDNESDAY • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A third-floor bedroom with the curtains drawn, daylight at the edge • *Reconstruction*
+  - AI_STILL • View from a tenement window toward the foot of the great tank, a man's shoulder at the frame • *Reconstruction*
+
+**EN** Across the street, Martin Clougherty was still in bed on the third floor. He ran a bar, and he'd worked late. His mother, Bridget, was sixty-five. She was downstairs. A few doors away, a father named Giuseppe Iantosca was standing at his window. From there he could see his boy, Pasquale, picking up wood by the tank with two friends. He was keeping an eye on him. It was an ordinary Wednesday.
+
+**VI** Bên kia đường, Martin Clougherty vẫn nằm trên giường ở tầng ba. Anh có một quán rượu và tối qua làm khuya. Mẹ anh, bà Bridget, sáu mươi lăm tuổi, ở tầng dưới. Cách đó vài căn, một người cha tên Giuseppe Iantosca đang đứng bên cửa sổ. Từ đó ông thấy con trai mình, Pasquale, đang nhặt củi cạnh bồn với hai người bạn. Ông đang trông chừng con. Một ngày thứ Tư bình thường.
+
+### C19 · 00:08:00.302 – 00:08:13.379
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 12:30 P.M. • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -153,7 +222,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Khoảng mười hai giờ rưỡi, người ta nghe một âm thanh như súng máy. Đó là đinh tán, bật ra từng chiếc một. Rồi cái bồn toác ra.
 
-### C14 · 00:05:06.186 – 00:05:31.224
+### C20 · 00:08:13.379 – 00:08:38.417
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 35 MPH • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -165,7 +234,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Mật rỉ nặng hơn nước khoảng bốn mươi phần trăm. Gần chín triệu lít, chất cao năm tầng lầu, đột nhiên chẳng còn gì giữ lại. Nó tràn ra thành một con sóng cao tới gần tám mét theo phần lớn lời kể, lao đi ước chừng năm mươi sáu cây số một giờ. Bạn không chạy kịp. Ngựa cũng không.
 
-### C15 · 00:05:31.224 – 00:05:59.493
+### C21 · 00:08:38.417 – 00:09:06.686
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: — • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -176,7 +245,29 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nó xô nhà cửa khỏi nền móng. Nó đẩy một tấm thành bồn vào đường sắt trên cao, mạnh tới mức trụ thép cong lại. Nó xô một toa xe điện chệch hẳn khỏi đường ray. Nó cuốn người xuống cảng. Chỉ vài phút là xong. Rồi tới nửa sau của thảm họa. Nửa im lặng.
 
-### C16 · 00:05:59.493 – 00:06:30.070
+### C22 · 00:09:06.686 – 00:09:34.532
+
+- Nguồn: G Y D • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: COPPS HILL TERRACE • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A splintered wooden house crushed against elevated railway columns, no people • *Reconstruction*
+  - ARCHIVE • Boston Public Library photograph of the wreckage under the elevated structure, January 1919 • *Archive • verify original and credit before use*
+
+**EN** Martin Clougherty heard a deep rumble, and then his bedroom was moving. The house came off its foundation, crossed the street, and broke against the elevated railway. He climbed out of the wreckage and found his sister alive. His mother died about an hour after they reached her. She'd been standing at her own front door.
+
+**VI** Martin Clougherty nghe tiếng ầm trầm, rồi cả phòng ngủ của anh chuyển động. Ngôi nhà bật khỏi móng, băng qua đường và vỡ tung khi đâm vào đường tàu trên cao. Anh bò ra khỏi đống đổ nát và thấy em gái còn sống. Mẹ anh mất khoảng một tiếng sau khi người ta tới được chỗ bà. Lúc ấy bà đang đứng ngay cửa nhà mình.
+
+### C23 · 00:09:34.532 – 00:10:05.186
+
+- Nguồn: D Y • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • An empty window with its curtain moving, brown light outside • *Reconstruction*
+  - AI_STILL • A bundle of kindling tied with string, half covered in dark syrup • *Reconstruction*
+
+**EN** And at that other window, a father was looking at his son, and then he wasn't there. That's how he told it. He looked, and there was only brown. He went down and searched for hours. Then he had to go home and tell his wife. One of the three children, Antonio, was pulled out alive. He was eight years old.
+
+**VI** Còn ở khung cửa sổ kia, một người cha đang nhìn con mình, rồi con không còn ở đó nữa. Ông kể lại như thế. Ông nhìn, và chỉ còn một màu nâu. Ông chạy xuống tìm suốt nhiều giờ. Rồi ông phải về nhà nói với vợ. Một trong ba đứa trẻ, Antonio, được kéo lên còn sống. Em mới tám tuổi.
+
+### C24 · 00:10:05.186 – 00:10:35.763
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ENGINE 31 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -187,9 +278,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ngay cạnh bồn là một trạm cứu hỏa. Đội Ba mươi mốt. Con sóng đẩy tòa nhà khỏi móng và làm tầng trên sập xuống những người bên trong. Họ mắc kẹt trong một khoảng trống, mật rỉ vẫn dâng. Đồng đội cắt sàn suốt nhiều giờ để tới được chỗ họ. Một người trong số đó, George Layhe, đã cố ngẩng đầu lên lâu hết mức anh có thể.
 
-## 06:30 · Slow again / Chậm trở lại
+## 10:35 · Slow again / Chậm trở lại
 
-### C17 · 00:06:30.070 – 00:06:51.455
+### C25 · 00:10:35.763 – 00:10:57.148
 
 - Nguồn: W H • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: WARM • COLD • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -200,7 +291,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Bạn thử ở nhà xem. Ngâm một lọ mật rỉ vào nước ấm rồi nghiêng nó. Nó chảy. Giờ để vào tủ lạnh qua đêm, rồi nghiêng lại. Không gì cả. Nó treo lơ lửng ở đó. Vẫn cái lọ ấy. Vẫn thứ mật ấy. Đó là chuyện đã xảy ra ngoài phố.
 
-### C18 · 00:06:51.455 – 00:07:22.955
+### C26 · 00:10:57.148 – 00:11:28.648
 
 - Nguồn: H W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: THICKER EVERY MINUTE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -211,7 +302,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Năm 2016, các nhà nghiên cứu ở Harvard tính lại chuyện này bằng si-rô ngô và số liệu thời tiết cũ. Khi còn chuyển động, nó chỉ là khối lượng và tốc độ. Nhưng lúc rời bồn, nó ấm hơn không khí. Nó trải mỏng ra trên mặt đá lạnh và bắt đầu nguội. Mỗi phút trôi qua, nó lại đặc hơn. Nó đang biến thành keo quanh những người mắc kẹt trong đó.
 
-### C19 · 00:07:22.955 – 00:07:48.917
+### C27 · 00:11:28.648 – 00:12:01.994
+
+- Nguồn: W H • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: PUSH IT • IT GETS THINNER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • A palm strikes the base of an upturned ketchup bottle and a thick rush falls out • *Reconstruction*
+  - GRAPHIC • Two curves, pushed hard means thinner, left alone means thicker • *Schematic • not to scale unless stated*
+
+**EN** There's one more trick hiding in it, and you've got it in your refrigerator. Ketchup. You turn the bottle over and nothing comes out. You hit it, and suddenly you've got too much. Some thick liquids get thinner when you push them hard. Molasses does it, too. So the faster that wave went, the more easily it moved. Then it slowed down. And it went back to being molasses.
+
+**VI** Trong đó còn giấu một mẹo nữa, và bạn có nó ngay trong tủ lạnh. Tương cà. Bạn dốc ngược chai, chẳng có gì ra. Bạn vỗ một cái, bỗng nó ra quá nhiều. Có những chất lỏng đặc trở nên loãng hơn khi bị đẩy mạnh. Mật rỉ cũng vậy. Nên con sóng càng chạy nhanh thì càng dễ chảy. Rồi nó chậm lại. Và nó trở lại là mật rỉ.
+
+### C28 · 00:12:01.994 – 00:12:27.956
 
 - Nguồn: H W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NOT A SYRUP • A LANDSLIDE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -222,7 +324,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy câu nói kia vừa đúng, vừa sai. Trong một cái lọ, mật rỉ lạnh gần như không nhúc nhích. Nhưng hãy chất nó thành một ngọn đồi cao mười lăm mét, rồi buông tay. Trong phút đầu, nó không hề cư xử như si-rô. Nó cư xử như một trận lở đất. Chỉ khi dừng lại, nó mới nhớ ra cách để chậm.
 
-### C20 · 00:07:48.917 – 00:08:12.571
+### C29 · 00:12:27.956 – 00:13:05.494
+
+- Nguồn: W H • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: YOU'D FLOAT • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • A boot strains upward, long brown strands stretching from its sole • *Reconstruction*
+  - AI_STILL • Rescuers from behind waist-deep in a brown street, a ladder laid flat across the surface • *Reconstruction*
+  - AI_STILL • A rope thrown across thick brown surface, its end not quite reaching • *Reconstruction*
+
+**EN** People ask if you could swim in it. You'd float, actually. It's heavier than you are. That was never the problem. Try to lift your arm, and it comes with you. Try to stand, and it's got your legs. Take a breath out, and it moves in closer. The men who came to help were stuck in it up to the waist, a few feet from somebody they could hear. And they could only get there slowly.
+
+**VI** Có người hỏi liệu bơi trong đó được không. Thật ra bạn sẽ nổi. Nó nặng hơn bạn. Đó chưa bao giờ là vấn đề. Bạn cố nhấc tay, nó đi theo tay bạn. Bạn cố đứng lên, nó giữ lấy chân bạn. Bạn thở ra, nó ép lại gần hơn. Những người tới cứu mắc kẹt ngang hông, chỉ cách vài bước với người mà họ đang nghe tiếng. Và họ chỉ có thể tới đó thật chậm.
+
+### C30 · 00:13:05.494 – 00:13:29.148
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 116 CADETS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -233,7 +347,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Những người đầu tiên tới cứu là học viên của một tàu huấn luyện đậu ở bến. Một trăm mười sáu người. Họ chạy thẳng vào, ngập tới thắt lưng. Rồi cảnh sát, lính cứu hỏa, Hội Chữ thập đỏ. Mỗi bước là một cuộc vật lộn. Càng vùng vẫy, nó càng giữ chặt.
 
-### C21 · 00:08:12.571 – 00:08:37.225
+### C31 · 00:13:29.148 – 00:13:53.802
 
 - Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 21 • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -243,9 +357,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hai mươi mốt người chết. Công nhân bốc vác. Người đánh xe. Một lính cứu hỏa. Hai em mới mười tuổi, một bé gái tên Maria và một bé trai tên Pasquale. Một trăm năm mươi người khác bị thương. Người ta tìm kiếm suốt bốn ngày. Có người mất tích mãi mấy tháng sau mới được tìm thấy, ngoài cảng.
 
-## 08:37 · The bomb that wasn't there / Quả bom không hề có
+## 13:53 · The bomb that wasn't there / Quả bom không hề có
 
-### C22 · 00:08:37.225 – 00:09:01.340
+### C32 · 00:13:53.802 – 00:14:17.917
 
 - Nguồn: W M • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: ANARCHISTS? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -255,7 +369,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Công ty đã có sẵn câu chuyện của mình. Những kẻ vô chính phủ. Và năm 1919, nói vậy không hề điên rồ. Những năm đó đúng là có đánh bom thật. Cái bồn đúng là làm ra cồn cho đạn dược. Nên nếu có người cho nổ nó, công ty chẳng nợ ai điều gì. Bạn sẽ chứng minh họ sai bằng cách nào?
 
-### C23 · 00:09:01.340 – 00:09:24.071
+### C33 · 00:14:17.917 – 00:14:50.340
+
+- Nguồn: D M • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 1 CALL • 3 YEARS OF LEAKS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • One small mark labeled phone call beside a long row of drip marks filling three years • *Schematic • not to scale unless stated*
+  - AI_STILL • A courtroom table with a telephone log on one side and a tin can of molasses on the other • *Reconstruction*
+
+**EN** And they had the phone call. Remember? Somebody really had threatened to blow it up. So the company's lawyer could stand there and say, we were warned about a bomb, and then the tank was destroyed. It sounds good. It almost sounds like proof. But look at what they'd been warned about more often. They got one phone call about dynamite. They got three years of leaks.
+
+**VI** Và họ có cuộc gọi kia. Bạn còn nhớ chứ? Đúng là từng có người dọa cho nổ. Vậy là luật sư của công ty có thể đứng đó mà nói, chúng tôi từng bị dọa đánh bom, rồi cái bồn bị phá hủy. Nghe hợp lý. Nghe gần như bằng chứng. Nhưng hãy xem họ được cảnh báo về điều gì nhiều hơn. Về thuốc nổ, họ nhận một cuộc gọi. Về vết rò, họ nhận suốt ba năm.
+
+### C34 · 00:14:50.340 – 00:15:13.071
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 3 YEARS OF TESTIMONY • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -265,7 +390,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Một trăm mười chín người đưa họ ra tòa. Thẩm phán giao vụ việc cho một người, luật sư Hugh Ogden. Ông lắng nghe suốt ba năm. Kỹ sư. Hàng xóm. Nhà hóa học. Ông nghe về những chỗ rò. Về vài phân nước. Về những mảnh thép. Về lớp sơn nâu.
 
-### C24 · 00:09:24.071 – 00:09:51.456
+### C35 · 00:15:13.071 – 00:15:54.725
+
+- Nguồn: M W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: DID YOU ASK AN ENGINEER? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • An empty witness chair beside a tall window in a 1920s hearing room • *Reconstruction*
+  - AI_STILL • An unrolled engineering plan with a single signature line left blank • *Reconstruction*
+
+**EN** Then Arthur Jell had to answer questions. Did he know how to read an engineering plan? He didn't. Did he ask an engineer to check it? He hadn't. Why was the water test cut short? There was a ship coming in. He'd had a deadline. You can almost hear the room go quiet. It's not that he was a monster. He was a man in a hurry who didn't know what he didn't know. And nobody around him was allowed to be the one who said stop.
+
+**VI** Rồi Arthur Jell phải trả lời. Ông có biết đọc bản vẽ kỹ thuật không? Không. Ông có nhờ kỹ sư kiểm lại không? Không. Vì sao rút ngắn phép thử bằng nước? Vì có tàu sắp cập bến. Ông có thời hạn. Bạn gần như nghe được căn phòng lặng đi. Ông ta đâu phải quỷ dữ. Ông ta là người đang vội, và không biết mình không biết gì. Còn những người quanh ông thì chẳng ai được phép nói câu dừng lại.
+
+### C36 · 00:15:54.725 – 00:16:22.110
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO BOMB • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -276,7 +412,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và chẳng có quả bom nào. Không ai tìm được một mẩu bằng chứng. Thứ Ogden tìm thấy là một cái bồn chưa bao giờ đủ chắc cho thứ họ đổ vào. Ông kết luận công ty phải chịu trách nhiệm. Họ trả hơn sáu trăm nghìn đô. Khoảng bảy nghìn cho mỗi người thiệt mạng.
 
-### C25 · 00:09:51.456 – 00:10:12.802
+### C37 · 00:16:22.110 – 00:16:43.456
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: THE CRACKS STARTED HERE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -287,9 +423,21 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Khi các kỹ sư ngày nay xem lại, mọi chuyện còn tệ hơn. Thép vừa mỏng vừa giòn. Loại thép dễ nứt khi trời lạnh. Và vết nứt bắt đầu từ lỗ đinh tán. Đúng những chỗ mà người ta từng thấy nó rò.
 
-## 10:12 · What the leak was saying / Điều vết rò muốn nói
+### C38 · 00:16:43.456 – 00:17:18.187
 
-### C26 · 00:10:12.802 – 00:10:35.533
+- Nguồn: D W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: SOMEBODY HAS TO SIGN IT • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • A fountain pen signs across the corner of an engineering drawing • *Reconstruction*
+  - AI_STILL • A bridge at dawn seen from below, steel ribs in clean rows • *Reconstruction*
+  - AI_STILL • A folded blueprint with a pressed seal in one corner, lettering indistinct • *Reconstruction*
+
+**EN** Out of that hearing came something you've relied on every day of your life. After the flood, Boston, and then other places, started asking for proof. If you want to build something big, a trained engineer has to do the math, and sign it. His name. On paper. It seems so obvious now. It's in every elevator you ride and every bridge you cross. Somebody had to put their name on it.
+
+**VI** Từ phiên điều trần ấy ra đời một thứ mà ngày nào bạn cũng nhờ cậy. Sau trận lũ, Boston rồi những nơi khác bắt đầu đòi bằng chứng. Muốn xây cái gì lớn, phải có kỹ sư được đào tạo tính toán và ký vào. Tên của người đó. Trên giấy. Giờ nghe quá hiển nhiên. Nó có trong mọi chiếc thang máy bạn đi, mọi cây cầu bạn qua. Phải có người đặt tên mình vào đó.
+
+## 17:18 · What the leak was saying / Điều vết rò muốn nói
+
+### C39 · 00:17:18.187 – 00:17:40.918
 
 - Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: BROWN UNTIL SUMMER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -299,7 +447,29 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Mất nhiều tuần để rửa sạch đường phố, bằng nước mặn bơm từ cảng lên. Nước cảng còn nâu tới tận mùa hè. Người ta tha nó đi khắp nơi. Ra ga tàu điện ngầm, lên ghế xe điện, dính cả vào điện thoại công cộng. Hàng chục năm sau, người ta vẫn quả quyết rằng những hôm nóng nực, họ còn ngửi thấy mùi.
 
-### C27 · 00:10:35.533 – 00:10:56.956
+### C40 · 00:17:40.918 – 00:18:16.572
+
+- Nguồn: D • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: ONE DAY LATER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • Two calendar pages side by side, January 15 and January 16 • *Reconstruction*
+  - AI_STILL • Wooden barrels stacked at a dockside distillery, winter light • *Reconstruction*
+
+**EN** Here's an odd bit of timing. The tank burst on January fifteenth. On January sixteenth, enough states had voted, and Prohibition was on its way into the Constitution. In a year, making drinking alcohol would be illegal almost everywhere in the country. So why had they filled it that high, that week? People have wondered ever since if the company was trying to get in one last big batch. I haven't seen it proved.
+
+**VI** Có một sự trùng hợp lạ. Bồn vỡ ngày 15 tháng Giêng. Ngày 16 tháng Giêng, đủ số bang đã bỏ phiếu, và lệnh cấm rượu trên đường vào Hiến pháp. Một năm sau, nấu rượu uống sẽ là phạm pháp gần như khắp nước Mỹ. Vậy vì sao đúng tuần đó họ bơm đầy tới thế? Từ ấy tới nay, người ta vẫn tự hỏi có phải công ty muốn làm nốt một mẻ lớn cuối cùng. Tôi chưa thấy ai chứng minh được.
+
+### C41 · 00:18:16.572 – 00:18:44.380
+
+- Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: COMMERCIAL STREET TODAY • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A waterfront baseball field in evening light, harbor behind it • *Reconstruction*
+  - AI_STILL • A small plain plaque set in a low stone wall, lettering indistinct • *Reconstruction*
+
+**EN** If you go there today, there's a park. Kids play baseball on it. There's a small sign, and most people walk right past. You wouldn't know that anything had stood there. No tank. No stain. I think about Isaac Gonzales, running across the city in the dark to check on something that everybody told him was fine.
+
+**VI** Nếu tới đó hôm nay, bạn sẽ thấy một công viên. Trẻ con chơi bóng chày. Có một tấm biển nhỏ, và phần lớn người qua lại chẳng để ý. Bạn sẽ không biết từng có thứ gì đứng ở đó. Không bồn. Không vết ố. Tôi nghĩ tới Isaac Gonzales, chạy xuyên thành phố trong đêm để xem một thứ mà ai cũng bảo anh rằng chẳng sao cả.
+
+### C42 · 00:18:44.380 – 00:19:05.803
 
 - Nguồn: W B • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -310,7 +480,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ai đã biết? Hàng xóm biết. Những đứa trẻ cầm lon biết. Bất cứ ai đi ngang bức tường đó cũng nhìn thấy. Vết rò là một lời nhắn. Công ty nhận được nó, mỗi ngày, suốt ba năm. Và họ trả lời bằng một cây chổi sơn.
 
-### C28 · 00:10:56.956 – 00:11:03.418
+### C43 · 00:19:05.803 – 00:19:12.265
 
 - Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
 - Hình:
@@ -327,3 +497,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 - B • Local Lore Stories, dẫn Boston Archives and Records Management về rò rỉ và sơn nâu. https://locallorestories.substack.com/p/boston-molasses-flood-of-1919-the
 - H • In The History, tóm tắt nghiên cứu Sharp, Kennedy, Rubinstein 2016, sơn nâu tháng 8/1918. https://inthehistory.com/great-molasses-flood-1919/
 - M • Mary Ann Paul, “the great molasses flood of 1919”, về phiên điều trần và Jell. https://maryannpaul.substack.com/p/the-great-molasses-flood-of-1919
+- D • Stephen Puleo, “Dark Tide”, trang giới thiệu sách và chương 5. Isaac Gonzales, Jell, cuộc gọi đe dọa, gia đình Clougherty và Iantosca. https://www.stephenpuleo.com/book/dark-tide-2/
+- Y • History.com, “Great Molasses Flood”. Antonio di Stasio, Maria, Pasquale Iantosca, Martin Clougherty. https://www.history.com/articles/the-great-molasses-flood-of-1919
+- G • Boston.com, lời kể của người chứng kiến, 13/1/2019. Martin Clougherty. https://www.boston.com/news/history/2019/01/13/first-hand-accounts-great-boston-molasses-flood/
+- J • Liberty University, bài nghiên cứu sinh viên dẫn Puleo. Gonzales xả bớt mật rỉ ra cảng ban đêm. https://digitalcommons.liberty.edu/cgi/viewcontent.cgi?article=3089&context=research_symp

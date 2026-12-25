@@ -1,0 +1,311 @@
+$ep=22
+$short=Star Dust
+$title=The Plane Said It Would Land in 4 Minutes. It Took 51 Years to Find.
+$thumb=4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa sông băng trên núi cao.
+$question=Phi hành đoàn Star Dust báo sắp hạ cánh. Vậy vì sao máy bay lại nằm trong sông băng phía bên kia dãy núi, và vì sao không ai tìm thấy?
+$early=Phút 2. Họ không ở nơi họ tưởng. Khi báo sắp tới Santiago, máy bay vẫn ở phía bên kia dãy Andes.
+$answer=Gió ngược mạnh trên cao, thứ ít ai hiểu năm 1947, nhiều khả năng khiến họ hạ độ cao quá sớm. Sông băng chôn máy bay rồi tự mang nó ra. Từ STENDEC đến nay vẫn chưa có lời giải chắc chắn.
+$desc=August 1947. An airliner radios that it's four minutes from landing, then sends one strange word three times and disappears. Half a century later, a glacier starts giving it back.
+$env=High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000
+$light=Hard white alpine light outside, dim amber instrument light in the cockpit
+$cont=1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+$negative=No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+$src=W • Wikipedia, “1947 BSAA Avro Lancastrian Star Dust accident”, dẫn sách của Jay Rayner và điều tra Argentina năm 2000. Bản tổng hợp, cần đối chiếu nguồn gốc. https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident
+$src=T • This Day in Aviation, 2/8/1947. Vị trí, va chạm tốc độ cao, tuyết lở. https://www.thisdayinaviation.com/author/bryan/page/65/
+$src=N • North Texas Skeptic, 12/2010, “STENDEC Solved”. Vận tốc gió ngược khoảng 100 dặm/giờ, bánh xe còn thu, cánh quạt. https://www.ntskeptics.org/2010/2010december/december2010.htm
+$src=K • Sky Daily News, “Star Dust and STENDEC”. Sông băng vận chuyển và nhả xác máy bay. https://skydailynews.com/aviation-mysteries/star-dust-stendec
+$src=V • PBS NOVA, “Vanished!”, bản lời phim. Hành khách, thân nhân, cuộc tìm kiếm 1947, đoàn quân đội 2000, sông băng, bản đồ thời tiết. https://www.pbs.org/wgbh/nova/transcripts/2802vanished.html
+$src=R • Wikipedia, “BSAA Star Tiger disappearance” và Star Ariel. https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance
+$note=Nguồn chính của tập là bản tổng hợp. Trước khi thu cần đối chiếu báo cáo Bộ Hàng không Anh 1948 và báo cáo Argentina 2000.
+$note=Giờ phát tin: 17:41 giờ địa phương, dự kiến hạ cánh 17:45. Lời thu dùng “four minutes”.
+$note=Kết luận chính thức của Argentina năm 2000 nhấn vào bão tuyết và mây dày. Dòng xiết trên cao là cách giải thích được chấp nhận rộng nhưng vẫn là suy luận.
+$note=Tốc độ gió khoảng 100 dặm/giờ theo nguồn N, chưa thấy dữ liệu gốc. Lời thu ghi “by one estimate”.
+$note=Số người được nhận dạng: năm trong tám nạn nhân người Anh theo W. Không nêu tên người đã nhận dạng.
+$note=Đã kiểm bằng bảng mã: STENDEC và SCTI AR cho cùng một chuỗi chấm gạch. AR là tín hiệu kết thúc bản tin. Giả thuyết khoảng ngắt vẫn chưa được chứng minh.
+$note=Bản tin ghi dự kiến tới Santiago 17.45, rồi STENDEC, từ này được nhắc lại hai lần (tổng cộng ba lần).
+$note=Phép tính gió ngược dùng số tròn để minh họa, không phải tốc độ thật của Star Dust.
+$note=Greenland: nguồn V chỉ nói một chiếc tiêm kích Thế chiến ở độ sâu khoảng 250 feet. Năm 1942 và nhóm P-38 là kiến thức chung, thêm nguồn Glacier Girl.
+$note=Mẹ của Peter Young: nguồn V kể qua lời cháu gái Stacy Marking về “grandmother”. Xác nhận quan hệ trước khi thu.
+$note=2/8/1947 là thứ Bảy, đã kiểm bằng lịch.
+$note=Không nói viên kim cương chắc chắn còn trong băng. Lời thu dùng “may”.
+$note=Phát âm: Tupungato (too-poon-GAH-toh), STENDEC đọc STEN-dek.
+## Four minutes | Bốn phút
+@W|DRY|1
+E Four minutes. That's all that was left of the flight. The radio operator tapped out the landing time in Morse code. Then he added one more word. The man on the ground in Santiago didn't recognize it. He asked for it again.
+V Bốn phút. Chuyến bay chỉ còn chừng đó. Nhân viên vô tuyến gõ giờ hạ cánh bằng mã Morse. Rồi anh gõ thêm một từ. Người trực ở Santiago không hiểu từ đó. Anh ta yêu cầu nhắc lại.
+M A gloved hand taps a Morse key rapidly in amber cockpit light
+I A ground operator's pencil stopped above a notepad, headphones on, back to camera
+T 5:41 P.M.
+@W|MYS|1.5
+E The same word came back. Twice. Loud, clear and very fast. S, T, E, N, D, E, C. Then nothing. The plane never landed. Searchers combed the mountains and found no wreck, no smoke, not one piece of metal. How does an airliner disappear four minutes from the runway?
+V Vẫn từ đó phát lại. Hai lần. To, rõ và rất nhanh. S, T, E, N, D, E, C. Rồi im bặt. Máy bay không bao giờ hạ cánh. Đội tìm kiếm rà khắp dãy núi mà không thấy xác máy bay, không khói, không một mảnh kim loại. Làm sao một máy bay chở khách biến mất khi chỉ còn cách đường băng bốn phút?
+G Seven letters appear one at a time with their Morse patterns, S T E N D E C
+I Empty runway at dusk with mountains behind
+T STENDEC
+@ID|DRY
+E INTRO
+V INTRO
+@W K|INV|1.2
+E Here's the first thing you need to know, and the crew never did. They weren't four minutes from the runway. When that message went out, the plane was almost certainly still on the wrong side of the Andes. About fifty miles from the runway they thought was right below them. The mountain they'd planned to fly over was still in front of them.
+V Điều đầu tiên bạn cần biết là điều phi hành đoàn không hề biết. Họ không cách đường băng bốn phút. Khi bức điện phát đi, gần như chắc chắn máy bay vẫn ở phía bên kia dãy Andes. Cách đường băng mà họ tưởng ngay bên dưới khoảng tám mươi cây số. Dãy núi mà họ định bay qua vẫn còn ở phía trước.
+G Side profile of the Andes, dotted marker “where they thought” over Santiago, solid marker “where they were” east of the peak
+T WRONG SIDE OF THE ANDES
+I A huge snow peak standing in cloud directly ahead, seen from high altitude, no aircraft
+@W|MYS|1.5
+E So this file has two mysteries in it. How could an experienced crew be that lost without knowing it? And how could a mountain hide a whole airliner for half a century, and then hand it back?
+V Vậy hồ sơ này có hai bí ẩn. Làm sao một phi hành đoàn dày dạn lại lạc xa đến thế mà không hay biết? Và làm sao một ngọn núi giấu được cả chiếc máy bay suốt nửa thế kỷ, rồi lại trả ra?
+I A single aircraft tire standing in blue glacier ice under a huge peak
+T 51 YEARS
+## Flight CS59 | Chuyến bay CS59
+@W|TEN|1
+E August second, 1947. Buenos Aires. The aircraft is called Star Dust. She's a wartime bomber design, rebuilt to carry passengers. There are eleven people on board. Five crew. Six passengers. One of the passengers is a King's Messenger, a British courier carrying diplomatic papers.
+V Ngày 2 tháng 8 năm 1947. Buenos Aires. Máy bay tên là Star Dust. Nó dựa trên một mẫu máy bay ném bom thời chiến, được cải tạo để chở khách. Trên máy bay có mười một người. Năm người phi hành đoàn. Sáu hành khách. Một trong số đó là người đưa thư của Hoàng gia Anh, mang theo giấy tờ ngoại giao.
+A Photograph of an Avro Lancastrian of British South American Airways
+I Passengers' hats and coats moving across a wet apron toward the aircraft steps, seen from behind
+T 11 PEOPLE ABOARD
+@W|TEN|1
+E Reginald Cook, the captain, was a decorated combat pilot. So was his second officer. These weren't beginners. They took off at one forty-six in the afternoon and headed west. Between them and Santiago stood the highest mountains in the Americas.
+V Cơ trưởng Reginald Cook là phi công chiến đấu từng được trao huân chương. Sĩ quan thứ hai của ông cũng vậy. Họ không phải người mới. Họ cất cánh lúc một giờ bốn mươi sáu chiều và bay về phía tây. Giữa họ và Santiago là dãy núi cao nhất châu Mỹ.
+M The four-engined airliner lifts off a grass-edged runway and turns west
+I Distant line of white peaks on the horizon seen past a wing
+T 1:46 P.M.
+@W|RES|1.2
+E Up front with him were his copilot and the radio operator, Dennis Harmer. In the cabin was Iris Evans, the flight attendant, who'd served in the Navy during the war. And one of the passengers, Marta Limpert, had already crossed the Atlantic to get here. She'd changed planes in Buenos Aires. This was the last leg. A few hours, and she'd be done.
+V Ngồi phía trước cùng ông là cơ phó và nhân viên vô tuyến Dennis Harmer. Trong khoang khách là tiếp viên Iris Evans, từng phục vụ trong Hải quân hồi chiến tranh. Và một hành khách, bà Marta Limpert, đã vượt cả Đại Tây Dương để tới đây. Bà đổi máy bay ở Buenos Aires. Đây là chặng cuối. Vài tiếng nữa là xong.
+I Narrow 1940s airliner cabin with single seats along the windows, passengers from behind with blankets on their knees
+I A flight attendant's hands setting a cup on a small tray, face out of frame
+T THE LAST LEG
+@V|RES|1.5
+E Look a little longer at that cabin, because each of those seats had a story in it. Marta Limpert was carrying her husband's ashes. She was taking him home to Chile. Across from her was a Palestinian businessman, on his way back from seeing his family. He had a large diamond with him. He'd had it sewn into his jacket, so that he wouldn't lose it.
+V Hãy nhìn khoang khách lâu hơn một chút, vì ghế nào ở đó cũng có một câu chuyện. Marta Limpert mang theo tro cốt của chồng. Bà đang đưa ông về Chile. Gần đó là một thương nhân người Palestine, vừa đi thăm gia đình trở lại. Ông mang theo một viên kim cương lớn. Ông đã nhờ khâu nó vào áo khoác để khỏi đánh mất.
+I A small wrapped urn held on a woman's lap, gloved hands resting on it
+I The lining of a wool jacket with one careful line of new stitches
+T EVERY SEAT HAD A STORY
+@V N|INV|1.5
+E And the plane? Take a wartime bomber. Take out the guns and the bombs. Put in a row of seats, and paint a name on the nose. That's what it was. It was loud, it was cold, and it could do one thing that most airliners in 1947 couldn't. It could go higher than the Andes. The radio man, Harmer, had already made the crossing six times. For him, this was a Saturday.
+V Còn chiếc máy bay? Hãy lấy một chiếc máy bay ném bom thời chiến. Bỏ súng, bỏ bom. Đặt một dãy ghế vào, sơn cái tên lên mũi. Nó là như thế. Nó ồn, nó lạnh, và nó làm được một việc mà phần lớn máy bay khách năm 1947 không làm được. Nó bay cao hơn dãy Andes. Harmer, người phụ trách vô tuyến, đã vượt qua đó sáu lần. Với anh, đây là một ngày thứ Bảy bình thường.
+I Polished metal airliner with a bomber's narrow body on a sunny runway, crew walking toward it from behind
+G Side view of the Andes with a flight line above the peaks at 24,000 feet
+T A BOMBER WITH SEATS
+I A small radio table with a Morse key and headphones
+@W|INV|1
+E The weather over the mountains was bad. Thick cloud. So Cook climbed. At twenty-four thousand feet he'd be above the peaks and above the cloud. Safe. But there was a price. From up there, he couldn't see the ground. No river, no town, no ridge to tell him where he was.
+V Thời tiết trên núi rất xấu. Mây dày. Cook cho máy bay lên cao. Ở độ cao hơn bảy nghìn mét, ông sẽ ở trên các đỉnh núi và trên cả tầng mây. An toàn. Nhưng phải đánh đổi. Từ trên đó, ông không thấy mặt đất. Không sông, không thị trấn, không dãy núi nào cho biết mình đang ở đâu.
+I View from the cockpit over an unbroken white cloud deck to the horizon, no peaks visible
+G Altitude scale, 24,000 ft flight level, 21,500 ft peak, cloud band between
+T 24,000 FEET
+@W|INV|1.5
+E So how do you know where you are when you can't see? In 1947, you used a clock. You knew your speed. You knew your heading. You did the math. After this many minutes, we must be past the mountains.
+V Vậy khi không nhìn thấy gì, làm sao biết mình đang ở đâu? Năm 1947, người ta dùng đồng hồ. Biết tốc độ. Biết hướng bay. Rồi tính. Sau từng này phút, hẳn ta đã qua dãy núi.
+M A navigator's pencil draws a short line on a chart while a wristwatch ticks beside it
+T SPEED × TIME
+I A paper chart of South America with a straight pencil line ending at the mountains
+## The wind nobody knew | Cơn gió không ai biết
+@W N|TEN|1.5
+E And the math would have been right. Except for one thing. At that height, something was pushing back. Think of walking the wrong way on a moving walkway. Your legs are moving. You feel like you're getting somewhere. Then you look at the wall.
+V Và phép tính đó đáng ra phải đúng. Chỉ trừ một điều. Ở độ cao ấy, có thứ gì đó đang đẩy ngược lại. Hãy hình dung bạn đi ngược chiều trên băng chuyền. Chân vẫn bước. Bạn thấy như mình đang tiến. Rồi bạn nhìn sang bức tường.
+M A person seen from behind strides against a moving airport walkway, the wall beside them barely shifting
+T HEADWIND
+I Ice crystals streaming past the airliner window, wing barely visible
+@W N|WON|1.2
+E Today we call it the jet stream. A river of air, miles up, that can run faster than a hurricane. Every airline plans around it now. In 1947, few planes flew high enough to meet it, and airline crews knew very little about it. By one estimate, Star Dust was flying straight into a wind of about a hundred miles an hour.
+V Ngày nay ta gọi đó là dòng xiết trên cao. Một con sông không khí nằm cao hàng cây số, có thể chảy nhanh hơn gió bão. Giờ hãng bay nào cũng tính tới nó. Năm 1947, ít máy bay bay đủ cao để gặp nó, và phi hành đoàn dân dụng biết rất ít về nó. Theo một ước tính, Star Dust đang bay thẳng vào luồng gió khoảng một trăm sáu mươi cây số một giờ.
+G Animated stream of arrows at altitude pressing against a small aircraft icon, ground speed bar shrinking while airspeed bar stays fixed
+T ≈ 100 MPH AGAINST THEM
+I Long torn streaks of high cloud racing across a deep blue sky above snow peaks
+@V N|INV|2
+E Let's put rough numbers on it. Say your plane does two hundred miles an hour, and you've got two hundred miles to go. An hour, right? Now put a hundred-mile-an-hour wind on your nose. You're only covering a hundred miles of ground in that hour. Your clock says you've arrived. You're exactly halfway. And nothing in the cockpit has told you.
+V Ta thử lấy vài con số tròn. Giả sử máy bay của bạn bay ba trăm cây số một giờ, và bạn còn ba trăm cây số. Một tiếng, đúng không? Giờ cho cơn gió một trăm năm mươi cây số một giờ thổi ngược vào mũi. Trong một tiếng ấy bạn chỉ đi được một trăm năm mươi cây số trên mặt đất. Đồng hồ bảo bạn đã tới. Bạn mới đi được đúng một nửa. Và trong buồng lái, chẳng có gì báo cho bạn biết.
+G Two plane icons with the same clock, one at the destination, one at the halfway mark
+I A cockpit clock glowing in cloud-grey light, second hand moving
+T THE CLOCK SAYS YOU'RE THERE
+@V|WON|1.5
+E We can say that with some confidence, because years later investigators did something clever. They dug out the weather charts from that week in 1947 and rebuilt the sky. The pressure, the temperatures, the whole pattern. It was a perfect setup for a jet stream, right across the route. The wind that nobody on board knew about had been sitting in the paperwork all along.
+V Ta nói vậy với chút chắc chắn, vì nhiều năm sau, các điều tra viên đã làm một việc rất hay. Họ tìm lại bản đồ thời tiết của tuần ấy năm 1947 rồi dựng lại bầu trời. Áp suất, nhiệt độ, toàn bộ hình thái. Mọi điều kiện đều khớp với một dòng tia, cắt ngang đúng đường bay. Cơn gió mà không ai trên máy bay biết tới hóa ra vẫn nằm trong đống giấy tờ ấy.
+I Old hand-drawn weather charts spread under a desk lamp, curved pressure lines
+M A finger traces a tight band of curved lines across a faded map
+T THE SKY, REBUILT
+@W|INV|2
+E Try being the navigator for a moment. Your instruments say you're flying at a normal speed. The engines sound fine. The clock says the mountains are behind you. All you can see is white. Do you start down? Or do you wait?
+V Hãy thử làm hoa tiêu trong chốc lát. Đồng hồ báo máy bay bay với tốc độ bình thường. Động cơ nghe vẫn ổn. Giờ giấc cho biết dãy núi đã ở phía sau. Quanh bạn chỉ có màu trắng. Bạn bắt đầu hạ độ cao, hay chờ thêm?
+I Instrument panel in amber light, all needles steady, blank white windscreen above
+T DESCEND? OR WAIT?
+@W N|INV|1.5
+E And here's the trap. Nothing on that panel is broken. The airspeed needle is telling the truth. It measures how fast air is going past the plane. It can't tell you that the air itself is going the other way. So the better your instruments look, the surer you get. They didn't have a wrong number. They had a missing one.
+V Và đây là cái bẫy. Trên bảng đồng hồ ấy không có gì hỏng. Kim tốc độ đang nói thật. Nó đo xem không khí lướt qua máy bay nhanh bao nhiêu. Nó không thể cho bạn biết chính khối không khí ấy đang chạy ngược lại. Nên đồng hồ trông càng ổn, bạn lại càng chắc chắn. Họ không có con số nào sai. Họ thiếu một con số.
+M A swimmer seen from above strokes hard against a river current while the bank beside him hardly moves
+I Close view of one airspeed dial, needle steady, everything around it in darkness
+T A MISSING NUMBER
+@W|TEN|2
+E At five forty-one, the message goes out. Landing at five forty-five. By then they had very likely started down. Into cloud. With the mountain not behind them, but ahead.
+V Năm giờ bốn mươi mốt, bức điện phát đi. Hạ cánh lúc năm giờ bốn mươi lăm. Nhiều khả năng khi đó họ đã bắt đầu hạ độ cao. Vào trong mây. Còn ngọn núi không ở phía sau, mà ở phía trước.
+M The airliner sinks into the top of a cloud layer until only its tail is visible
+T 5:41 → 5:45
+I The radio operator from behind, one hand lifting off the key, amber light
+@V|TEN|2
+E What would they have seen? Probably nothing at all. Cloud is white. Snow is white. When you're inside one and heading for the other, there's no edge between them. They were expecting to drop out of the bottom of the cloud and see the lights of a city. Somebody in the back may have been folding a blanket.
+V Lúc ấy họ nhìn thấy gì? Có lẽ chẳng thấy gì cả. Mây màu trắng. Tuyết cũng màu trắng. Khi bạn ở trong thứ này và lao về phía thứ kia, giữa chúng không có đường ranh. Họ đang chờ chui ra khỏi đáy mây và thấy ánh đèn thành phố. Phía sau, có thể ai đó đang gấp lại tấm chăn.
+I Pure white view through a windshield, no horizon, faint frame of the cockpit window
+M A folded blanket slides slightly on an empty cabin seat as the floor tilts
+T WHITE ON WHITE
+## Nothing | Không có gì
+@W|MYS|1.2
+E The search began at once. Chilean teams. Argentine teams. The airline's own pilots. The head of the company, Don Bennett, spent five days looking for them himself. But where do you look? They'd said they were almost at Santiago. So people searched near Santiago. And on every ridge along the route, they saw the same thing. Snow.
+V Cuộc tìm kiếm bắt đầu ngay. Các đội từ Chile. Các đội từ Argentina. Phi công của chính hãng. Ông Don Bennett, người đứng đầu hãng, đích thân đi tìm suốt năm ngày. Nhưng tìm ở đâu? Họ nói đã gần tới Santiago. Vậy người ta tìm quanh Santiago. Và trên mọi sườn núi dọc đường bay, họ chỉ thấy một thứ. Tuyết.
+I A small search plane crossing below an immense snow face
+G Map with the search centered near Santiago and the true crash site marked far to the east
+T 5 DAYS OF SEARCHING
+@V|TEN|1.5
+E One of those searchers was a former pilot named Frank Taylor. He came out from Britain and spent more than nine hours in the air, going back and forth over the central pass, then north, then south. Imagine that job. Every shadow might be a wing. Every patch of dark rock makes your heart jump. He found nothing. And it bothered him for the next fifty years.
+V Trong số người đi tìm có một phi công cũ tên Frank Taylor. Ông từ Anh sang và bay hơn chín tiếng, qua lại trên con đèo chính, rồi lên phía bắc, rồi xuống phía nam. Hãy hình dung công việc đó. Bóng nào cũng có thể là một chiếc cánh. Mảng đá sẫm nào cũng làm tim bạn thót lại. Ông không tìm thấy gì. Và chuyện ấy ám ông suốt năm mươi năm sau.
+M A search plane's shadow slides over endless white ridges
+I A pilot's gloved hand holding binoculars at a side window, snow glare outside
+T NINE HOURS • NOTHING
+@W|MYS|1
+E With no wreck, people filled the gap. Sabotage. A bomb, to destroy the diplomatic papers. Later, flying saucers. And everybody came back to that word. If it was a last message, what was he trying to say?
+V Không có xác máy bay, người ta tự lấp vào khoảng trống. Phá hoại. Một quả bom, để hủy giấy tờ ngoại giao. Về sau là đĩa bay. Và ai cũng quay lại với từ ấy. Nếu đó là lời cuối, anh ta định nói gì?
+I Newspaper pages with blurred headlines spread across a table
+T SABOTAGE? • A BOMB? • UFO?
+@V R|MYS|1.5
+E Then it got worse. Six months later, the same airline lost another plane. The Star Tiger, near Bermuda. A year after that, the Star Ariel. Both over the Atlantic. No wreckage, ever. Three airliners from one small company, simply gone. You can see why people stopped believing in bad luck. A magazine about flying saucers even took its name from that last word.
+V Rồi mọi chuyện tệ hơn. Sáu tháng sau, cũng hãng ấy mất thêm một máy bay. Chiếc Star Tiger, gần Bermuda. Một năm sau nữa là Star Ariel. Cả hai ở Đại Tây Dương. Chưa bao giờ tìm thấy xác. Ba chiếc máy bay của một hãng nhỏ, cứ thế biến mất. Bạn hiểu vì sao người ta thôi tin vào vận rủi. Có tờ tạp chí về đĩa bay còn lấy tên từ chính cái từ cuối cùng ấy.
+G Three aircraft marks disappearing one after another, Andes 1947, Atlantic 1948, Atlantic 1949
+I An empty airline counter with three blank slots on the arrivals board
+T STAR DUST • STAR TIGER • STAR ARIEL
+@W|RES|1.5
+E For the families, it was worse than a crash. A crash has a place. This had a word. For fifty years, if you'd loved one of those eleven people, you had seven letters that nobody could read to you.
+V Với các gia đình, chuyện này còn tệ hơn một vụ rơi máy bay. Một vụ rơi thì có địa điểm. Chuyện này chỉ có một từ. Suốt năm mươi năm, nếu bạn từng yêu thương một trong mười một người đó, bạn có bảy chữ cái mà không ai đọc nổi cho bạn nghe.
+I An empty chair beside a 1940s radio set and a folded telegram on a side table
+T SEVEN LETTERS
+@V|RES|2.5
+E One of the passengers was a man named Peter Young. His niece remembered her grandmother, Peter's mother. She lived about ten more years. And until the day she died, she believed her son was alive. Out there somewhere. Hurt, maybe. Lost, maybe. Nobody could tell her she was wrong. That's what a missing plane does. It never lets you stop waiting.
+V Một hành khách tên là Peter Young. Cháu gái ông còn nhớ bà nội mình, tức mẹ của Peter. Bà sống thêm chừng mười năm. Và tới ngày mất, bà vẫn tin con trai mình còn sống. Ở đâu đó ngoài kia. Có thể bị thương. Có thể bị lạc. Không ai dám chắc để bảo bà rằng không phải. Một chiếc máy bay mất tích là như vậy đấy. Nó không bao giờ cho ta thôi chờ đợi.
+I An old woman's chair by a window with a framed photograph turned away from us
+I A front gate left on the latch at dusk
+T SHE NEVER STOPPED WAITING
+## The glacier gives it back | Sông băng trả lại
+@W|WON|1.5
+E Fifty years go by. Then, in 1998, two climbers are on Tupungato, a giant peak on the border. At about fifteen thousand feet, they see something dark in the ice. It's an engine. A Rolls-Royce Merlin. There's twisted metal around it. And scraps of clothing.
+V Năm mươi năm trôi qua. Rồi năm 1998, hai nhà leo núi đang ở trên Tupungato, một đỉnh núi khổng lồ sát biên giới. Ở độ cao khoảng bốn nghìn sáu trăm mét, họ thấy một vật sẫm màu trong băng. Đó là một động cơ. Loại Rolls-Royce Merlin. Quanh nó là kim loại xoắn vặn. Và vài mảnh quần áo.
+M Two climbers in 1990s gear kneel and brush snow from a rusted aircraft engine frozen in ice
+I Torn fabric and bent aluminum on grey ice, no remains
+T 1998 • TUPUNGATO
+@V|TEN|1.5
+E Getting to it was another matter. The Argentine army put together an expedition early in 2000. A hundred soldiers. A hundred mules. The road ran out about fifty miles short. After that it was rivers full of ice water, with no bridges, and paths so narrow that they had to widen them by hand. Several of the mules were hurt. On the third day, the mules couldn't go any farther. So the men went on by themselves.
+V Tới được đó lại là chuyện khác. Đầu năm 2000, quân đội Argentina tổ chức một đoàn. Một trăm người lính. Một trăm con la. Đường xe hết khi còn cách khoảng tám mươi cây số. Sau đó là những con sông nước băng không có cầu, và những lối đi hẹp tới mức phải mở rộng bằng tay. Vài con la bị thương. Tới ngày thứ ba, la không đi được nữa. Vậy là người đi tiếp một mình.
+M A line of loaded mules wades across a fast grey mountain river
+I A narrow path cut into scree with soldiers from behind, single file, huge peak above
+T 100 SOLDIERS • 100 MULES
+I Supplies stacked on wet gravel where the mules were left behind
+@V|MYS|2
+E Five days in, they were standing on the glacier at over thirteen thousand feet. It was below zero. They had food for about two days of work. That's all the time they'd get, after fifty-three years. They spread out and started walking. For two hours there was nothing but rock and ice. And then somebody called out.
+V Sau năm ngày, họ đứng trên sông băng, cao hơn bốn nghìn mét. Trời dưới không độ. Lương thực chỉ đủ cho khoảng hai ngày làm việc. Sau năm mươi ba năm, họ chỉ có từng ấy thời gian. Họ tản ra và bắt đầu đi. Suốt hai tiếng chỉ có đá với băng. Rồi có người gọi lên.
+I A wide line of small figures searching a grey field of rock and ice
+M A gloved hand brushes grit from a curved piece of polished metal
+T TWO DAYS OF FOOD
+@W N|INV|1
+E In 2000, an Argentine army expedition climbed up to it. And they started asking the metal questions. The propeller blades were bent back. So the engine had been turning, at something close to cruising speed. No engine failure.
+V Năm 2000, một đoàn thám hiểm của quân đội Argentina leo lên đó. Và họ bắt đầu đặt câu hỏi cho những mảnh kim loại. Cánh quạt bị bẻ cong về phía sau. Vậy là động cơ đang quay, gần bằng tốc độ bay đường dài. Không phải hỏng động cơ.
+I A bent propeller half-buried in ice, soldiers' boots beside it
+T PROPELLER • STILL TURNING
+@W N|INV|1
+E The wheels were folded up. So nobody had been trying to land. One tire still held its air. After fifty-three years. And the wreckage was packed tightly together. A plane that breaks up in the sky scatters for miles. This one hit the mountain in one piece.
+V Bánh xe vẫn đang gập. Vậy là không ai định hạ cánh. Một chiếc lốp vẫn còn căng hơi. Sau năm mươi ba năm. Và các mảnh vỡ nằm sát nhau. Máy bay nổ trên trời thì mảnh văng ra hàng cây số. Chiếc này đâm vào núi khi còn nguyên vẹn.
+I The inflated tire standing in ice, a gloved hand pressing it
+G Two scatter patterns compared, mid-air breakup spread wide, single impact packed tight
+T WHEELS UP • ONE IMPACT
+@W|TEN|2
+E Nobody shot it down. There was no bomb. They flew into the mountain at full speed, inside a cloud, and they probably never saw it.
+V Không ai bắn rơi nó. Không có quả bom nào. Họ bay thẳng vào núi ở tốc độ cao, giữa đám mây, và có lẽ chưa kịp nhìn thấy nó.
+I Pure white fills the frame, then the faint grey shape of rock
+T NO BOMB
+@W K|MYS|1.5
+E But that makes the other question harder, not easier. If it hit in one piece, there was a big pile of metal on the side of that mountain. Four heavy engines, wings, wheels. And people had searched the mountains for days. How do you miss that?
+V Nhưng như vậy câu hỏi còn lại càng khó hơn, chứ không dễ đi. Nếu máy bay đâm vào khi còn nguyên, thì trên sườn núi đó phải có cả một đống kim loại lớn. Bốn động cơ nặng nề, cánh, bánh xe. Và người ta đã tìm khắp dãy núi nhiều ngày liền. Làm sao bỏ sót được?
+I A vast smooth snow slope under Tupungato, not a mark on it
+T HOW DO YOU MISS IT?
+@K W T|WON|1.5
+E That leaves the fifty years. The impact probably brought the snow above down on top of them. Within hours, maybe minutes, there was nothing to see. Then more snow fell. Winter after winter, it pressed into ice. And ice on a slope moves. Slowly, like cold honey, the glacier carried Star Dust downhill, deep inside it.
+V Còn lại nửa thế kỷ kia. Cú va chạm có lẽ đã kéo tuyết phía trên đổ xuống đầu họ. Chỉ trong vài giờ, có khi vài phút, không còn gì để thấy. Rồi tuyết lại rơi. Mùa đông này nối mùa đông khác, tuyết nén lại thành băng. Và băng trên sườn dốc thì di chuyển. Chậm rãi, như mật ong lạnh, sông băng mang Star Dust xuống dốc, sâu trong lòng nó.
+G Cross-section of a glacier, a small aircraft symbol buried at the top moves slowly down through the ice and emerges at the lower end
+M A slab of snow breaks loose and slides down a steep white face
+T BURIED → CARRIED → RELEASED
+I Blue layered ice inside a glacier wall, dark fragments suspended deep within
+@V|INV|1.5
+E If that sounds impossible, there's a plane in Greenland that proves it. In 1942, some American fighters had to land on the ice cap there. They were sitting on top of the snow. When people went back for them about fifty years later, they had to dig. The planes were two hundred and fifty feet down. Nobody had buried them. It had just kept snowing.
+V Nếu nghe có vẻ không thể, thì ở Greenland có những chiếc máy bay chứng minh điều đó. Năm 1942, vài chiếc tiêm kích Mỹ phải đáp xuống chỏm băng. Chúng nằm ngay trên mặt tuyết. Khoảng năm mươi năm sau, khi người ta quay lại tìm, họ phải đào. Máy bay nằm sâu hơn bảy mươi lăm mét. Chẳng ai chôn chúng cả. Chỉ là tuyết cứ rơi mãi.
+G Cross-section of ice, a plane at the surface in 1942 and 250 feet down fifty years later
+I A shaft of blue ice going straight down into darkness, a ladder on one side
+T 250 FEET OF SNOW
+@W K|WON|1.2
+E Near the bottom, where the ice melts, it let go. Piece by piece. By 2000, only about a tenth of the wreck had come out. The searchers in 1947 hadn't been careless. They were looking at the right kind of snow. The plane was already under it.
+V Gần chân sông băng, nơi băng tan, nó nhả ra. Từng mảnh một. Tới năm 2000, mới khoảng một phần mười xác máy bay lộ ra. Những người tìm kiếm năm 1947 không hề cẩu thả. Họ đã nhìn đúng thứ tuyết ấy. Chỉ là máy bay đã nằm bên dưới.
+I Meltwater running past fragments of aluminum at the foot of a glacier
+T ONLY ABOUT 10% HAS SURFACED
+@V|WON|2
+E Think about what that does to the search. People had asked where the plane was. As if it were in one place. It wasn't. From the day it hit, it was moving. A few inches, a few feet, every day of every year, in the dark, inside the ice. While that grandmother was waiting. While the magazines were guessing. It was already on its way down to them.
+V Hãy nghĩ xem điều đó làm thay đổi cuộc tìm kiếm thế nào. Người ta hỏi chiếc máy bay ở đâu. Như thể nó nằm yên một chỗ. Không phải. Từ ngày va chạm, nó đã di chuyển. Vài phân, vài tấc, mỗi ngày của mỗi năm, trong bóng tối, trong lòng băng. Trong lúc người bà ấy chờ đợi. Trong lúc các tờ báo phỏng đoán. Nó đã trên đường xuống với họ.
+M Time-lapse of a glacier surface creeping downhill, stones riding along on it
+I A single wheel resting on grey ice at the glacier's melting edge
+T IT WAS ALREADY COMING BACK
+I A crumpled strip of aluminum rising from melting ice
+## The word | Từ cuối cùng
+@W|MYS|1
+E So we're left with the word. S, T, E, N, D, E, C. Shuffle the letters and you get "descent." Some say the operator was short of oxygen and scrambled it. But he'd have had to scramble it the same way three times.
+V Vậy chỉ còn lại từ ấy. S, T, E, N, D, E, C. Đảo các chữ cái, ta được “descent”, nghĩa là hạ độ cao. Có người cho rằng nhân viên vô tuyến thiếu ôxy nên gõ lộn xộn. Nhưng như vậy anh phải gõ lộn đúng một kiểu tới ba lần.
+G Letters of STENDEC rearrange into DESCENT, then back
+T DESCENT?
+I A pencilled radio log page under a lamp, letters indistinct, a finger resting under the last word
+@W V|INV|1.5
+E And everybody has had a try at it. An abbreviation. A misheard word. Static from the storm. The filmmakers who followed the expedition put the question to pilots, to Morse experts, to the British public. Nobody could agree. But notice what most of those answers have in common. They all begin with the idea that something was wrong. What if he had no idea that anything was wrong?
+V Ai cũng từng thử giải nó. Một chữ viết tắt. Một từ nghe nhầm. Nhiễu do bão. Những người làm phim đi theo đoàn đã đem câu hỏi ấy tới phi công, chuyên gia Morse, công chúng Anh. Không ai thống nhất được. Nhưng hãy để ý điểm chung của phần lớn câu trả lời. Chúng đều bắt đầu từ ý nghĩ rằng đang có chuyện không ổn. Nếu anh ấy chẳng hề biết có gì không ổn thì sao?
+I A cork board of handwritten guesses, each a different reading of seven letters, text indistinct
+I A radio operator's calm hands sorting papers as if packing up at the end of a shift
+T WHAT IF NOTHING SEEMED WRONG?
+@W|INV|1.5
+E Here's a better idea, and you can check it yourself. Morse code has no letters, only dots, dashes and gaps. Put the gaps in slightly different places, and the same taps spell something else. The code for Santiago's airport, and then the signal for "end of message." It's not proven. But it turns a last mystery into something very ordinary. A man signing off. Because he thought he'd arrived.
+V Có một ý hay hơn, và bạn có thể tự kiểm tra. Mã Morse không có chữ cái, chỉ có chấm, gạch và khoảng nghỉ. Đặt khoảng nghỉ lệch đi một chút, vẫn những tiếng gõ ấy lại thành thứ khác. Mã của sân bay Santiago, rồi tín hiệu “hết bức điện”. Điều này chưa được chứng minh. Nhưng nó biến bí ẩn cuối cùng thành một điều rất bình thường. Một người chào kết thúc. Vì anh nghĩ mình đã tới nơi.
+G The dot-dash string of STENDEC stays fixed while spacing marks slide, regrouping as SCTI and AR
+T SAME TAPS • DIFFERENT GAPS
+I The Morse key at rest in the empty amber cockpit
+@W|INV|1.5
+E Try it. Tap out STENDEC. Dot dot dot. Dash. Dot. Dash dot. Dash dot dot. Dot. Dash dot dash dot. Now forget the letters and just listen to the taps. Send them again, fast, the way he did. Four letters for the airport come out, and then the sign-off. Every dot is the same. Every dash is the same. The only thing that changed is where you took a breath.
+V Thử đi. Hãy gõ STENDEC. Tích tích tích. Tè. Tích. Tè tích. Tè tích tích. Tích. Tè tích tè tích. Giờ quên các chữ cái đi và chỉ nghe tiếng gõ thôi. Gõ lại lần nữa, thật nhanh, như anh ấy đã làm. Hiện ra bốn chữ cái của sân bay, rồi tới tín hiệu kết thúc. Chấm nào cũng y nguyên. Gạch nào cũng y nguyên. Thứ duy nhất thay đổi là chỗ bạn ngắt hơi.
+M A fingertip taps a table top in a quick uneven rhythm beside a sheet of paper
+G Dots and dashes light up in time with the taps, first grouped as STENDEC, then as SCTI AR
+T TRY IT YOURSELF
+@V W|INV|1.5
+E And the people? The remains were so badly damaged that nobody could be recognized. So a laboratory in Buenos Aires tried something that hadn't existed when the plane went down. They took DNA from the bones, copied it millions of times until there was enough to read, and asked the families in Britain, and elsewhere, for a drop of blood.
+V Còn những con người ấy? Phần còn lại hư hại tới mức không nhận ra được ai. Vậy là một phòng thí nghiệm ở Buenos Aires thử một cách chưa hề có vào năm chiếc máy bay rơi. Họ lấy ADN từ xương, nhân bản hàng triệu lần cho tới khi đủ để đọc, rồi xin các gia đình ở Anh và nơi khác một giọt máu.
+I A row of small labeled glass tubes in a laboratory rack, labels indistinct
+I A drop of blood on a square of white card beside an old family photograph turned face down
+T MILLIONS OF COPIES
+@V W|RES|2
+E Two of the bones belonged to women. There'd been only two women on board. Iris Evans, the flight attendant, and Marta Limpert, who was taking her husband home. In the end, five of the eleven got their names back. And in 2000, Argentine investigators cleared Captain Cook. They blamed the storm and the cloud. After half a century, the families finally had a place to mourn.
+V Trong số xương ấy có hai mảnh là của phụ nữ. Trên máy bay chỉ có hai phụ nữ. Tiếp viên Iris Evans, và Marta Limpert, người đang đưa chồng về nhà. Cuối cùng, năm trong mười một người được trả lại tên. Và năm 2000, điều tra viên Argentina minh oan cho cơ trưởng Cook. Họ quy nguyên nhân cho bão và mây. Sau nửa thế kỷ, các gia đình rốt cuộc có một nơi để tưởng nhớ.
+I A small stone memorial on a high grassy slope with the glacier far behind
+A Memorial or 2000 expedition photograph, Tupungato, rights to be cleared
+T FIVE NAMES
+@V K|WON|1.5
+E And it isn't over. When the expedition left, about ninety percent of the plane was still missing. Three of the four engines. Most of the cabin. The glaciologist on the team expected more of it to come out as the ice melts. So somewhere in that mountain, there may still be a jacket with a diamond sewn into it. It's on its way.
+V Và chuyện chưa kết thúc. Khi đoàn rời đi, khoảng chín mươi phần trăm chiếc máy bay vẫn chưa thấy. Ba trong bốn động cơ. Phần lớn khoang khách. Nhà băng hà học trong đoàn cho rằng sẽ còn nhiều mảnh lộ ra khi băng tan. Vậy là đâu đó trong ngọn núi ấy, có thể vẫn còn một chiếc áo khoác khâu viên kim cương. Nó đang trên đường ra.
+I Dark cloth folded deep inside clear blue ice, one stitched seam visible
+M Meltwater runs from the glacier's edge and a small dark object tips free
+T 90% STILL MISSING
+@W V|WON|1.5
+E Next time you're on a long flight, look at the map on the seat in front of you. There's a little number on it called ground speed. Fly east across the country and it goes up. Fly west and it drops, sometimes by a hundred miles an hour or more. That's the river of air. You can watch it happen while you eat your pretzels. In 1947, that number is the one thing they needed, and nobody could give it to them.
+V Lần tới khi bay đường dài, hãy nhìn tấm bản đồ trên lưng ghế trước mặt. Ở đó có một con số nhỏ gọi là tốc độ mặt đất. Bay về phía đông, nó tăng lên. Bay về phía tây, nó tụt xuống, có khi hơn một trăm sáu mươi cây số một giờ. Đó chính là dòng sông không khí. Bạn có thể ngồi nhìn nó trong lúc ăn bánh quy. Năm 1947, đó là con số duy nhất họ cần, và không ai cho họ được.
+I A modern seat-back screen with a simple flight map, one number glowing, brand-free
+G Two flights over the same route, eastbound faster, westbound slower, wind arrow between them
+T GROUND SPEED
+I Night lights of a coastline far below a modern wing
+@W K|RES|2.5
+E How does an airliner vanish four minutes from landing? It was never four minutes from landing. The clock said so. The math said so. Only the wind disagreed, and nobody knew to ask it.
+V Làm sao một máy bay biến mất khi chỉ còn bốn phút là hạ cánh? Nó chưa bao giờ cách sân bay bốn phút. Đồng hồ nói vậy. Phép tính nói vậy. Chỉ có cơn gió là không đồng ý, và khi ấy chẳng ai biết phải hỏi nó.
+M Snow blows across the inflated tire standing in the ice
+I The peak clearing from cloud at evening
+T —
+@ID|RES
+E If you want the next file opened, subscribe. The archive is far from empty.
+V Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
+B The-Masked-Archivist-Official.png

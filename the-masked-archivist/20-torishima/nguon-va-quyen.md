@@ -15,6 +15,9 @@
 - Năm nhóm cuối tới đảo: nguồn A ghi 1790, Lưu trữ Quốc gia ghi tàu rời bến 1789 và tới đảo 1790. Lời thu dùng 1790.
 - Việc Manjirō dùng lại dụng cụ của nhóm Chōhei là theo nguồn A, chưa có nguồn gốc xác nhận. Lời thu không khẳng định.
 - Bản đồ đảo của Sō Han: chỉ dùng khi Lưu trữ Quốc gia Nhật Bản xác nhận điều kiện sử dụng.
+- Đoạn Nhật Bản đóng cửa và lý do thẩm vấn: kiến thức lịch sử chung, thêm nguồn sakoku. Đoạn Chōhei biết mùa chim đi là suy luận từ ba năm anh đã ở đó, lời thu có chữ “may”.
+- Số chuyến tàu vào Edo (hơn 7.000 mỗi năm) là ước tính của Louis Cullen, dẫn trong nguồn C.
+- Hải âu: số chim bị giết, năm 1902, chương trình năm 2008 và chim non năm 2016 theo nguồn N. Ichirō ghép đôi với chim hoang Yuki, đảo Mukojima.
 - Phát âm: Torishima (TOH-ree-shee-mah), Chōhei (CHOH-hay), Kuroshio (koo-ROH-shee-oh), Manjirō (MAHN-jee-roh).
 
 ## Quyền hình ảnh

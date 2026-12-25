@@ -1,0 +1,297 @@
+$ep=23
+$short=Lake Nyos
+$title=How Did a Lake Kill 1,746 People Without a Flood?
+$thumb=THE LAKE TURNED RED • Mặt hồ đỏ nâu tĩnh lặng giữa đồi xanh, bản làng phía dưới không một bóng người.
+$question=Hồ Nyos đã giết 1.746 người trong một đêm như thế nào khi không có lũ, không lửa, không dấu thương tích?
+$early=Phút 2. Hồ đã thả ra một đám khí CO₂ khổng lồ, nặng hơn không khí, chảy xuống thung lũng như nước.
+$answer=Khí tích tụ nhiều năm dưới đáy hồ sâu rồi thoát ra cùng lúc. Điều gì châm ngòi thì vẫn chưa chắc. Một ống dẫn đơn giản nay giúp hồ xả khí từ từ.
+$desc=On the night of August 21, 1986, almost every living thing in the valleys below a lake in Cameroon died. No flood. No fire. This is how investigators read the clues, and how one pipe now keeps the lake from doing it again.
+$env=Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season
+$light=Overcast wet-season light, deep green and grey, blue hour for night scenes
+$cont=1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+$negative=No watermark, no readable lettering, no human bodies, no dead animals in close-up, no gore, no lava, no flames from the lake, no stereotyped imagery
+$src=W • Wikipedia, “Lake Nyos disaster”, dẫn Kling và cộng sự 1987, Baxter và cộng sự 1989. Bản tổng hợp, cần đối chiếu gốc. https://en.wikipedia.org/wiki/Lake_Nyos_disaster
+$src=S • San Diego State University, How Volcanoes Work, Lake Nyos. Hai nhóm giả thuyết, lời kể của Joseph Nkwain. https://volcanoes.sdsu.edu/Nyos.html
+$src=M • Wikipedia, “Lake Monoun”, vụ 15/8/1984, 37 người chết. https://en.wikipedia.org/wiki/Lake_Monoun
+$src=H • History Daily, hội nghị tháng 3/1987 ở Yaoundé, hai cách giải thích. https://www.historydaily.com/the-lake-nyos-disaster/
+$src=B • Boing Boing, 18/6/2026, trích lời Nkwain và số liệu. https://boingboing.net/2026/06/18/in-1986-a-cameroonian-lake-released-a-co2-cloud-that-killed-1746-people-overnight.html
+$src=C • CSEG Recorder, bản in lại bài “Defusing Africa’s Killer Lakes” của Smithsonian Magazine. Ephriam Che, Halima Suley, Monoun, Sigurdsson, Kling, Halbwachs, chiếc ống năm 2001. https://csegrecorder.com/articles/view/defusing-africas-killer-lakes
+$note=Che và Suley: lời kể theo nguồn C. Giữ kín đáo. Không dùng chi tiết bà xé áo, không nhắc các ca tự vẫn sau thảm họa.
+$note=Che thấy sương trắng, trong khi khí CO2 không màu. Lời thu giải thích là hơi nước bị cuốn theo, cần xác nhận với nguồn khoa học.
+$note=Số bò 40 và năm người con mới là tại thời điểm bài báo, hiện đã cũ. Lời thu nói “years later”.
+$note=Giả thuyết của Sigurdsson bị một tạp chí từ chối năm 1986 theo nguồn C.
+$note=Trang Wikipedia tự mâu thuẫn về tầm chết người (23–25 km) và lượng khí (100.000–300.000 tấn, có chỗ nói khoảng 1,2 km³). Lời thu dùng “about fifteen miles” và “hundreds of thousands of tons at the high end”. Đối chiếu Kling 1987 trước khi thu.
+$note=Giờ xảy ra: nguồn đang có không ghi rõ. Lời thu chỉ nói “that night”.
+$note=Lời Joseph Nkwain: chỉ thuật lại, không trích dài. Kiểm bản gốc của lời kể trước khi thu.
+$note=Tình trạng ống xả khí hiện nay: nguồn dừng ở năm 2019. Cần cập nhật.
+$note=Hồ Kivu: tỉ lệ khoảng hai nghìn lần và hai triệu dân là số thường dẫn trong nguồn W. Cần nguồn cập nhật, số dân hiện có thể cao hơn. Kivu còn chứa mê-tan.
+$note=Áp suất khoảng hai mươi lần tính từ độ sâu 208 m, cộng một atmosphere trên mặt.
+$note=Không dựng hình thi thể người hoặc cận cảnh xác động vật.
+$note=Vết loét: nguồn W ghi nhiều khả năng do nằm đè lâu khi bất tỉnh. Cần đối chiếu Baxter và cộng sự 1989.
+$note=Hơn bốn nghìn người thoát ra là số của nguồn W, nhiều người có di chứng hô hấp. Kiểm lại trước khi thu.
+$note=Phát âm: Nyos (NEE-oss), Subum (SOO-boom), Wum (WOOM), Monoun (moh-NOON).
+## The quiet valley | Thung lũng im lặng
+@S B|DRY|1.2
+E A man wakes up on the floor of his house. It's the middle of the day. He doesn't know how long he's been lying there. He can't speak. And outside, there's no sound at all. No roosters. No children. No one.
+V Một người đàn ông tỉnh dậy trên nền nhà mình. Trời đang giữa ban ngày. Anh không biết mình đã nằm đó bao lâu. Anh không nói được. Và bên ngoài không có một tiếng động nào. Không gà gáy. Không tiếng trẻ con. Không một ai.
+M First-person view from a floor, a hand pushes slowly against a packed-earth floor as light falls through a doorway
+I Empty village path in bright overcast light, a bicycle lying on its side
+T AUGUST 22, 1986
+@W S|MYS|1.5
+E Overnight, one thousand seven hundred and forty-six people had died in the valleys around him. There was no flood. No fire. No sign of a fight. Houses were standing. Food was still in the pots. And above the valley sat a lake that had been blue the day before. Now it was red. What did it do?
+V Chỉ sau một đêm, một nghìn bảy trăm bốn mươi sáu người đã chết trong những thung lũng quanh anh. Không có lũ. Không có lửa. Không dấu vết giao tranh. Nhà cửa vẫn đứng nguyên. Thức ăn vẫn còn trong nồi. Và phía trên thung lũng là một cái hồ hôm trước còn xanh. Giờ nó màu đỏ. Hồ đã làm gì?
+I Aerial view of a rust-red crater lake ringed by green hills, flattened reeds along one shore
+T 1,746 PEOPLE
+@ID|DRY
+E INTRO
+V INTRO
+@W|INV|1.5
+E I won't make you wait for the cause. It was gas. Carbon dioxide. The same thing that makes soda fizz, the same thing you're breathing out right now. The lake had let go of an enormous cloud of it, all at once. The cloud was invisible. It was heavier than air. And it ran downhill like water.
+V Tôi sẽ không bắt bạn chờ nguyên nhân. Đó là khí. Khí CO₂. Chính thứ làm nước ngọt sủi bọt, chính thứ bạn đang thở ra lúc này. Hồ đã thả ra một đám khí khổng lồ, cùng một lúc. Đám khí vô hình. Nó nặng hơn không khí. Và nó chảy xuống dốc như nước.
+G Side profile of hills, a pale heavy layer pours from the crater rim down into the valleys and fills them from the bottom
+I Low mist lying along a valley floor at blue hour
+T CO₂ • HEAVIER THAN AIR
+@W S|MYS|1.5
+E But that answer opens up a much worse question. Lakes don't do that. Nobody had ever designed a warning for it, because hardly anybody believed it could happen. So where does a lake get that much gas? And how many other lakes are holding it?
+V Nhưng câu trả lời đó mở ra một câu hỏi đáng sợ hơn nhiều. Hồ nước đâu có làm thế. Chẳng ai từng nghĩ ra cách cảnh báo, vì hầu như không ai tin chuyện đó có thể xảy ra. Vậy một cái hồ lấy đâu ra ngần ấy khí? Và còn bao nhiêu hồ khác đang giữ nó?
+I The lake surface perfectly still, reflecting clouds
+T WHERE DID IT COME FROM?
+## That night | Đêm hôm đó
+@W S|TEN|1.2
+E Lake Nyos sits high in the hills of northwest Cameroon. It's small, about a mile across. It's very deep. And it fills the mouth of an old volcano. Below it, the valleys were green and full of life. Farmers, cattle herders, market towns. August is the rainy season. That evening, people cooked, ate, and went to bed.
+V Hồ Nyos nằm cao trên vùng đồi tây bắc Cameroon. Hồ nhỏ, ngang chừng hơn một cây số rưỡi. Rất sâu. Và nó nằm trong miệng một núi lửa cũ. Bên dưới, các thung lũng xanh tươi và đầy sự sống. Nông dân, người chăn bò, những thị trấn họp chợ. Tháng Tám là mùa mưa. Tối hôm ấy, người ta nấu nướng, ăn cơm, rồi đi ngủ.
+I Evening village with cooking smoke rising straight up, warm light in doorways, hills behind
+G Locator map, Cameroon in West-Central Africa, Lake Nyos marked, valleys running north
+T LAKE NYOS, CAMEROON
+@W S|MYS|1.2
+E If you'd stood on the shore that afternoon, you wouldn't have noticed a thing. Blue water. A cliff on one side. No steam, no smell, no bubbles. The danger was seven hundred feet down, in the dark, and it had been building for years. Is there anything you'd have done differently? I don't think I would have.
+V Nếu chiều hôm đó bạn đứng bên bờ, bạn sẽ chẳng nhận ra điều gì. Nước xanh. Một vách đá ở một bên. Không hơi nóng, không mùi, không bọt khí. Mối nguy nằm sâu hơn hai trăm mét, trong bóng tối, và nó đã tích tụ suốt nhiều năm. Liệu bạn có làm gì khác đi không? Tôi nghĩ là tôi thì không.
+I Calm blue crater lake in afternoon light, cattle path along the rim
+M Slow sinking view through blue water into total darkness
+T 700 FEET DOWN
+@W|TEN|1.5
+E Then the lake moved. A column of water and foam shot up from the surface, perhaps three hundred feet high. A wave taller than a seven-story building slammed into one shore and stripped it bare. And out of the lake came the cloud.
+V Rồi mặt hồ chuyển động. Một cột nước và bọt phụt lên từ mặt hồ, có thể cao tới một trăm mét. Một con sóng cao hơn tòa nhà bảy tầng đập vào một bên bờ, cuốn trơ mọi thứ. Và từ trong hồ, đám khí tràn ra.
+M At night a tall column of white foam bursts from the center of a dark crater lake
+I A stripped rock promontory above the lake, bushes flattened in one direction
+T 300-FOOT COLUMN
+@C|TEN|1.5
+E A farmer named Ephriam Che had his house up on a cliff above the lake. Around nine o'clock he heard a rumble. It sounded to him like rocks sliding. He looked out and saw a white mist rising off the water. The gas itself has no color, so that was probably spray, carried up with it. Che told his children it looked like rain was coming. He felt a little sick. He went to bed.
+V Ông Ephriam Che, một nông dân, có căn nhà trên vách đá phía trên hồ. Khoảng chín giờ tối, ông nghe tiếng ầm ì. Ông thấy giống tiếng đá lở. Ông nhìn ra, thấy một làn sương trắng bốc lên từ mặt nước. Bản thân khí ấy không có màu, nên đó có lẽ là hơi nước bị cuốn theo. Che bảo các con rằng hình như trời sắp mưa. Ông thấy hơi khó ở. Ông đi ngủ.
+I A mud-brick house on a cliff edge at night, one lit window, dark lake far below
+M White mist climbs slowly over the rim of a crater in moonlight
+T 9 P.M.
+I A doorway from inside, a man’s silhouette looking out at pale mist
+@C|TEN|2
+E Down below him, near the shore, a woman named Halima Suley was in her family's compound with her four children. She heard it too. She said it sounded like many voices shouting at once. Then a wind came through the houses. That's the last thing she remembered of that night.
+V Phía dưới, gần bờ hồ, bà Halima Suley đang ở trong khu nhà của gia đình cùng bốn đứa con. Bà cũng nghe thấy. Bà nói nghe như nhiều người cùng hét lên một lúc. Rồi một cơn gió thổi qua các căn nhà. Đó là điều cuối cùng bà nhớ được về đêm ấy.
+I Thatched round houses in a green hollow at night, cooking fire burned low
+M A sudden wind flattens grass and swings a door on a small compound
+T “MANY VOICES”
+@W|TEN|1.5
+E Close to the lake, people had almost no time. Farther down, it's possible some heard a rumble and went to the door. That's what makes this so cruel. The gas lay along the ground, deepest in the low places. Exactly where the houses were. You couldn't see it. You took a breath, and there was no oxygen in it.
+V Gần hồ, người ta hầu như không có thời gian. Xa hơn phía dưới, có thể vài người nghe tiếng ầm rồi bước ra cửa. Điều tàn nhẫn nằm ở đó. Khí nằm sát mặt đất, dày nhất ở chỗ trũng. Đúng nơi có nhà cửa. Bạn không nhìn thấy nó. Bạn hít một hơi, và trong đó không có ôxy.
+M Heavy white vapor slides over a stone step and pools silently in a sunken yard
+G House cross-section, invisible layer rises from floor level, people sleeping height marked, hillside above stays clear
+T LOW GROUND • DEEPEST GAS
+@W|TEN|1.2
+E It kept going. It killed as far as fifteen miles from the lake. Around thirty-five hundred cattle died. And whether you lived could come down to a few yards. How high your house stood on the hill. Which way the valley turned.
+V Nó còn đi tiếp. Nó giết chóc tới tận hơn hai mươi cây số cách hồ. Khoảng ba nghìn năm trăm con gia súc chết. Và việc bạn sống hay chết có thể chỉ cách nhau vài mét. Nhà bạn ở cao bao nhiêu trên sườn đồi. Thung lũng rẽ về hướng nào.
+G Map of valleys below the lake shading outward, distance ring at 15 miles
+I One lit house high on a slope above a dark valley
+T 15 MILES
+@S B|RES|2.5
+E Joseph Nkwain lived in the village of Subum. He's the man who woke up on the floor. He remembered trying to speak and not being able to. He crossed the room to his daughter's bed. She was dead. He got on his motorcycle and rode toward the next town for help. Later he said that on the way, he didn't see a single living thing.
+V Joseph Nkwain sống ở làng Subum. Anh chính là người tỉnh dậy trên nền nhà. Anh nhớ mình cố nói mà không thành tiếng. Anh đi sang giường con gái. Cô bé đã chết. Anh lên xe máy, chạy về phía thị trấn kế bên tìm người giúp. Sau này anh kể rằng dọc đường, anh không thấy một sinh vật nào còn sống.
+M A motorcycle seen from behind rides down an empty dirt road between silent green fields
+I An empty road curving out of sight under low cloud
+T SUBUM
+@S W|RES|1.5
+E He'd lived because of where he was lying, or how he was lying, or luck. Nobody can say for sure. And that's something the numbers don't tell you. Around four thousand people got away that night. A lot of them woke up the way he did. In a quiet house, on a bright day, and they had to be the one who went to look.
+V Anh sống sót nhờ chỗ mình nằm, hay tư thế nằm, hay nhờ may mắn. Không ai nói chắc được. Và đó là điều những con số không cho bạn biết. Khoảng bốn nghìn người thoát được đêm đó. Nhiều người tỉnh dậy giống như anh. Trong một căn nhà im lặng, giữa ban ngày sáng rõ, và phải là người đi xem chuyện gì đã xảy ra.
+I A hand resting on a wooden door from the inside, bright daylight at its edge
+I Several distant houses with doors standing open, nobody in sight
+T ABOUT 4,000 ESCAPED
+## The morning | Buổi sáng hôm sau
+@C|RES|2
+E Up on the cliff, Che woke with the light and started down the hill. The first thing he noticed was the waterfall. There's a stream that spills out of the lake, and that morning it was dry. The second thing was the quiet. No birds. No insects. He said his knees began to shake. And then he heard a voice, calling his name.
+V Trên vách đá, Che dậy khi trời sáng rồi đi xuống dốc. Thứ đầu tiên ông để ý là thác nước. Có dòng suối chảy tràn từ hồ, và sáng hôm ấy nó cạn khô. Thứ hai là sự im lặng. Không chim. Không côn trùng. Ông nói đầu gối mình bắt đầu run. Rồi ông nghe một giọng nói gọi tên mình.
+I A dry waterfall over dark rock, wet stones still shining
+I A footpath going down through tall grass into a silent valley
+T THE WATERFALL WAS DRY
+@C|RES|3
+E It was Halima Suley. She'd woken up. Her children hadn't. More than thirty people in her family were gone, and all their cattle. She was trying to wake her father. Che told this story for years, and there's one detail he always came back to. There were no flies. They'd died too.
+V Đó là Halima Suley. Bà đã tỉnh dậy. Các con bà thì không. Hơn ba mươi người trong gia đình bà đã mất, cùng toàn bộ đàn bò. Bà đang cố lay cha mình dậy. Nhiều năm sau Che vẫn kể lại chuyện này, và có một chi tiết ông luôn nhắc tới. Không có ruồi. Chúng cũng đã chết.
+I An empty cattle enclosure with the gate open, morning light, nothing moving
+I A quiet green compound seen from far up the hill
+T —
+@C S|INV|1.5
+E So why did Che live, when his house was closer to the lake than most? Because it was higher. That's really all. The gas went down, the way water would. His cliff was an island, and he never knew it. He got up in the morning, a little unwell, on the only dry land for miles.
+V Vậy vì sao Che sống, trong khi nhà ông gần hồ hơn phần lớn mọi người? Vì nó ở cao hơn. Thật ra chỉ có vậy. Khí chảy xuống thấp, giống như nước. Vách đá của ông là một hòn đảo, mà ông không hề hay. Buổi sáng, ông thức dậy, hơi khó ở, trên mảnh đất khô duy nhất trong nhiều dặm quanh đó.
+G Hillside cross-section, invisible cloud filling the valley like water, one house above the line
+I The cliff house in morning sun above a valley filled with low haze
+T HIGHER GROUND
+@C|TEN|1.5
+E By one estimate, the front of that cloud was moving at forty-five miles an hour. You couldn't have outrun it. You couldn't have outdriven it on those roads, in the dark. And your engine would've died anyway. The only escape was up. And nobody in the valley knew there was anything to escape from.
+V Theo một ước tính, rìa đám khí ấy di chuyển hơn bảy mươi cây số một giờ. Bạn không thể chạy thoát. Lái xe trên những con đường ấy trong đêm cũng không kịp. Mà động cơ rồi cũng sẽ tắt. Lối thoát duy nhất là đi lên cao. Và trong thung lũng, chẳng ai biết là có thứ gì cần phải thoát.
+M Low haze pours around a bend in a dark valley and fills the road
+I A steep footpath climbing out of a village toward stars
+T THE ONLY ESCAPE WAS UP
+## Reading the clues | Đọc các dấu vết
+@W S|INV|1.2
+E When help arrived, nothing made sense. Survivors talked about a smell like gunpowder, or rotten eggs. Many had sores on their skin. So the first idea was obvious. A volcano. Hot, poisonous sulfur gas. It fit everything people had said.
+V Khi người cứu trợ tới nơi, chẳng có gì hợp lý cả. Người sống sót kể về mùi thuốc súng, hoặc mùi trứng thối. Nhiều người có vết loét trên da. Nên ý đầu tiên thật hiển nhiên. Núi lửa. Khí lưu huỳnh nóng và độc. Nó khớp với mọi điều người ta kể.
+I Investigators in 1980s field gear step out of a truck and look over a silent valley, masks in hand
+T GUNPOWDER? • ROTTEN EGGS?
+@W|INV|2
+E But look around the houses. If a hot, acid cloud had come through, what would you expect to find? Burned cloth. Scorched leaves. Eaten metal. They found none of it. So here's the puzzle. The witnesses smelled sulfur. And there was no sulfur. Were they wrong?
+V Nhưng hãy nhìn quanh những ngôi nhà. Nếu một đám khí axit nóng đã quét qua, bạn sẽ chờ thấy gì? Vải cháy. Lá sém. Kim loại bị ăn mòn. Họ không thấy thứ nào cả. Vậy đây là câu đố. Nhân chứng ngửi thấy lưu huỳnh. Mà không hề có lưu huỳnh. Họ nhầm sao?
+I Untouched clothing on a line, green leaves, a clean metal pot outside a home
+T NO BURNS • NO ACID
+@W|WON|1.5
+E They weren't lying. At very high levels, carbon dioxide itself can fool your senses. People exposed to it have reported smelling just those things. The clue that pointed to a volcano was really a symptom. The gas had written its name in the witnesses' memories. It just took a while for anyone to read it.
+V Họ không nói dối. Ở nồng độ rất cao, chính CO₂ có thể đánh lừa giác quan. Người từng hít phải nó cũng kể đã ngửi thấy đúng những mùi đó. Manh mối tưởng chỉ về phía núi lửa thực ra là một triệu chứng. Đám khí đã viết tên nó vào ký ức nhân chứng, chỉ là phải mất một thời gian mới có người đọc ra.
+G Outline of a head, CO₂ molecules reach the nose, false labels “gunpowder” and “eggs” light up
+I A doctor's hand writing notes beside a hospital bed, patient not shown
+T A FALSE SMELL
+@W S|INV|1.5
+E And the sores? Those fooled people too. If you lie unconscious on one side for hours and hours, your own weight cuts off the blood. The skin breaks down. It looks like a burn. No acid needed. Clue after clue had pointed at a volcano, and one by one, they were turning around and pointing at the same quiet thing.
+V Còn những vết loét? Chúng cũng đánh lừa người ta. Nếu bạn nằm bất tỉnh nghiêng một bên suốt nhiều giờ, chính sức nặng cơ thể sẽ chặn dòng máu. Da bị tổn thương. Trông như bị bỏng. Chẳng cần axit nào. Hết dấu vết này tới dấu vết khác từng chỉ về phía núi lửa, và từng cái một, chúng quay lại chỉ về cùng một thứ lặng lẽ ấy.
+I A woven sleeping mat on a packed-earth floor with the shape of someone pressed into it, empty
+T NOT BURNS
+I A clinic table with rolled bandages and a notebook, no patient in frame
+@W|INV|1.5
+E Then there was the color. The water at the bottom of the lake was full of dissolved iron. When it came up and met the air, the iron rusted. That's why the lake turned red. So the red wasn't blood, and it wasn't poison. It was proof. The bottom of the lake had come to the top.
+V Rồi còn màu nước. Nước dưới đáy hồ chứa đầy sắt hòa tan. Khi nó trồi lên gặp không khí, sắt bị gỉ. Vì thế hồ chuyển màu đỏ. Vậy màu đỏ không phải máu, cũng không phải thuốc độc. Nó là bằng chứng. Đáy hồ đã trồi lên mặt.
+M Clear grey water in a glass jar slowly turns rust-orange as air reaches it
+I The red lake close to shore, rust staining the rocks
+T THE BOTTOM CAME UP
+## A bottle of soda | Một chai nước ngọt
+@W S|WON|2
+E Take a bottle of soda. Unopened, it looks like water. No bubbles. The gas is in there, but the pressure keeps it dissolved. Now shake it, and open the cap.
+V Hãy lấy một chai nước ngọt có ga. Khi chưa mở, trông nó như nước. Không một bọt khí. Khí vẫn ở trong đó, nhưng áp suất giữ cho nó tan. Giờ lắc chai, rồi mở nắp.
+M A hand twists the cap of a clear soda bottle and foam races up the neck
+T PRESSURE HOLDS THE GAS
+@W S|WON|1.5
+E Lake Nyos was the bottle. Carbon dioxide seeped in from the volcanic rock below, year after year. The lake is deep, and the weight of all that water pressed the gas into the bottom layer and kept it there. In most lakes, the water turns over with the seasons, and any gas leaks out a little at a time. This one hardly mixed. It just kept filling.
+V Hồ Nyos chính là cái chai đó. CO₂ rỉ vào từ lớp đá núi lửa bên dưới, năm này qua năm khác. Hồ rất sâu, và sức nặng của khối nước ép khí vào lớp đáy rồi giữ nó ở đó. Ở phần lớn các hồ, nước đảo theo mùa, nên khí thoát ra từng chút một. Hồ này hầu như không trộn lẫn. Nó cứ thế đầy dần.
+G Cross-section of the deep lake, CO₂ dots enter from below and collect in the bottom layer year by year under stacked pressure arrows
+I Deep dark water below a sunlit surface, seen from underwater
+T FILLING FOR YEARS
+@W S|WON|1.5
+E You can see how strong that grip is. At the bottom of a lake like this, the pressure is about twenty times what you feel right now. Down there, a quart of water can hold many quarts of gas and still look perfectly clear. It isn't fizzing. It's waiting.
+V Bạn có thể hình dung lực giữ ấy mạnh cỡ nào. Dưới đáy một cái hồ như thế, áp suất gấp khoảng hai mươi lần thứ bạn đang chịu lúc này. Ở đó, một lít nước có thể giữ nhiều lít khí mà trông vẫn trong veo. Nó không sủi bọt. Nó đang chờ.
+M A clear bottle lowered into dark water, a few bubbles inside it shrink and vanish
+I Perfectly clear water in a sealed sampling flask against a black background
+T CLEAR • AND LOADED
+@W S H|INV|1.5
+E So what opened the cap? Honestly, we don't know. Most geologists suspect a landslide. Rocks fall in, deep water gets pushed up, the pressure drops, bubbles form. And the bubbles drag up more deep water, which makes more bubbles. Others think it was a small volcanic burst on the lake floor, or cold rain sinking on one side. Some say it was so full that it didn't need a push.
+V Vậy cái gì đã mở nắp chai? Thật lòng mà nói, chưa ai biết chắc. Phần lớn các nhà địa chất nghi là sạt lở. Đá rơi xuống, nước sâu bị đẩy lên, áp suất giảm, bọt khí hình thành. Rồi bọt lại kéo thêm nước sâu lên, sinh thêm bọt. Người khác cho rằng có một vụ phun nhỏ dưới đáy hồ, hoặc mưa lạnh chìm xuống ở một bên. Có người nói hồ đã đầy tới mức không cần ai chạm vào.
+M A rockfall drops from a cliff into the dark lake and the surface domes upward
+G Chain reaction loop, deep water rises, bubbles form, bubbles pull up more deep water
+T THE TRIGGER • STILL DEBATED
+I The cliff above the lake with a fresh pale scar in the rock
+## The warning no one could read | Lời cảnh báo không ai đọc được
+@M|MYS|1.5
+E Now the part that's hard to hear. It had happened before. Two years earlier, less than a hundred miles away, thirty-seven people had died near another crater lake. Lake Monoun. One morning, on a road, in a low patch of mist. The deaths looked so strange that people suspected an attack.
+V Giờ tới phần khó nghe nhất. Chuyện này từng xảy ra rồi. Hai năm trước đó, cách chưa tới một trăm sáu mươi cây số, ba mươi bảy người đã chết gần một hồ miệng núi lửa khác. Hồ Monoun. Một buổi sáng, trên một con đường, trong một vạt sương thấp. Những cái chết lạ tới mức người ta nghi có kẻ tấn công.
+I A dirt road dipping into a hollow filled with low white mist at dawn, no people
+T LAKE MONOUN • 1984
+@C|MYS|1.5
+E One of the dead at Monoun was a priest. They found him beside his truck. The engine had stopped. That's a clue, if you know how to look at it. What does an engine need, the same as you do? Air. And a man who biked into that same low spot in the morning felt his head go strange, and by sheer luck he came out the other side.
+V Một người chết ở Monoun là linh mục. Người ta thấy ông bên cạnh chiếc xe tải. Động cơ đã tắt. Đó là một manh mối, nếu biết cách nhìn. Động cơ cần thứ gì, giống hệt như bạn? Không khí. Và sáng hôm ấy, một ông lão đạp xe vào đúng chỗ trũng đó, thấy đầu óc quay cuồng, và nhờ may mắn mà ra được phía bên kia.
+I A pickup truck stopped at an angle on a dirt road in thin morning mist, door open, nobody inside
+M A bicycle wheel turns slowly through low white mist on a dirt road
+T LAKE MONOUN • 1984
+I A dashboard with the key still turned on and the needles at rest
+@M W|INV|1.5
+E Scientists went and studied it. They came to suspect the lake itself. But an explanation nobody has heard of is a hard thing to turn into a warning.
+V Các nhà khoa học đã tới nghiên cứu. Họ bắt đầu nghi chính cái hồ. Nhưng thật khó biến một lời giải thích chưa ai từng nghe thành một lời cảnh báo.
+I A scientific report lying on a desk beside a wall calendar, text indistinct
+T 2 YEARS BEFORE NYOS
+@C|WON|2
+E The man they sent was a volcano expert, Haraldur Sigurdsson. He went looking for an eruption, and there hadn't been one. So he lowered a bottle into the deep water, sealed it, and pulled it up. And the lake answered him. The lid popped off. The water was so full of gas that it couldn't be kept in a bottle.
+V Người được cử tới là một chuyên gia núi lửa, Haraldur Sigurdsson. Ông đi tìm một vụ phun trào, mà chẳng có vụ nào. Vậy là ông thả một cái chai xuống tầng nước sâu, đậy kín, rồi kéo lên. Và cái hồ tự cho ông câu trả lời. Nắp chai bật ra. Nước đầy khí tới mức không cái chai nào giữ nổi.
+M The cap of a glass sampling bottle pops off and water foams over the rim
+I A small boat on a still dark lake, a rope going straight down over the side
+T THE LID POPPED OFF
+@C|TEN|2
+E He wrote it up. He said some lakes in this region might be loaded, and that it could happen again. He sent it to one of the most important scientific journals in the world. They turned it down. It sounded far-fetched. That was 1986. The same year.
+V Ông viết lại thành bài. Ông nói vài cái hồ trong vùng này có thể đang nạp đầy khí, và chuyện ấy có thể xảy ra lần nữa. Ông gửi tới một trong những tạp chí khoa học quan trọng nhất thế giới. Họ từ chối. Nghe quá hoang đường. Đó là năm 1986. Cùng năm ấy.
+I A typed manuscript in a returned envelope on a desk, lake photographs clipped to it, text indistinct
+T REJECTED • 1986
+## A pipe | Một chiếc ống
+@W|WON|1.5
+E After Nyos, they knew exactly what to be afraid of. Because the gas was still seeping in. The bottle was filling up again. So how do you empty a bomb like that without setting it off? The answer turned out to be almost laughably simple. A pipe.
+V Sau Nyos, họ biết chính xác mình phải sợ điều gì. Vì khí vẫn đang rỉ vào. Cái chai lại đang đầy lên. Vậy làm sao tháo một quả bom như thế mà không kích nổ nó? Câu trả lời đơn giản tới mức suýt buồn cười. Một cái ống.
+I Engineers on a raft lowering a long pipe into the center of the lake
+T HOW DO YOU EMPTY IT?
+@W H|INV|1.2
+E But first they had to agree on what had happened. In March of 1987, scientists met in Cameroon's capital to argue it out. One side said volcano. A burst from below, sudden, with little warning. The other side said lake. A slow leak, stored for years. It mattered. If it was the volcano, all you could do was run. If it was the lake, you could fix it.
+V Nhưng trước hết họ phải thống nhất chuyện gì đã xảy ra. Tháng 3 năm 1987, các nhà khoa học họp ở thủ đô Cameroon để tranh luận. Một bên nói là núi lửa. Một vụ phun từ bên dưới, bất ngờ, gần như không báo trước. Bên kia nói là cái hồ. Rò rỉ chậm, tích lại nhiều năm. Khác biệt này rất quan trọng. Nếu là núi lửa, bạn chỉ có thể bỏ chạy. Nếu là cái hồ, bạn sửa được.
+I A 1980s conference room with maps of a crater lake pinned to a board, chairs from behind
+G Two columns, volcano with the single word run, lake with the single word fix
+T VOLCANO? • OR LAKE?
+@C|RES|1.5
+E Among the scientists who flew in was a young American, George Kling. He'd been to Lake Nyos the year before. He'd taken some samples from the shore and seen nothing unusual. A local man had guided him around. When Kling came back, he learned that his guide was dead. After that, this wasn't just an interesting lake.
+V Trong số nhà khoa học bay tới có một người Mỹ trẻ tên George Kling. Năm trước anh từng tới hồ Nyos. Anh lấy vài mẫu nước ven bờ và chẳng thấy gì lạ. Một người địa phương đã dẫn đường cho anh. Khi Kling quay lại, anh được tin người dẫn đường đã mất. Từ đó, đây không còn chỉ là một cái hồ thú vị nữa.
+I Sample bottles in a canvas bag beside a lakeshore footprint
+I A walking stick leaning against a rock beside the lake path, nobody near it
+T HE'D BEEN THERE THE YEAR BEFORE
+@C|INV|1.5
+E And there were stranger ideas on the table than a pipe. Somebody suggested bombs. Set it off on purpose, with everybody out of the way. Too dangerous. Somebody suggested dumping in lime, to soak up the gas. Too expensive. Dig a tunnel under the lake and let it drain. Far too expensive. They needed something cheap, and slow, that a small crew could look after for thirty years.
+V Trên bàn lúc ấy còn nhiều ý tưởng lạ hơn một chiếc ống. Có người đề nghị dùng bom. Cho nó nổ có chủ đích, khi mọi người đã đi hết. Quá nguy hiểm. Có người đề nghị đổ vôi xuống để hút khí. Quá đắt. Đào đường hầm dưới hồ cho nước rút đi. Còn đắt hơn nhiều. Họ cần thứ gì đó rẻ, chậm, mà một nhóm nhỏ có thể trông coi suốt ba mươi năm.
+I A blackboard with four rough sketches, three of them crossed out, writing indistinct
+G Three options struck through, bomb, lime, tunnel, a thin vertical pipe left
+T BOMBS? • LIME? • A TUNNEL?
+@W|WON|2
+E So, a pipe. You run it from a raft down to the bottom. You pump a little deep water up to get it started. As the water rises, the bubbles come out, and they lift the rest by themselves. No engine. The gas that killed the valley now drives a fountain, day and night, and lets itself out a little at a time.
+V Vậy là một chiếc ống. Người ta thả ống từ một chiếc bè xuống tận đáy. Bơm một ít nước sâu lên để khởi động. Khi nước dâng, bọt khí tách ra, và chúng tự nâng phần nước còn lại lên. Không cần động cơ. Thứ khí từng giết cả thung lũng giờ làm chạy một vòi phun, ngày cũng như đêm, và tự thoát ra từng chút một.
+M A tall white fountain rises from a raft in the middle of the lake, spray drifting
+G Pipe cross-section, bubbles growing as water rises, flow arrow self-sustaining
+T SINCE 2001
+@C|TEN|1.5
+E Simple, on paper. But stand on that raft for a second. You're about to stir the most dangerous lake in the world. One researcher warned that the pipe itself could set it off. Early tests used something like a garden hose. Then bigger ones. Then the money ran out. It took until January of 2001, more than fourteen years after that night, to put in the real one. The crew kept oxygen tanks beside them.
+V Trên giấy thì đơn giản. Nhưng thử đứng trên chiếc bè đó xem. Bạn sắp khuấy vào cái hồ nguy hiểm nhất thế giới. Một nhà nghiên cứu cảnh báo chính chiếc ống có thể châm ngòi. Những thử nghiệm đầu dùng ống chỉ cỡ ống tưới vườn. Rồi ống to hơn. Rồi hết tiền. Phải tới tháng Giêng năm 2001, hơn mười bốn năm sau đêm ấy, chiếc ống thật mới được lắp. Đội thợ đặt sẵn bình oxy bên cạnh.
+I A small raft with a coil of pipe on a wide still lake, crew from behind
+I Oxygen cylinders strapped to a raft railing within arm's reach
+T 14 YEARS LATER
+@C|WON|2.5
+E Then a French engineer, Michel Halbwachs, pushed a button. For a moment, nothing. And then the lake went up. A white column, almost a hundred and fifty feet tall, coming out of the pipe at a hundred miles an hour. It wasn't a pump doing that. It was the gas. The same thing that had killed the valley was now carrying itself away.
+V Rồi một kỹ sư người Pháp, Michel Halbwachs, bấm nút. Một thoáng, chẳng có gì. Rồi mặt hồ vọt lên. Một cột trắng cao gần bốn mươi lăm mét, phun khỏi miệng ống với tốc độ một trăm sáu mươi cây số một giờ. Không phải máy bơm làm việc đó. Chính là khí. Thứ từng giết cả thung lũng giờ đang tự mang mình đi.
+M A white jet bursts from a pipe on a raft and climbs high above a crater lake
+I The tall white fountain seen from the rim, mist drifting off its top
+T 150 FEET • 100 MPH
+@W|RES|1.5
+E Two more pipes followed. By 2019, one was judged to be enough to keep the lake safe. And people have been able to think about going home.
+V Sau đó có thêm hai ống nữa. Tới năm 2019, người ta đánh giá một ống là đủ giữ cho hồ an toàn. Và người dân đã có thể nghĩ tới chuyện trở về.
+I New roofs and smoke from a cooking fire on a green slope, seen from a distance
+T 2001 • 2011 • 2019
+@C|RES|1.5
+E At Monoun, before the machines went in, the elders held a ceremony. It lasted four hours. There were prayers from more than one religion, and a feast. One old man told the engineers, more or less, that machines can let you down, so go slowly. They also got something that had never existed before 1984. A gas detector, running on sunlight, with a siren on it.
+V Ở Monoun, trước khi đưa máy xuống, các bô lão làm lễ. Lễ kéo dài bốn tiếng. Có lời cầu nguyện của nhiều tôn giáo, và một bữa tiệc. Một cụ già nói với các kỹ sư, đại ý rằng máy móc cũng có lúc phụ người, nên hãy làm từ từ. Họ còn có thêm một thứ chưa từng tồn tại trước năm 1984. Một máy dò khí chạy bằng nắng, có gắn còi báo động.
+I A crowd in bright clothes gathered at a lakeshore, seen from behind
+I A solar panel and a siren on a pole beside a lake path
+T A SIREN
+@C|RES|2.5
+E Ephriam Che took in his uncle's seven children. That made eleven around the table. The scientists hired him to measure the level of the lake and look after the instruments. So the man who thought it was rain is the man who watches the water. Halima Suley and her husband went back up into the hills, above the lake this time. Years later, a reporter found them there. They had five children.
+V Ephriam Che nhận nuôi bảy đứa con của người chú. Mâm cơm nhà ông thành mười một người. Các nhà khoa học thuê ông đo mực nước hồ và trông coi thiết bị. Vậy là người từng nghĩ trời sắp mưa giờ là người canh mặt nước. Halima Suley và chồng trở lên vùng đồi, lần này ở phía trên cao. Nhiều năm sau, một phóng viên gặp họ ở đó. Họ có năm đứa con.
+I A man from behind reading a marked pole at the lake's edge
+I Five pairs of small sandals outside a hillside house in evening sun
+T THE MAN WHO WATCHES THE WATER
+@W|INV|1.5
+E And that other question. How many more lakes like this are there? In Africa, we know of three that hold this kind of gas at depth. Monoun. Nyos. And Lake Kivu, between Rwanda and the Congo. Kivu is about two thousand times bigger than Nyos. Around two million people live beside it. Nobody can say it's about to do anything. But this time, somebody's watching.
+V Còn câu hỏi kia. Có bao nhiêu hồ khác như thế này? Ở châu Phi, ta biết ba hồ giữ loại khí này dưới sâu. Monoun. Nyos. Và hồ Kivu, giữa Rwanda và Congo. Kivu lớn gấp khoảng hai nghìn lần Nyos. Khoảng hai triệu người sống quanh hồ. Không ai nói được là nó sắp có chuyện. Nhưng lần này, đã có người theo dõi.
+I A very wide lake at sunrise with small fishing boats and towns along the shore
+G Size comparison, a dot for Nyos beside the long shape of Lake Kivu
+T LAKE KIVU
+@W S|RES|2.5
+E How does a lake kill without a flood? It breathes out. One long breath it had been holding for years. Look at that lake today. It's blue again. And in the middle of it, a white plume rises out of the water, so that it never has to hold its breath again.
+V Làm sao một cái hồ giết người mà không cần lũ? Nó thở ra. Một hơi dài mà nó đã nín suốt nhiều năm. Hãy nhìn cái hồ ấy hôm nay. Nó đã xanh trở lại. Và giữa hồ, một cột nước trắng vươn lên, để nó không bao giờ phải nín thở nữa.
+M Slow approach over blue water toward the white fountain at the center of the lake
+I The fountain small against the wide blue lake and green hills
+T —
+@ID|RES
+E If you want the next file opened, subscribe. The archive is far from empty.
+V Nếu muốn mở hồ sơ tiếp theo, hãy đăng ký kênh. Kho lưu trữ còn rất nhiều.
+B The-Masked-Archivist-Official.png

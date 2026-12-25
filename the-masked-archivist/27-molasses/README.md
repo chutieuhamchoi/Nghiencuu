@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 27 • Molasses Flood • V0.2
+# The Masked Archivist • Tập 27 • Molasses Flood • V0.3
 
 **They Painted the Tank to Hide the Leaks. Then It Burst.**
 
@@ -6,7 +6,7 @@ Thumbnail • THEY KNEW • Bồn thép khổng lồ màu nâu, những vệt m�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1349 từ EN • 11:03 dự kiến • 6 chương • 28 cue • 171 mục SRT • 48 cảnh
+2354 từ EN • 19:12 dự kiến • 6 chương • 43 cue • 286 mục SRT • 83 cảnh
 
 **Câu hỏi trung tâm:** Ai đã biết bồn mật rỉ sắp hỏng, và vì sao một thứ chậm như mật rỉ lại giết được 21 người?
 
@@ -27,14 +27,20 @@ Thumbnail • THEY KNEW • Bồn thép khổng lồ màu nâu, những vệt m�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 521.5 | 78.6% |
-| AI_VIDEO | 50.0 | 7.5% |
-| GRAPHIC | 63.0 | 9.5% |
-| ARCHIVE | 14.1 | 2.1% |
-| TEXT_BRAND | 14.8 | 2.2% |
+| AI_STILL | 929.1 | 80.6% |
+| AI_VIDEO | 75.0 | 6.5% |
+| GRAPHIC | 105.3 | 9.1% |
+| ARCHIVE | 28.1 | 2.4% |
+| TEXT_BRAND | 14.8 | 1.3% |
 
 ## Phải kiểm trước khi thu
 
+- Jell vội vì tàu Miliero sắp cập bến và không đọc được bản vẽ: theo lời khai dẫn ở Dark Tide, kiểm số trang. Đoạn “phần chân tường” không khẳng định vị trí vết rò.
+- Isaac Gonzales: mọi chi tiết đều quy về Dark Tide. Đọc bản sách in, dẫn số trang trước khi thu. Lời của Jell được thuật lại, không trích nguyên văn.
+- Hai em nhỏ: History.com ghi Pasquale bị toa xe đâm, trang sách Puleo ghi em biến mất trong khối mật rỉ. Lời thu không tả cách mất.
+- Tu chính án 18 được đủ số bang phê chuẩn ngày 16/1/1919. Đây là kiến thức chung, thêm nguồn Lưu trữ Quốc gia.
+- Cư dân Ý phần lớn chưa có quyền bầu cử, và quy định kỹ sư ký bản vẽ sau vụ việc: thường được dẫn từ Puleo, cần số trang.
+- Nơi đặt bồn nay là công viên, có tấm biển nhỏ. Kiểm nội dung biển tại chỗ hoặc qua ảnh.
 - Chiều cao sóng: các nguồn ghi 15, 25 và 40 feet. Lời thu dùng “as high as twenty-five feet, by most accounts”.
 - Tốc độ 35 dặm/giờ là ước tính. Lời thu ghi “an estimated”.
 - Câu trích lời Jell và chuyện người thợ mang mảnh thép: hiện từ nguồn thứ cấp. Đối chiếu Stephen Puleo, Dark Tide, trước khi thu. Không dẫn lời trực tiếp.

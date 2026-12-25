@@ -6,6 +6,8 @@
 - T • This Day in Aviation, 2/8/1947. Vị trí, va chạm tốc độ cao, tuyết lở. https://www.thisdayinaviation.com/author/bryan/page/65/
 - N • North Texas Skeptic, 12/2010, “STENDEC Solved”. Vận tốc gió ngược khoảng 100 dặm/giờ, bánh xe còn thu, cánh quạt. https://www.ntskeptics.org/2010/2010december/december2010.htm
 - K • Sky Daily News, “Star Dust and STENDEC”. Sông băng vận chuyển và nhả xác máy bay. https://skydailynews.com/aviation-mysteries/star-dust-stendec
+- V • PBS NOVA, “Vanished!”, bản lời phim. Hành khách, thân nhân, cuộc tìm kiếm 1947, đoàn quân đội 2000, sông băng, bản đồ thời tiết. https://www.pbs.org/wgbh/nova/transcripts/2802vanished.html
+- R • Wikipedia, “BSAA Star Tiger disappearance” và Star Ariel. https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance
 
 ## Điểm phải kiểm trước khi thu
 
@@ -16,6 +18,11 @@
 - Số người được nhận dạng: năm trong tám nạn nhân người Anh theo W. Không nêu tên người đã nhận dạng.
 - Đã kiểm bằng bảng mã: STENDEC và SCTI AR cho cùng một chuỗi chấm gạch. AR là tín hiệu kết thúc bản tin. Giả thuyết khoảng ngắt vẫn chưa được chứng minh.
 - Bản tin ghi dự kiến tới Santiago 17.45, rồi STENDEC, từ này được nhắc lại hai lần (tổng cộng ba lần).
+- Phép tính gió ngược dùng số tròn để minh họa, không phải tốc độ thật của Star Dust.
+- Greenland: nguồn V chỉ nói một chiếc tiêm kích Thế chiến ở độ sâu khoảng 250 feet. Năm 1942 và nhóm P-38 là kiến thức chung, thêm nguồn Glacier Girl.
+- Mẹ của Peter Young: nguồn V kể qua lời cháu gái Stacy Marking về “grandmother”. Xác nhận quan hệ trước khi thu.
+- 2/8/1947 là thứ Bảy, đã kiểm bằng lịch.
+- Không nói viên kim cương chắc chắn còn trong băng. Lời thu dùng “may”.
 - Phát âm: Tupungato (too-poon-GAH-toh), STENDEC đọc STEN-dek.
 
 ## Quyền hình ảnh

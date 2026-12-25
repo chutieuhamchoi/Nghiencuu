@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 29 • Kola • V0.2
+# The Masked Archivist • Tập 29 • Kola • V0.3
 
 **Why Did They Seal the Deepest Hole on Earth?**
 
@@ -6,7 +6,7 @@ Thumbnail • 7.6 MILES DOWN • Một nắp thép gỉ nhỏ bằng chiếc đ�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1465 từ EN • 11:56 dự kiến • 6 chương • 28 cue • 178 mục SRT • 51 cảnh
+2414 từ EN • 19:34 dự kiến • 6 chương • 41 cue • 280 mục SRT • 92 cảnh
 
 **Câu hỏi trung tâm:** Vì sao Liên Xô dừng khoan ở độ sâu 12.262 mét, và cái hố ấy đã tìm thấy gì khiến các nhà địa chất phải sửa bản đồ lòng đất?
 
@@ -27,14 +27,20 @@ Thumbnail • 7.6 MILES DOWN • Một nắp thép gỉ nhỏ bằng chiếc đ�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 543.1 | 75.8% |
-| AI_VIDEO | 65.0 | 9.1% |
-| GRAPHIC | 93.3 | 13.0% |
+| AI_STILL | 899.3 | 76.6% |
+| AI_VIDEO | 75.0 | 6.4% |
+| GRAPHIC | 185.6 | 15.8% |
 | ARCHIVE | 0.0 | 0.0% |
-| TEXT_BRAND | 14.8 | 2.1% |
+| TEXT_BRAND | 14.8 | 1.3% |
 
 ## Phải kiểm trước khi thu
 
+- Độ sâu lúc gãy ống: nguồn N ghi khoảng 39.521 ft vào tháng 8/1984, nguồn W ghi 12.066 m lúc gãy. Lời thu chỉ nói “past thirty-nine thousand feet”.
+- Khoan dừng: N ghi 1992, W ghi nhánh cuối năm 1994 và đóng năm 1995. Lời thu tách riêng hai mốc.
+- Nguồn nước: N ghi nước sinh ra từ khoáng vật và phản ứng với đá giàu sắt, W ghi nước thấm qua granit. Lời thu theo N, cần bài khoa học.
+- Voyager 1 phóng 9/1977, qua sao Thổ 11/1980. Kiến thức chung, thêm nguồn NASA.
+- Ống nhôm vì trọng lượng: N xác nhận ống nhôm. Lý do trọng lượng là kiến thức kỹ thuật chung, đối chiếu Kozlovsky.
+- Hydro tự nhiên làm nhiên liệu là hướng đang tìm kiếm, thêm nguồn khi khóa.
 - Kola là hố sâu nhất tính theo chiều thẳng đứng. Có giếng dầu dài hơn vì khoan chéo. Lời thu phải nói rõ.
 - Nguyên nhân “niêm phong”: khoan dừng năm 1992, công trường đóng 2008. Không gộp hai mốc thành một.
 - Nguồn gốc tin đồn: âm thanh lấy từ phim Baron Blood (1972) theo N. Không dùng đoạn âm thanh gốc.

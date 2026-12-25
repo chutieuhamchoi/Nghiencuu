@@ -7,9 +7,14 @@
 - M • Wikipedia, “Lake Monoun”, vụ 15/8/1984, 37 người chết. https://en.wikipedia.org/wiki/Lake_Monoun
 - H • History Daily, hội nghị tháng 3/1987 ở Yaoundé, hai cách giải thích. https://www.historydaily.com/the-lake-nyos-disaster/
 - B • Boing Boing, 18/6/2026, trích lời Nkwain và số liệu. https://boingboing.net/2026/06/18/in-1986-a-cameroonian-lake-released-a-co2-cloud-that-killed-1746-people-overnight.html
+- C • CSEG Recorder, bản in lại bài “Defusing Africa’s Killer Lakes” của Smithsonian Magazine. Ephriam Che, Halima Suley, Monoun, Sigurdsson, Kling, Halbwachs, chiếc ống năm 2001. https://csegrecorder.com/articles/view/defusing-africas-killer-lakes
 
 ## Điểm phải kiểm trước khi thu
 
+- Che và Suley: lời kể theo nguồn C. Giữ kín đáo. Không dùng chi tiết bà xé áo, không nhắc các ca tự vẫn sau thảm họa.
+- Che thấy sương trắng, trong khi khí CO2 không màu. Lời thu giải thích là hơi nước bị cuốn theo, cần xác nhận với nguồn khoa học.
+- Số bò 40 và năm người con mới là tại thời điểm bài báo, hiện đã cũ. Lời thu nói “years later”.
+- Giả thuyết của Sigurdsson bị một tạp chí từ chối năm 1986 theo nguồn C.
 - Trang Wikipedia tự mâu thuẫn về tầm chết người (23–25 km) và lượng khí (100.000–300.000 tấn, có chỗ nói khoảng 1,2 km³). Lời thu dùng “about fifteen miles” và “hundreds of thousands of tons at the high end”. Đối chiếu Kling 1987 trước khi thu.
 - Giờ xảy ra: nguồn đang có không ghi rõ. Lời thu chỉ nói “that night”.
 - Lời Joseph Nkwain: chỉ thuật lại, không trích dài. Kiểm bản gốc của lời kể trước khi thu.

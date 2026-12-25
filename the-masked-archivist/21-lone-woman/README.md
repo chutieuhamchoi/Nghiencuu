@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 21 • Lone Woman • V0.2
+# The Masked Archivist • Tập 21 • Lone Woman • V0.3
 
 **She Spent 18 Years on an Island. We Got Her Story Wrong.**
 
@@ -6,7 +6,7 @@ Thumbnail • NOT ALONE • Dấu chân một người lớn và dấu chân nh�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1504 từ EN • 12:18 dự kiến • 6 chương • 32 cue • 194 mục SRT • 53 cảnh
+2394 từ EN • 19:29 dự kiến • 7 chương • 45 cue • 293 mục SRT • 86 cảnh
 
 **Câu hỏi trung tâm:** Người phụ nữ ở lại đảo San Nicolas đã kể điều gì, và vì sao câu chuyện của bà bị kể sai suốt hơn một thế kỷ?
 
@@ -27,14 +27,17 @@ Thumbnail • NOT ALONE • Dấu chân một người lớn và dấu chân nh�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 611.4 | 82.8% |
-| AI_VIDEO | 50.0 | 6.8% |
-| GRAPHIC | 28.0 | 3.8% |
-| ARCHIVE | 34.0 | 4.6% |
-| TEXT_BRAND | 14.8 | 2.0% |
+| AI_STILL | 985.3 | 84.2% |
+| AI_VIDEO | 80.0 | 6.8% |
+| GRAPHIC | 42.0 | 3.6% |
+| ARCHIVE | 47.9 | 4.1% |
+| TEXT_BRAND | 14.8 | 1.3% |
 
 ## Phải kiểm trước khi thu
 
+- NPS ghi nhóm Nidever lên đảo lần ba tháng 5/1853, nguồn khác ghi mùa thu. Lời thu chỉ nói 1853. Bà mất 19/10/1853.
+- Bầy chó và một tháng ở trại theo nguồn K. Suy luận về lũ chó và lời ra hiệu là của kịch bản, lời thu nói rõ chưa chứng minh được.
+- Thợ săn Alutiiq bị công ty lông thú trưng dụng theo nguồn B. Nhờ người am hiểu đọc lại cách diễn đạt.
 - Nguyên nhân người con mất: NPS ghi tai nạn thuyền, JSTOR ghi cá mập hoặc cá voi sát thủ, Schwartz nói “possibly”. Lời thu giữ cả hai và nói rõ chưa chắc.
 - Mức độ giao tiếp: Schwartz nói “in some degree”. Không viết là có người nói trôi chảy tiếng của bà.
 - Năm vụ thảm sát: G ghi 1814, D ghi 1811, S chỉ ghi khoảng 21 năm trước 1835. Lời thu nói “about twenty years before”.

@@ -62,227 +62,449 @@ Route line as a simple schematic, Kuala Lumpur to Perth, position south of Jakar
 
 ## C07 shot 11
 
-Thin grey haze curls out of floor-level air vents along a dim airliner cabin • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+1980s jumbo jet cockpit from behind, three crew seats, a wall of small round dials at the side • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
 ## C07 shot 12
 
-A 1980s cabin aisle with a faint haze in the reading lights, heads turning, seen from behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+A 747 high above a dark sea under a moonless field of stars • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
 ## C08 shot 13
 
+Thin grey haze curls out of floor-level air vents along a dim airliner cabin • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C08 shot 14
+
+A 1980s cabin aisle with a faint haze in the reading lights, heads turning, seen from behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C09 shot 15
+
+A finger reaches for a brass doorknob in a dark room and a spark jumps • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C09 shot 16
+
+Fine blue-white threads of light creeping over a curved windshield • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C10 shot 17
+
 View through a cabin window toward an engine trailing a long pale flame, reflection of a hand on the glass • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
-
-1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
-
-## C09 shot 14
-
-A headset microphone lit by amber dials • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
-
-1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
-
-## C10 shot 15
-
-Glide profile from 37,000 feet, mountain height line on Java, two choices, coast or ocean • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
-
-1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
-
-## C10 shot 16
-
-The dark coastline of Java far ahead under stars, mountains as a black edge • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
-
-1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
-
-## C11 shot 17
-
-Pilot's hands from behind on the control wheel, a checklist card clipped beside it, text indistinct • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
 ## C11 shot 18
 
-Two airspeed needles side by side drift apart • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+Four engine gauges side by side, their needles fall to zero one after another • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C12 shot 19
+## C11 shot 19
 
-Hands fumble with an oxygen mask whose hose has come away, dials turning behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+Top view of a 747, engines going dark in order, four, two, three, one • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
 ## C12 shot 20
 
-An altimeter needle moving down through 26,000 • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+A headset microphone lit by amber dials • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
 ## C13 shot 21
 
+Glide profile from 37,000 feet, mountain height line on Java, two choices, coast or ocean • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C13 shot 22
+
+The dark coastline of Java far ahead under stars, mountains as a black edge • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C13 shot 23
+
+A paper glider drifting down a dark stairwell • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C14 shot 24
+
+Descent line toward Java's mountains with a decision mark at 12,000 feet, one arrow inland, one out to sea • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C14 shot 25
+
+Black ocean seen from above with one faint line of surf • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C14 shot 26
+
+A navigation display showing nothing useful, three faces lit by it from behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C15 shot 27
+
+Pilot's hands from behind on the control wheel, a checklist card clipped beside it, text indistinct • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C15 shot 28
+
+Two airspeed needles side by side drift apart • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C16 shot 29
+
+Two airspeed dials, 270 and 320, and a small tube blocked with grey dust • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C16 shot 30
+
+A slim metal probe on an aircraft's nose, its opening packed with grey powder • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C16 shot 31
+
+A hand hovering between two instruments, choosing • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C17 shot 32
+
+Hands fumble with an oxygen mask whose hose has come away, dials turning behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C17 shot 33
+
+An altimeter needle moving down through 26,000 • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C18 shot 34
+
 Rows of yellow oxygen masks hanging still in a dim cabin • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C14 shot 22
+## C19 shot 35
 
 A hand writes slowly on the back of a boarding card by the glow of a small light • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C14 shot 23
+## C19 shot 36
 
 Two hands clasped across an armrest • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C15 shot 24
+## C20 shot 37
+
+Yellow oxygen masks drop and swing in a dim cabin • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C20 shot 38
+
+Two hands briefly touching on a seat back in near darkness • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C21 shot 39
+
+A 1980s compact camera raised in a dim cabin, flash just firing, faces hidden by glare • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C21 shot 40
+
+A row of passengers in masks lit by one reading lamp, seen from behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C22 shot 41
 
 Four engine icons light up again, number four first • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C15 shot 25
+## C22 shot 42
 
 An engine intake in the dark spins up, a brief orange flicker then a steady blur • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C15 shot 26
+## C22 shot 43
 
 The black underside of a cloud giving way to clear stars above a dark sea • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C16 shot 27
+## C23 shot 44
+
+A kitchen timer on a counter, its dial turned to thirteen • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C23 shot 45
+
+An engine gauge needle trembles, then climbs from zero • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C24 shot 46
 
 Blue sparks spread again across the windshield as the nose dips • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C16 shot 28
+## C24 shot 47
 
 One engine shuddering at night, sparks trailing behind it • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C17 shot 29
+## C25 shot 48
 
-A pilot leans toward the side edge of a frosted windshield where a thin clear strip shows blurred runway lights • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
-
-1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
-
-## C17 shot 30
-
-The touchdown seen from the ground, landing lights off, smoke from tires • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+Side view, glowing layer above, clear air below, the plane's path dipping, rising into it, dipping again • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C18 shot 31
+## C25 shot 49
+
+The 747 dropping below a faint grey veil toward clear dark air • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C26 shot 50
+
+City lights as a glowing blur through a frosted windshield • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C26 shot 51
+
+Windshield wipers sweep across milky glass and change nothing • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C27 shot 52
+
+Runway lights slide into a narrow clear strip at the edge of a frosted window • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C27 shot 53
+
+Two silhouettes leaning toward glowing dials, mouths open, calling numbers • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C27 shot 54
+
+Close view of frosted glass scratched to white, one clear edge • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C28 shot 55
 
 Close view of a wing leading edge stripped to bare dull metal • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C19 shot 32
+## C29 shot 56
+
+A jumbo jet parked under floodlights, stairs against its side, passengers small at the bottom • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C29 shot 57
+
+A crumpled handwritten note left in a seat pocket, words indistinct • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C30 shot 58
+
+A captain's cap on a shelf among family photographs turned from the light • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C30 shot 59
+
+An old man's hand resting on the edge of a small christening gown • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C31 shot 60
 
 An empty hotel room at dawn, a uniform jacket on a chair • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C19 shot 33
+## C31 shot 61
 
 The parked 747 at first light, dull and scoured, mechanics' ladders against one engine • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C20 shot 34
+## C32 shot 62
 
 A mechanic's gloved hand holds a turbine blade crusted with dark glassy deposits • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C21 shot 35
+## C33 shot 63
+
+An open palm under a lamp, fine black dust in every line of the skin • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C33 shot 64
+
+Four engines ranked by damage, number four the least • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C33 shot 65
+
+A white uniform shirt over a chair, grey along the cuffs • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C34 shot 66
 
 Cutaway of a jet engine, grains enter, melt in the hot core, set as glass on the vanes and close the gaps • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C21 shot 36
+## C34 shot 67
 
 Sugar in a hot pan melts, darkens and hardens onto the metal • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C21 shot 37
+## C34 shot 68
 
 Magnified grey ash grains, jagged like broken glass • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C22 shot 38
+## C35 shot 69
 
 The same cutaway cooling, cracks run through the glass, fragments blow out, air flows again • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C22 shot 39
+## C35 shot 70
 
 Black glass flakes scattered on a mechanic's white cloth • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C23 shot 40
+## C36 shot 71
 
 Radar sweep, raindrops return bright echoes, ash grains return nothing • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C23 shot 41
+## C36 shot 72
 
 A plain radar scope glowing empty in a dark cockpit • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C24 shot 42
+## C37 shot 73
+
+A satellite weather print with one pale smudge over Java, circled in pencil • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C37 shot 74
+
+Villagers from behind with umbrellas under falling grey ash, daytime dim as dusk • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C38 shot 75
 
 Snowy Alaskan volcano with a dark ash column under a low winter sun • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C24 shot 43
+## C38 shot 76
 
 Throttle levers are pushed all the way forward by a hand in the dark • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C25 shot 44
+## C39 shot 77
 
 Two throttle positions side by side, forward and back, lit by amber dials • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C26 shot 45
+## C40 shot 78
+
+Travelers sleeping on an airport floor beside suitcases, departures board full of cancellations, text indistinct • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C40 shot 79
+
+Clear blue sky over an empty runway • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C41 shot 80
 
 A control room wall showing a satellite image with a grey plume, operators from behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C27 shot 46
+## C42 shot 81
+
+A reunion table with place cards and a model jumbo jet as the centerpiece, guests from behind • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C42 shot 82
+
+Two older hands holding boarding passes side by side • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
+
+1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
+
+## C43 shot 83
 
 Blue-white sparks on dark glass, camera drifts closer until single grains flash as they strike • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C27 shot 47
+## C43 shot 84
 
 The volcano at dawn, quiet, a thin grey plume • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 
 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups.
 
-## C28 shot 48
+## C44 shot 85
 
 The-Masked-Archivist-Official.png • Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark • Near-black sky, electric blue-white glow, amber instruments
 

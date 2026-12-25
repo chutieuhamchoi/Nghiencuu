@@ -7,9 +7,19 @@
 - B • Local Lore Stories, dẫn Boston Archives and Records Management về rò rỉ và sơn nâu. https://locallorestories.substack.com/p/boston-molasses-flood-of-1919-the
 - H • In The History, tóm tắt nghiên cứu Sharp, Kennedy, Rubinstein 2016, sơn nâu tháng 8/1918. https://inthehistory.com/great-molasses-flood-1919/
 - M • Mary Ann Paul, “the great molasses flood of 1919”, về phiên điều trần và Jell. https://maryannpaul.substack.com/p/the-great-molasses-flood-of-1919
+- D • Stephen Puleo, “Dark Tide”, trang giới thiệu sách và chương 5. Isaac Gonzales, Jell, cuộc gọi đe dọa, gia đình Clougherty và Iantosca. https://www.stephenpuleo.com/book/dark-tide-2/
+- Y • History.com, “Great Molasses Flood”. Antonio di Stasio, Maria, Pasquale Iantosca, Martin Clougherty. https://www.history.com/articles/the-great-molasses-flood-of-1919
+- G • Boston.com, lời kể của người chứng kiến, 13/1/2019. Martin Clougherty. https://www.boston.com/news/history/2019/01/13/first-hand-accounts-great-boston-molasses-flood/
+- J • Liberty University, bài nghiên cứu sinh viên dẫn Puleo. Gonzales xả bớt mật rỉ ra cảng ban đêm. https://digitalcommons.liberty.edu/cgi/viewcontent.cgi?article=3089&context=research_symp
 
 ## Điểm phải kiểm trước khi thu
 
+- Jell vội vì tàu Miliero sắp cập bến và không đọc được bản vẽ: theo lời khai dẫn ở Dark Tide, kiểm số trang. Đoạn “phần chân tường” không khẳng định vị trí vết rò.
+- Isaac Gonzales: mọi chi tiết đều quy về Dark Tide. Đọc bản sách in, dẫn số trang trước khi thu. Lời của Jell được thuật lại, không trích nguyên văn.
+- Hai em nhỏ: History.com ghi Pasquale bị toa xe đâm, trang sách Puleo ghi em biến mất trong khối mật rỉ. Lời thu không tả cách mất.
+- Tu chính án 18 được đủ số bang phê chuẩn ngày 16/1/1919. Đây là kiến thức chung, thêm nguồn Lưu trữ Quốc gia.
+- Cư dân Ý phần lớn chưa có quyền bầu cử, và quy định kỹ sư ký bản vẽ sau vụ việc: thường được dẫn từ Puleo, cần số trang.
+- Nơi đặt bồn nay là công viên, có tấm biển nhỏ. Kiểm nội dung biển tại chỗ hoặc qua ảnh.
 - Chiều cao sóng: các nguồn ghi 15, 25 và 40 feet. Lời thu dùng “as high as twenty-five feet, by most accounts”.
 - Tốc độ 35 dặm/giờ là ước tính. Lời thu ghi “an estimated”.
 - Câu trích lời Jell và chuyện người thợ mang mảnh thép: hiện từ nguồn thứ cấp. Đối chiếu Stephen Puleo, Dark Tide, trước khi thu. Không dẫn lời trực tiếp.

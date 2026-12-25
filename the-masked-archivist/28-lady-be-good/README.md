@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 28 • Lady Be Good • V0.2
+# The Masked Archivist • Tập 28 • Lady Be Good • V0.3
 
 **Their Bomber Landed Without Them. Then the Desert Kept Them for 17 Years.**
 
@@ -6,7 +6,7 @@ Thumbnail • NOBODY INSIDE • Chiếc B-24 gần như nguyên vẹn nằm gi�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-1363 từ EN • 11:10 dự kiến • 4 chương • 27 cue • 165 mục SRT • 44 cảnh
+2388 từ EN • 19:27 dự kiến • 6 chương • 41 cue • 285 mục SRT • 87 cảnh
 
 **Câu hỏi trung tâm:** Phi hành đoàn Lady Be Good đã đi đâu, và vì sao họ nhảy dù xuống sa mạc mà cứ tưởng mình ở gần biển?
 
@@ -27,14 +27,20 @@ Thumbnail • NOBODY INSIDE • Chiếc B-24 gần như nguyên vẹn nằm gi�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 506.7 | 75.5% |
-| AI_VIDEO | 50.0 | 7.5% |
-| GRAPHIC | 63.4 | 9.5% |
-| ARCHIVE | 36.0 | 5.4% |
-| TEXT_BRAND | 14.8 | 2.2% |
+| AI_STILL | 935.3 | 80.1% |
+| AI_VIDEO | 90.0 | 7.7% |
+| GRAPHIC | 91.4 | 7.8% |
+| ARCHIVE | 36.0 | 3.1% |
+| TEXT_BRAND | 14.8 | 1.3% |
 
 ## Phải kiểm trước khi thu
 
+- Trang nhật ký của Ripslinger: chỉ dựa vào bản tổng hợp. Đọc bản chép đầy đủ trước khi khóa câu mô tả nội dung.
+- Mức 25 dặm và hai ngày là ước tính y khoa thời đó, theo nguồn A. V0.2 ghi 30 dặm, đã sửa.
+- Shelley mang giấy tờ của Ripslinger: theo nguồn A. Lý do (định đưa về cho gia đình) là suy đoán của tác giả bài báo, lời thu nói “most likely”.
+- Bản đồ lụa kết thúc cách ốc đảo Kufra 20 dặm, Kufra cách 130 dặm về phía nam: theo nguồn A.
+- Phép tính tốc độ dùng con số tròn 200 dặm một giờ, không phải tốc độ đo được.
+- Vết bánh xe: nguồn A ghi năm xe lớn đi về tây bắc, không rõ của ai và từ bao giờ.
 - Khoảng cách: A ghi 440 dặm tính từ Benghazi, D ghi từ Soluch. Lời thu ghi “more than four hundred miles”.
 - Cuộc gọi vô tuyến lúc nửa đêm và lời đáp: nguồn W và D nói Hatton gọi xin hướng. Chi tiết trạm định vị trả lời theo hướng ngược cần nguồn báo cáo Không quân trước khi đưa vào.
 - Nhật ký Toner: chỉ trích một câu đã có trong nguồn A. Các ngày khác thuật lại. Đối chiếu bản chụp nhật ký ở bảo tàng lục quân.

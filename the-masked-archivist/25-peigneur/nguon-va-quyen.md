@@ -10,6 +10,11 @@
 
 ## Điểm phải kiểm trước khi thu
 
+- Thang máy: nguồn E ghi bốn chuyến, xong lúc 9 giờ. Bản V0.2 ghi thang chở tám người, không khớp phép tính, đã bỏ.
+- Viator: nguồn E ghi hai cậu cháu kẹt lại trên bãi bùn, nguồn W ghi ông lái thuyền vào bờ. Kiểm lời kể gốc.
+- Khối muối và dầu tích tụ quanh nó: nguồn W ghi khối muối tạo bẫy giữ dầu. Tuổi và nguồn gốc biển cổ là kiến thức địa chất chung.
+- Vụ kiện, 260 triệu đô, và lời phản bác của Texaco và Wilson Brothers theo nguồn E. Giữ đủ cả hai bên.
+- Người được khen: W ghi Dundas, Gaddison, Johnson, Babin, Vice và La Salle.
 - Nguyên nhân: MSHA không xác định được chính thức. Luôn nói “most likely” khi nhắc tới mũi khoan chọc vào mỏ. Không quy lỗi cho công ty nào.
 - Số người dưới mỏ: W ghi 55, E dẫn báo chí ghi khoảng 50. Lời thu dùng 55 và ghi nguồn.
 - Chiều cao thác: W ghi 164 ft, E ghi hơn 150 ft. Lời thu dùng “more than a hundred and fifty feet”.

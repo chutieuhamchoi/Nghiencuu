@@ -9,9 +9,14 @@
 - D • JSTOR Daily, bài 2016 kèm ghi chú đính chính về sau. https://daily.jstor.org/juana-maria-blue-dolphins
 - T • NPS, hồ sơ Melquiades María, Fernando Librado và Aravio, đường truyền của bài Toki Toki. https://home.nps.gov/subjects/islandofthebluedolphins/fernando-librado.htm
 - W • ICT News, bốn từ được ghi lại và xác định liên hệ với Pechanga Band. https://ictnews.org/archive/island-of-the-blue-dolphins-woman-connected-to-pechanga-band-says-navy/?redir=1
+- B • National Park Service, dòng thời gian thế kỷ 19. Vụ tấn công 1814, tàu Peor es Nada, ba chuyến của Nidever, bài báo 1847 và 1880. https://www.nps.gov/subjects/islandofthebluedolphins/timeline-1800s.htm
+- K • PBS SoCal, lời kể của Nidever và Dittman. Con dao vòng sắt, bầy chó, một tháng ở trại, Santa Barbara. https://www.pbssocal.org/shows/california-coastal-trail/juana-maria-better-than-nothing-the-strange-tale-of-the-lone-woman-of-san-nicolas-island
 
 ## Điểm phải kiểm trước khi thu
 
+- NPS ghi nhóm Nidever lên đảo lần ba tháng 5/1853, nguồn khác ghi mùa thu. Lời thu chỉ nói 1853. Bà mất 19/10/1853.
+- Bầy chó và một tháng ở trại theo nguồn K. Suy luận về lũ chó và lời ra hiệu là của kịch bản, lời thu nói rõ chưa chứng minh được.
+- Thợ săn Alutiiq bị công ty lông thú trưng dụng theo nguồn B. Nhờ người am hiểu đọc lại cách diễn đạt.
 - Nguyên nhân người con mất: NPS ghi tai nạn thuyền, JSTOR ghi cá mập hoặc cá voi sát thủ, Schwartz nói “possibly”. Lời thu giữ cả hai và nói rõ chưa chắc.
 - Mức độ giao tiếp: Schwartz nói “in some degree”. Không viết là có người nói trôi chảy tiếng của bà.
 - Năm vụ thảm sát: G ghi 1814, D ghi 1811, S chỉ ghi khoảng 21 năm trước 1835. Lời thu nói “about twenty years before”.
