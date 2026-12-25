@@ -195,6 +195,14 @@
   },
   {
    "n": 2,
+   "open": "BGM-MYS-001",
+   "main": "BGM-INV-002",
+   "accent": "BGM-TEN-002",
+   "end": "BGM-RES-002",
+   "why": "Mười lăm phút đứng nhìn sân; chính sách không viết ra của bang; câu trả lời là số người bị dồn vào một chỗ."
+  },
+  {
+   "n": 3,
    "open": "BGM-INV-003",
    "main": "BGM-INV-002",
    "accent": "BGM-WON-003",
@@ -202,7 +210,7 @@
    "why": "Mở bằng lần đếm 4 giờ chiều; khoảng đất trống không hàng rào là điểm nhấn."
   },
   {
-   "n": 3,
+   "n": 4,
    "open": "BGM-TEN-001",
    "main": "BGM-INV-001",
    "accent": "BGM-TEN-002",
@@ -210,7 +218,7 @@
    "why": "Chuyến chuyển trại, báo cáo giám sát, lời kể của tù nhân và nhân viên."
   },
   {
-   "n": 4,
+   "n": 5,
    "open": "BGM-MYS-002",
    "main": "BGM-INV-002",
    "accent": "BGM-INV-001",
@@ -218,7 +226,7 @@
    "why": "Số liệu tuổi già nằm giữa, kết lắng."
   },
   {
-   "n": 5,
+   "n": 6,
    "open": "BGM-MYS-002",
    "main": "BGM-INV-002",
    "accent": "BGM-INV-003",
@@ -226,7 +234,7 @@
    "why": "Đồng hồ 8 giờ của chuyến đi dự tang lễ."
   },
   {
-   "n": 6,
+   "n": 7,
    "open": "BGM-INV-003",
    "main": "BGM-MYS-002",
    "accent": "BGM-WON-001",
@@ -234,7 +242,7 @@
    "why": "Đếm từng món đồ, rồi mở ký ức từ các tấm ảnh."
   },
   {
-   "n": 7,
+   "n": 8,
    "open": "BGM-MYS-001",
    "main": "BGM-MYS-002",
    "accent": "BGM-INV-003",
@@ -242,7 +250,7 @@
    "why": "Đảo giữa vịnh, nội quy cũ, lịch ngày theo giờ."
   },
   {
-   "n": 8,
+   "n": 9,
    "open": "BGM-MYS-001",
    "main": "BGM-INV-001",
    "accent": "BGM-WON-002",
@@ -250,7 +258,7 @@
    "why": "Cảnh giả định đặt người xem vào sân tù."
   },
   {
-   "n": 9,
+   "n": 10,
    "open": "BGM-TEN-001",
    "main": "BGM-INV-002",
    "accent": "BGM-TEN-002",
