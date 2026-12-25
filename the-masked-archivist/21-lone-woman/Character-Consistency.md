@@ -2,13 +2,13 @@
 
 ## C01 shot 1
 
-Hunters' boots stop beside a line of small bare footprints crossing pale sand • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+A woven basket is tipped over and bone tools and dark feathers spill across the sand • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C01 shot 2
 
-A hut of curved whale ribs and brush on a windy dune, a woman seen from behind working beside it • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+The same basket upright and neatly packed, small bare footprints around it • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
@@ -320,197 +320,239 @@ Native Californian woman always shown from behind, at a distance, or as hands on
 
 ## C29 shot 54
 
-Portrait of J. P. Harrington or page of field notes from Smithsonian National Anthropological Archives • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Several men around a beach fire at night, one leaning in to listen, faces in shadow • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C29 shot 55
 
-Rows of archive boxes on steel shelves, one box pulled halfway out • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+An 1850s street of adobe houses, a notebook-carrying man walking past an open door • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C30 shot 56
 
-Four-link chain diagram, The Lone Woman, Melquiades, Fernando Librado, Harrington's notes • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Portrait of J. P. Harrington or page of field notes from Smithsonian National Anthropological Archives • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C30 shot 57
 
-Portrait of Fernando Librado, National Park Service page, credit to be verified • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Rows of archive boxes on steel shelves, one box pulled halfway out • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C31 shot 58
 
-Several notebooks opened side by side on a long table, paper markers in each • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Four-link chain diagram, The Lone Woman, Melquiades, Fernando Librado, Harrington's notes • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C31 shot 59
 
-Hands slide one notebook beside another until two marked pages line up • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Portrait of Fernando Librado, National Park Service page, credit to be verified • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C31 shot 60
+## C32 shot 60
 
-A hand copying a line of notes from an old man speaking off frame • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Two slender bone needles lying on a square of dark cloth • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C32 shot 61
 
-A hand turns a notebook page and stops, a finger resting under one line • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+A piece of finely stitched dry grass held in old hands • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C32 shot 62
+## C33 shot 62
 
-The smaller set of footprints beside hers in the sand • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Several notebooks opened side by side on a long table, paper markers in each • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C33 shot 63
 
-A boy seen from behind crouches in dune grass watching a schooner offshore • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Hands slide one notebook beside another until two marked pages line up • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C33 shot 64
 
-A woman and a boy, small and distant, walking together along the tide line • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+A hand copying a line of notes from an old man speaking off frame • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C34 shot 65
 
-Two hands shape a height, then a wave, then fall open • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+A hand turns a notebook page and stops, a finger resting under one line • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C34 shot 66
 
-The same hands with dogs dozing on the sand just beyond them • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+The smaller set of footprints beside hers in the sand • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C34 shot 67
+## C35 shot 67
 
-A hunter from behind leaning in, trying to follow the signs • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Shelves of grey archive boxes, one pulled halfway out • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C35 shot 68
 
-Two fishing lines drying side by side on whale bone, evening light • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+A gloved hand lifts a folder of handwritten pages from a box into the light • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C35 shot 69
 
-Firelight inside the hut, two shadows on the wall • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Three desk lamps lit over three stacks of notes • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C36 shot 70
 
-Two worn places to sit on either side of a cold hearth inside the hut • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+A boy seen from behind crouches in dune grass watching a schooner offshore • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C36 shot 71
 
-A small bone fishhook beside a larger one on a flat stone • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+A woman and a boy, small and distant, walking together along the tide line • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C37 shot 72
 
-An empty reed-and-plank canoe rolls in a gentle swell, no person visible • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+Two hands shape a height, then a wave, then fall open • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
 ## C37 shot 73
 
+The same hands with dogs dozing on the sand just beyond them • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+
+Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+
+## C37 shot 74
+
+A hunter from behind leaning in, trying to follow the signs • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+
+Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+
+## C38 shot 75
+
+Two fishing lines drying side by side on whale bone, evening light • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+
+Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+
+## C38 shot 76
+
+Firelight inside the hut, two shadows on the wall • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+
+Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+
+## C39 shot 77
+
+Two worn places to sit on either side of a cold hearth inside the hut • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+
+Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+
+## C39 shot 78
+
+A small bone fishhook beside a larger one on a flat stone • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+
+Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+
+## C40 shot 79
+
+An empty reed-and-plank canoe rolls in a gentle swell, no person visible • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
+
+Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
+
+## C40 shot 80
+
 One fishing line on the whale bone, the second hook empty • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C38 shot 74
+## C41 shot 81
 
 The packed baskets at the waterline again, the hut small behind them • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C39 shot 75
+## C42 shot 82
 
 Adobe street in 1850s Los Angeles, families in doorways seen at a distance • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C39 shot 76
+## C42 shot 83
 
 Distance bar, Santa Barbara to Los Angeles, about 90 miles • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C40 shot 77
+## C43 shot 84
 
 Sand being brushed from the rim of a cave opening, tools beside it • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C40 shot 78
+## C43 shot 85
 
 Two weathered redwood boxes on a cliff ledge, closed • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C41 shot 79
+## C44 shot 86
 
 The cave mouth covered again, wind smoothing the sand • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C42 shot 80
+## C45 shot 87
 
 Children's handwritten letters spread across an office desk, words indistinct • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C42 shot 81
+## C45 shot 88
 
 World map with small points in California, Germany, India and Australia • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C42 shot 82
+## C45 shot 89
 
 The island on the horizon at sunrise, seen from the mainland shore • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C43 shot 83
+## C46 shot 90
 
 The open notebook beside the closed school paperback on one table • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C44 shot 84
+## C47 shot 91
 
 A wave slides up the sand toward two lines of footprints, one large and one small • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C44 shot 85
+## C47 shot 92
 
 The two lines of footprints continuing out of frame • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 
 Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather.
 
-## C45 shot 86
+## C48 shot 93
 
 The-Masked-Archivist-Official.png • Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853 • Low coastal sun through fog, muted gold and grey
 

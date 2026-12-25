@@ -18,7 +18,7 @@ But that answer opens up a much worse question. Lakes don't do that. Nobody had 
 
 [01:46 That night]
 
-Lake Nyos sits high in the hills of northwest Cameroon. It's small, about a mile across. It's very deep. And it fills the mouth of an old volcano. Below it, the valleys were green and full of life. Farmers, cattle herders, market towns. August is the rainy season. That evening, people cooked, ate, and went to bed.
+Lake Nyos sits high in the hills of northwest Cameroon. It's small, about a mile across. It's very deep. It fills the mouth of an old volcano. Below it, the valleys were green and full of life. Farmers, cattle herders, market towns. August is the rainy season. That evening, people cooked, ate, and went to bed.
 
 If you'd stood on the shore that afternoon, you wouldn't have noticed a thing. Blue water. A cliff on one side. No steam, no smell, no bubbles. The danger was seven hundred feet down, in the dark, and it had been building for years. Is there anything you'd have done differently? I don't think I would have.
 
@@ -48,7 +48,7 @@ He'd lived because of where he was lying, or how he was lying, or luck. Nobody c
 
 [PAUSE 1.5s]
 
-[05:57 The morning]
+[05:56 The morning]
 
 Up on the cliff, Che woke with the light and started down the hill. The first thing he noticed was the waterfall. There's a stream that spills out of the lake, and that morning it was dry. The second thing was the quiet. No birds. No insects. He said his knees began to shake. And then he heard a voice, calling his name.
 
@@ -66,11 +66,15 @@ By one estimate, the front of that cloud was moving at forty-five miles an hour.
 
 [PAUSE 1.5s]
 
-[07:49 Reading the clues]
+And then there were the people who just weren't home. Halima Suley's husband had gone to the town of Wum on business. A girl named Mercy Bih was twelve. She'd been away from the village, too. Twenty-six people in her family were gone when she came back. Some people lived because of a hill. Some lived because of an errand. How do you carry that around?
+
+[PAUSE 2s]
+
+[08:21 Reading the clues]
 
 When help arrived, nothing made sense. Survivors talked about a smell like gunpowder, or rotten eggs. Many had sores on their skin. So the first idea was obvious. A volcano. Hot, poisonous sulfur gas. It fit everything people had said.
 
-But look around the houses. If a hot, acid cloud had come through, what would you expect to find? Burned cloth. Scorched leaves. Eaten metal. They found none of it. So here's the puzzle. The witnesses smelled sulfur. And there was no sulfur. Were they wrong?
+But look around the houses. If a hot, acid cloud had come through, what would you expect to find? Burned cloth. Scorched leaves. Eaten metal. They found none of it. So here's the puzzle. The witnesses smelled sulfur. There was no sulfur. Were they wrong?
 
 [PAUSE 2s]
 
@@ -86,7 +90,7 @@ Then there was the color. The water at the bottom of the lake was full of dissol
 
 [PAUSE 1.5s]
 
-[09:55 A bottle of soda]
+[10:27 A bottle of soda]
 
 Take a bottle of soda. Unopened, it looks like water. No bubbles. The gas is in there, but the pressure keeps it dissolved. Now shake it, and open the cap.
 
@@ -100,11 +104,11 @@ You can see how strong that grip is. At the bottom of a lake like this, the pres
 
 [PAUSE 1.5s]
 
-So what opened the cap? Honestly, we don't know. Most geologists suspect a landslide. Rocks fall in, deep water gets pushed up, the pressure drops, bubbles form. And the bubbles drag up more deep water, which makes more bubbles. Others think it was a small volcanic burst on the lake floor, or cold rain sinking on one side. Some say it was so full that it didn't need a push.
+So what opened the cap? Honestly, we don't know. Most geologists suspect a landslide. Rocks fall in, deep water gets pushed up, the pressure drops, bubbles form. The bubbles drag up more deep water, which makes more bubbles. Others think it was a small volcanic burst on the lake floor, or cold rain sinking on one side. Some say it was so full that it didn't need a push.
 
 [PAUSE 1.5s]
 
-[11:42 The warning no one could read]
+[12:13 The warning no one could read]
 
 Now the part that's hard to hear. It had happened before. Two years earlier, less than a hundred miles away, thirty-seven people had died near another crater lake. Lake Monoun. One morning, on a road, in a low patch of mist. The deaths looked so strange that people suspected an attack.
 
@@ -118,7 +122,7 @@ Scientists went and studied it. They came to suspect the lake itself. But an exp
 
 [PAUSE 1.5s]
 
-The man they sent was a volcano expert, Haraldur Sigurdsson. He went looking for an eruption, and there hadn't been one. So he lowered a bottle into the deep water, sealed it, and pulled it up. And the lake answered him. The lid popped off. The water was so full of gas that it couldn't be kept in a bottle.
+The man they sent was a volcano expert, Haraldur Sigurdsson. He went looking for an eruption, and there hadn't been one. So he lowered a bottle into the deep water, sealed it, and pulled it up. The lake answered him. The lid popped off. The water was so full of gas that it couldn't be kept in a bottle.
 
 [PAUSE 2s]
 
@@ -126,13 +130,17 @@ He wrote it up. He said some lakes in this region might be loaded, and that it c
 
 [PAUSE 2s]
 
-[13:48 A pipe]
+[14:18 A pipe]
 
 After Nyos, they knew exactly what to be afraid of. Because the gas was still seeping in. The bottle was filling up again. So how do you empty a bomb like that without setting it off? The answer turned out to be almost laughably simple. A pipe.
 
 [PAUSE 1.5s]
 
 But first they had to agree on what had happened. In March of 1987, scientists met in Cameroon's capital to argue it out. One side said volcano. A burst from below, sudden, with little warning. The other side said lake. A slow leak, stored for years. It mattered. If it was the volcano, all you could do was run. If it was the lake, you could fix it.
+
+The scientists hadn't exactly packed for this. In Japan, a chemist named Minoru Kusakabe was woken up at one in the morning by a phone call asking him to leave right away. Some of them landed in Cameroon with a briefcase and one change of clothes. They came from many countries. They were walking into the biggest mystery any of them would ever work on, in their city shoes.
+
+[PAUSE 1.5s]
 
 Among the scientists who flew in was a young American, George Kling. He'd been to Lake Nyos the year before. He'd taken some samples from the shore and seen nothing unusual. A local man had guided him around. When Kling came back, he learned that his guide was dead. After that, this wasn't just an interesting lake.
 
@@ -158,6 +166,12 @@ Two more pipes followed. By 2019, one was judged to be enough to keep the lake s
 
 [PAUSE 1.5s]
 
+And do the arithmetic on that first pipe. It let out something like fifty-five hundred tons of gas a year. That sounds like a lot. At that rate, they figured, one pipe would need more than thirty years. You can't hurry it. That's the strange thing about this rescue. The lake killed all those people in one night. Making it safe is the work of a whole generation.
+
+[PAUSE 1.5s]
+
+[19:14 The man who watches the water]
+
 At Monoun, before the machines went in, the elders held a ceremony. It lasted four hours. There were prayers from more than one religion, and a feast. One old man told the engineers, more or less, that machines can let you down, so go slowly. They also got something that had never existed before 1984. A gas detector, running on sunlight, with a siren on it.
 
 [PAUSE 1.5s]
@@ -166,7 +180,7 @@ Ephriam Che took in his uncle's seven children. That made eleven around the tabl
 
 [PAUSE 2.5s]
 
-And that other question. How many more lakes like this are there? In Africa, we know of three that hold this kind of gas at depth. Monoun. Nyos. And Lake Kivu, between Rwanda and the Congo. Kivu is about two thousand times bigger than Nyos. Around two million people live beside it. Nobody can say it's about to do anything. But this time, somebody's watching.
+That other question. How many more lakes like this are there? In Africa, we know of three that hold this kind of gas at depth. Monoun. Nyos. And Lake Kivu, between Rwanda and the Congo. Kivu is about two thousand times bigger than Nyos. Around two million people live beside it. Nobody can say it's about to do anything. But this time, somebody's watching.
 
 [PAUSE 1.5s]
 

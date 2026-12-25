@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 22 • Star Dust • V0.3
+# The Masked Archivist • Tập 22 • Star Dust • V0.4
 
 **The Plane Said It Would Land in 4 Minutes. It Took 51 Years to Find.**
 
@@ -6,7 +6,7 @@ Thumbnail • 4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa 
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2472 từ EN • 20:08 dự kiến • 6 chương • 47 cue • 308 mục SRT • 89 cảnh
+2681 từ EN • 21:50 dự kiến • 8 chương • 50 cue • 335 mục SRT • 96 cảnh
 
 **Câu hỏi trung tâm:** Phi hành đoàn Star Dust báo sắp hạ cánh. Vậy vì sao máy bay lại nằm trong sông băng phía bên kia dãy núi, và vì sao không ai tìm thấy?
 
@@ -27,14 +27,16 @@ Thumbnail • 4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa 
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 955.5 | 79.0% |
-| AI_VIDEO | 85.0 | 7.0% |
-| GRAPHIC | 126.8 | 10.5% |
-| ARCHIVE | 26.9 | 2.2% |
-| TEXT_BRAND | 14.8 | 1.2% |
+| AI_STILL | 1043.4 | 79.6% |
+| AI_VIDEO | 85.0 | 6.5% |
+| GRAPHIC | 140.8 | 10.7% |
+| ARCHIVE | 26.9 | 2.1% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Dự báo gió trong đèo: 33 knot hướng tây nam (nguồn O), khoảng 38 dặm một giờ. Gió ước tính về sau khoảng 100 dặm một giờ (nguồn V). Hai số ở độ cao và cách đo khác nhau, nhờ người am hiểu khí tượng kiểm câu “about a third”.
+- Báo cáo 1947 nói đây là chuyến vượt Andes đầu tiên cơ trưởng Cook làm chỉ huy và ông không nên đi đường thẳng. Điều tra Argentina năm 2000 minh oan. Giữ cả hai.
 - Nguồn chính của tập là bản tổng hợp. Trước khi thu cần đối chiếu báo cáo Bộ Hàng không Anh 1948 và báo cáo Argentina 2000.
 - Giờ phát tin: 17:41 giờ địa phương, dự kiến hạ cánh 17:45. Lời thu dùng “four minutes”.
 - Kết luận chính thức của Argentina năm 2000 nhấn vào bão tuyết và mây dày. Dòng xiết trên cao là cách giải thích được chấp nhận rộng nhưng vẫn là suy luận.

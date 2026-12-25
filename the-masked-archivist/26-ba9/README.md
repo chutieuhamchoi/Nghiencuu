@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 26 • Speedbird 9 • V0.3
+# The Masked Archivist • Tập 26 • Speedbird 9 • V0.4
 
 **Why Did All Four Engines Stop at Once?**
 
@@ -6,7 +6,7 @@ Thumbnail • 4 ENGINES OUT • Máy bay 747 trong đêm, viền cánh phát sá
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2443 từ EN • 19:56 dự kiến • 6 chương • 44 cue • 298 mục SRT • 85 cảnh
+2664 từ EN • 21:43 dự kiến • 7 chương • 47 cue • 323 mục SRT • 94 cảnh
 
 **Câu hỏi trung tâm:** Vì sao cả bốn động cơ của một chiếc 747 cùng tắt giữa đêm quang mây trên Ấn Độ Dương, rồi lại nổ máy trở lại?
 
@@ -27,14 +27,17 @@ Thumbnail • 4 ENGINES OUT • Máy bay 747 trong đêm, viền cánh phát sá
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 962.2 | 80.4% |
-| AI_VIDEO | 85.0 | 7.1% |
-| GRAPHIC | 134.2 | 11.2% |
+| AI_STILL | 1050.7 | 80.6% |
+| AI_VIDEO | 90.0 | 6.9% |
+| GRAPHIC | 148.2 | 11.4% |
 | ARCHIVE | 0.0 | 0.0% |
-| TEXT_BRAND | 14.8 | 1.2% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Tốc độ hạ trung bình 1.500 feet mỗi phút tính từ 24.600 feet trong 16 phút (nguồn L). Nguồn C ghi 13 phút, nguồn R ghi 15. So sánh với máy bay hạ độ cao bình thường là kiến thức chung, cần phi công kiểm.
+- Số người chết ở Galunggung khác nhau giữa các nguồn, lời thu không nêu.
+- Chuyến Singapore Airlines: UPI ghi rơi hơn một dặm, ba trong bốn động cơ tắt, hạ cánh an toàn.
 - Núi lửa Eyjafjallajökull tháng 4/2010 là kiến thức chung, thêm nguồn trước khi khóa. Lời thu không nêu tên núi.
 - Thứ tự hỏng (4, 2, 3 rồi 1), hai đồng hồ 320 và 270 knot, không thả càng, thiếu đường trượt hạ cánh ở đường băng 24, động cơ 4 ít hỏng nhất: theo nguồn C.
 - Thời gian không có động cơ: nguồn C ghi khoảng 13 phút, nguồn R ghi khoảng 15 phút. Lời thu nói “around thirteen minutes”.

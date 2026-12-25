@@ -8,9 +8,12 @@
 - K • Sky Daily News, “Star Dust and STENDEC”. Sông băng vận chuyển và nhả xác máy bay. https://skydailynews.com/aviation-mysteries/star-dust-stendec
 - V • PBS NOVA, “Vanished!”, bản lời phim. Hành khách, thân nhân, cuộc tìm kiếm 1947, đoàn quân đội 2000, sông băng, bản đồ thời tiết. https://www.pbs.org/wgbh/nova/transcripts/2802vanished.html
 - R • Wikipedia, “BSAA Star Tiger disappearance” và Star Ariel. https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance
+- O • Báo cáo tai nạn chính thức của Anh, 22/12/1947, trang 3, bản đăng trên PBS NOVA. Kinh nghiệm phi hành đoàn, dự báo thời tiết, kết luận. https://www.pbs.org/wgbh/nova/vanished/sten_report3.html
 
 ## Điểm phải kiểm trước khi thu
 
+- Dự báo gió trong đèo: 33 knot hướng tây nam (nguồn O), khoảng 38 dặm một giờ. Gió ước tính về sau khoảng 100 dặm một giờ (nguồn V). Hai số ở độ cao và cách đo khác nhau, nhờ người am hiểu khí tượng kiểm câu “about a third”.
+- Báo cáo 1947 nói đây là chuyến vượt Andes đầu tiên cơ trưởng Cook làm chỉ huy và ông không nên đi đường thẳng. Điều tra Argentina năm 2000 minh oan. Giữ cả hai.
 - Nguồn chính của tập là bản tổng hợp. Trước khi thu cần đối chiếu báo cáo Bộ Hàng không Anh 1948 và báo cáo Argentina 2000.
 - Giờ phát tin: 17:41 giờ địa phương, dự kiến hạ cánh 17:45. Lời thu dùng “four minutes”.
 - Kết luận chính thức của Argentina năm 2000 nhấn vào bão tuyết và mây dày. Dòng xiết trên cao là cách giải thích được chấp nhận rộng nhưng vẫn là suy luận.

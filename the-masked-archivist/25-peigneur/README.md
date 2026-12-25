@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 25 • Lake Peigneur • V0.3
+# The Masked Archivist • Tập 25 • Lake Peigneur • V0.4
 
 **How Did a 14-Inch Hole Swallow an Entire Lake?**
 
@@ -6,7 +6,7 @@ Thumbnail • THE LAKE IS GONE • Một ống khói gạch nhô lên giữa m�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2382 từ EN • 19:23 dự kiến • 6 chương • 43 cue • 272 mục SRT • 84 cảnh
+2719 từ EN • 22:05 dự kiến • 7 chương • 47 cue • 306 mục SRT • 97 cảnh
 
 **Câu hỏi trung tâm:** Một mũi khoan rộng 14 inch đã làm cả hồ Peigneur biến mất như thế nào, và làm sao 55 người dưới mỏ đều sống sót?
 
@@ -27,14 +27,17 @@ Thumbnail • THE LAKE IS GONE • Một ống khói gạch nhô lên giữa m�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 914.7 | 78.6% |
-| AI_VIDEO | 85.0 | 7.3% |
-| GRAPHIC | 103.0 | 8.9% |
-| ARCHIVE | 46.1 | 4.0% |
-| TEXT_BRAND | 14.8 | 1.3% |
+| AI_STILL | 1064.7 | 80.3% |
+| AI_VIDEO | 90.0 | 6.8% |
+| GRAPHIC | 110.0 | 8.3% |
+| ARCHIVE | 46.1 | 3.5% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Nhân chứng trên ban công căn nhà: chỉ là bình luận của người con trên trang D. Liên hệ gia đình hoặc bỏ cảnh này.
+- Viator buộc thuyền vào cây rồi được cảnh sát bang đón: nguồn F, lời ông kể. V0.3 bỏ chi tiết này, nay khôi phục.
+- Vị trí lỗ được ước tính ở phần đã đào của tầng 1.300 feet: nguồn W. MSHA vẫn không kết luận lỗi thuộc bên nào.
 - Thang máy: nguồn E ghi bốn chuyến, xong lúc 9 giờ. Bản V0.2 ghi thang chở tám người, không khớp phép tính, đã bỏ.
 - Viator: nguồn E ghi hai cậu cháu kẹt lại trên bãi bùn, nguồn W ghi ông lái thuyền vào bờ. Kiểm lời kể gốc.
 - Khối muối và dầu tích tụ quanh nó: nguồn W ghi khối muối tạo bẫy giữ dầu. Tuổi và nguồn gốc biển cổ là kiến thức địa chất chung.

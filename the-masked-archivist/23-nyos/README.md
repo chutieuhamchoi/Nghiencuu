@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 23 • Lake Nyos • V0.3
+# The Masked Archivist • Tập 23 • Lake Nyos • V0.4
 
 **How Did a Lake Kill 1,746 People Without a Flood?**
 
@@ -6,7 +6,7 @@ Thumbnail • THE LAKE TURNED RED • Mặt hồ đỏ nâu tĩnh lặng giữa 
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2422 từ EN • 19:49 dự kiến • 7 chương • 45 cue • 288 mục SRT • 82 cảnh
+2620 từ EN • 21:25 dự kiến • 8 chương • 48 cue • 311 mục SRT • 89 cảnh
 
 **Câu hỏi trung tâm:** Hồ Nyos đã giết 1.746 người trong một đêm như thế nào khi không có lũ, không lửa, không dấu thương tích?
 
@@ -27,14 +27,16 @@ Thumbnail • THE LAKE TURNED RED • Mặt hồ đỏ nâu tĩnh lặng giữa 
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 970.0 | 81.5% |
-| AI_VIDEO | 85.0 | 7.1% |
-| GRAPHIC | 119.8 | 10.1% |
+| AI_STILL | 1059.4 | 82.4% |
+| AI_VIDEO | 85.0 | 6.6% |
+| GRAPHIC | 126.8 | 9.9% |
 | ARCHIVE | 0.0 | 0.0% |
-| TEXT_BRAND | 14.8 | 1.2% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Mercy Bih, 12 tuổi khi mất 26 người thân, và các nhà khoa học tới với một chiếc cặp: nguồn C. Chi tiết tiền hàng được hoàn lại không dùng vì nguồn kể ngắn, dễ hiểu sai.
+- Một ống lấy khoảng 5.500 tấn khí mỗi năm, ước hơn 30 năm: số liệu lúc bài báo, trước khi có thêm hai ống năm 2011. Nguồn W ghi năm 2019 một ống đủ duy trì mà không cần điện.
 - Che và Suley: lời kể theo nguồn C. Giữ kín đáo. Không dùng chi tiết bà xé áo, không nhắc các ca tự vẫn sau thảm họa.
 - Che thấy sương trắng, trong khi khí CO2 không màu. Lời thu giải thích là hơi nước bị cuốn theo, cần xác nhận với nguồn khoa học.
 - Số bò 40 và năm người con mới là tại thời điểm bài báo, hiện đã cũ. Lời thu nói “years later”.

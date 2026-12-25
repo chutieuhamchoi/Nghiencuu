@@ -1,13 +1,13 @@
 # AI still prompts
 
 ## P01 • C01
-Realistic editorial still. A hut of curved whale ribs and brush on a windy dune, a woman seen from behind working beside it. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+Realistic editorial still. The same basket upright and neatly packed, small bare footprints around it. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
 Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
-Fallback • Labeled pencil storyboard of the same scene • A hut of curved whale ribs and brush on a windy dune, a woman seen from behind working beside it
+Fallback • Labeled pencil storyboard of the same scene • The same basket upright and neatly packed, small bare footprints around it
 
 ## P02 • C02
 Realistic editorial still. A dress of iridescent green-black cormorant feathers laid flat, sunlight moving over it. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
@@ -343,190 +343,244 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 Fallback • Labeled pencil storyboard of the same scene • An old wooden table with four blank paper slips and a cooling cup, evening light
 
 ## P39 • C29
-Realistic editorial still. Rows of archive boxes on steel shelves, one box pulled halfway out. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+Realistic editorial still. Several men around a beach fire at night, one leaning in to listen, faces in shadow. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Several men around a beach fire at night, one leaning in to listen, faces in shadow
+
+## P40 • C29
+Realistic editorial still. An 1850s street of adobe houses, a notebook-carrying man walking past an open door. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
 Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
+Fallback • Labeled pencil storyboard of the same scene • An 1850s street of adobe houses, a notebook-carrying man walking past an open door
+
+## P41 • C30
+Realistic editorial still. Rows of archive boxes on steel shelves, one box pulled halfway out. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
 Fallback • Labeled pencil storyboard of the same scene • Rows of archive boxes on steel shelves, one box pulled halfway out
 
-## P40 • C31
+## P42 • C32
+Realistic editorial still. Two slender bone needles lying on a square of dark cloth. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Two slender bone needles lying on a square of dark cloth
+
+## P43 • C32
+Realistic editorial still. A piece of finely stitched dry grass held in old hands. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A piece of finely stitched dry grass held in old hands
+
+## P44 • C33
 Realistic editorial still. Several notebooks opened side by side on a long table, paper markers in each. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Several notebooks opened side by side on a long table, paper markers in each
 
-## P41 • C31
+## P45 • C33
 Realistic editorial still. A hand copying a line of notes from an old man speaking off frame. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A hand copying a line of notes from an old man speaking off frame
 
-## P42 • C32
+## P46 • C34
 Realistic editorial still. The smaller set of footprints beside hers in the sand. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The smaller set of footprints beside hers in the sand
 
-## P43 • C33
-Realistic editorial still. A woman and a boy, small and distant, walking together along the tide line. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P47 • C35
+Realistic editorial still. Shelves of grey archive boxes, one pulled halfway out. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
 Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Shelves of grey archive boxes, one pulled halfway out
+
+## P48 • C35
+Realistic editorial still. Three desk lamps lit over three stacks of notes. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Three desk lamps lit over three stacks of notes
+
+## P49 • C36
+Realistic editorial still. A woman and a boy, small and distant, walking together along the tide line. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A woman and a boy, small and distant, walking together along the tide line
 
-## P44 • C34
-Realistic editorial still. The same hands with dogs dozing on the sand just beyond them. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P50 • C37
+Realistic editorial still. The same hands with dogs dozing on the sand just beyond them. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The same hands with dogs dozing on the sand just beyond them
 
-## P45 • C34
-Realistic editorial still. A hunter from behind leaning in, trying to follow the signs. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P51 • C37
+Realistic editorial still. A hunter from behind leaning in, trying to follow the signs. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A hunter from behind leaning in, trying to follow the signs
 
-## P46 • C35
-Realistic editorial still. Two fishing lines drying side by side on whale bone, evening light. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P52 • C38
+Realistic editorial still. Two fishing lines drying side by side on whale bone, evening light. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Two fishing lines drying side by side on whale bone, evening light
 
-## P47 • C35
-Realistic editorial still. Firelight inside the hut, two shadows on the wall. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P53 • C38
+Realistic editorial still. Firelight inside the hut, two shadows on the wall. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Firelight inside the hut, two shadows on the wall
 
-## P48 • C36
-Realistic editorial still. Two worn places to sit on either side of a cold hearth inside the hut. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P54 • C39
+Realistic editorial still. Two worn places to sit on either side of a cold hearth inside the hut. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Two worn places to sit on either side of a cold hearth inside the hut
 
-## P49 • C36
-Realistic editorial still. A small bone fishhook beside a larger one on a flat stone. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P55 • C39
+Realistic editorial still. A small bone fishhook beside a larger one on a flat stone. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A small bone fishhook beside a larger one on a flat stone
 
-## P50 • C37
-Realistic editorial still. One fishing line on the whale bone, the second hook empty. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P56 • C40
+Realistic editorial still. One fishing line on the whale bone, the second hook empty. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • One fishing line on the whale bone, the second hook empty
 
-## P51 • C38
-Realistic editorial still. The packed baskets at the waterline again, the hut small behind them. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P57 • C41
+Realistic editorial still. The packed baskets at the waterline again, the hut small behind them. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The packed baskets at the waterline again, the hut small behind them
 
-## P52 • C39
-Realistic editorial still. Adobe street in 1850s Los Angeles, families in doorways seen at a distance. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P58 • C42
+Realistic editorial still. Adobe street in 1850s Los Angeles, families in doorways seen at a distance. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Adobe street in 1850s Los Angeles, families in doorways seen at a distance
 
-## P53 • C40
-Realistic editorial still. Sand being brushed from the rim of a cave opening, tools beside it. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Sand being brushed from the rim of a cave opening, tools beside it
-
-## P54 • C40
-Realistic editorial still. Two weathered redwood boxes on a cliff ledge, closed. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P59 • C43
+Realistic editorial still. Sand being brushed from the rim of a cave opening, tools beside it. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
 Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
-Fallback • Labeled pencil storyboard of the same scene • Two weathered redwood boxes on a cliff ledge, closed
+Fallback • Labeled pencil storyboard of the same scene • Sand being brushed from the rim of a cave opening, tools beside it
 
-## P55 • C41
-Realistic editorial still. The cave mouth covered again, wind smoothing the sand. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P60 • C43
+Realistic editorial still. Two weathered redwood boxes on a cliff ledge, closed. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
 Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Two weathered redwood boxes on a cliff ledge, closed
+
+## P61 • C44
+Realistic editorial still. The cave mouth covered again, wind smoothing the sand. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The cave mouth covered again, wind smoothing the sand
 
-## P56 • C42
-Realistic editorial still. Children's handwritten letters spread across an office desk, words indistinct. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P62 • C45
+Realistic editorial still. Children's handwritten letters spread across an office desk, words indistinct. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Children's handwritten letters spread across an office desk, words indistinct
 
-## P57 • C42
-Realistic editorial still. The island on the horizon at sunrise, seen from the mainland shore. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
-
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • The island on the horizon at sunrise, seen from the mainland shore
-
-## P58 • C43
-Realistic editorial still. The open notebook beside the closed school paperback on one table. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. High three-quarter angle, detail inset. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P63 • C45
+Realistic editorial still. The island on the horizon at sunrise, seen from the mainland shore. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
 Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
-Fallback • Labeled pencil storyboard of the same scene • The open notebook beside the closed school paperback on one table
+Fallback • Labeled pencil storyboard of the same scene • The island on the horizon at sunrise, seen from the mainland shore
 
-## P59 • C44
-Realistic editorial still. The two lines of footprints continuing out of frame. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Eye-level medium shot, 35 mm look. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+## P64 • C46
+Realistic editorial still. The open notebook beside the closed school paperback on one table. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Low side angle, shallow foreground. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
 
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • The open notebook beside the closed school paperback on one table
+
+## P65 • C47
+Realistic editorial still. The two lines of footprints continuing out of frame. Windswept treeless Channel Island off southern California, sand dunes, low scrub, grey Pacific, 1835 to 1853. Over-the-shoulder view toward the subject. Low coastal sun through fog, muted gold and grey. Native Californian woman always shown from behind, at a distance, or as hands only. No invented facial portrait. No feathers in hair, no generic costume. Respectful, practical activity. Hunters in 1850s wool and leather. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no war paint, no generic tribal costume, no face close-up of the Lone Woman, no skeletons or burials, no gore, no palm trees
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The two lines of footprints continuing out of frame

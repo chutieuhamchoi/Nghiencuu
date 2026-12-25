@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 28 • Lady Be Good • V0.3
+# The Masked Archivist • Tập 28 • Lady Be Good • V0.4
 
 **Their Bomber Landed Without Them. Then the Desert Kept Them for 17 Years.**
 
@@ -6,7 +6,7 @@ Thumbnail • NOBODY INSIDE • Chiếc B-24 gần như nguyên vẹn nằm gi�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2388 từ EN • 19:27 dự kiến • 6 chương • 41 cue • 285 mục SRT • 87 cảnh
+2670 từ EN • 21:44 dự kiến • 6 chương • 45 cue • 317 mục SRT • 96 cảnh
 
 **Câu hỏi trung tâm:** Phi hành đoàn Lady Be Good đã đi đâu, và vì sao họ nhảy dù xuống sa mạc mà cứ tưởng mình ở gần biển?
 
@@ -27,14 +27,18 @@ Thumbnail • NOBODY INSIDE • Chiếc B-24 gần như nguyên vẹn nằm gi�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 935.3 | 80.1% |
-| AI_VIDEO | 90.0 | 7.7% |
-| GRAPHIC | 91.4 | 7.8% |
-| ARCHIVE | 36.0 | 3.1% |
-| TEXT_BRAND | 14.8 | 1.3% |
+| AI_STILL | 1073.4 | 82.3% |
+| AI_VIDEO | 90.0 | 6.9% |
+| GRAPHIC | 91.4 | 7.0% |
+| ARCHIVE | 35.0 | 2.7% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Nguồn U (Lưu trữ Quốc gia) ghi báo tin tháng 11/1958, căn cứ Wheelus không có hồ sơ về máy bay mất tích, Gordon Bowerman gửi tên phi hành đoàn. Nguồn A ghi thấy từ trên không tháng 5/1958. Lời thu khớp cả hai.
+- Trích nhật ký: “Got lost returning, out of gas, jumped” theo nguồn U. Mỗi nguồn chỉ trích một câu.
+- Nguồn U ghi vị trí Shelley và Ripslinger khác nguồn A. Lời thu theo A. Cần hồ sơ Operation Climax.
+- Cửa kính màu từ nhà nguyện Wheelus nay ở Bảo tàng Không quân: nguồn U. Kiểm có đang trưng bày không.
 - Trang nhật ký của Ripslinger: chỉ dựa vào bản tổng hợp. Đọc bản chép đầy đủ trước khi khóa câu mô tả nội dung.
 - Mức 25 dặm và hai ngày là ước tính y khoa thời đó, theo nguồn A. V0.2 ghi 30 dặm, đã sửa.
 - Shelley mang giấy tờ của Ripslinger: theo nguồn A. Lý do (định đưa về cho gia đình) là suy đoán của tác giả bài báo, lời thu nói “most likely”.

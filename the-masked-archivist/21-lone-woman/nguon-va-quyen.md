@@ -14,6 +14,9 @@
 
 ## Điểm phải kiểm trước khi thu
 
+- Kim xương và miếng cỏ khâu: nguồn T (NPS, trang Fernando Librado) ghi Librado có được các vật này. Tìm xem hiện vật nay ở đâu.
+- Phép tính tuổi người con là ví dụ, không phải số liệu. Nguồn chỉ nói “some years”.
+- Người Chumash trong nhóm Nidever: nguồn B. Melquiades nghe bà hát năm 1853: nguồn T.
 - NPS ghi nhóm Nidever lên đảo lần ba tháng 5/1853, nguồn khác ghi mùa thu. Lời thu chỉ nói 1853. Bà mất 19/10/1853.
 - Bầy chó và một tháng ở trại theo nguồn K. Suy luận về lũ chó và lời ra hiệu là của kịch bản, lời thu nói rõ chưa chứng minh được.
 - Thợ săn Alutiiq bị công ty lông thú trưng dụng theo nguồn B. Nhờ người am hiểu đọc lại cách diễn đạt.

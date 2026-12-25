@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 29 • Kola • V0.3
+# The Masked Archivist • Tập 29 • Kola • V0.4
 
 **Why Did They Seal the Deepest Hole on Earth?**
 
@@ -6,7 +6,7 @@ Thumbnail • 7.6 MILES DOWN • Một nắp thép gỉ nhỏ bằng chiếc đ�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2414 từ EN • 19:34 dự kiến • 6 chương • 41 cue • 280 mục SRT • 92 cảnh
+2707 từ EN • 21:55 dự kiến • 6 chương • 45 cue • 312 mục SRT • 103 cảnh
 
 **Câu hỏi trung tâm:** Vì sao Liên Xô dừng khoan ở độ sâu 12.262 mét, và cái hố ấy đã tìm thấy gì khiến các nhà địa chất phải sửa bản đồ lòng đất?
 
@@ -27,14 +27,18 @@ Thumbnail • 7.6 MILES DOWN • Một nắp thép gỉ nhỏ bằng chiếc đ�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 899.3 | 76.6% |
-| AI_VIDEO | 75.0 | 6.4% |
-| GRAPHIC | 185.6 | 15.8% |
+| AI_STILL | 1022.6 | 77.7% |
+| AI_VIDEO | 85.0 | 6.5% |
+| GRAPHIC | 193.5 | 14.7% |
 | ARCHIVE | 0.0 | 0.0% |
-| TEXT_BRAND | 14.8 | 1.3% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Mốc 15.000 m hứa với Khrushchev: lời Sergei Nestrenko trong nguồn N. Khrushchev rời chức năm 1964, trước khi khoan.
+- Nguồn W ghi kế hoạch đầu là 7.000 m rồi nâng lên. Lời thu nói “the first rig was only good for seven thousand”.
+- Vực Mariana sâu gần 11 km, khoảng 36.000 feet.
+- Kho mẫu lõi: nguồn H ghi Harms đã xem. Xác nhận hiện còn mở và ở đâu.
 - Độ sâu lúc gãy ống: nguồn N ghi khoảng 39.521 ft vào tháng 8/1984, nguồn W ghi 12.066 m lúc gãy. Lời thu chỉ nói “past thirty-nine thousand feet”.
 - Khoan dừng: N ghi 1992, W ghi nhánh cuối năm 1994 và đóng năm 1995. Lời thu tách riêng hai mốc.
 - Nguồn nước: N ghi nước sinh ra từ khoáng vật và phản ứng với đá giàu sắt, W ghi nước thấm qua granit. Lời thu theo N, cần bài khoa học.

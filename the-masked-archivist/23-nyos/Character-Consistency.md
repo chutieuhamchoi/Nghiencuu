@@ -206,287 +206,329 @@ A steep footpath climbing out of a village toward stars • Green volcanic highl
 
 ## C19 shot 35
 
+A dirt road into a green valley at morning, a basket set down in the middle of it • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C19 shot 36
+
+A market town street with a few closed stalls • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C20 shot 37
+
 Investigators in 1980s field gear step out of a truck and look over a silent valley, masks in hand • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C20 shot 36
-
-Untouched clothing on a line, green leaves, a clean metal pot outside a home • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C21 shot 37
-
-Outline of a head, CO₂ molecules reach the nose, false labels “gunpowder” and “eggs” light up • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C21 shot 38
 
-A doctor's hand writing notes beside a hospital bed, patient not shown • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Untouched clothing on a line, green leaves, a clean metal pot outside a home • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C22 shot 39
 
-A woven sleeping mat on a packed-earth floor with the shape of someone pressed into it, empty • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Outline of a head, CO₂ molecules reach the nose, false labels “gunpowder” and “eggs” light up • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C22 shot 40
 
-A clinic table with rolled bandages and a notebook, no patient in frame • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A doctor's hand writing notes beside a hospital bed, patient not shown • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C23 shot 41
 
-Clear grey water in a glass jar slowly turns rust-orange as air reaches it • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A woven sleeping mat on a packed-earth floor with the shape of someone pressed into it, empty • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C23 shot 42
 
-The red lake close to shore, rust staining the rocks • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A clinic table with rolled bandages and a notebook, no patient in frame • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C24 shot 43
 
-A hand twists the cap of a clear soda bottle and foam races up the neck • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Clear grey water in a glass jar slowly turns rust-orange as air reaches it • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C24 shot 44
 
-A hand twists the cap of a clear soda bottle and foam races up the neck Held aftermath, no action • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+The red lake close to shore, rust staining the rocks • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C25 shot 45
 
-Cross-section of the deep lake, CO₂ dots enter from below and collect in the bottom layer year by year under stacked pressure arrows • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A hand twists the cap of a clear soda bottle and foam races up the neck • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C25 shot 46
 
-Deep dark water below a sunlit surface, seen from underwater • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A hand twists the cap of a clear soda bottle and foam races up the neck Held aftermath, no action • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C26 shot 47
 
-A clear bottle lowered into dark water, a few bubbles inside it shrink and vanish • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Cross-section of the deep lake, CO₂ dots enter from below and collect in the bottom layer year by year under stacked pressure arrows • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C26 shot 48
 
-Perfectly clear water in a sealed sampling flask against a black background • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Deep dark water below a sunlit surface, seen from underwater • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C27 shot 49
 
-A rockfall drops from a cliff into the dark lake and the surface domes upward • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A clear bottle lowered into dark water, a few bubbles inside it shrink and vanish • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C27 shot 50
 
-Chain reaction loop, deep water rises, bubbles form, bubbles pull up more deep water • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Perfectly clear water in a sealed sampling flask against a black background • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C27 shot 51
+## C28 shot 51
 
-The cliff above the lake with a fresh pale scar in the rock • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A rockfall drops from a cliff into the dark lake and the surface domes upward • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C28 shot 52
 
-A dirt road dipping into a hollow filled with low white mist at dawn, no people • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Chain reaction loop, deep water rises, bubbles form, bubbles pull up more deep water • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C29 shot 53
+## C28 shot 53
 
-A pickup truck stopped at an angle on a dirt road in thin morning mist, door open, nobody inside • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+The cliff above the lake with a fresh pale scar in the rock • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C29 shot 54
 
-A bicycle wheel turns slowly through low white mist on a dirt road • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A dirt road dipping into a hollow filled with low white mist at dawn, no people • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C29 shot 55
+## C30 shot 55
 
-A dashboard with the key still turned on and the needles at rest • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A pickup truck stopped at an angle on a dirt road in thin morning mist, door open, nobody inside • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C30 shot 56
 
-A scientific report lying on a desk beside a wall calendar, text indistinct • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A bicycle wheel turns slowly through low white mist on a dirt road • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C31 shot 57
+## C30 shot 57
 
-The cap of a glass sampling bottle pops off and water foams over the rim • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A dashboard with the key still turned on and the needles at rest • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C31 shot 58
 
-A small boat on a still dark lake, a rope going straight down over the side • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A scientific report lying on a desk beside a wall calendar, text indistinct • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C32 shot 59
 
+The cap of a glass sampling bottle pops off and water foams over the rim • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C32 shot 60
+
+A small boat on a still dark lake, a rope going straight down over the side • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C33 shot 61
+
 A typed manuscript in a returned envelope on a desk, lake photographs clipped to it, text indistinct • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C33 shot 60
-
-Engineers on a raft lowering a long pipe into the center of the lake • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C34 shot 61
-
-A 1980s conference room with maps of a crater lake pinned to a board, chairs from behind • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C34 shot 62
 
-Two columns, volcano with the single word run, lake with the single word fix • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Engineers on a raft lowering a long pipe into the center of the lake • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C35 shot 63
 
-Sample bottles in a canvas bag beside a lakeshore footprint • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A 1980s conference room with maps of a crater lake pinned to a board, chairs from behind • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C35 shot 64
 
-A walking stick leaning against a rock beside the lake path, nobody near it • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Two columns, volcano with the single word run, lake with the single word fix • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C36 shot 65
 
-A blackboard with four rough sketches, three of them crossed out, writing indistinct • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A bedside telephone glowing in a dark room, clock hands at one • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C36 shot 66
 
-Three options struck through, bomb, lime, tunnel, a thin vertical pipe left • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A leather briefcase on red mud beside a field tent • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C37 shot 67
+## C36 shot 67
 
-A tall white fountain rises from a raft in the middle of the lake, spray drifting • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Researchers from behind on a crater rim, looking down at a red lake • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C37 shot 68
 
-Pipe cross-section, bubbles growing as water rises, flow arrow self-sustaining • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Sample bottles in a canvas bag beside a lakeshore footprint • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C38 shot 69
+## C37 shot 69
 
-A small raft with a coil of pipe on a wide still lake, crew from behind • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A walking stick leaning against a rock beside the lake path, nobody near it • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C38 shot 70
 
-Oxygen cylinders strapped to a raft railing within arm's reach • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+A blackboard with four rough sketches, three of them crossed out, writing indistinct • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C39 shot 71
+## C38 shot 71
 
-A white jet bursts from a pipe on a raft and climbs high above a crater lake • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+Three options struck through, bomb, lime, tunnel, a thin vertical pipe left • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C39 shot 72
 
+A tall white fountain rises from a raft in the middle of the lake, spray drifting • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C39 shot 73
+
+Pipe cross-section, bubbles growing as water rises, flow arrow self-sustaining • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C40 shot 74
+
+A small raft with a coil of pipe on a wide still lake, crew from behind • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C40 shot 75
+
+Oxygen cylinders strapped to a raft railing within arm's reach • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C41 shot 76
+
+A white jet bursts from a pipe on a raft and climbs high above a crater lake • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C41 shot 77
+
 The tall white fountain seen from the rim, mist drifting off its top • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C40 shot 73
+## C42 shot 78
 
 New roofs and smoke from a cooking fire on a green slope, seen from a distance • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C41 shot 74
-
-A crowd in bright clothes gathered at a lakeshore, seen from behind • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C41 shot 75
-
-A solar panel and a siren on a pole beside a lake path • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C42 shot 76
-
-A man from behind reading a marked pole at the lake's edge • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C42 shot 77
-
-Five pairs of small sandals outside a hillside house in evening sun • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
-## C43 shot 78
-
-A very wide lake at sunrise with small fishing boats and towns along the shore • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
-
-1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
-
 ## C43 shot 79
 
-Size comparison, a dot for Nyos beside the long shape of Lake Kivu • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+One night on the left, a bar of thirty years on the right • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C44 shot 80
+## C43 shot 80
 
-Slow approach over blue water toward the white fountain at the center of the lake • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+The fountain at dawn, a child on the far shore watching it from behind • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
 ## C44 shot 81
 
+A crowd in bright clothes gathered at a lakeshore, seen from behind • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C44 shot 82
+
+A solar panel and a siren on a pole beside a lake path • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C45 shot 83
+
+A man from behind reading a marked pole at the lake's edge • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C45 shot 84
+
+Five pairs of small sandals outside a hillside house in evening sun • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C46 shot 85
+
+A very wide lake at sunrise with small fishing boats and towns along the shore • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C46 shot 86
+
+Size comparison, a dot for Nyos beside the long shape of Lake Kivu • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C47 shot 87
+
+Slow approach over blue water toward the white fountain at the center of the lake • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
+
+1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
+
+## C47 shot 88
+
 The fountain small against the wide blue lake and green hills • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 
 1986 rural Cameroon, dignified everyday clothing, no bodies shown at any time, absence shown through empty paths, still kitchens and silent animals pens. Investigators in 1980s field gear.
 
-## C45 shot 82
+## C48 shot 89
 
 The-Masked-Archivist-Official.png • Green volcanic highlands of northwest Cameroon, deep crater lake with a cliff on one side, thatched and tin-roofed villages in valleys below, August 1986 rainy season • Overcast wet-season light, deep green and grey, blue hour for night scenes
 

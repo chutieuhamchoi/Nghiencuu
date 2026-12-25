@@ -12,6 +12,10 @@
 
 ## Điểm phải kiểm trước khi thu
 
+- Nguồn U (Lưu trữ Quốc gia) ghi báo tin tháng 11/1958, căn cứ Wheelus không có hồ sơ về máy bay mất tích, Gordon Bowerman gửi tên phi hành đoàn. Nguồn A ghi thấy từ trên không tháng 5/1958. Lời thu khớp cả hai.
+- Trích nhật ký: “Got lost returning, out of gas, jumped” theo nguồn U. Mỗi nguồn chỉ trích một câu.
+- Nguồn U ghi vị trí Shelley và Ripslinger khác nguồn A. Lời thu theo A. Cần hồ sơ Operation Climax.
+- Cửa kính màu từ nhà nguyện Wheelus nay ở Bảo tàng Không quân: nguồn U. Kiểm có đang trưng bày không.
 - Trang nhật ký của Ripslinger: chỉ dựa vào bản tổng hợp. Đọc bản chép đầy đủ trước khi khóa câu mô tả nội dung.
 - Mức 25 dặm và hai ngày là ước tính y khoa thời đó, theo nguồn A. V0.2 ghi 30 dặm, đã sửa.
 - Shelley mang giấy tờ của Ripslinger: theo nguồn A. Lý do (định đưa về cho gia đình) là suy đoán của tác giả bài báo, lời thu nói “most likely”.

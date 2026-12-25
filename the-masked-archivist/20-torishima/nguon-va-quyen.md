@@ -8,9 +8,12 @@
 - J • Lưu trữ Quốc gia Nhật Bản, triển lãm số về người trôi dạt, tài liệu 6 và 7. https://www.archives.go.jp/exhibition/digital/hyoryu/contents/03.html
 - C • J. Rüegg, The Kuroshio Frontier, Cambridge University Press, chương 1. Vòng uốn lớn của Kuroshio, báo cáo của thuyền trưởng Nye năm 1868. https://www.cambridge.org/core/product/E437A5B5A81C3D1CCB1C1B6767B7F041/core-reader
 - M • Bộ Đất đai Nhật Bản, tờ giới thiệu John Manjirō, 143 ngày trên đảo. https://www.mlit.go.jp/tagengo-db/common/001548085.docx
+- W • Wikipedia tiếng Nhật, “野村長平”. Ngày rời đảo 8/6/1797, vài ngày trên biển, hài cốt chín người, đếm trăng lưỡi liềm, năm năm đóng thuyền. Bản tổng hợp. https://ja.wikipedia.org/wiki/野村長平
 
 ## Điểm phải kiểm trước khi thu
 
+- Chín bộ hài cốt trên thuyền, chôn ở chùa trên đảo Hachijō: theo chú thích của nguồn W. Tìm sử liệu gốc hoặc hỏi thành phố Kōnan trước khi thu.
+- Mốc 1792 bắt đầu đóng thuyền và khoảng năm năm hoàn thành: nguồn W.
 - Số bạn đồng hành ban đầu của Chōhei: nguồn A ghi 3, trang thành phố Kōnan ghi 5. Lời thu chỉ nói “his companions”.
 - Năm nhóm cuối tới đảo: nguồn A ghi 1790, Lưu trữ Quốc gia ghi tàu rời bến 1789 và tới đảo 1790. Lời thu dùng 1790.
 - Việc Manjirō dùng lại dụng cụ của nhóm Chōhei là theo nguồn A, chưa có nguồn gốc xác nhận. Lời thu không khẳng định.

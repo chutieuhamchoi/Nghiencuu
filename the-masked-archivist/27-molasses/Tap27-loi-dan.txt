@@ -2,7 +2,7 @@
 
 There's a five-story steel tank at the end of the street, and it's leaking. Has been for years. Kids come by with tin cans to catch the drips. It's molasses. It's free. And then one summer, the company does something about it. They paint the tank brown.
 
-Five months later, it burst. Two point three million gallons came out at once. Twenty-one people were killed. And here's what bothers me. We have a saying about this stuff. Slow as molasses in January. This was January. So how does something that slow run down a horse? And who knew that tank was going to go?
+Five months later, it burst. Two point three million gallons. Twenty-one people were killed. One of the men who worked there had been so sure this was coming that he slept beside the tank at night. They told him the tank was fine. And this was January. You know the saying, slow as molasses in January. So how does something that slow run down a horse? And why didn't anybody listen to him?
 
 [PAUSE 1.5s]
 
@@ -16,7 +16,7 @@ But thin steel doesn't pick up a paintbrush. Somebody looked at those leaks and 
 
 [PAUSE 1.5s]
 
-[01:44 The tank at the end of the street]
+[01:52 The tank at the end of the street]
 
 Why would anyone put that much molasses next to people's homes? Because of alcohol. You can ferment molasses into industrial alcohol, and in the First World War, alcohol went into making explosives. There was a fortune in it. The company needed a tank on the harbor, close to the ships. And it needed it fast.
 
@@ -26,7 +26,11 @@ You might wonder why nobody in the neighborhood stopped it. Ask who they were. M
 
 [PAUSE 1.5s]
 
-Before you use a tank like that, you fill it with water. All the way to the top. If it's going to fail, let it fail with water. That test takes time. According to the later investigation, Jell had them put in a few inches. It held. And in came the molasses.
+Before you use a tank like that, you fill it with water. All the way to the top. If it's going to fail, let it fail with water. It was in the contract. But that takes time, and there was a ship on its way in. So Jell had them put in six inches. Six inches, in a tank fifty feet high. It held. In came the molasses.
+
+[PAUSE 1.5s]
+
+Do the math on that test. Six inches out of fifty feet is one percent. It's like checking a bridge by walking a cat across it. The thing they skipped was water. There was a whole harbor of it, right there, for free. What it would've cost was time. So when you hear that nobody could have known, remember this. There was a way to find out. It was written down. It would have taken a few days.
 
 [PAUSE 1.5s]
 
@@ -35,6 +39,8 @@ Here's what those walls were up against. Molasses is heavy. Stack it fifty feet 
 If you've ever looked up at one of those old wooden water tanks on a New York rooftop, you've seen how to do it right. Look at the iron hoops. Near the top, they're far apart. Near the bottom, they're almost touching. Whoever built it knew where the push was. That's all this disaster is, really. The bottom of that wall had to be the strongest part. And nobody had checked that it was.
 
 [PAUSE 1.5s]
+
+[05:32 The man who couldn't sleep]
 
 It started leaking right away. People in the neighborhood heard it groan when it was being filled. And one of the men who worked there couldn't stop hearing it.
 
@@ -56,7 +62,7 @@ Most of the time, the tank was only partly full. In more than three years, it ha
 
 [PAUSE 1.5s]
 
-[06:59 Half past twelve]
+[07:51 Half past twelve]
 
 January fifteenth, 1919. After days of hard cold, it warms up past forty degrees. People are eating lunch outside. City workers. A few kids picking up firewood by the tank. Just days before, a ship had pumped in a fresh load of molasses, warmed so that it would flow. The tank is almost full.
 
@@ -72,6 +78,10 @@ Molasses weighs about forty percent more than water. Two million gallons of it, 
 
 [PAUSE 1.5s]
 
+Physicists have a name for something moving like that. A gravity current. It just means something heavy sliding out underneath something light. You've felt one. Open the freezer in summer, and cold air spills over the edge and lands on your feet. An avalanche is one. A dust storm is one. It doesn't need a hill. It doesn't need wind. All it needs is to be heavier than what's around it, and to be let go.
+
+[PAUSE 1.5s]
+
 It pushed buildings off their foundations. It drove a sheet of the tank into the elevated railway so hard that the steel supports bent. It knocked a streetcar halfway off its tracks. It swept people into the harbor. In a couple of minutes, it was over. And then came the second half of the disaster. The quiet half.
 
 [PAUSE 1.5s]
@@ -80,7 +90,7 @@ Martin Clougherty heard a deep rumble, and then his bedroom was moving. The hous
 
 [PAUSE 2s]
 
-And at that other window, a father was looking at his son, and then he wasn't there. That's how he told it. He looked, and there was only brown. He went down and searched for hours. Then he had to go home and tell his wife. One of the three children, Antonio, was pulled out alive. He was eight years old.
+At that other window, a father was looking at his son, and then he wasn't there. That's how he told it. He looked, and there was only brown. He went down and searched for hours. Then he had to go home and tell his wife. One of the three children, Antonio, was pulled out alive. He was eight years old.
 
 [PAUSE 2.5s]
 
@@ -88,17 +98,21 @@ Next to the tank was a firehouse. Engine Thirty-one. The wave took the building 
 
 [PAUSE 1.5s]
 
-[10:35 Slow again]
+[12:04 Slow again]
 
 Try this at home. Put a jar of molasses in warm water and tip it. It pours. Now put it in the refrigerator overnight, and tip it again. Nothing. It hangs there. Same jar. Same molasses. That's what happened in the street.
 
 [PAUSE 2s]
 
-In 2016, researchers at Harvard worked it out with corn syrup and old weather records. While it was moving, it was all weight and speed. But it had left the tank warmer than the air. It spread out thin over cold stone, and it started to cool. Every minute that went by, it got thicker. It was turning to glue around the people in it.
+In 2016, a scientist named Nicole Sharp went after this like a detective. She read hundreds of pages of old accounts. She studied maps of buildings that aren't there anymore. She called the National Weather Service and asked what the temperature had been. Then, with a team at Harvard, she let syrup loose in a lab. And they saw two disasters, one after the other. First speed. Then cold.
 
 [PAUSE 1.5s]
 
-There's one more trick hiding in it, and you've got it in your refrigerator. Ketchup. You turn the bottle over and nothing comes out. You hit it, and suddenly you've got too much. Some thick liquids get thinner when you push them hard. Molasses does it, too. So the faster that wave went, the more easily it moved. Then it slowed down. And it went back to being molasses.
+The molasses had come out of the tank warmer than the air. It spread thin over cold stone, and it began to cool. Drop it from fifty degrees down to freezing and it gets about three times as thick. So picture the rescue. Every minute the men spent finding a rope, or a plank, or a way around, the stuff between them and the voices was getting harder to cross. It was turning to glue around the people in it.
+
+[PAUSE 1.5s]
+
+There's one more trick hiding in it, and you've got it in your refrigerator. Ketchup. You turn the bottle over and nothing comes out. You hit it, and suddenly you've got too much. Some thick liquids get thinner when you push them hard. Molasses does it, too. So the faster that wave went, the more easily it moved. Then it slowed down. It went back to being molasses.
 
 [PAUSE 1.5s]
 
@@ -118,9 +132,9 @@ Twenty-one people died. Laborers. Drivers. A fireman. Two of them were ten years
 
 [PAUSE 2.5s]
 
-[13:53 The bomb that wasn't there]
+[16:01 The bomb that wasn't there]
 
-The company had its story ready. Anarchists. And it wasn't a crazy thing to say in 1919. There really were bombings in those years. The tank really was making alcohol for munitions. So if somebody blew it up, the company owed nobody anything. How would you prove them wrong?
+The company had its story ready. Anarchists. It wasn't a crazy thing to say in 1919. There really were bombings in those years. The tank really was making alcohol for munitions. So if somebody blew it up, the company owed nobody anything. How would you prove them wrong?
 
 [PAUSE 1.5s]
 
@@ -132,7 +146,7 @@ A hundred and nineteen people took them to court. The judge handed it to one man
 
 [PAUSE 1.5s]
 
-Then Arthur Jell had to answer questions. Did he know how to read an engineering plan? He didn't. Did he ask an engineer to check it? He hadn't. Why was the water test cut short? There was a ship coming in. He'd had a deadline. You can almost hear the room go quiet. It's not that he was a monster. He was a man in a hurry who didn't know what he didn't know. And nobody around him was allowed to be the one who said stop.
+Then Arthur Jell had to answer questions, and we can still read some of what he said. Did an engineer inspect the tank? No. Could he read a plan himself? No. Why not fill it with water, the way the contract said? There wasn't time, he told them. There was a steamer coming. You can almost hear the room go quiet. He wasn't a monster. He was a man in a hurry who didn't know what he didn't know. The one man who kept telling him had been sent back to work.
 
 [PAUSE 1.5s]
 
@@ -140,7 +154,11 @@ And there was no bomb. Nobody had found one piece of evidence for it. What Ogden
 
 [PAUSE 2s]
 
-When modern engineers went back to it, it looked even worse. The steel was thin, and it was brittle. The kind that cracks in the cold. And the cracks began at the rivet holes. The very places where people had seen it leaking.
+Seven thousand dollars for each person. I keep coming back to that. Giuseppe Iantosca's boy. Bridget Clougherty, at her front door. George Layhe, under the floor. Do you know what the full water test would have cost? As far as I can tell, a few days, and one annoyed ship's captain.
+
+[PAUSE 1.5s]
+
+When modern engineers went back to it, it looked even worse. The steel was thin, and it was brittle. The kind that cracks in the cold. The cracks began at the rivet holes. The very places where people had seen it leaking.
 
 [PAUSE 1.5s]
 
@@ -148,7 +166,7 @@ Out of that hearing came something you've relied on every day of your life. Afte
 
 [PAUSE 1.5s]
 
-[17:18 What the leak was saying]
+[19:52 What the leak was saying]
 
 It took weeks to wash the streets, with salt water pumped from the harbor. The harbor stayed brown until summer. People tracked it everywhere. Onto subway platforms, streetcar seats, pay phones. For decades afterward, people swore that on a hot day you could still smell it.
 
@@ -162,7 +180,7 @@ If you go there today, there's a park. Kids play baseball on it. There's a small
 
 [PAUSE 1.5s]
 
-Who knew? The neighbors knew. The kids with the tin cans knew. Anybody who walked past that wall could see it. A leak is a message. The company got it, every day, for three years. And it answered with a brush.
+Why didn't anybody listen? They heard him fine. The neighbors knew. The kids with the tin cans knew. Isaac Gonzales put it in the man's hands. A leak is a message. The company got it, every day, for three years. And it answered with a brush.
 
 [PAUSE 2.5s]
 

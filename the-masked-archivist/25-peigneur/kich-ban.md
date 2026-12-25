@@ -1,10 +1,10 @@
-# The Masked Archivist • Tập 25 • Lake Peigneur • V0.3
+# The Masked Archivist • Tập 25 • Lake Peigneur • V0.4
 
 **How Did a 14-Inch Hole Swallow an Entire Lake?**
 
 Thumbnail • THE LAKE IS GONE • Một ống khói gạch nhô lên giữa mặt nước, phía sau là xoáy nước khổng lồ và xà lan nhỏ như đồ chơi.
 
-2382 từ EN • 19:23 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 6 chương • 43 cue
+2719 từ EN • 22:05 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 7 chương • 47 cue
 
 BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
@@ -53,19 +53,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Câu trả lời cho câu hỏi đầu nằm ngay trên bàn bếp nhà bạn. Muối. Dưới hồ này là một cột muối đặc sâu hàng cây số, và người ta đã khai thác nó từ năm 1919. Đổ nước lên muối thì sao? Muối tan. Nên khi nước ngọt tìm được đường vào, cái lỗ không còn ba mươi lăm phân được bao lâu. Cái hồ đang tự ăn rộng miệng cống của chính nó.
 
-### C05 · 00:01:29.384 – 00:01:47.038
+### C05 · 00:01:29.384 – 00:01:59.499
 
 - Nguồn: W E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: BEFORE 8 A.M. • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • An oil rig standing in calm shallow water at sunrise, reflections unbroken • *Reconstruction*
+  - AI_STILL • A brick chimney beside a new lakeside house at dawn, oaks and calm water around it • *Reconstruction*
 
-**EN** That's how the lake went. It doesn't tell you how it felt to be under it. For that, we have to go back to breakfast time, when the only thing wrong was a stuck drill.
+**EN** That's how the lake went. It doesn't tell you how it felt to be under it, or on top of it. Keep an eye on that chimney, by the way. One man says his father was standing right next to it that morning. But first we have to go back to breakfast time, when the only thing wrong was a stuck drill.
 
-**VI** Cái hồ đã mất như thế. Nhưng điều đó chưa cho bạn biết cảm giác của người ở bên dưới. Muốn biết, ta phải quay lại lúc sáng sớm, khi trục trặc duy nhất chỉ là một mũi khoan bị kẹt.
+**VI** Cái hồ đã biến mất như thế. Nhưng điều đó chưa cho bạn biết cảm giác ở bên dưới nó, hay ở ngay phía trên nó. Nhân tiện, hãy để ý chiếc ống khói. Có người kể rằng sáng hôm ấy cha mình đứng ngay cạnh nó. Nhưng trước hết ta phải quay lại giờ ăn sáng, khi thứ duy nhất trục trặc là một mũi khoan bị kẹt.
 
-## 01:47 · Two crews, one lake / Hai đội thợ, một cái hồ
+## 01:59 · Two crews, one lake / Hai đội thợ, một cái hồ
 
-### C06 · 00:01:47.038 – 00:02:07.884
+### C06 · 00:01:59.499 – 00:02:20.345
 
 - Nguồn: W L • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 10 FEET DEEP • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -75,7 +76,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hồ Peigneur chẳng to tát gì. Ở nhiều chỗ bạn có thể đứng được. Sâu chừng ba mét. Người ta tới câu cá. Bên bờ có một khu vườn với những cây sồi già, và một ngôi nhà mới nhìn ra mặt nước.
 
-### C07 · 00:02:07.884 – 00:02:48.153
+### C07 · 00:02:20.345 – 00:03:00.614
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: SALT INSIDE • OIL BESIDE IT • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -87,7 +88,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy vì sao ai cũng tới đây? Vì thứ nằm bên dưới. Xưa kia nơi này là biển. Biển cạn đi để lại muối, rồi mấy cây số bùn phủ lên trên. Muối nhẹ hơn đá, và khi bị nén, nó chảy. Vậy là nó trồi lên. Một khối muối chậm rãi đâm xuyên qua mọi thứ, tới khi đội mặt đất lên thành ngọn đồi. Và dọc hai bên khối ấy, dầu bị giữ lại. Muối cho công ty này. Dầu cho công ty kia. Cùng một khối.
 
-### C08 · 00:02:48.153 – 00:03:14.276
+### C08 · 00:03:00.614 – 00:03:26.737
 
 - Nguồn: W E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: OIL ABOVE • SALT BELOW • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -98,7 +99,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hôm đó có hai công ty đang làm việc. Bên trên là giàn khoan dầu, khoan xuyên đáy hồ cho Texaco. Bên dưới là mỏ muối Diamond Crystal. Những đường hầm rộng như đường cao tốc, trần cao đủ để đặt cả tòa nhà. Bên này biết bên kia ở đó. Không bên nào nghĩ mình sẽ chạm mặt nhau.
 
-### C09 · 00:03:14.276 – 00:03:43.168
+### C09 · 00:03:26.737 – 00:03:55.629
 
 - Nguồn: W S • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: PILLARS OF SALT • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -109,7 +110,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Làm sao khoét rỗng một khối muối lớn như thế mà trần không sập? Người ta chừa lại một phần. Đào một phòng, chừa một cột. Thêm một phòng, thêm một cột. Cách đó dùng được hàng chục năm, miễn là một chuyện không bao giờ xảy ra. Cả nơi này đang tự chống đỡ bằng một thứ gặp mưa là tan.
 
-### C10 · 00:03:43.168 – 00:04:06.060
+### C10 · 00:03:55.629 – 00:04:18.521
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: STUCK AT 1,228 FEET • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -120,31 +121,31 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Sáng sớm hôm đó, mũi khoan kẹt ở độ sâu khoảng ba trăm bảy mươi tư mét. Đội khoan tìm cách rút lên. Nó không nhúc nhích. Rồi họ nghe những tiếng lách tách. Và chừng hai tiếng rưỡi sau khi mũi khoan kẹt, giàn khoan bắt đầu nghiêng.
 
-### C11 · 00:04:06.060 – 00:04:33.868
+### C11 · 00:04:18.521 – 00:04:47.252
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: IN 10 FEET OF WATER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_VIDEO • The top of a drilling derrick sinks straight down below the surface of a shallow lake • *Reconstruction*
   - AI_STILL • Seven men on the bank seen from behind, looking at empty water • *Reconstruction*
 
-**EN** Think about that. The rig is standing in ten feet of water. There's nowhere for it to fall. All seven of the crew got off and headed for shore. Then they turned around and watched a derrick as tall as a building go down, and down, and out of sight. In a lake you could wade in.
+**EN** Look at where they are. The rig is standing in ten feet of water. There's nowhere for it to fall. All seven of the crew got off and headed for shore. Then they turned around and watched a derrick as tall as a building go down, and down, and out of sight. In a lake you could wade in.
 
 **VI** Hãy nghĩ thử. Giàn khoan đứng trong ba mét nước. Nó chẳng có chỗ nào để chìm. Cả bảy người trong đội rời giàn, chạy vào bờ. Rồi họ quay lại và nhìn chiếc tháp khoan cao như tòa nhà chìm xuống, chìm mãi, rồi mất hút. Trong một cái hồ lội qua được.
 
-### C12 · 00:04:33.868 – 00:05:05.368
+### C12 · 00:04:47.252 – 00:05:23.829
 
 - Nguồn: E • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: EVERY 10–15 SECONDS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
-  - AI_STILL • Water in a garden birdbath shivers in rings, stops, then shivers again • *Reconstruction*
+  - AI_STILL • Picture frames on an office wall tremble, one hanging crooked • *Reconstruction*
   - AI_STILL • Old live oaks and a lakeside house with tall windows, long shadows • *Reconstruction*
 
-**EN** On shore, a man named Mike Richard owned the gardens. That morning he felt the ground tremble. Then again. Every ten or fifteen seconds, like something knocking from below. He got a camera and started filming. Then a superintendent from the mine came and told him to leave. He filmed part of it from a house by the lake. Later that house was gone, too.
+**EN** On shore, a man named Mike Richard ran the gardens. He'd gotten to his office at seven, as usual, and the picture frames were rattling on the wall. They stopped. Fifteen seconds later they did it again. He figured it was blasting down in the mine. People who live over a mine get used to that. Then a superintendent came by and told him to get all of his people out. He picked up a camera.
 
-**VI** Trên bờ, ông Mike Richard là chủ khu vườn. Sáng hôm đó, ông thấy mặt đất rung. Rồi lại rung. Cứ mười tới mười lăm giây một lần, như có gì đó gõ từ bên dưới. Ông lấy máy quay ra quay. Rồi một quản lý khu mỏ tới bảo ông phải đi. Có đoạn ông quay từ một căn nhà bên hồ. Sau đó căn nhà ấy cũng không còn.
+**VI** Trên bờ, ông Mike Richard trông coi khu vườn. Bảy giờ, ông tới văn phòng như mọi khi, và mấy khung ảnh trên tường đang rung lạch cạch. Chúng dừng. Mười lăm giây sau lại rung. Ông nghĩ dưới mỏ đang nổ mìn. Người sống trên khu mỏ thì quen chuyện đó. Rồi một quản lý mỏ ghé qua, bảo ông đưa hết nhân viên đi. Ông cầm lấy máy quay.
 
-## 05:05 · One elevator / Một chiếc thang máy
+## 05:23 · One elevator / Một chiếc thang máy
 
-### C13 · 00:05:05.368 – 00:05:31.330
+### C13 · 00:05:23.829 – 00:05:49.791
 
 - Nguồn: W E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 1,300 FEET DOWN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -155,7 +156,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Giờ hãy xuống bên dưới. Sâu gần bốn trăm mét. Một thợ điện đang đi kiểm tra thì thấy một thứ không được phép có trong mỏ muối. Nước. Không phải rò rỉ. Một dòng chảy đục ngầu, ngập tới gối, xô những thùng nhiên liệu đi trước. Anh không dừng lại để tìm xem nước từ đâu tới. Anh báo động.
 
-### C14 · 00:05:31.330 – 00:06:01.445
+### C14 · 00:05:49.791 – 00:06:19.906
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: HE PULLED THE ALARM ANYWAY • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -166,7 +167,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ta biết vài cái tên từ buổi sáng ấy, vì sau đó công ty có trao giải thưởng. Junius Gaddison. Earl Dundas. Wilfred Johnson. Louis Babin. John Vice. Họ không nổi tiếng. Nhưng hãy nghĩ xem người đầu tiên ở đó phải quyết định điều gì. Nếu anh nhầm, cả khu mỏ sẽ dừng vô ích, và ai cũng biết là tại anh. Anh vẫn báo động.
 
-### C15 · 00:06:01.445 – 00:06:22.030
+### C15 · 00:06:19.906 – 00:06:40.491
 
 - Nguồn: E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE LIGHTS WERE BLINKING • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -176,7 +177,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trong mỏ như thế, tín hiệu thoát hiểm là đèn. Đèn chớp tắt. Myrna Romero, nhân viên trắc địa, thấy đèn nhấp nháy và tưởng có ai gọi họp. Không có tiếng nổ. Không rung lắc. Chỉ có đèn, sáng rồi tắt.
 
-### C16 · 00:06:22.030 – 00:06:41.530
+### C16 · 00:06:40.491 – 00:06:59.991
 
 - Nguồn: E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: “BIG WAVES” • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -187,7 +188,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cô lên tới tầng trên rồi mới hiểu ra. Đây là thật. Rồi khi gần tới mặt đất, cô nghe thấy thứ mà chẳng thợ mỏ nào nghĩ sẽ nghe dưới lòng đất. Cô nói nghe như những con sóng lớn.
 
-### C17 · 00:06:41.530 – 00:07:03.376
+### C17 · 00:06:59.991 – 00:07:29.183
+
+- Nguồn: K E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 45 YEARS LATER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A surveyor's tripod left standing alone in a white tunnel • *Reconstruction*
+  - AI_STILL • Several workers from behind walking calmly along a salt corridor, lamp blinking overhead • *Reconstruction*
+  - AI_STILL • A clipboard set down on a crate, pencil still rolling • *Reconstruction*
+
+**EN** Forty-five years later, a reporter asked her about it. She said that until they got up to the twelve-hundred-foot level, they'd all thought it was a meeting. A lake was coming in behind them. Nobody down there saw the big picture. Each of them had one small, odd fact. The lights are blinking. That's all she knew. And she went.
+
+**VI** Bốn mươi lăm năm sau, một phóng viên hỏi cô về chuyện ấy. Cô nói tới khi lên tầng ba trăm sáu mươi mét, ai cũng tưởng là đi họp. Cả cái hồ đang đổ vào phía sau họ. Ở dưới đó không ai thấy toàn cảnh. Mỗi người chỉ có một mẩu nhỏ kỳ lạ. Đèn đang nháy. Cô chỉ biết có thế. Và cô đã đi.
+
+### C18 · 00:07:29.183 – 00:07:51.029
 
 - Nguồn: W E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ONE ELEVATOR • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -197,7 +210,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Chỉ có một đường lên. Một chiếc thang máy. Nó không chở hết mọi người một lần, mà có hơn năm mươi người đang đợi. Nước đang dâng ở tầng thấp nhất. Bạn nhìn thấy nó tới. Bạn nghe thấy nó. Bạn có chen lên trước không?
 
-### C18 · 00:07:03.376 – 00:07:29.338
+### C19 · 00:07:51.029 – 00:08:16.991
 
 - Nguồn: E W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 4 TRIPS • 8:40–9:00 A.M. • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -209,7 +222,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ không chen. Họ đã tập dượt cho việc này. Họ xếp hàng. Vài người quay lại các đường hầm để tìm ai chưa thấy đèn báo. Thang đi lên rồi đi xuống. Bốn chuyến. Theo mốc thời gian của cơ quan liên bang, chín giờ sáng hôm đó tất cả đã lên mặt đất. Myrna Romero ở chuyến cuối.
 
-### C19 · 00:07:29.338 – 00:08:08.261
+### C20 · 00:08:16.991 – 00:08:55.914
 
 - Nguồn: W E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: HE DROVE THE OTHER WAY • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -221,7 +234,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và một trong những người quay lại ấy xứng đáng được nhắc riêng. Mỏ sâu bốn trăm năm mươi mét, và ở tận cuối tầng thấp nhất, có thể có tốp thợ chẳng hề thấy đèn nháy. Một người tên Randy La Salle lên xe tải và lái về phía họ. Ngược hướng thang máy. Ở dưới đó, vào buổi sáng đó, lái ngược hướng thang máy. Anh đi tìm ở mọi chỗ có thể còn người đang làm việc.
 
-### C20 · 00:08:08.261 – 00:08:33.799
+### C21 · 00:08:55.914 – 00:09:21.452
 
 - Nguồn: W E • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 55 WENT DOWN • 55 CAME UP • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -231,7 +244,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Năm mươi lăm người đi làm dưới cái hồ ấy. Năm mươi lăm người trở lên. Nên khi ai đó nói “nuốt chửng cả hồ”, hãy nhớ điều này trước đã. Hôm đó không có ai chết. Có ba con chó. Mọi chuyện có thể tệ hơn rất nhiều, nhưng đã không như vậy, vì một người thấy nước và không đợi tới lúc hiểu ra.
 
-### C21 · 00:08:33.799 – 00:09:10.414
+### C22 · 00:09:21.452 – 00:09:57.606
 
 - Nguồn: E • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 40 MINUTES • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -239,24 +252,24 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
   - GRAPHIC • Clock from 8:20 to 9:00 with four cage trips marked • *Schematic • not to scale unless stated*
   - AI_STILL • Two rescuers in training carrying a stretcher through a practice tunnel • *Reconstruction*
 
-**EN** By the federal timeline, it took about forty minutes, from the first call to the last cage. That's fast. And there's a reason. The rescue team from this mine had gone to the national championships, where crews compete at getting people out of trouble underground. They'd won. Then they'd won again. Three years in a row. If you had to be under a lake when it fell in, you'd want to be with these people.
+**EN** By the federal timeline, it took about forty minutes, from the first call to the last cage. That's fast. There's a reason. The rescue team from this mine had gone to the national championships, where crews compete at getting people out of trouble underground. They'd won. Then they'd won again. Three years in a row. If you had to be under a lake when it fell in, you'd want to be with these people.
 
 **VI** Theo mốc thời gian của cơ quan liên bang, từ cuộc gọi đầu tới chuyến thang cuối mất khoảng bốn mươi phút. Rất nhanh. Và có lý do. Đội cứu hộ của mỏ này từng dự giải vô địch quốc gia, nơi các đội thi cứu người gặp nạn dưới lòng đất. Họ đã thắng. Rồi lại thắng. Ba năm liền. Nếu buộc phải ở dưới một cái hồ lúc nó sập xuống, bạn sẽ muốn ở cùng những người này.
 
-## 09:10 · The lake goes down the drain / Cái hồ chảy xuống cống
+## 09:57 · The lake goes down the drain / Cái hồ chảy xuống cống
 
-### C22 · 00:09:10.414 – 00:09:36.837
+### C23 · 00:09:57.606 – 00:10:30.029
 
 - Nguồn: E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: LEONCE VIATOR • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_VIDEO • A small fishing boat pulls hard toward the bank while the water slides the other way • *Reconstruction*
-  - AI_STILL • The boat stranded on bare mud, its rope still tied to a tree • *Reconstruction*
+  - AI_STILL • A mooring rope trailing from a tree into fast brown water, no boat on it • *Reconstruction*
 
-**EN** On the surface, a man named Leonce Viator was out fishing with his nephew. He noticed the water moving. Lakes don't have a current. His boat started to go sideways. He ran for the bank and got out. When he looked back, the lake was leaving, and where there'd been water, there was mud.
+**EN** On the surface, a man named Leonce Viator was out fishing with his nephew. He noticed the water moving. Lakes don't have a current. His boat started to go sideways. He ran for the bank and tied up to a tree, and the two of them got out. State troopers came for them. And when he looked back, his boat was on its way into the whirlpool.
 
-**VI** Trên mặt hồ, ông Leonce Viator đang câu cá với cháu. Ông để ý thấy nước đang trôi. Hồ thì làm gì có dòng chảy. Thuyền ông bắt đầu bị kéo ngang. Ông lái thẳng vào bờ rồi nhảy lên. Khi ông ngoái lại, cái hồ đang bỏ đi, và nơi vừa là nước giờ chỉ còn bùn.
+**VI** Trên mặt hồ, ông Leonce Viator đang câu cá với cháu. Ông để ý thấy nước đang trôi. Hồ thì làm gì có dòng chảy. Thuyền ông bắt đầu bị kéo ngang. Ông lái thẳng vào bờ, buộc vào một cái cây, rồi hai cậu cháu leo lên. Cảnh sát bang tới đón họ. Và khi ông ngoái lại, chiếc thuyền đang trôi vào xoáy nước.
 
-### C23 · 00:09:36.837 – 00:10:02.799
+### C24 · 00:10:30.029 – 00:10:55.991
 
 - Nguồn: W E L • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 11 BARGES • 65 ACRES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -267,7 +280,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cái lỗ đã thành một xoáy nước rộng khoảng bốn trăm mét. Nó cuốn luôn giàn khoan thứ hai. Nó cuốn bến bốc hàng, tàu kéo, xe tải, cây cối. Nó cuốn mười một chiếc xà lan, hết chiếc này tới chiếc khác. Nó cuốn khoảng hai mươi sáu héc-ta đất bờ. Ngôi nhà mới biến mất, cả nhà kính cũng vậy. Chỉ còn ống khói đứng lại.
 
-### C24 · 00:10:02.799 – 00:10:27.999
+### C25 · 00:10:55.991 – 00:11:21.191
 
 - Nguồn: E W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: ONE BY ONE • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -278,7 +291,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hãy hình dung cảnh đó nhìn từ bờ. Xà lan là một khối thép to hơn cả ngôi nhà, không dễ gì lật. Bạn thấy một chiếc bắt đầu trôi. Rồi xoay. Rồi xếp hàng sau những chiếc khác, như thể có ai đang gọi chúng vào. Rồi đầu trước chúi xuống.
 
-### C25 · 00:10:27.999 – 00:10:55.807
+### C26 · 00:11:21.191 – 00:11:48.999
 
 - Nguồn: E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 35 FEET AT A TIME • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -289,7 +302,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cảnh sát trưởng nói bờ hồ đang vỡ ra từng mảng rộng hơn mười mét. Một phụ nữ ở đài phát thanh địa phương bay lên để xem. Cô nhìn xuống cái hố. Và cô tường thuật có khoảng mười chiếc xà lan, một giàn khoan và một tàu kéo, nằm dưới đáy của nơi từng là hồ câu cá.
 
-### C26 · 00:10:55.807 – 00:11:31.461
+### C27 · 00:11:48.999 – 00:12:30.691
+
+- Nguồn: D P • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE HOUSE WITH THE CHIMNEY • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A wide balcony railing above a lake full of muddy current • *Reconstruction*
+  - AI_STILL • A brick chimney rising from a modern house among oaks, brown water at its steps • *Reconstruction*
+  - AI_VIDEO • A strip of lawn between a house and the shore cracks and slumps • *Reconstruction*
+
+**EN** About that chimney. It belonged to a new house, right on the water. There's a story about that house I haven't been able to check. A man wrote online that his father worked at the gardens, and was on its balcony that morning. He says his father stood up there and saw the whole thing, the barges, the trees, the ground letting go. He had the best seat in Louisiana. At some point he must have looked down and worked out what he was standing on.
+
+**VI** Nói về chiếc ống khói. Nó thuộc một căn nhà mới, ngay sát mặt nước. Có một chuyện về căn nhà ấy mà tôi chưa kiểm chứng được. Một người viết trên mạng rằng cha anh làm ở khu vườn và sáng đó đứng trên ban công. Anh kể cha mình đã thấy tất cả, xà lan, cây cối, mặt đất sụt đi. Ông có chỗ ngồi đẹp nhất Louisiana. Rồi tới một lúc, hẳn ông đã nhìn xuống và hiểu mình đang đứng trên cái gì.
+
+### C28 · 00:12:30.691 – 00:13:06.345
 
 - Nguồn: W S • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 3 POUNDS OF SALT PER GALLON • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -301,20 +326,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ta thử làm phép tính, vì nó giúp dễ hiểu hơn. Hồ rộng hơn bốn trăm héc-ta, sâu chừng ba mét. Vậy là hơn mười hai tỷ lít nước. Và mỗi lít nước ngọt có thể hòa tan khoảng ba lạng rưỡi muối mới no. Nên nước không chỉ rơi xuống mỏ. Nó đang mang cả cái mỏ đi. Nước xuống càng nhiều, miệng cống càng rộng. Miệng cống càng rộng, nước xuống càng nhiều.
 
-### C27 · 00:11:31.461 – 00:12:05.269
+### C29 · 00:13:06.345 – 00:13:39.691
 
 - Nguồn: W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 1 LAKE ≈ 11 MILES OF TUNNEL • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - GRAPHIC • A lake-shaped block of water pouring into a tunnel 100 by 80 feet, a counter running to 11 miles • *Schematic • not to scale unless stated*
   - AI_STILL • An immense dark salt chamber, floor beginning to shine with water • *Reconstruction*
 
-**EN** And where does three billion gallons go? Into the rooms. Each of those tunnels was about a hundred feet wide and eighty feet high. If you work it out, one lake fills something like eleven miles of tunnel that size. And the miners had been digging since 1919. For sixty years they'd been carving out a space underneath that lake, truckload by truckload. And now the lake had found it.
+**EN** And where does three billion gallons go? Into the rooms. Each of those tunnels was about a hundred feet wide and eighty feet high. If you work it out, one lake fills something like eleven miles of tunnel that size. The miners had been digging since 1919. For sixty years they'd been carving out a space underneath that lake, truckload by truckload. And now the lake had found it.
 
 **VI** Vậy hơn mười hai tỷ lít nước đi đâu? Vào những căn phòng ấy. Mỗi đường hầm rộng chừng ba mươi mét, cao hai mươi tư mét. Tính ra, cả cái hồ lấp đầy khoảng mười bảy, mười tám cây số hầm cỡ đó. Mà thợ mỏ đã đào từ năm 1919. Suốt sáu mươi năm, họ khoét một khoảng trống dưới hồ, từng xe một. Và giờ cái hồ đã tìm thấy nó.
 
-## 12:05 · The canal runs backward / Con kênh chảy ngược
+## 13:39 · The canal runs backward / Con kênh chảy ngược
 
-### C28 · 00:12:05.269 – 00:12:37.731
+### C30 · 00:13:39.691 – 00:14:12.153
 
 - Nguồn: W E • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 150-FOOT WATERFALL • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -326,7 +351,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi xảy ra một chuyện mà Louisiana chưa từng thấy. Hồ này vốn thoát nước qua một con kênh, ra Vịnh Mexico. Giờ đáy hồ thấp hơn mặt biển. Nên con kênh quay đầu. Nước mặn từ bờ biển đổ ngược vào, rồi rơi xuống lòng hồ trống rỗng. Trong vài ngày, thác nước cao nhất bang là một con kênh chảy ngược.
 
-### C29 · 00:12:37.731 – 00:13:06.000
+### C31 · 00:14:12.153 – 00:14:40.422
 
 - Nguồn: W E • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 164 FEET • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -337,7 +362,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Theo một nguồn, nó cao năm mươi mét. Gần bằng thác Niagara. Ở Louisiana. Một bang phẳng tới mức gò đất cao sáu mét cũng được gọi là đồi. Tuần đó, nếu lái xe tới, bạn có thể đứng giữa đồng mà nghe tiếng một thác nước chưa hề có vào thứ Tư, và tới Chủ nhật thì chẳng còn nữa.
 
-### C30 · 00:13:06.000 – 00:13:30.577
+### C32 · 00:14:40.422 – 00:15:04.999
 
 - Nguồn: W E • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 400-FOOT GEYSERS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -348,7 +373,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và cái mỏ đẩy ngược trở lại. Toàn bộ không khí dưới đó chẳng còn chỗ nào để đi. Nó phụt ra qua các giếng mỏ, rồi nước theo sau, thành những cột cao hơn một trăm hai mươi mét. Khí tự nhiên cũng trào lên và bắt lửa. Nó cháy trên mặt nước suốt nhiều ngày.
 
-### C31 · 00:13:30.577 – 00:13:55.654
+### C33 · 00:15:04.999 – 00:15:30.076
 
 - Nguồn: W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 9 OF 11 CAME BACK • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -359,20 +384,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Mất chừng hai ngày để hồ đầy lại. Rồi, từng chiếc một, những chiếc xà lan trở về. Chúng bật lên như nút bần. Chín trên mười một chiếc. Những con thuyền từng xuống tận lòng đất, giờ nổi lềnh bềnh dưới nắng. Hai giàn khoan không bao giờ trở lên. Chiếc tàu kéo cũng vậy.
 
-### C32 · 00:13:55.654 – 00:14:28.577
+### C34 · 00:15:30.076 – 00:16:02.999
 
 - Nguồn: E • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: HE STILL HAD NIGHTMARES • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • Fish breaking the surface all over a calm morning lake • *Reconstruction*
-  - AI_STILL • A small aluminum boat stranded on an endless plain of wet mud • *Reconstruction*
+  - AI_STILL • Fish flipping on wet mud beside a stranded oar • *Reconstruction*
 
 **EN** Leonce Viator lived, and so did his nephew. He'd noticed the fish first. They were jumping, all at once, as if they were trying to get out. Years later, a TV reporter asked him about that morning. He said he still had nightmares about the whirlpool. We tell this as a funny story, sometimes. The disappearing lake. He was in a small boat on top of it.
 
 **VI** Leonce Viator sống sót, và cháu ông cũng vậy. Thứ ông để ý đầu tiên là cá. Chúng nhảy lên cùng một lúc, như thể đang tìm cách thoát ra. Nhiều năm sau, một phóng viên truyền hình hỏi ông về buổi sáng ấy. Ông nói mình vẫn còn gặp ác mộng về cái xoáy nước. Đôi khi ta kể chuyện này như chuyện vui. Cái hồ biến mất. Ông thì ngồi trên chiếc thuyền nhỏ, ngay phía trên nó.
 
-## 14:28 · The evidence dissolved / Bằng chứng đã tan mất
+## 16:02 · The evidence dissolved / Bằng chứng đã tan mất
 
-### C33 · 00:14:28.577 – 00:14:53.615
+### C35 · 00:16:02.999 – 00:16:28.037
 
 - Nguồn: W E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHOSE FAULT? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -382,7 +407,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy lỗi tại ai? Bạn sẽ nghĩ câu này dễ. Cơ quan mỏ liên bang mất nhiều tháng tìm hiểu. Họ xem xét mũi khoan, kẹt ở độ sâu gần bốn trăm mét, đúng tầm của khu mỏ. Mọi thứ đều chỉ về việc nó đã xuyên qua trần hầm. Nhưng họ không thể kết luận chính thức. Bạn có thấy vì sao không?
 
-### C34 · 00:14:53.615 – 00:15:21.923
+### C36 · 00:16:28.037 – 00:16:56.345
 
 - Nguồn: W E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WRONG SPOT? • OR WRONG MAP? • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -393,18 +418,32 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vì bằng chứng là muối. Cái lỗ có thể chứng minh mọi chuyện đã tan mất. Giàn khoan nằm đâu đó dưới đáy một khu mỏ ngập nước. Đội khoan đã khoan sai chỗ? Hay bản đồ mỏ bị sai? Không ai còn đo được cả hai. Báo cáo công bố năm 1981, và câu hỏi đó vẫn còn bỏ ngỏ.
 
-### C35 · 00:15:21.923 – 00:15:56.654
+### C37 · 00:16:56.345 – 00:17:28.307
+
+- Nguồn: W E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: AN EMPTY ROOM • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Drill line descending through layers and entering an empty chamber at the 1,300-foot level • *Schematic • not to scale unless stated*
+  - AI_STILL • Two engineers from behind bent over one drawing, coffee gone cold • *Reconstruction*
+  - AI_STILL • The dark ceiling of an abandoned salt room • *Reconstruction*
+
+**EN** Engineers from both companies did try. They sat down with what was left and worked out where the hole had probably been. The answer they came to was a spot inside the thirteen-hundred-foot level. A part that had already been dug out. An empty room. So after all that mud and salt, the drill seems to have found a place where there was nothing at all.
+
+**VI** Kỹ sư của cả hai công ty đã thử. Họ ngồi lại với những gì còn sót và tính xem cái lỗ có lẽ nằm ở đâu. Câu trả lời của họ là một điểm trong tầng bốn trăm mét. Một chỗ đã được đào rỗng từ trước. Một căn phòng trống. Vậy là mũi khoan đi qua đá, qua bùn, qua muối đặc, rồi có vẻ đã tìm đúng một trong những chỗ dưới ấy chẳng có gì cả.
+
+### C38 · 00:17:28.307 – 00:18:02.576
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NOT CONFIRMED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • Two sets of plans on opposite ends of one long table, an empty chair at each • *Reconstruction*
   - AI_STILL • A surveyor’s instrument on a tripod facing an empty lake • *Reconstruction*
 
-**EN** You may have heard a neater version. That somebody read the coordinates off the wrong kind of map, and missed by a few hundred feet. It's a great story, and it could be true. But the investigators couldn't confirm it, so I'm not going to tell you it's a fact. What we do have is simpler. Two companies knew about each other. And the space between them turned out to be zero.
+**EN** You may have heard a neater version. That somebody read the coordinates off the wrong kind of map, and missed by a few hundred feet. It's a great story, and it could be true. But the investigators couldn't confirm it, so I'm not going to tell you it's a fact. What we do have is simpler. Two companies knew about each other. The space between them turned out to be zero.
 
 **VI** Có thể bạn đã nghe một phiên bản gọn hơn. Rằng có người đọc tọa độ trên nhầm loại bản đồ, và lệch đi hơn trăm mét. Đó là câu chuyện hay, và có thể đúng. Nhưng điều tra viên không xác nhận được, nên tôi sẽ không kể nó như sự thật. Điều ta có thì đơn giản hơn. Hai công ty biết về nhau. Và khoảng cách giữa họ hóa ra bằng không.
 
-### C36 · 00:15:56.654 – 00:16:28.154
+## 18:02 · The gap between the maps / Khoảng hở giữa hai tấm bản đồ
+
+### C39 · 00:18:02.576 – 00:18:34.076
 
 - Nguồn: E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: $260 MILLION • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -415,7 +454,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Luật sư chẳng chờ đợi. Ngay hôm sau, khi khí vẫn còn cháy trên mặt nước, công ty muối kiện Texaco. Họ đòi hai trăm sáu mươi triệu đô la. Texaco đáp rằng công ty muối đã biết về việc khoan từ mười tháng trước mà không cảnh báo. Còn luật sư của nhà thầu khoan lại nói khác nữa. Chuyên gia của ông kết luận rằng giếng khoan chưa hề chạm vào mỏ.
 
-### C37 · 00:16:28.154 – 00:17:04.308
+### C40 · 00:18:34.076 – 00:19:10.230
 
 - Nguồn: E W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHOSE JOB WAS IT? • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -426,7 +465,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và đây là một lỗ hổng chẳng ai khoan ra. Cơ quan liên bang điều tra vụ này phụ trách hầm mỏ. Họ không có quyền gì với giàn khoan dầu. Những người duyệt vị trí giếng thì không phụ trách mỏ. Bên nào cũng có giấy phép. Bên nào cũng có bản đồ. Và theo những gì tôi tìm được, không có một ai mà công việc là đặt tấm bản đồ này chồng lên tấm kia.
 
-### C38 · 00:17:04.308 – 00:17:15.200
+### C41 · 00:19:10.230 – 00:19:21.122
 
 - Nguồn: W E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: SETTLED IN 1983 • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -436,29 +475,29 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Các công ty dàn xếp ngoài tòa. Tổng cộng khoảng bốn mươi lăm triệu đô. Khu mỏ không bao giờ thực sự hồi phục. Nó đóng cửa năm 1986.
 
-### C39 · 00:17:15.200 – 00:17:44.392
+### C42 · 00:19:21.122 – 00:19:51.237
 
 - Nguồn: E • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 275 JOBS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A mine gate chained shut, lunch pails and a bulletin board behind it • *Reconstruction*
   - AI_STILL • A row of pickup trucks idling outside a closed mine office • *Reconstruction*
 
-**EN** That part of the story doesn't get told much. Two hundred and seventy-five people worked for that company. They'd kept their lives, and a lot of them lost their jobs. One of the managers spent the days afterward helping people look for work. You can escape from under a lake on Thursday, and on Friday you still have a mortgage.
+**EN** Here's a part of this story that doesn't get told much. Two hundred and seventy-five people worked for that company. They'd kept their lives, and a lot of them lost their jobs. One of the managers spent the days afterward helping people look for work. You can escape from under a lake on Thursday, and on Friday you still have a mortgage.
 
 **VI** Phần này của câu chuyện ít được kể. Hai trăm bảy mươi lăm người làm cho công ty ấy. Họ giữ được mạng sống, và nhiều người mất việc. Một người quản lý dành những ngày sau đó giúp mọi người tìm chỗ làm. Thứ Năm bạn có thể thoát ra từ dưới một cái hồ, và thứ Sáu bạn vẫn còn khoản nợ mua nhà.
 
-### C40 · 00:17:44.392 – 00:18:09.430
+### C43 · 00:19:51.237 – 00:20:15.814
 
 - Nguồn: E W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: THEY HAD PRACTICED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A row of hard hats hanging on hooks at the end of a shift • *Reconstruction*
   - AI_STILL • Miners seen from behind walking to parked 1970s trucks in low sun • *Reconstruction*
 
-**EN** And the people in the cage? They'd done something you don't often get to say in one of these files. They all went home. It wasn't because the mine was safe. It was because somebody, on some ordinary day with nothing going wrong, had made them practice. It was probably boring.
+**EN** The people in the cage? They'd done something you don't often get to say in one of these files. They all went home. It wasn't because the mine was safe. It was because somebody, on some ordinary day with nothing going wrong, had made them practice. It was probably boring.
 
 **VI** Còn những người trong chiếc thang? Họ đã làm được một điều mà trong các hồ sơ thế này ta ít khi được nói. Tất cả đều về nhà. Không phải vì khu mỏ an toàn. Mà vì vào một ngày bình thường nào đó, khi chẳng có gì trục trặc, đã có người bắt họ tập dượt. Có lẽ hôm ấy buồn chán lắm.
 
-### C41 · 00:18:09.430 – 00:18:45.545
+### C44 · 00:20:15.814 – 00:20:51.929
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: SINCE 1994 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -470,7 +509,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nhân tiện, khối muối vẫn còn đó. Và từ năm 1994, nó lại được dùng. Một công ty trữ khí đốt trong các hang thuộc chính khối muối ấy. Đó là cách làm phổ biến khắp vùng Vịnh. Muối bịt kín rất tốt, miễn là nước ngọt không lọt vào. Năm 2009, người dân quanh hồ bắt đầu đặt câu hỏi. Bạn hiểu vì sao họ muốn biết ai đang giữ tấm bản đồ.
 
-### C42 · 00:18:45.545 – 00:19:17.122
+### C45 · 00:20:51.929 – 00:21:27.583
+
+- Nguồn: M E • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: HE STAYED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A shaded porch with two chairs facing a calm lake • *Reconstruction*
+  - AI_STILL • A young oak staked beside the stump of an old one • *Reconstruction*
+  - AI_STILL • Peacock-blue evening light on garden paths, a hand watering a seedling • *Reconstruction*
+
+**EN** Mike Richard stayed. He got the gardens going again. There's a café there now, with a porch, and for years people would find him sitting on it, looking out at the lake and telling it all over again to whoever had stopped for lunch. That's a hard thing to do, if you think about it. To live next to something that swallowed your land, and rebuild, and plant trees you'll have to wait for.
+
+**VI** Mike Richard ở lại. Ông gây dựng lại khu vườn. Giờ ở đó có quán cà phê với hàng hiên, và nhiều năm liền, người ta vẫn thấy ông ngồi đó, nhìn ra hồ, kể lại tất cả cho bất cứ ai ghé ăn trưa. Nghĩ kỹ thì đó là việc khó. Sống cạnh thứ đã nuốt mất đất của mình, rồi dựng lại, rồi trồng những cái cây mà mình phải đợi rất lâu.
+
+### C46 · 00:21:27.583 – 00:21:59.160
 
 - Nguồn: W P • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: THE DEEPEST LAKE IN LOUISIANA • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -481,7 +532,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hôm nay tới đó, bạn sẽ thấy một mặt hồ yên ả. Chim chóc. Cây cối. Trước kia hồ sâu ba mét, nước ngọt. Giờ nước mặn, và có chỗ sâu tới sáu mươi mét. Hồ sâu nhất Louisiana. Và có một chiếc ống khói ngoài mặt nước. Nó không phải tàn tích của thứ gì đổ xuống. Nó đánh dấu nơi từng là mặt đất.
 
-### C43 · 00:19:17.122 – 00:19:23.584
+### C47 · 00:21:59.160 – 00:22:05.622
 
 - Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
 - Hình:
@@ -498,3 +549,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 - L • Thư viện Đại học Louisiana tại Lafayette, bài tưởng niệm. https://library.louisiana.edu/node/2548
 - P • 64 Parishes, “Lake Peigneur Drilling Accident”. Ống khói gạch còn lại giữa hồ. https://64parishes.org/entry/lake-peigneur-drilling-accident
 - S • ScienceBlog, cơ chế nước ngọt hòa tan muối làm rộng lỗ. https://scienceblog.com/t-lake-peigneur-barges-salt-mine-disaster/
+- F • Fox 8 New Orleans, “Heart of Louisiana: Lake Peigneur”. Lời kể của Leonce Viator và Mike Richard. https://www.fox8live.com/story/17220637/heart-of-louisiana-lake-peigneur/
+- K • KATC, 11/2025, Myrna Romero kể lại sau 45 năm. https://www.katc.com/iberia-parish/memories-from-the-mine-reflections-on-the-jefferson-island-disaster
+- D • Damn Interesting và phần bình luận, La Salle đi báo các khu xa, nhân chứng trên ban công căn nhà có ống khói. https://www.damninteresting.com/lake-peigneur-the-swirling-vortex-of-doom/
+- M • SLEMCO Power, 11–12/2019, phỏng vấn Mike Richard. https://slemco.com/wp-content/uploads/Slemco_Power_NovDec2019-1.pdf

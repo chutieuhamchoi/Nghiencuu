@@ -11,6 +11,8 @@
 
 ## Điểm phải kiểm trước khi thu
 
+- Mercy Bih, 12 tuổi khi mất 26 người thân, và các nhà khoa học tới với một chiếc cặp: nguồn C. Chi tiết tiền hàng được hoàn lại không dùng vì nguồn kể ngắn, dễ hiểu sai.
+- Một ống lấy khoảng 5.500 tấn khí mỗi năm, ước hơn 30 năm: số liệu lúc bài báo, trước khi có thêm hai ống năm 2011. Nguồn W ghi năm 2019 một ống đủ duy trì mà không cần điện.
 - Che và Suley: lời kể theo nguồn C. Giữ kín đáo. Không dùng chi tiết bà xé áo, không nhắc các ca tự vẫn sau thảm họa.
 - Che thấy sương trắng, trong khi khí CO2 không màu. Lời thu giải thích là hơi nước bị cuốn theo, cần xác nhận với nguồn khoa học.
 - Số bò 40 và năm người con mới là tại thời điểm bài báo, hiện đã cũ. Lời thu nói “years later”.

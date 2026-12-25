@@ -190,7 +190,25 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 Fallback • Labeled pencil storyboard of the same scene • Two hands briefly touching on a seat back in near darkness
 
 ## P22 • C21
-Realistic editorial still. A 1980s compact camera raised in a dim cabin, flash just firing, faces hidden by glare. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+Realistic editorial still. A plastic cup of water on a tray table, its surface tilted. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A plastic cup of water on a tray table, its surface tilted
+
+## P23 • C21
+Realistic editorial still. A sleeping passenger's hand on an armrest in a dark cabin. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A sleeping passenger's hand on an armrest in a dark cabin
+
+## P24 • C22
+Realistic editorial still. A 1980s compact camera raised in a dim cabin, flash just firing, faces hidden by glare. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -198,8 +216,8 @@ Edit • Layered parallax, foreground drifts slower than background. Cut to a wi
 
 Fallback • Labeled pencil storyboard of the same scene • A 1980s compact camera raised in a dim cabin, flash just firing, faces hidden by glare
 
-## P23 • C21
-Realistic editorial still. A row of passengers in masks lit by one reading lamp, seen from behind. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P25 • C22
+Realistic editorial still. A row of passengers in masks lit by one reading lamp, seen from behind. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -207,8 +225,8 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A row of passengers in masks lit by one reading lamp, seen from behind
 
-## P24 • C22
-Realistic editorial still. The black underside of a cloud giving way to clear stars above a dark sea. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P26 • C23
+Realistic editorial still. The black underside of a cloud giving way to clear stars above a dark sea. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -216,8 +234,8 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The black underside of a cloud giving way to clear stars above a dark sea
 
-## P25 • C23
-Realistic editorial still. A kitchen timer on a counter, its dial turned to thirteen. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P27 • C24
+Realistic editorial still. A kitchen timer on a counter, its dial turned to thirteen. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -225,8 +243,8 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • A kitchen timer on a counter, its dial turned to thirteen
 
-## P26 • C24
-Realistic editorial still. One engine shuddering at night, sparks trailing behind it. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P28 • C25
+Realistic editorial still. One engine shuddering at night, sparks trailing behind it. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -234,8 +252,8 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • One engine shuddering at night, sparks trailing behind it
 
-## P27 • C25
-Realistic editorial still. The 747 dropping below a faint grey veil toward clear dark air. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P29 • C26
+Realistic editorial still. The 747 dropping below a faint grey veil toward clear dark air. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -243,8 +261,8 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • The 747 dropping below a faint grey veil toward clear dark air
 
-## P28 • C26
-Realistic editorial still. City lights as a glowing blur through a frosted windshield. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P30 • C27
+Realistic editorial still. City lights as a glowing blur through a frosted windshield. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -252,8 +270,8 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • City lights as a glowing blur through a frosted windshield
 
-## P29 • C27
-Realistic editorial still. Two silhouettes leaning toward glowing dials, mouths open, calling numbers. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P31 • C28
+Realistic editorial still. Two silhouettes leaning toward glowing dials, mouths open, calling numbers. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -261,8 +279,8 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • Two silhouettes leaning toward glowing dials, mouths open, calling numbers
 
-## P30 • C27
-Realistic editorial still. Close view of frosted glass scratched to white, one clear edge. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P32 • C28
+Realistic editorial still. Close view of frosted glass scratched to white, one clear edge. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -270,8 +288,8 @@ Edit • Layered parallax, foreground drifts slower than background. Cut to a wi
 
 Fallback • Labeled pencil storyboard of the same scene • Close view of frosted glass scratched to white, one clear edge
 
-## P31 • C28
-Realistic editorial still. Close view of a wing leading edge stripped to bare dull metal. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P33 • C29
+Realistic editorial still. Close view of a wing leading edge stripped to bare dull metal. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -279,8 +297,8 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Close view of a wing leading edge stripped to bare dull metal
 
-## P32 • C29
-Realistic editorial still. A jumbo jet parked under floodlights, stairs against its side, passengers small at the bottom. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P34 • C30
+Realistic editorial still. A jumbo jet parked under floodlights, stairs against its side, passengers small at the bottom. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -288,8 +306,8 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • A jumbo jet parked under floodlights, stairs against its side, passengers small at the bottom
 
-## P33 • C29
-Realistic editorial still. A crumpled handwritten note left in a seat pocket, words indistinct. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P35 • C30
+Realistic editorial still. A crumpled handwritten note left in a seat pocket, words indistinct. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -297,8 +315,179 @@ Edit • Layered parallax, foreground drifts slower than background. Cut to a wi
 
 Fallback • Labeled pencil storyboard of the same scene • A crumpled handwritten note left in a seat pocket, words indistinct
 
-## P34 • C30
-Realistic editorial still. A captain's cap on a shelf among family photographs turned from the light. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P36 • C31
+Realistic editorial still. An empty hotel room at dawn, a uniform jacket on a chair. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • An empty hotel room at dawn, a uniform jacket on a chair
+
+## P37 • C31
+Realistic editorial still. The parked 747 at first light, dull and scoured, mechanics' ladders against one engine. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • The parked 747 at first light, dull and scoured, mechanics' ladders against one engine
+
+## P38 • C32
+Realistic editorial still. A mechanic's gloved hand holds a turbine blade crusted with dark glassy deposits. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A mechanic's gloved hand holds a turbine blade crusted with dark glassy deposits
+
+## P39 • C33
+Realistic editorial still. An open palm under a lamp, fine black dust in every line of the skin. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • An open palm under a lamp, fine black dust in every line of the skin
+
+## P40 • C33
+Realistic editorial still. A white uniform shirt over a chair, grey along the cuffs. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A white uniform shirt over a chair, grey along the cuffs
+
+## P41 • C34
+Realistic editorial still. Magnified grey ash grains, jagged like broken glass. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Magnified grey ash grains, jagged like broken glass
+
+## P42 • C35
+Realistic editorial still. Black glass flakes scattered on a mechanic's white cloth. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Black glass flakes scattered on a mechanic's white cloth
+
+## P43 • C36
+Realistic editorial still. A plain radar scope glowing empty in a dark cockpit. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A plain radar scope glowing empty in a dark cockpit
+
+## P44 • C37
+Realistic editorial still. A satellite weather print with one pale smudge over Java, circled in pencil. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A satellite weather print with one pale smudge over Java, circled in pencil
+
+## P45 • C37
+Realistic editorial still. Villagers from behind with umbrellas under falling grey ash, daytime dim as dusk. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Villagers from behind with umbrellas under falling grey ash, daytime dim as dusk
+
+## P46 • C38
+Realistic editorial still. Village roofs sagging under a thick grey layer, palm trees bent. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Village roofs sagging under a thick grey layer, palm trees bent
+
+## P47 • C38
+Realistic editorial still. A family from behind on a grey road with bundles and a goat. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A family from behind on a grey road with bundles and a goat
+
+## P48 • C39
+Realistic editorial still. A telephone on a desk in an empty observatory, needle recorder moving beside it. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A telephone on a desk in an empty observatory, needle recorder moving beside it
+
+## P49 • C39
+Realistic editorial still. A second jumbo jet banking over a dark mountain at night. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A second jumbo jet banking over a dark mountain at night
+
+## P50 • C40
+Realistic editorial still. Snowy Alaskan volcano with a dark ash column under a low winter sun. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Snowy Alaskan volcano with a dark ash column under a low winter sun
+
+## P51 • C41
+Realistic editorial still. Two throttle positions side by side, forward and back, lit by amber dials. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Two throttle positions side by side, forward and back, lit by amber dials
+
+## P52 • C42
+Realistic editorial still. Travelers sleeping on an airport floor beside suitcases, departures board full of cancellations, text indistinct. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Travelers sleeping on an airport floor beside suitcases, departures board full of cancellations, text indistinct
+
+## P53 • C42
+Realistic editorial still. Clear blue sky over an empty runway. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • Clear blue sky over an empty runway
+
+## P54 • C43
+Realistic editorial still. A control room wall showing a satellite image with a grey plume, operators from behind. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+
+Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
+
+Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
+
+Fallback • Labeled pencil storyboard of the same scene • A control room wall showing a satellite image with a grey plume, operators from behind
+
+## P55 • C44
+Realistic editorial still. A captain's cap on a shelf among family photographs turned from the light. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -306,8 +495,8 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • A captain's cap on a shelf among family photographs turned from the light
 
-## P35 • C30
-Realistic editorial still. An old man's hand resting on the edge of a small christening gown. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P56 • C44
+Realistic editorial still. An old man's hand resting on the edge of a small christening gown. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -315,143 +504,8 @@ Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail 
 
 Fallback • Labeled pencil storyboard of the same scene • An old man's hand resting on the edge of a small christening gown
 
-## P36 • C31
-Realistic editorial still. An empty hotel room at dawn, a uniform jacket on a chair. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • An empty hotel room at dawn, a uniform jacket on a chair
-
-## P37 • C31
-Realistic editorial still. The parked 747 at first light, dull and scoured, mechanics' ladders against one engine. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • The parked 747 at first light, dull and scoured, mechanics' ladders against one engine
-
-## P38 • C32
-Realistic editorial still. A mechanic's gloved hand holds a turbine blade crusted with dark glassy deposits. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • A mechanic's gloved hand holds a turbine blade crusted with dark glassy deposits
-
-## P39 • C33
-Realistic editorial still. An open palm under a lamp, fine black dust in every line of the skin. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • An open palm under a lamp, fine black dust in every line of the skin
-
-## P40 • C33
-Realistic editorial still. A white uniform shirt over a chair, grey along the cuffs. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • A white uniform shirt over a chair, grey along the cuffs
-
-## P41 • C34
-Realistic editorial still. Magnified grey ash grains, jagged like broken glass. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Magnified grey ash grains, jagged like broken glass
-
-## P42 • C35
-Realistic editorial still. Black glass flakes scattered on a mechanic's white cloth. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Black glass flakes scattered on a mechanic's white cloth
-
-## P43 • C36
-Realistic editorial still. A plain radar scope glowing empty in a dark cockpit. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • A plain radar scope glowing empty in a dark cockpit
-
-## P44 • C37
-Realistic editorial still. A satellite weather print with one pale smudge over Java, circled in pencil. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • A satellite weather print with one pale smudge over Java, circled in pencil
-
-## P45 • C37
-Realistic editorial still. Villagers from behind with umbrellas under falling grey ash, daytime dim as dusk. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Villagers from behind with umbrellas under falling grey ash, daytime dim as dusk
-
-## P46 • C38
-Realistic editorial still. Snowy Alaskan volcano with a dark ash column under a low winter sun. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Snowy Alaskan volcano with a dark ash column under a low winter sun
-
-## P47 • C39
-Realistic editorial still. Two throttle positions side by side, forward and back, lit by amber dials. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Two throttle positions side by side, forward and back, lit by amber dials
-
-## P48 • C40
-Realistic editorial still. Travelers sleeping on an airport floor beside suitcases, departures board full of cancellations, text indistinct. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Layered parallax, foreground drifts slower than background. Cut to a wider crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Travelers sleeping on an airport floor beside suitcases, departures board full of cancellations, text indistinct
-
-## P49 • C40
-Realistic editorial still. Clear blue sky over an empty runway. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • Clear blue sky over an empty runway
-
-## P50 • C41
-Realistic editorial still. A control room wall showing a satellite image with a grey plume, operators from behind. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
-
-Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
-
-Edit • Slow pan left to right at 108%, settle on the subject. Cut to a detail crop halfway.
-
-Fallback • Labeled pencil storyboard of the same scene • A control room wall showing a satellite image with a grey plume, operators from behind
-
-## P51 • C42
-Realistic editorial still. A reunion table with place cards and a model jumbo jet as the centerpiece, guests from behind. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P57 • C45
+Realistic editorial still. A reunion table with place cards and a model jumbo jet as the centerpiece, guests from behind. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -459,8 +513,8 @@ Edit • Layered parallax, foreground drifts slower than background. Cut to a wi
 
 Fallback • Labeled pencil storyboard of the same scene • A reunion table with place cards and a model jumbo jet as the centerpiece, guests from behind
 
-## P52 • C42
-Realistic editorial still. Two older hands holding boarding passes side by side. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Low side angle, shallow foreground. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P58 • C45
+Realistic editorial still. Two older hands holding boarding passes side by side. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. High three-quarter angle, detail inset. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 
@@ -468,8 +522,8 @@ Edit • Slow push 100 to 110%, center to detail. Cut to a detail crop halfway.
 
 Fallback • Labeled pencil storyboard of the same scene • Two older hands holding boarding passes side by side
 
-## P53 • C43
-Realistic editorial still. The volcano at dawn, quiet, a thin grey plume. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Over-the-shoulder view toward the subject. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
+## P59 • C46
+Realistic editorial still. The volcano at dawn, quiet, a thin grey plume. Boeing 747 at night over the Indian Ocean south of Java, June 1982, and Mount Galunggung erupting in the dark. Eye-level medium shot, 35 mm look. Near-black sky, electric blue-white glow, amber instruments. 1982 airline cockpit with analog dials, crew in white shirts seen from behind or in silhouette. Passenger cabin with period seats. No identifiable faces, no airline logo close-ups. 16:9, keep 15 percent safe crop and lower third clear.
 
 Negative • No watermark, no readable lettering, no airline logo, no crash, no fireball, no injured passengers, no glass cockpit screens, no lightning bolts striking the aircraft
 

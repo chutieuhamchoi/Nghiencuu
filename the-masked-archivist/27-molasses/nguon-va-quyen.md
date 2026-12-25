@@ -11,9 +11,15 @@
 - Y • History.com, “Great Molasses Flood”. Antonio di Stasio, Maria, Pasquale Iantosca, Martin Clougherty. https://www.history.com/articles/the-great-molasses-flood-of-1919
 - G • Boston.com, lời kể của người chứng kiến, 13/1/2019. Martin Clougherty. https://www.boston.com/news/history/2019/01/13/first-hand-accounts-great-boston-molasses-flood/
 - J • Liberty University, bài nghiên cứu sinh viên dẫn Puleo. Gonzales xả bớt mật rỉ ra cảng ban đêm. https://digitalcommons.liberty.edu/cgi/viewcontent.cgi?article=3089&context=research_symp
+- P • Popular Science, “In 1919, a deadly wave of molasses killed 21 people”. Nicole Sharp và dòng chảy trọng lực. https://www.popsci.com/science/great-molasses-flood-boston/
+- T • Great Disasters, trích lời khai của Jell và báo Boston Globe đương thời. https://greatdisasters.co.uk/the-boston-molasses-flood/
+- X • Fox News / Live Science, Nicole Sharp nói về cách nghiên cứu và George Layhe. https://www.foxnews.com/science/great-molasses-flood-of-1919-why-this-deluge-of-goo-was-so-deadly.print
 
 ## Điểm phải kiểm trước khi thu
 
+- Lời khai của Jell về phép thử nước và tàu sắp tới: nguồn T trích biên bản. Đối chiếu bản gốc ở Thư viện Luật Massachusetts.
+- George Layhe: Nicole Sharp kể lại trong nguồn X, khớp với đoạn kịch bản.
+- Sáu inch trên 50 feet là 1%, phép tính của kịch bản. Áp suất phép thử khoảng 0,2 psi so với khoảng 30 psi khi đầy mật rỉ.
 - Jell vội vì tàu Miliero sắp cập bến và không đọc được bản vẽ: theo lời khai dẫn ở Dark Tide, kiểm số trang. Đoạn “phần chân tường” không khẳng định vị trí vết rò.
 - Isaac Gonzales: mọi chi tiết đều quy về Dark Tide. Đọc bản sách in, dẫn số trang trước khi thu. Lời của Jell được thuật lại, không trích nguyên văn.
 - Hai em nhỏ: History.com ghi Pasquale bị toa xe đâm, trang sách Puleo ghi em biến mất trong khối mật rỉ. Lời thu không tả cách mất.

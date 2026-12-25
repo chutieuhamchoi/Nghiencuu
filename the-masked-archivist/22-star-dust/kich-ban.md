@@ -1,10 +1,10 @@
-# The Masked Archivist • Tập 22 • Star Dust • V0.3
+# The Masked Archivist • Tập 22 • Star Dust • V0.4
 
 **The Plane Said It Would Land in 4 Minutes. It Took 51 Years to Find.**
 
 Thumbnail • 4 MINUTES AWAY • Bánh xe máy bay còn căng hơi nằm giữa sông băng trên núi cao.
 
-2472 từ EN • 20:08 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 6 chương • 47 cue
+2681 từ EN • 21:50 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 8 chương • 50 cue
 
 BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
@@ -87,7 +87,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cơ trưởng Reginald Cook là phi công chiến đấu từng được trao huân chương. Sĩ quan thứ hai của ông cũng vậy. Họ không phải người mới. Họ cất cánh lúc một giờ bốn mươi sáu chiều và bay về phía tây. Giữa họ và Santiago là dãy núi cao nhất châu Mỹ.
 
-### C08 · 00:02:22.432 – 00:02:52.709
+### C08 · 00:02:22.432 – 00:02:56.240
+
+- Nguồn: O • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: FIRST TIME IN COMMAND • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Three routes across the Andes, two longer, one straight over the top • *Schematic • not to scale unless stated*
+  - AI_STILL • A typed weather form on a counter beside a pilot's gloves, text indistinct • *Reconstruction*
+  - AI_STILL • Storm cloud banked against a wall of white mountains • *Reconstruction*
+
+**EN** But there's a line in the official report that you should know about. This was Cook's first time crossing the Andes as the man in charge. And the forecast that afternoon wasn't good. Clear as far as Mendoza. Then, in the mountain passes, cloud to the ground, snowstorms, rough air. Not fit to fly through, it said. There were longer ways around. He took the direct one, over the top.
+
+**VI** Nhưng trong báo cáo chính thức có một dòng bạn nên biết. Đây là lần đầu Cook vượt dãy Andes với tư cách người chỉ huy. Và dự báo chiều hôm đó không tốt. Trời quang tới Mendoza. Rồi trong các đèo núi, mây sát đất, bão tuyết, gió xóc. Báo cáo ghi là không thích hợp để bay xuyên qua. Có những đường vòng dài hơn. Ông chọn đường thẳng, bay lên trên đỉnh.
+
+### C09 · 00:02:56.240 – 00:03:26.517
 
 - Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: THE LAST LEG • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -98,7 +110,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ngồi phía trước cùng ông là cơ phó và nhân viên vô tuyến Dennis Harmer. Trong khoang khách là tiếp viên Iris Evans, từng phục vụ trong Hải quân hồi chiến tranh. Và một hành khách, bà Marta Limpert, đã vượt cả Đại Tây Dương để tới đây. Bà đổi máy bay ở Buenos Aires. Đây là chặng cuối. Vài tiếng nữa là xong.
 
-### C09 · 00:02:52.709 – 00:03:24.671
+### C10 · 00:03:26.517 – 00:03:58.479
 
 - Nguồn: V • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: EVERY SEAT HAD A STORY • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -109,7 +121,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hãy nhìn khoang khách lâu hơn một chút, vì ghế nào ở đó cũng có một câu chuyện. Marta Limpert mang theo tro cốt của chồng. Bà đang đưa ông về Chile. Gần đó là một thương nhân người Palestine, vừa đi thăm gia đình trở lại. Ông mang theo một viên kim cương lớn. Ông đã nhờ khâu nó vào áo khoác để khỏi đánh mất.
 
-### C10 · 00:03:24.671 – 00:03:59.863
+### C11 · 00:03:58.479 – 00:04:33.210
 
 - Nguồn: V N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: A BOMBER WITH SEATS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -117,11 +129,11 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
   - GRAPHIC • Side view of the Andes with a flight line above the peaks at 24,000 feet • *Schematic • not to scale unless stated*
   - AI_STILL • A small radio table with a Morse key and headphones • *Reconstruction*
 
-**EN** And the plane? Take a wartime bomber. Take out the guns and the bombs. Put in a row of seats, and paint a name on the nose. That's what it was. It was loud, it was cold, and it could do one thing that most airliners in 1947 couldn't. It could go higher than the Andes. The radio man, Harmer, had already made the crossing six times. For him, this was a Saturday.
+**EN** The plane? Take a wartime bomber. Take out the guns and the bombs. Put in a row of seats, and paint a name on the nose. That's what it was. It was loud, it was cold, and it could do one thing that most airliners in 1947 couldn't. It could go higher than the Andes. The radio man, Harmer, had already made the crossing six times. For him, this was a Saturday.
 
 **VI** Còn chiếc máy bay? Hãy lấy một chiếc máy bay ném bom thời chiến. Bỏ súng, bỏ bom. Đặt một dãy ghế vào, sơn cái tên lên mũi. Nó là như thế. Nó ồn, nó lạnh, và nó làm được một việc mà phần lớn máy bay khách năm 1947 không làm được. Nó bay cao hơn dãy Andes. Harmer, người phụ trách vô tuyến, đã vượt qua đó sáu lần. Với anh, đây là một ngày thứ Bảy bình thường.
 
-### C11 · 00:03:59.863 – 00:04:24.401
+### C12 · 00:04:33.210 – 00:04:57.748
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 24,000 FEET • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -132,7 +144,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Thời tiết trên núi rất xấu. Mây dày. Cook cho máy bay lên cao. Ở độ cao hơn bảy nghìn mét, ông sẽ ở trên các đỉnh núi và trên cả tầng mây. An toàn. Nhưng phải đánh đổi. Từ trên đó, ông không thấy mặt đất. Không sông, không thị trấn, không dãy núi nào cho biết mình đang ở đâu.
 
-### C12 · 00:04:24.401 – 00:04:44.363
+### C13 · 00:04:57.748 – 00:05:17.710
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: SPEED × TIME • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -143,9 +155,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy khi không nhìn thấy gì, làm sao biết mình đang ở đâu? Năm 1947, người ta dùng đồng hồ. Biết tốc độ. Biết hướng bay. Rồi tính. Sau từng này phút, hẳn ta đã qua dãy núi.
 
-## 04:44 · The wind nobody knew / Cơn gió không ai biết
+## 05:17 · The wind nobody knew / Cơn gió không ai biết
 
-### C13 · 00:04:44.363 – 00:05:06.171
+### C14 · 00:05:17.710 – 00:05:39.518
 
 - Nguồn: W N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: HEADWIND • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -156,7 +168,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và phép tính đó đáng ra phải đúng. Chỉ trừ một điều. Ở độ cao ấy, có thứ gì đó đang đẩy ngược lại. Hãy hình dung bạn đi ngược chiều trên băng chuyền. Chân vẫn bước. Bạn thấy như mình đang tiến. Rồi bạn nhìn sang bức tường.
 
-### C14 · 00:05:06.171 – 00:05:35.986
+### C15 · 00:05:39.518 – 00:06:09.333
 
 - Nguồn: W N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: ≈ 100 MPH AGAINST THEM • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -167,7 +179,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ngày nay ta gọi đó là dòng xiết trên cao. Một con sông không khí nằm cao hàng cây số, có thể chảy nhanh hơn gió bão. Giờ hãng bay nào cũng tính tới nó. Năm 1947, ít máy bay bay đủ cao để gặp nó, và phi hành đoàn dân dụng biết rất ít về nó. Theo một ước tính, Star Dust đang bay thẳng vào luồng gió khoảng một trăm sáu mươi cây số một giờ.
 
-### C15 · 00:05:35.986 – 00:06:06.140
+### C16 · 00:06:09.333 – 00:06:39.487
 
 - Nguồn: V N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: THE CLOCK SAYS YOU'RE THERE • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -178,7 +190,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ta thử lấy vài con số tròn. Giả sử máy bay của bạn bay ba trăm cây số một giờ, và bạn còn ba trăm cây số. Một tiếng, đúng không? Giờ cho cơn gió một trăm năm mươi cây số một giờ thổi ngược vào mũi. Trong một tiếng ấy bạn chỉ đi được một trăm năm mươi cây số trên mặt đất. Đồng hồ bảo bạn đã tới. Bạn mới đi được đúng một nửa. Và trong buồng lái, chẳng có gì báo cho bạn biết.
 
-### C16 · 00:06:06.140 – 00:06:37.640
+### C17 · 00:06:39.487 – 00:07:10.987
 
 - Nguồn: V • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: THE SKY, REBUILT • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -189,7 +201,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ta nói vậy với chút chắc chắn, vì nhiều năm sau, các điều tra viên đã làm một việc rất hay. Họ tìm lại bản đồ thời tiết của tuần ấy năm 1947 rồi dựng lại bầu trời. Áp suất, nhiệt độ, toàn bộ hình thái. Mọi điều kiện đều khớp với một dòng tia, cắt ngang đúng đường bay. Cơn gió mà không ai trên máy bay biết tới hóa ra vẫn nằm trong đống giấy tờ ấy.
 
-### C17 · 00:06:37.640 – 00:06:59.025
+### C18 · 00:07:10.987 – 00:07:45.756
+
+- Nguồn: O V • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: FORECAST 38 MPH • REAL ≈ 100 • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Two arrows, forecast under 40 miles an hour, probable about 100 miles an hour • *Schematic • not to scale unless stated*
+  - AI_STILL • A pencil adding a few minutes to a flight plan, figures indistinct • *Reconstruction*
+
+**EN** Now here's the number that stopped me. They hadn't flown off blind. They'd been handed a forecast for the wind in the passes. Thirty-three knots. That's under forty miles an hour. You'd plan for that. You'd add a few minutes and feel careful. The real wind up there was probably closer to a hundred. If they planned for the wind they'd been given, they planned for about a third of it.
+
+**VI** Giờ tới con số làm tôi khựng lại. Họ đâu có bay mò. Họ được đưa dự báo gió trong các đèo. Ba mươi ba hải lý một giờ. Khoảng sáu mươi cây số một giờ. Bạn sẽ tính tới nó. Bạn cộng thêm vài phút và thấy mình cẩn thận. Gió thật trên ấy có lẽ gần một trăm sáu mươi. Nếu họ tính theo cơn gió được báo, thì họ mới tính khoảng một phần ba.
+
+### C19 · 00:07:45.756 – 00:08:07.141
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: DESCEND? OR WAIT? • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -199,7 +222,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hãy thử làm hoa tiêu trong chốc lát. Đồng hồ báo máy bay bay với tốc độ bình thường. Động cơ nghe vẫn ổn. Giờ giấc cho biết dãy núi đã ở phía sau. Quanh bạn chỉ có màu trắng. Bạn bắt đầu hạ độ cao, hay chờ thêm?
 
-### C18 · 00:06:59.025 – 00:07:28.679
+### C20 · 00:08:07.141 – 00:08:36.795
 
 - Nguồn: W N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: A MISSING NUMBER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -210,7 +233,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và đây là cái bẫy. Trên bảng đồng hồ ấy không có gì hỏng. Kim tốc độ đang nói thật. Nó đo xem không khí lướt qua máy bay nhanh bao nhiêu. Nó không thể cho bạn biết chính khối không khí ấy đang chạy ngược lại. Nên đồng hồ trông càng ổn, bạn lại càng chắc chắn. Họ không có con số nào sai. Họ thiếu một con số.
 
-### C19 · 00:07:28.679 – 00:07:44.064
+### C21 · 00:08:36.795 – 00:08:52.180
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 5:41 → 5:45 • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -221,7 +244,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Năm giờ bốn mươi mốt, bức điện phát đi. Hạ cánh lúc năm giờ bốn mươi lăm. Nhiều khả năng khi đó họ đã bắt đầu hạ độ cao. Vào trong mây. Còn ngọn núi không ở phía sau, mà ở phía trước.
 
-### C20 · 00:07:44.064 – 00:08:12.833
+### C22 · 00:08:52.180 – 00:09:20.949
 
 - Nguồn: V • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: WHITE ON WHITE • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -232,9 +255,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Lúc ấy họ nhìn thấy gì? Có lẽ chẳng thấy gì cả. Mây màu trắng. Tuyết cũng màu trắng. Khi bạn ở trong thứ này và lao về phía thứ kia, giữa chúng không có đường ranh. Họ đang chờ chui ra khỏi đáy mây và thấy ánh đèn thành phố. Phía sau, có thể ai đó đang gấp lại tấm chăn.
 
-## 08:12 · Nothing / Không có gì
+## 09:20 · Nothing / Không có gì
 
-### C21 · 00:08:12.833 – 00:08:40.341
+### C23 · 00:09:20.949 – 00:09:48.457
 
 - Nguồn: W • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 5 DAYS OF SEARCHING • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -245,18 +268,29 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cuộc tìm kiếm bắt đầu ngay. Các đội từ Chile. Các đội từ Argentina. Phi công của chính hãng. Ông Don Bennett, người đứng đầu hãng, đích thân đi tìm suốt năm ngày. Nhưng tìm ở đâu? Họ nói đã gần tới Santiago. Vậy người ta tìm quanh Santiago. Và trên mọi sườn núi dọc đường bay, họ chỉ thấy một thứ. Tuyết.
 
-### C22 · 00:08:40.341 – 00:09:12.764
+### C24 · 00:09:48.457 – 00:10:20.419
 
 - Nguồn: V • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: NINE HOURS • NOTHING • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_VIDEO • A search plane's shadow slides over endless white ridges • *Reconstruction*
   - AI_STILL • A pilot's gloved hand holding binoculars at a side window, snow glare outside • *Reconstruction*
 
-**EN** One of those searchers was a former pilot named Frank Taylor. He came out from Britain and spent more than nine hours in the air, going back and forth over the central pass, then north, then south. Imagine that job. Every shadow might be a wing. Every patch of dark rock makes your heart jump. He found nothing. And it bothered him for the next fifty years.
+**EN** One of those searchers was a former pilot named Frank Taylor. He came out from Britain and spent more than nine hours in the air, going back and forth over the central pass, then north, then south. Imagine that job. Every shadow might be a wing. Every patch of dark rock makes your heart jump. He found nothing. It bothered him for the next fifty years.
 
 **VI** Trong số người đi tìm có một phi công cũ tên Frank Taylor. Ông từ Anh sang và bay hơn chín tiếng, qua lại trên con đèo chính, rồi lên phía bắc, rồi xuống phía nam. Hãy hình dung công việc đó. Bóng nào cũng có thể là một chiếc cánh. Mảng đá sẫm nào cũng làm tim bạn thót lại. Ông không tìm thấy gì. Và chuyện ấy ám ông suốt năm mươi năm sau.
 
-### C23 · 00:09:12.764 – 00:09:30.841
+### C25 · 00:10:20.419 – 00:10:57.957
+
+- Nguồn: O • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: DECEMBER 22, 1947 • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A thin typed report tied with ribbon on a dark desk, text indistinct • *Reconstruction*
+  - AI_STILL • A signature at the foot of a page, out of focus • *Reconstruction*
+
+**EN** Four and a half months later, the official report came out. It's a few typed pages. Licenses valid. Fuel sufficient. Oxygen checked twice. And then the judgment. In that weather, on his first crossing in command, the captain shouldn't have taken the direct route. As for what actually happened, the chief inspector wrote that the cause was still obscure. So that's what his family had. No plane. No body. And one sentence about what he should've done.
+
+**VI** Bốn tháng rưỡi sau, báo cáo chính thức được công bố. Chỉ vài trang đánh máy. Bằng lái hợp lệ. Nhiên liệu đủ. Oxy kiểm tra hai lần. Rồi tới lời phán xét. Trong thời tiết ấy, ở lần đầu chỉ huy vượt núi, cơ trưởng lẽ ra không nên đi đường thẳng. Còn chuyện gì thật sự đã xảy ra, chánh thanh tra viết rằng nguyên nhân vẫn chưa rõ. Gia đình ông chỉ có từng ấy. Không máy bay. Không thi thể. Và một câu về điều lẽ ra ông nên làm.
+
+### C26 · 00:10:57.957 – 00:11:16.034
 
 - Nguồn: W • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: SABOTAGE? • A BOMB? • UFO? • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -266,7 +300,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Không có xác máy bay, người ta tự lấp vào khoảng trống. Phá hoại. Một quả bom, để hủy giấy tờ ngoại giao. Về sau là đĩa bay. Và ai cũng quay lại với từ ấy. Nếu đó là lời cuối, anh ta định nói gì?
 
-### C24 · 00:09:30.841 – 00:10:01.418
+### C27 · 00:11:16.034 – 00:11:46.611
 
 - Nguồn: V R • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: STAR DUST • STAR TIGER • STAR ARIEL • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -277,7 +311,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi mọi chuyện tệ hơn. Sáu tháng sau, cũng hãng ấy mất thêm một máy bay. Chiếc Star Tiger, gần Bermuda. Một năm sau nữa là Star Ariel. Cả hai ở Đại Tây Dương. Chưa bao giờ tìm thấy xác. Ba chiếc máy bay của một hãng nhỏ, cứ thế biến mất. Bạn hiểu vì sao người ta thôi tin vào vận rủi. Có tờ tạp chí về đĩa bay còn lấy tên từ chính cái từ cuối cùng ấy.
 
-### C25 · 00:10:01.418 – 00:10:20.918
+### C28 · 00:11:46.611 – 00:12:06.111
 
 - Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: SEVEN LETTERS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -287,7 +321,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Với các gia đình, chuyện này còn tệ hơn một vụ rơi máy bay. Một vụ rơi thì có địa điểm. Chuyện này chỉ có một từ. Suốt năm mươi năm, nếu bạn từng yêu thương một trong mười một người đó, bạn có bảy chữ cái mà không ai đọc nổi cho bạn nghe.
 
-### C26 · 00:10:20.918 – 00:10:51.572
+### C29 · 00:12:06.111 – 00:12:36.765
 
 - Nguồn: V • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: SHE NEVER STOPPED WAITING • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -298,9 +332,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Một hành khách tên là Peter Young. Cháu gái ông còn nhớ bà nội mình, tức mẹ của Peter. Bà sống thêm chừng mười năm. Và tới ngày mất, bà vẫn tin con trai mình còn sống. Ở đâu đó ngoài kia. Có thể bị thương. Có thể bị lạc. Không ai dám chắc để bảo bà rằng không phải. Một chiếc máy bay mất tích là như vậy đấy. Nó không bao giờ cho ta thôi chờ đợi.
 
-## 10:51 · The glacier gives it back / Sông băng trả lại
+## 12:36 · The glacier gives it back / Sông băng trả lại
 
-### C27 · 00:10:51.572 – 00:11:13.841
+### C30 · 00:12:36.765 – 00:12:59.034
 
 - Nguồn: W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 1998 • TUPUNGATO • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -311,7 +345,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Năm mươi năm trôi qua. Rồi năm 1998, hai nhà leo núi đang ở trên Tupungato, một đỉnh núi khổng lồ sát biên giới. Ở độ cao khoảng bốn nghìn sáu trăm mét, họ thấy một vật sẫm màu trong băng. Đó là một động cơ. Loại Rolls-Royce Merlin. Quanh nó là kim loại xoắn vặn. Và vài mảnh quần áo.
 
-### C28 · 00:11:13.841 – 00:11:50.879
+### C31 · 00:12:59.034 – 00:13:36.072
 
 - Nguồn: V • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 100 SOLDIERS • 100 MULES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -323,7 +357,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Tới được đó lại là chuyện khác. Đầu năm 2000, quân đội Argentina tổ chức một đoàn. Một trăm người lính. Một trăm con la. Đường xe hết khi còn cách khoảng tám mươi cây số. Sau đó là những con sông nước băng không có cầu, và những lối đi hẹp tới mức phải mở rộng bằng tay. Vài con la bị thương. Tới ngày thứ ba, la không đi được nữa. Vậy là người đi tiếp một mình.
 
-### C29 · 00:11:50.879 – 00:12:19.187
+### C32 · 00:13:36.072 – 00:14:04.380
 
 - Nguồn: V • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: TWO DAYS OF FOOD • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -334,17 +368,17 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Sau năm ngày, họ đứng trên sông băng, cao hơn bốn nghìn mét. Trời dưới không độ. Lương thực chỉ đủ cho khoảng hai ngày làm việc. Sau năm mươi ba năm, họ chỉ có từng ấy thời gian. Họ tản ra và bắt đầu đi. Suốt hai tiếng chỉ có đá với băng. Rồi có người gọi lên.
 
-### C30 · 00:12:19.187 – 00:12:37.725
+### C33 · 00:14:04.380 – 00:14:21.072
 
 - Nguồn: W N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: PROPELLER • STILL TURNING • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A bent propeller half-buried in ice, soldiers' boots beside it • *Reconstruction*
 
-**EN** In 2000, an Argentine army expedition climbed up to it. And they started asking the metal questions. The propeller blades were bent back. So the engine had been turning, at something close to cruising speed. No engine failure.
+**EN** They had two days, and they used them to ask the metal questions. The propeller blades were bent back. So the engine had been turning, at something close to cruising speed. No engine failure.
 
-**VI** Năm 2000, một đoàn thám hiểm của quân đội Argentina leo lên đó. Và họ bắt đầu đặt câu hỏi cho những mảnh kim loại. Cánh quạt bị bẻ cong về phía sau. Vậy là động cơ đang quay, gần bằng tốc độ bay đường dài. Không phải hỏng động cơ.
+**VI** Họ có hai ngày, và dùng chúng để tra hỏi những mảnh kim loại. Cánh quạt bị bẻ cong về phía sau. Nghĩa là động cơ vẫn đang quay, gần tốc độ bay bằng. Động cơ không hỏng.
 
-### C31 · 00:12:37.725 – 00:13:00.417
+### C34 · 00:14:21.072 – 00:14:43.764
 
 - Nguồn: W N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHEELS UP • ONE IMPACT • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -355,7 +389,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Bánh xe vẫn đang gập. Vậy là không ai định hạ cánh. Một chiếc lốp vẫn còn căng hơi. Sau năm mươi ba năm. Và các mảnh vỡ nằm sát nhau. Máy bay nổ trên trời thì mảnh văng ra hàng cây số. Chiếc này đâm vào núi khi còn nguyên vẹn.
 
-### C32 · 00:13:00.417 – 00:13:13.955
+## 14:43 · The river of ice / Dòng sông băng
+
+### C35 · 00:14:43.764 – 00:14:57.302
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: NO BOMB • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -365,7 +401,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Không ai bắn rơi nó. Không có quả bom nào. Họ bay thẳng vào núi ở tốc độ cao, giữa đám mây, và có lẽ chưa kịp nhìn thấy nó.
 
-### C33 · 00:13:13.955 – 00:13:36.686
+### C36 · 00:14:57.302 – 00:15:20.033
 
 - Nguồn: W K • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: HOW DO YOU MISS IT? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -375,7 +411,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nhưng như vậy câu hỏi còn lại càng khó hơn, chứ không dễ đi. Nếu máy bay đâm vào khi còn nguyên, thì trên sườn núi đó phải có cả một đống kim loại lớn. Bốn động cơ nặng nề, cánh, bánh xe. Và người ta đã tìm khắp dãy núi nhiều ngày liền. Làm sao bỏ sót được?
 
-### C34 · 00:13:36.686 – 00:14:04.032
+### C37 · 00:15:20.033 – 00:15:47.379
 
 - Nguồn: K W T • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: BURIED → CARRIED → RELEASED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -387,7 +423,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Còn lại nửa thế kỷ kia. Cú va chạm có lẽ đã kéo tuyết phía trên đổ xuống đầu họ. Chỉ trong vài giờ, có khi vài phút, không còn gì để thấy. Rồi tuyết lại rơi. Mùa đông này nối mùa đông khác, tuyết nén lại thành băng. Và băng trên sườn dốc thì di chuyển. Chậm rãi, như mật ong lạnh, sông băng mang Star Dust xuống dốc, sâu trong lòng nó.
 
-### C35 · 00:14:04.032 – 00:14:35.532
+### C38 · 00:15:47.379 – 00:16:18.879
 
 - Nguồn: V • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 250 FEET OF SNOW • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -398,7 +434,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nếu nghe có vẻ không thể, thì ở Greenland có những chiếc máy bay chứng minh điều đó. Năm 1942, vài chiếc tiêm kích Mỹ phải đáp xuống chỏm băng. Chúng nằm ngay trên mặt tuyết. Khoảng năm mươi năm sau, khi người ta quay lại tìm, họ phải đào. Máy bay nằm sâu hơn bảy mươi lăm mét. Chẳng ai chôn chúng cả. Chỉ là tuyết cứ rơi mãi.
 
-### C36 · 00:14:35.532 – 00:14:58.424
+### C39 · 00:16:18.879 – 00:16:41.771
 
 - Nguồn: W K • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: ONLY ABOUT 10% HAS SURFACED • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -408,7 +444,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Gần chân sông băng, nơi băng tan, nó nhả ra. Từng mảnh một. Tới năm 2000, mới khoảng một phần mười xác máy bay lộ ra. Những người tìm kiếm năm 1947 không hề cẩu thả. Họ đã nhìn đúng thứ tuyết ấy. Chỉ là máy bay đã nằm bên dưới.
 
-### C37 · 00:14:58.424 – 00:15:31.809
+### C40 · 00:16:41.771 – 00:17:14.233
 
 - Nguồn: V • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: IT WAS ALREADY COMING BACK • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -416,13 +452,13 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
   - AI_STILL • A single wheel resting on grey ice at the glacier's melting edge • *Reconstruction*
   - AI_STILL • A crumpled strip of aluminum rising from melting ice • *Reconstruction*
 
-**EN** Think about what that does to the search. People had asked where the plane was. As if it were in one place. It wasn't. From the day it hit, it was moving. A few inches, a few feet, every day of every year, in the dark, inside the ice. While that grandmother was waiting. While the magazines were guessing. It was already on its way down to them.
+**EN** So look at the question everybody had been asking. Where is the plane? As if it were in one place. It wasn't. From the day it hit, it was moving. A few inches, a few feet, every day of every year, in the dark, inside the ice. While that grandmother was waiting. While the magazines were guessing. It was already on its way down to them.
 
 **VI** Hãy nghĩ xem điều đó làm thay đổi cuộc tìm kiếm thế nào. Người ta hỏi chiếc máy bay ở đâu. Như thể nó nằm yên một chỗ. Không phải. Từ ngày va chạm, nó đã di chuyển. Vài phân, vài tấc, mỗi ngày của mỗi năm, trong bóng tối, trong lòng băng. Trong lúc người bà ấy chờ đợi. Trong lúc các tờ báo phỏng đoán. Nó đã trên đường xuống với họ.
 
-## 15:31 · The word / Từ cuối cùng
+## 17:14 · The word / Từ cuối cùng
 
-### C38 · 00:15:31.809 – 00:15:52.655
+### C41 · 00:17:14.233 – 00:17:35.079
 
 - Nguồn: W • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: DESCENT? • Giữ 1 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -433,7 +469,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy chỉ còn lại từ ấy. S, T, E, N, D, E, C. Đảo các chữ cái, ta được “descent”, nghĩa là hạ độ cao. Có người cho rằng nhân viên vô tuyến thiếu ôxy nên gõ lộn xộn. Nhưng như vậy anh phải gõ lộn đúng một kiểu tới ba lần.
 
-### C39 · 00:15:52.655 – 00:16:25.540
+### C42 · 00:17:35.079 – 00:18:07.964
 
 - Nguồn: W V • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHAT IF NOTHING SEEMED WRONG? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -444,7 +480,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ai cũng từng thử giải nó. Một chữ viết tắt. Một từ nghe nhầm. Nhiễu do bão. Những người làm phim đi theo đoàn đã đem câu hỏi ấy tới phi công, chuyên gia Morse, công chúng Anh. Không ai thống nhất được. Nhưng hãy để ý điểm chung của phần lớn câu trả lời. Chúng đều bắt đầu từ ý nghĩ rằng đang có chuyện không ổn. Nếu anh ấy chẳng hề biết có gì không ổn thì sao?
 
-### C40 · 00:16:25.540 – 00:16:58.886
+### C43 · 00:18:07.964 – 00:18:41.310
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: SAME TAPS • DIFFERENT GAPS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -455,7 +491,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Có một ý hay hơn, và bạn có thể tự kiểm tra. Mã Morse không có chữ cái, chỉ có chấm, gạch và khoảng nghỉ. Đặt khoảng nghỉ lệch đi một chút, vẫn những tiếng gõ ấy lại thành thứ khác. Mã của sân bay Santiago, rồi tín hiệu “hết bức điện”. Điều này chưa được chứng minh. Nhưng nó biến bí ẩn cuối cùng thành một điều rất bình thường. Một người chào kết thúc. Vì anh nghĩ mình đã tới nơi.
 
-### C41 · 00:16:58.886 – 00:17:32.694
+### C44 · 00:18:41.310 – 00:19:15.118
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: TRY IT YOURSELF • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -466,18 +502,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Thử đi. Hãy gõ STENDEC. Tích tích tích. Tè. Tích. Tè tích. Tè tích tích. Tích. Tè tích tè tích. Giờ quên các chữ cái đi và chỉ nghe tiếng gõ thôi. Gõ lại lần nữa, thật nhanh, như anh ấy đã làm. Hiện ra bốn chữ cái của sân bay, rồi tới tín hiệu kết thúc. Chấm nào cũng y nguyên. Gạch nào cũng y nguyên. Thứ duy nhất thay đổi là chỗ bạn ngắt hơi.
 
-### C42 · 00:17:32.694 – 00:18:01.886
+## 19:15 · Five names / Năm cái tên
+
+### C45 · 00:19:15.118 – 00:19:43.849
 
 - Nguồn: V W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: MILLIONS OF COPIES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A row of small labeled glass tubes in a laboratory rack, labels indistinct • *Reconstruction*
   - AI_STILL • A drop of blood on a square of white card beside an old family photograph turned face down • *Reconstruction*
 
-**EN** And the people? The remains were so badly damaged that nobody could be recognized. So a laboratory in Buenos Aires tried something that hadn't existed when the plane went down. They took DNA from the bones, copied it millions of times until there was enough to read, and asked the families in Britain, and elsewhere, for a drop of blood.
+**EN** The people? The remains were so badly damaged that nobody could be recognized. So a laboratory in Buenos Aires tried something that hadn't existed when the plane went down. They took DNA from the bones, copied it millions of times until there was enough to read, and asked the families in Britain, and elsewhere, for a drop of blood.
 
 **VI** Còn những con người ấy? Phần còn lại hư hại tới mức không nhận ra được ai. Vậy là một phòng thí nghiệm ở Buenos Aires thử một cách chưa hề có vào năm chiếc máy bay rơi. Họ lấy ADN từ xương, nhân bản hàng triệu lần cho tới khi đủ để đọc, rồi xin các gia đình ở Anh và nơi khác một giọt máu.
 
-### C43 · 00:18:01.886 – 00:18:34.348
+### C46 · 00:19:43.849 – 00:20:16.311
 
 - Nguồn: V W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: FIVE NAMES • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -488,7 +526,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trong số xương ấy có hai mảnh là của phụ nữ. Trên máy bay chỉ có hai phụ nữ. Tiếp viên Iris Evans, và Marta Limpert, người đang đưa chồng về nhà. Cuối cùng, năm trong mười một người được trả lại tên. Và năm 2000, điều tra viên Argentina minh oan cho cơ trưởng Cook. Họ quy nguyên nhân cho bão và mây. Sau nửa thế kỷ, các gia đình rốt cuộc có một nơi để tưởng nhớ.
 
-### C44 · 00:18:34.348 – 00:19:04.925
+### C47 · 00:20:16.311 – 00:20:46.888
 
 - Nguồn: V K • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 90% STILL MISSING • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -499,7 +537,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và chuyện chưa kết thúc. Khi đoàn rời đi, khoảng chín mươi phần trăm chiếc máy bay vẫn chưa thấy. Ba trong bốn động cơ. Phần lớn khoang khách. Nhà băng hà học trong đoàn cho rằng sẽ còn nhiều mảnh lộ ra khi băng tan. Vậy là đâu đó trong ngọn núi ấy, có thể vẫn còn một chiếc áo khoác khâu viên kim cương. Nó đang trên đường ra.
 
-### C45 · 00:19:04.925 – 00:19:44.271
+### C48 · 00:20:46.888 – 00:21:26.234
 
 - Nguồn: W V • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: GROUND SPEED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -511,7 +549,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Lần tới khi bay đường dài, hãy nhìn tấm bản đồ trên lưng ghế trước mặt. Ở đó có một con số nhỏ gọi là tốc độ mặt đất. Bay về phía đông, nó tăng lên. Bay về phía tây, nó tụt xuống, có khi hơn một trăm sáu mươi cây số một giờ. Đó chính là dòng sông không khí. Bạn có thể ngồi nhìn nó trong lúc ăn bánh quy. Năm 1947, đó là con số duy nhất họ cần, và không ai cho họ được.
 
-### C46 · 00:19:44.271 – 00:20:02.463
+### C49 · 00:21:26.234 – 00:21:44.426
 
 - Nguồn: W K • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -522,7 +560,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Làm sao một máy bay biến mất khi chỉ còn bốn phút là hạ cánh? Nó chưa bao giờ cách sân bay bốn phút. Đồng hồ nói vậy. Phép tính nói vậy. Chỉ có cơn gió là không đồng ý, và khi ấy chẳng ai biết phải hỏi nó.
 
-### C47 · 00:20:02.463 – 00:20:08.925
+### C50 · 00:21:44.426 – 00:21:50.888
 
 - Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
 - Hình:
@@ -540,3 +578,4 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 - K • Sky Daily News, “Star Dust and STENDEC”. Sông băng vận chuyển và nhả xác máy bay. https://skydailynews.com/aviation-mysteries/star-dust-stendec
 - V • PBS NOVA, “Vanished!”, bản lời phim. Hành khách, thân nhân, cuộc tìm kiếm 1947, đoàn quân đội 2000, sông băng, bản đồ thời tiết. https://www.pbs.org/wgbh/nova/transcripts/2802vanished.html
 - R • Wikipedia, “BSAA Star Tiger disappearance” và Star Ariel. https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance
+- O • Báo cáo tai nạn chính thức của Anh, 22/12/1947, trang 3, bản đăng trên PBS NOVA. Kinh nghiệm phi hành đoàn, dự báo thời tiết, kết luận. https://www.pbs.org/wgbh/nova/vanished/sten_report3.html

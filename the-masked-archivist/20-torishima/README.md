@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 20 • Torishima • V0.3
+# The Masked Archivist • Tập 20 • Torishima • V0.4
 
 **Why Did Ships Keep Crashing on This One Island?**
 
@@ -6,7 +6,7 @@ Thumbnail • 14 WRECKS • Người mặc áo lông chim đứng trên vách đ
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2444 từ EN • 19:57 dự kiến • 8 chương • 50 cue • 292 mục SRT • 97 cảnh
+2667 từ EN • 21:45 dự kiến • 8 chương • 53 cue • 319 mục SRT • 106 cảnh
 
 **Câu hỏi trung tâm:** Vì sao tàu cứ dạt vào đúng một hòn đảo, và làm sao có người rời được nơi biển chỉ đưa tới?
 
@@ -27,14 +27,16 @@ Thumbnail • 14 WRECKS • Người mặc áo lông chim đứng trên vách đ
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 939.0 | 78.4% |
-| AI_VIDEO | 90.0 | 7.5% |
-| GRAPHIC | 108.2 | 9.0% |
-| ARCHIVE | 45.5 | 3.8% |
-| TEXT_BRAND | 14.8 | 1.2% |
+| AI_STILL | 1047.5 | 80.2% |
+| AI_VIDEO | 90.0 | 6.9% |
+| GRAPHIC | 108.2 | 8.3% |
+| ARCHIVE | 45.5 | 3.5% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Chín bộ hài cốt trên thuyền, chôn ở chùa trên đảo Hachijō: theo chú thích của nguồn W. Tìm sử liệu gốc hoặc hỏi thành phố Kōnan trước khi thu.
+- Mốc 1792 bắt đầu đóng thuyền và khoảng năm năm hoàn thành: nguồn W.
 - Số bạn đồng hành ban đầu của Chōhei: nguồn A ghi 3, trang thành phố Kōnan ghi 5. Lời thu chỉ nói “his companions”.
 - Năm nhóm cuối tới đảo: nguồn A ghi 1790, Lưu trữ Quốc gia ghi tàu rời bến 1789 và tới đảo 1790. Lời thu dùng 1790.
 - Việc Manjirō dùng lại dụng cụ của nhóm Chōhei là theo nguồn A, chưa có nguồn gốc xác nhận. Lời thu không khẳng định.

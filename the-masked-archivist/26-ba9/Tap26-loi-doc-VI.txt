@@ -40,7 +40,7 @@ Họ phát tín hiệu cấp cứu Mayday. Jakarta khó mà hiểu nổi. Cả b
 
 [PAUSE 1.5s]
 
-[04:53 Bảy nghìn sáu trăm mét]
+[04:52 Bảy nghìn sáu trăm mét]
 
 Một chiếc 747 mất động cơ không rơi như hòn đá. Nó lượn. Cứ rơi một cây số, nó bay tới được chừng mười lăm cây số. Vậy là họ có chút thời gian. Núi trên đảo Java cao hơn ba nghìn mét. Nếu tới bờ biển mà không còn ở trên độ cao đó, họ phải quay lại và đáp chiếc máy bay khổng lồ xuống biển, giữa đêm. Chưa ai từng làm vậy. Rẽ vào đất liền? Hay ở lại trên mặt nước?
 
@@ -72,11 +72,15 @@ Không phải ai cũng nghe được lời cơ trưởng. Loa đang chập chờ
 
 [PAUSE 1.5s]
 
+Có một điều lạ khi rơi trong chiếc máy bay lớn như thế. Có thể người ta chẳng cảm thấy gì nhiều. Mỗi phút họ mất chừng bốn trăm năm mươi mét. Một chuyến bay bình thường khi chuẩn bị hạ cánh cũng cỡ đó. Tai bạn hơi ù. Ly nước hơi nghiêng. Nếu bạn vừa ngủ dậy, chẳng có gì báo rằng lần này khác. Trừ sự im lặng.
+
+[PAUSE 1.5s]
+
 Có mấy hàng ghế toàn người New Zealand đang về nhà. Một người trong số đó, James Ferguson, từng là kỹ sư máy bay thời chiến. Nên ông biết chính xác sự im lặng ấy nghĩa là gì. Bạn biết ông làm gì không? Ông lấy máy ảnh ra chụp vợ mình đang đeo mặt nạ dưỡng khí. Hãy nhớ James. Ông sẽ còn xuất hiện.
 
 [PAUSE 1.5s]
 
-[09:29 Không khí sạch]
+[09:59 Không khí sạch]
 
 Rồi, ở khoảng ba nghìn bảy trăm mét, động cơ số bốn khục khặc. Và nổ máy. Sau ngần ấy lần thử, mà chẳng làm gì khác đi. Chừng chín mươi giây sau, ba chiếc kia cũng trở lại. Thử giải thích xem. Chúng đã cùng tắt mà không có lý do. Giờ chúng lại chạy, cũng không có lý do.
 
@@ -94,7 +98,7 @@ Vậy là giờ họ có một manh mối, và đáng để ý xem họ có nó 
 
 [PAUSE 1.5s]
 
-[11:24 Một dải kính còn trong]
+[11:54 Một dải kính còn trong]
 
 Jakarta ở phía trước. Trời đẹp. Nhưng lúc này chẳng ai còn tin mấy động cơ ấy, và Moody không muốn đụng vào cần ga. Mỗi lần gạt cần là một lần có thứ gì đó có thể tắt. Nên ông hạ dần bằng cách làm máy bay cản gió. Cánh tà. Bánh xe. Phanh trên mặt cánh. Rồi ông ngẩng nhìn đường băng, và ánh đèn chỉ là một vệt nhòe.
 
@@ -112,15 +116,11 @@ Họ vỗ tay. Tất nhiên rồi. Cả khoang đầy những người vừa vi�
 
 [PAUSE 1.5s]
 
-Người ta hỏi Eric Moody về chuyện ấy suốt nhiều năm. Trong một lần trả lời phỏng vấn, bốn mươi năm sau, ông nói lúc đó mình bình tĩnh. Đầu óc ông chậm lại và trong hẳn ra. Nhưng ông cũng kể về một lễ rửa tội trong gia đình. Ông đang đứng đó, và chợt nhận ra mình đã có thể lỡ mất điều này. Lỡ tất cả. Khi kể chuyện này ông đã ngoài tám mươi, và nó vẫn làm ông xúc động.
-
-[PAUSE 2s]
-
-Và không ai cho họ biết vì sao. Hãy nghĩ về đêm đó. Bạn vừa cứu mọi người trên máy bay của mình. Và đâu đó trong đầu có một câu hỏi không chịu buông. Cả bốn động cơ đã hỏng. Cả bốn lại chạy được. Lỡ lỗi là do mình thì sao? Họ phải chờ tới khi có người mở lớp kim loại ấy ra.
+Nhưng không ai cho phi hành đoàn biết vì sao. Hãy đặt mình vào căn phòng khách sạn đêm đó. Bạn vừa cứu mọi người trên máy bay của mình. Và đâu đó trong đầu có một câu hỏi không chịu buông. Cả bốn động cơ đã hỏng. Cả bốn lại chạy được. Lỡ lỗi là do mình thì sao? Họ phải chờ tới khi có người mở lớp kim loại ấy ra.
 
 [PAUSE 1.5s]
 
-[14:28 Thứ nằm trong động cơ]
+[14:24 Thứ nằm trong động cơ]
 
 Khi thợ máy mở động cơ, đầu các cánh quạt đã bị mài mòn. Và ở phía sau, nơi nóng nhất, có một thứ không đời nào nên ở trong động cơ phản lực. Thủy tinh. Đen, nóng chảy, bám cứng vào kim loại.
 
@@ -142,11 +142,21 @@ Còn một câu hỏi. Vì sao radar trống trơn? Radar thời tiết tìm nư
 
 [PAUSE 1.5s]
 
+[16:27 Không ai gọi điện]
+
 Vậy có ai biết không? Đó là phần làm tôi nghĩ mãi. Đây là lần thứ chín ngọn núi ấy phun trong năm. Dưới mặt đất, đó chẳng phải bí mật. Bạn còn tìm được cả đám mây trên ảnh vệ tinh thời tiết, khi rốt cuộc có người nghĩ tới việc xem lại. Một nhóm người biết về ngọn núi. Một nhóm khác cho máy bay đi ngang qua nó. Chỉ là giữa họ không có đường dây nào.
 
 [PAUSE 2s]
 
-Bảy năm sau, chuyện đó lặp lại. Tháng 12 năm 1989. Lần này là Alaska. Một chiếc 747 khác, hãng khác, núi lửa khác. Phi hành đoàn thấy tro và làm đúng điều mà bản năng phi công mách bảo. Tăng hết ga. Lên cao. Vượt lên trên nó. Và như vậy, họ đút thêm tro vào động cơ, còn làm nó nóng hơn. Cả bốn cùng tắt.
+Và tôi không muốn rời ngọn núi ấy mà không nhắc tới những người sống quanh nó. Lúc Speedbird Chín đang lượn, dưới cùng đám mây ấy là các ngôi làng. Trong mấy ngày đó, tro rơi dày tám tới mười tám phân. Nghe thì không nhiều, nhưng đó là đá. Hàng trăm ngôi nhà sập vì nó. Trong năm ấy, hơn sáu mươi nghìn người phải rời đi. Hành khách ở trong đó vài phút. Những gia đình này hít thở nó nhiều tháng trời.
+
+[PAUSE 2s]
+
+Bạn sẽ nghĩ rằng sau Speedbird Chín, phải có ai đó khoanh tròn ngọn núi lửa ấy lại. Ba tuần sau, một chiếc 747 của Singapore Airlines cất cánh đi Melbourne. Ban đêm. Vẫn ngọn núi ấy. Ba trong bốn động cơ tắt, và nó rơi hơn một cây số rưỡi trước khi phi hành đoàn hạ được an toàn. Phóng viên hỏi câu ai cũng nghĩ tới. Và giới chức thừa nhận rằng dưới đất, người ta đã thấy núi lửa trở mình từ mấy tiếng trước. Chỉ là tin ấy không tới được kiểm soát không lưu.
+
+[PAUSE 2s]
+
+Bảy năm sau, chuyện xảy ra ở đầu kia thế giới. Tháng 12 năm 1989. Alaska. Một chiếc 747 khác, hãng khác, núi lửa khác. Phi hành đoàn thấy tro và làm đúng điều mà bản năng phi công mách bảo. Tăng hết ga. Lên cao. Vượt lên trên nó. Như vậy, họ đút thêm tro vào động cơ, còn làm nó nóng hơn. Cả bốn cùng tắt.
 
 [PAUSE 1.5s]
 
@@ -161,6 +171,10 @@ Có thể bạn từng sống qua nửa còn lại của câu chuyện này. Th�
 Sau chuyện này, quy tắc đã đổi. Nếu động cơ đang nghẹt tro, đừng tăng công suất. Hãy giảm ga. Hạ độ cao. Thoát ra. Và ngày nay, các chuyên gia theo dõi núi lửa trên thế giới suốt ngày đêm, báo cho máy bay biết tro đang trôi về đâu. Năm 1982, chẳng có ai gọi cho họ cuộc gọi đó.
 
 [PAUSE 1.5s]
+
+Người ta hỏi Eric Moody về chuyện ấy suốt nhiều năm. Trong một lần trả lời phỏng vấn, bốn mươi năm sau, ông nói lúc đó mình bình tĩnh. Đầu óc ông chậm lại và trong hẳn ra. Nhưng ông cũng kể về một lễ rửa tội trong gia đình. Ông đang đứng đó, và chợt nhận ra mình đã có thể lỡ mất điều này. Lỡ tất cả. Khi kể chuyện này ông đã ngoài tám mươi, và nó vẫn làm ông xúc động.
+
+[PAUSE 2s]
 
 Còn hành khách? Họ vẫn giữ liên lạc. Họ lập một câu lạc bộ. Họ đặt tên là Câu lạc bộ Tàu lượn Galunggung, theo tên ngọn núi lửa, và theo thứ mà chiếc máy bay đã biến thành. Họ gặp nhau nhiều năm. Betty viết sách. Vợ James mất năm 1992. Một thời gian sau, James và Betty, hai người từng rơi khỏi bầu trời trên cùng một chuyến bay, đã cưới nhau. Họ có hai mươi năm bên nhau.
 

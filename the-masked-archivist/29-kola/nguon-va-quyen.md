@@ -9,9 +9,15 @@
 - Z • ZME Science, nắp kim loại, bùn sủi hydro. https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole
 - F • GFZ Potsdam, kỷ niệm 30 năm KTB. https://www.gfz.de/en/press/news/details/der-tiefpunkt-in-deutschland-feierte-jubilaeum
 - W • Wikipedia, “Kola Superdeep Borehole”. Các nhánh khoan, giàn Uralmash, hố Bertha Rogers, Kola-92, nhánh 1994, hố ở Tarim và Qatar. Bản tổng hợp. https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole
+- B • Geoscopy, trích lời Uli Harms trên BBC về nước tự do không được tin. https://geoscopy.com/kola-superdeep-borehole-the-deepest-hole-on-earth/
+- H • HowStuffWorks, “Why Did the Russians Seal Up the Deepest Hole in the World?”. Harms thăm kho mẫu lõi, độ sâu vượt vực Mariana. https://science.howstuffworks.com/engineering/civil/kola-superdeep-borehole.htm
 
 ## Điểm phải kiểm trước khi thu
 
+- Mốc 15.000 m hứa với Khrushchev: lời Sergei Nestrenko trong nguồn N. Khrushchev rời chức năm 1964, trước khi khoan.
+- Nguồn W ghi kế hoạch đầu là 7.000 m rồi nâng lên. Lời thu nói “the first rig was only good for seven thousand”.
+- Vực Mariana sâu gần 11 km, khoảng 36.000 feet.
+- Kho mẫu lõi: nguồn H ghi Harms đã xem. Xác nhận hiện còn mở và ở đâu.
 - Độ sâu lúc gãy ống: nguồn N ghi khoảng 39.521 ft vào tháng 8/1984, nguồn W ghi 12.066 m lúc gãy. Lời thu chỉ nói “past thirty-nine thousand feet”.
 - Khoan dừng: N ghi 1992, W ghi nhánh cuối năm 1994 và đóng năm 1995. Lời thu tách riêng hai mốc.
 - Nguồn nước: N ghi nước sinh ra từ khoáng vật và phản ứng với đá giàu sắt, W ghi nước thấm qua granit. Lời thu theo N, cần bài khoa học.

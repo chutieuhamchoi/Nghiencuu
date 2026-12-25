@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 27 • Molasses Flood • V0.3
+# The Masked Archivist • Tập 27 • Molasses Flood • V0.4
 
 **They Painted the Tank to Hide the Leaks. Then It Burst.**
 
@@ -6,7 +6,7 @@ Thumbnail • THEY KNEW • Bồn thép khổng lồ màu nâu, những vệt m�
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2354 từ EN • 19:12 dự kiến • 6 chương • 43 cue • 286 mục SRT • 83 cảnh
+2681 từ EN • 21:49 dự kiến • 7 chương • 47 cue • 322 mục SRT • 95 cảnh
 
 **Câu hỏi trung tâm:** Ai đã biết bồn mật rỉ sắp hỏng, và vì sao một thứ chậm như mật rỉ lại giết được 21 người?
 
@@ -27,14 +27,17 @@ Thumbnail • THEY KNEW • Bồn thép khổng lồ màu nâu, những vệt m�
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 929.1 | 80.6% |
-| AI_VIDEO | 75.0 | 6.5% |
-| GRAPHIC | 105.3 | 9.1% |
-| ARCHIVE | 28.1 | 2.4% |
-| TEXT_BRAND | 14.8 | 1.3% |
+| AI_STILL | 1060.5 | 81.0% |
+| AI_VIDEO | 80.0 | 6.1% |
+| GRAPHIC | 125.9 | 9.6% |
+| ARCHIVE | 28.1 | 2.1% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- Lời khai của Jell về phép thử nước và tàu sắp tới: nguồn T trích biên bản. Đối chiếu bản gốc ở Thư viện Luật Massachusetts.
+- George Layhe: Nicole Sharp kể lại trong nguồn X, khớp với đoạn kịch bản.
+- Sáu inch trên 50 feet là 1%, phép tính của kịch bản. Áp suất phép thử khoảng 0,2 psi so với khoảng 30 psi khi đầy mật rỉ.
 - Jell vội vì tàu Miliero sắp cập bến và không đọc được bản vẽ: theo lời khai dẫn ở Dark Tide, kiểm số trang. Đoạn “phần chân tường” không khẳng định vị trí vết rò.
 - Isaac Gonzales: mọi chi tiết đều quy về Dark Tide. Đọc bản sách in, dẫn số trang trước khi thu. Lời của Jell được thuật lại, không trích nguyên văn.
 - Hai em nhỏ: History.com ghi Pasquale bị toa xe đâm, trang sách Puleo ghi em biến mất trong khối mật rỉ. Lời thu không tả cách mất.

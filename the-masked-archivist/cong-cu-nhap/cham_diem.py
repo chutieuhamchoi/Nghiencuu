@@ -113,25 +113,75 @@ N={
 }
 for e in D:
     x=N[e['d']];e.update(a=e['b'],b=x['c'],why=x['why3'],fix=x['fix3'],ch=x['ch3'],risk=x['risk3']+e['risk'][:2],lock=x['lock3']+e['lock'])
+# ---- V0.4: bản 22 phút. Ngưỡng cần vượt 8,5.
+N4={
+'20-torishima':dict(c=[8.5,8,8,8.5,9.5,9,8,8.5,9],why={'Storytelling':'Chín bộ hài cốt được dành chỗ trên con thuyền vốn đã chật. Đếm trăng suốt mười hai năm.','Tổng thể':'Mỗi chương có một hình ảnh giữ lại được.'},
+ fix=['Thêm chín người đã mất được đưa về, theo nguồn tiếng Nhật.','Thêm quãng biển chỉ vài ngày sau mười hai năm chờ.','Bớt các câu “Think about” lặp lại.'],
+ ch=[Z,Z,Z,Z,Z,Z,'12222',Z],notes=['Giữ nguyên.','Giữ nguyên.','Đếm trăng lưỡi liềm.','Giữ nguyên.','Bão thành kho gỗ.','Mười bốn người sống, chín người được đưa về.','Vỏ trứng vẫn dùng bảy mươi năm sau.','Món nợ với lũ chim.'],new=[],
+ risk=['Chi tiết chín bộ hài cốt dựa vào một chú thích tiếng Nhật. Phải tìm sử liệu trước khi thu.'],lock=['“And in that space they had also made room for nine who couldn’t sit up.”']),
+'21-lone-woman':dict(c=[8,8.5,9,9,9,8.5,8.5,8,8.5],why={'Chiều sâu khoa học':'Nêu rõ ba nhà nghiên cứu, cách họ đối chiếu và vật còn lại.','Tính bí ẩn':'Chiếc giỏ tự được xếp lại trên một hòn đảo tưởng không có ai.','Hook mở đầu':'Mở bằng hành động có thật thay cho dấu chân.','Khả năng giữ chân':'Lời giải của cảnh mở nằm ở phút 7, kéo người xem qua phần truyền thuyết.'},
+ fix=['Hook mới với chiếc giỏ bị đổ ra rồi được xếp lại.','V0.3 có câu “Why?” treo lơ lửng vì cảnh mới chen vào. Đã sửa.','Thêm hai chiếc kim xương, và những người Chumash không ai phỏng vấn.'],
+ ch=[Z,'12222',Z,Z,Z,Z,Z,'12222'],notes=['Hook mới.','Đời sống trên đảo và con tàu.','Tách thành chương riêng.','Giải thích hook.','Không phóng viên nào hỏi những người kia.','Hai chiếc kim xương. Không nằm dưới cát.','Phép tính tuổi người con.','Giữ nguyên.'],new=[2],
+ risk=['Chủ đề kén người xem hơn các tập tai nạn. Thumbnail phải là chiếc giỏ hoặc hai hàng dấu chân.'],lock=['“Every piece is back in the basket.”']),
+'22-star-dust':dict(c=[8.5,9,8.5,8.5,8.5,9,8,9,9],why={'Chiều sâu khoa học':'Dùng báo cáo chính thức năm 1947. Dự báo gió chỉ khoảng một phần ba gió thật.','Plot twist':'Họ không bay mò. Họ có con số, và con số ấy sai.','Tổng thể':'Cơ trưởng bị trách năm 1947, được minh oan năm 2000, khép thành một vòng.'},
+ fix=['Thêm báo cáo gốc của Anh ngày 22/12/1947.','Sửa chỗ kể hai lần chuyện đoàn quân đội leo lên.','Tách hai chương dài.'],
+ ch=[Z]*8,notes=['Giữ nguyên.','Lần đầu chỉ huy qua Andes.','Dự báo 38, thật gần 100.','Báo cáo và một câu trách.','Hai ngày lương thực.','Tách thành chương riêng.','Giữ nguyên.','Tách thành chương riêng.'],new=[5,7],
+ risk=['Con số một phần ba so hai phép đo khác nhau. Nhờ người am hiểu khí tượng kiểm trước khi thu.'],lock=['“If they planned for the wind they’d been given, they planned for about a third of it.”']),
+'23-nyos':dict(c=[8.5,8.5,8.5,8.5,9,8.5,8,9,9],why={'Tổng thể':'Từ một đêm tới công việc của cả một thế hệ, kết bằng người canh mặt nước.'},
+ fix=['Thêm những người sống sót vì tối đó không ở nhà.','Thêm cú điện thoại lúc một giờ sáng ở Nhật.','Tách chương cuối dài sáu phút.'],
+ ch=[Z]*8,notes=['Giữ nguyên.','Giữ nguyên.','Sống nhờ một việc vặt.','Giữ nguyên.','Giữ nguyên.','Giữ nguyên.','Một đêm so với ba mươi năm.','Tách thành chương riêng.'],new=[7],
+ risk=['Tập nặng. Hai phút đầu và chương Buổi sáng hôm sau không được dùng nhạc dồn.'],lock=['“Making it safe is the work of a whole generation.”']),
+'24-cooper':dict(c=[8,9,9,8.5,8.5,9,8,8.5,8.5],why={'Chiều sâu khoa học':'Đọc bài khoa học gốc, gồm phép thử bể nước, phép thử chôn và giới hạn.','Tính bí ẩn':'Tờ tiền tự nói không phải đêm ấy, ngay trong hook.','Hook mở đầu':'Hook có nghịch lý thay vì chỉ có phát hiện.','Plot twist':'Tảo nằm sâu giữa xấp tiền. Tiền ở trong nước trước, rồi mới tới cát.','Khả năng giữ chân':'Các giả thuyết bị loại dần, kết có câu trả lời một phần.','Phù hợp kênh':'Trọng tâm chuyển hẳn sang bằng chứng khoa học.','Tổng thể':'Hết cảm giác hai mươi phút không đi tới đâu.'},
+ fix=['V0.3 nói bằng chứng không phân biệt được các giả thuyết. Bài gốc loại trừ việc chôn tiền khô. Đã viết lại hai chương cuối.','V0.3 ghi vài tờ tiền được khảo sát. Đúng ra chỉ một tờ.','Thêm hạt titan trên cà vạt, kèm lần quét năm 2024 không xác nhận thêm.'],
+ ch=[Z,Z,Z,'12222',Z,Z,Z,Z],notes=['Hook mới.','Chiếc cà vạt.','Tách thành chương riêng.','Lớp cát, ghi bằng bút chì.','Giữ nguyên.','Giữ nguyên.','Xấp tiền mở ra như cánh quạt.','Loại dần, còn hai.'],new=[2],
+ risk=['Kết luận khoa học dựa trên một tờ tiền và một bài báo. Giữ đoạn chữ nhỏ, không được cắt.'],lock=['“It was in open water first. Then the sand.”']),
+'25-peigneur':dict(c=[8.5,8.5,8,8.5,9,9,8.5,8.5,8.5],why={'Tính bí ẩn':'Người đứng cạnh ống khói được gài ngay phút 2.','Plot twist':'Mũi khoan có vẻ đã tìm trúng một căn phòng trống.','Khả năng giữ chân':'Có một câu hỏi về con người kéo qua mốc 55 người đã thoát.'},
+ fix=['Gài người đứng cạnh ống khói từ phút 2, trả ở phút 11.','Dùng lời kể trực tiếp của Viator và Romero.','Khôi phục chi tiết buộc thuyền vào cây, nay có nguồn Fox 8.'],
+ ch=[Z,Z,Z,Z,Z,Z,Z],notes=['Gài câu hỏi về ống khói.','Khung ảnh rung mỗi mười lăm giây.','Tưởng là đi họp.','Người trên ban công.','Giữ nguyên.','Căn phòng trống.','Tách thành chương riêng.'],new=[6],
+ risk=['Nhân chứng trên ban công chỉ có từ một bình luận trên mạng. Lời đọc đã nói rõ là chưa kiểm chứng được. Không xác nhận thêm thì bỏ cả phần gài ở phút 2.'],lock=['“An empty room.”']),
+'26-ba9':dict(c=[8.5,8.5,8.5,9,9,9,8.5,9,9],why={'Tính bí ẩn':'Câu hỏi thứ hai mở ở phút 16. Có ai biết mà không báo không?','Tổng thể':'Có thêm những người sống dưới chân núi, và lần thứ hai chỉ ba tuần sau.'},
+ fix=['Thêm chuyến Singapore Airlines ba tuần sau, theo UPI năm 1982.','Thêm hơn sáu mươi nghìn người phải rời làng.','Chuyển lời Moody nhiều năm sau ra khỏi cảnh vừa hạ cánh.'],
+ ch=[Z]*7,notes=['Giữ nguyên.','Giữ nguyên.','Rơi mà không thấy mình đang rơi.','Giữ nguyên.','Giữ nguyên.','Giữ nguyên.','Tách thành chương riêng.'],new=[6],
+ risk=['Đoạn so tốc độ hạ độ cao cần một phi công đọc.'],lock=['“The word just hadn’t reached the controllers.”']),
+'27-molasses':dict(c=[8,9,8,9,9,8.5,8.5,8,9],why={'Chiều sâu khoa học':'Dòng chảy trọng lực, độ đặc tăng ba lần, và phép thử một phần trăm.','Tính bí ẩn':'Câu hỏi chính đổi thành vì sao không ai nghe anh.','Hook mở đầu':'Người thợ ngủ cạnh bồn được đưa lên hook.','Plot twist':'Phép thử có trong hợp đồng, chỉ mất vài ngày.','Khả năng giữ chân':'Câu hỏi về Gonzales được giữ tới câu cuối.','Tổng thể':'Mở và kết trả lời cùng một câu hỏi.'},
+ fix=['Hook và câu kết viết lại quanh Isaac Gonzales.','Dùng lời khai của Jell thay cho câu thuật chung.','Thêm Nicole Sharp lần theo vụ việc như thám tử.'],
+ ch=[Z,Z,Z,Z,Z,Z,Z],notes=['Hook mới.','Một phần trăm của một phép thử.','Tách thành chương riêng.','Dòng chảy trọng lực.','Đặc lên gấp ba.','Cái giá của phép thử.','Vì sao không ai nghe?'],new=[2],
+ risk=['Người Mỹ đã quen vụ này. Hook phải đọc nhanh tới câu người thợ ngủ cạnh bồn.'],lock=['“And it answered with a brush.”']),
+'28-lady-be-good':dict(c=[8.5,8,8.5,9,9.5,9,8.5,8.5,9],why={'Chiều sâu khoa học':'Thêm hồ sơ Lưu trữ Quốc gia và cách tìm ra danh tính chiếc máy bay.'},
+ fix=['V0.3 ghi “hôm sau” ngay sau ngày 12/4, sai trình tự. Đã sửa.','Thêm dòng nhật ký đầu tiên của Toner.','Thêm chi tiết căn cứ không có hồ sơ máy bay mất tích.'],
+ ch=[Z]*6,notes=['Giữ nguyên.','Nhiều đội khác đã quay về.','Một dòng nhật ký.','Giữ nguyên.','Không có trong danh sách nào.','Ô cửa kính màu.'],new=[],
+ risk=['Các nguồn ghi vị trí Shelley và Ripslinger khác nhau. Cần hồ sơ Operation Climax.'],lock=['“That’s a young man who thinks he’ll fill in the details later.”']),
+'29-kola':dict(c=[9,9,8.5,8,8.5,8.5,8,9,8.5],why={'Chiều sâu khoa học':'Thêm việc giới khoa học không tin có nước, và kho mẫu đá còn lại.'},
+ fix=['V0.3 chen đoạn hydro vào giữa đoạn hóa thạch. Đã đổi thứ tự.','Thêm vì sao mục tiêu là mười lăm nghìn mét.','Thêm so sánh với vực Mariana.'],
+ ch=[Z]*6,notes=['Giữ nguyên.','Một con số tròn đẹp.','Không ai tin họ.','Giữ nguyên.','Giữ nguyên.','Đi bộ xuống mười hai cây số.'],new=[],
+ risk=['Hook mạnh nhờ tin đồn hơn là nhờ hình. Thử thêm một hook mở bằng tiếng gào rồi so.'],lock=['“In a few minutes you’d have walked seven miles down.”']),
+}
+for e in D:
+    x=N4[e['d']];old=[c[1] for c in e['ch']];ch=[];k=0
+    for j,(q,n) in enumerate(zip(x['ch'],x['notes'])):
+        if j in x['new']:ch.append((None,q,n))
+        else:ch.append((old[k],q,n));k+=1
+    assert k==len(old),(e['d'],k,len(old))
+    e.update(a=e['b'],b=x['c'],why=x['why'],fix=x['fix'],ch=ch,risk=x['risk']+e['risk'][:2],lock=x['lock']+e['lock'])
 clk=lambda ms:f'{ms//60000:02d}:{ms//1000%60:02d}'
 v=lambda x:f'{x:g}'.replace('.',',')
 tb=lambda s:round(sum(s)/9+1e-9,1)
 def phieu(e,root):
-    d=root/e['d'];S1,c1,h1,m=build(d,d/'nguon/v0.2.txt','V0.2',False);S2,c2,h2,m=build(d,d/'nguon/v0.3.txt','V0.3',False)
+    d=root/e['d'];S1,c1,h1,m=build(d,d/'nguon/v0.3.txt','V0.3',False);S2,c2,h2,m=build(d,d/'nguon/v0.4.txt','V0.4',False)
     assert len(h2)==len(e['ch']) and len(e['a'])==len(e['b'])==9
     g=lambda s:s['sec']['GRAPHIC']*1000/s['ms']*100
-    o=[f"# Tập {m['ep']} • {m['short']} • Phiếu chấm V0.2 → V0.3","",
-     "Tèo tự chấm trên văn bản, bản kéo dài lên khoảng 20 phút. Đây là nhận định biên tập. Chưa có bản thu, chưa có người nghe thử và chưa có số liệu retention, nên điểm không dự báo lượt xem.","",
-     "## Mười mục","","| # | Tiêu chí | V0.2 | V0.3 | Lý do |","|---:|---|---:|---:|---|"]
+    o=[f"# Tập {m['ep']} • {m['short']} • Phiếu chấm V0.3 → V0.4","",
+     "Tèo tự chấm trên văn bản, bản kéo dài lên khoảng 22 phút. Đây là nhận định biên tập. Chưa có bản thu, chưa có người nghe thử và chưa có số liệu retention, nên điểm không dự báo lượt xem.","",
+     "## Mười mục","","| # | Tiêu chí | V0.3 | V0.4 | Lý do |","|---:|---|---:|---:|---|"]
     for i,(t,a,b) in enumerate(zip(TC,e['a'],e['b']),1):
         w=e['why'].get(t);assert (a!=b)==bool(w),(e['d'],t)
         o.append(f"| {i} | {t} | {v(a)} | {v(b)} | {w or 'Giữ nguyên.'} |")
-    o+=[f"| 10 | **Trung bình chín mục** | **{v(tb(e['a']))}** | **{v(tb(e['b']))}** | Mức cần đạt trên 7,0 |","",
-     "## Số đo từ tệp","","| | V0.2 | V0.3 |","|---|---:|---:|",
+    o+=[f"| 10 | **Trung bình chín mục** | **{v(tb(e['a']))}** | **{v(tb(e['b']))}** | Mục tiêu trên 8,5 |","",
+     "## Số đo từ tệp","","| | V0.3 | V0.4 |","|---|---:|---:|",
      f"| Từ tiếng Anh | {S1['words']} | {S2['words']} |",f"| Thời lượng dự kiến | {clk(S1['ms'])} | {clk(S2['ms'])} |",
      f"| Đồ họa | {v(round(g(S1),1))}% | {v(round(g(S2),1))}% |",f"| Video AI | {v(S1['sec']['AI_VIDEO'])} giây | {v(S2['sec']['AI_VIDEO'])} giây |","",
      "## Từng chương","","A mục tiêu hoặc điều có thể mất. B dữ kiện đổi tình thế. C căn cứ và giới hạn. D cảm xúc và hình dung. E lý do nghe tiếp. Mỗi mục 0 tới 2, tổng 10.","",
-     "| Chương | Mốc | V0.2 | V0.3 | A B C D E (V0.3) | Ghi chú |","|---|---:|---:|---:|---|---|"]
+     "| Chương | Mốc | V0.3 | V0.4 | A B C D E (V0.4) | Ghi chú |","|---|---:|---:|---:|---|---|"]
     for h,(a,b,n) in zip(h2,e['ch']):
         o.append(f"| {h['vi']} | {clk(h['cues'][0]['start'])} | {sum(map(int,a)) if a else 'mới'} | {sum(map(int,b))} | {' '.join(b)} | {n} |")
     o+=["","## Lời hứa của tiêu đề","",f"- Tiêu đề: {m['title']}",f"- Câu nhận diện kênh bắt đầu ở {clk(c2[2]['start'])}, sau giây 30.",f"- Câu trả lời đầu tiên bắt đầu ở {clk(c2[3]['start'])}. {m['early']}",f"- Câu trả lời đầy đủ nằm ở chương cuối, từ {clk(h2[-1]['cues'][0]['start'])}.","",

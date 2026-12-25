@@ -1,10 +1,10 @@
-# The Masked Archivist • Tập 29 • Kola • V0.3
+# The Masked Archivist • Tập 29 • Kola • V0.4
 
 **Why Did They Seal the Deepest Hole on Earth?**
 
 Thumbnail • 7.6 MILES DOWN • Một nắp thép gỉ nhỏ bằng chiếc đĩa trên nền bê tông vỡ, giữa công trường bỏ hoang phủ tuyết.
 
-2414 từ EN • 19:34 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 6 chương • 41 cue
+2707 từ EN • 21:55 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 6 chương • 45 cue
 
 BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
@@ -101,7 +101,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Việc khoan bắt đầu ngày 24 tháng 5 năm 1970. Mục tiêu là mười lăm nghìn mét. Mười lăm cây số. Không ai biết dưới đó ra sao. Đáng để dừng lại nghĩ một chút. Năm 1970, con người đã đi trên Mặt Trăng. Đã có mẫu đá của nó trong phòng thí nghiệm. Vậy mà chưa ai từng thấy một hòn đá ở mười lăm cây số ngay dưới chân mình.
 
-### C09 · 00:03:26.939 – 00:04:02.593
+### C09 · 00:03:26.939 – 00:03:58.439
+
+- Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: WHY 15,000? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A round number chalked large on a blackboard above rows of equations, digits soft • *Reconstruction*
+  - AI_STILL • A young engineer's hard hat and slide rule on a snowy windowsill • *Reconstruction*
+
+**EN** Why fifteen thousand? You'd expect a scientific reason. One of the young engineers on the project, Sergei Nestrenko, was asked about it not long ago. He said they'd promised it to Khrushchev. It was a good round number. I love that. The deepest hole on the planet, twenty years of people's lives, and the target came from the same place your New Year's resolution does.
+
+**VI** Vì sao là mười lăm nghìn? Bạn sẽ chờ một lý do khoa học. Gần đây, có người hỏi Sergei Nestrenko, ngày ấy là một kỹ sư trẻ của dự án. Ông nói họ đã hứa với Khrushchev như thế. Đó là một con số tròn đẹp. Tôi thích chi tiết này. Cái hố sâu nhất hành tinh, hai mươi năm đời người, và mục tiêu được đặt ra giống hệt cách bạn đặt quyết tâm đầu năm.
+
+### C10 · 00:03:58.439 – 00:04:35.939
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 7,000 → 15,000 METERS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -109,11 +120,11 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
   - GRAPHIC • Target line moving from 7,000 to 15,000 meters • *Schematic • not to scale unless stated*
   - AI_STILL • Welders from behind working high on a steel frame in snow • *Reconstruction*
 
-**EN** And they didn't even start with a special machine. For the first few years they used an ordinary oil rig, fixed up to go a little deeper than it was built for. The first plan was only seven thousand meters. When that began to look possible, they changed the plan. In 1974 they brought in a new rig, built for this one job, and they named it after the number they wanted. Fifteen thousand.
+**EN** And they didn't even start with a special machine. For the first few years they used an ordinary oil rig, fixed up to go a little deeper than it was built for. That rig was good for about seven thousand meters. When they'd shown it could be done, they went for the big number. In 1974 they brought in a new rig, built for this one job, and they named it after the number they wanted. Fifteen thousand.
 
-**VI** Và họ còn không bắt đầu bằng cỗ máy đặc biệt nào. Mấy năm đầu, họ dùng một giàn khoan dầu bình thường, sửa lại để xuống sâu hơn mức thiết kế một chút. Kế hoạch ban đầu chỉ bảy nghìn mét. Khi thấy có thể đạt tới, họ đổi kế hoạch. Năm 1974, họ đưa về một giàn mới, làm riêng cho việc này, và đặt tên nó theo con số họ mong muốn. Mười lăm nghìn.
+**VI** Và họ còn không bắt đầu bằng cỗ máy đặc biệt nào. Mấy năm đầu, họ dùng một giàn khoan dầu bình thường, sửa lại để xuống sâu hơn mức thiết kế một chút. Giàn ấy chỉ xuống được chừng bảy nghìn mét. Khi đã chứng tỏ làm được, họ nhắm tới con số lớn. Năm 1974, họ đưa về một giàn mới, làm riêng cho việc này, và đặt tên nó theo con số họ mong muốn. Mười lăm nghìn.
 
-### C10 · 00:04:02.593 – 00:04:40.093
+### C11 · 00:04:35.939 – 00:05:13.439
 
 - Nguồn: N E • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: THE PIPE DOESN'T TURN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -125,7 +136,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Đây là cách tạo ra một cái hố như thế. Bạn không thể quay cả mười hai cây số ống. Nó sẽ xoắn đứt. Bạn đặt một tua-bin nhỏ dưới đáy, ngay sau mũi khoan, rồi bơm bùn xuống để quay nó. Khi mũi khoan mòn, bạn kéo hết lên. Tất cả, từng đoạn một. Thay mũi khoan, rồi thả hết xuống lại. Có thể mất gần cả ngày. Rồi làm lại từ đầu. Suốt nhiều năm.
 
-### C11 · 00:04:40.093 – 00:05:19.901
+### C12 · 00:05:13.439 – 00:05:53.247
 
 - Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: ALUMINUM, NOT STEEL • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -137,7 +148,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ngay cả ống khoan cũng là vấn đề. Thả sợi dây thép từ mái nhà xuống thì chẳng sao. Cho nó dài nhiều cây số, nó có thể đứt chỉ vì sức nặng của chính mình. Nên họ làm ống bằng nhôm. Hãy nhớ điều đó khi hình dung nơi này. Một sợi kim loại dài mười hai cây số, to cỡ hộp cà phê, treo thẳng từ ngọn tháp xuống bóng tối. Và ở trên này, bạn cố cảm nhận xem đầu kia đang làm gì.
 
-### C12 · 00:05:19.901 – 00:05:48.793
+### C13 · 00:05:53.247 – 00:06:22.139
 
 - Nguồn: N E • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: ONE HOLE • ONE TOWN • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -148,7 +159,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và người ta sống ở đây để làm việc đó. Phía bắc Vòng Cực. Mùa đông, nhiều tuần liền mặt trời không mọc. Có phòng thí nghiệm, xưởng máy, cả một thị trấn nhỏ tồn tại chỉ vì một cái hố. Hãy thử giải thích nghề của mình. Anh làm gì? Tôi đào một cái hố. Làm bao lâu rồi? Mười một năm. Xong chưa? Chưa.
 
-### C13 · 00:05:48.793 – 00:06:23.524
+### C14 · 00:06:22.139 – 00:06:56.870
 
 - Nguồn: N W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 9 YEARS • 6 MILES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -160,20 +171,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Khoảng bảy trăm người làm việc ở đó. Và đây là cách để thấy nó chậm tới đâu. Năm 1977, NASA phóng tàu Voyager. Ba năm sau, nó bay ngang sao Thổ, cách ta hơn một tỷ cây số. Năm 1979, khi tàu mới đi được hai năm, đội ở Kola rốt cuộc vượt qua cái hố ở Oklahoma. Họ đã khoan chín năm. Họ xuống được chưa tới mười cây số. Quãng ấy bạn đi bộ hai tiếng là hết.
 
-## 06:23 · What wasn't there / Thứ không có ở đó
+## 06:56 · What wasn't there / Thứ không có ở đó
 
-### C14 · 00:06:23.524 – 00:06:54.601
+### C15 · 00:06:56.870 – 00:07:27.485
 
 - Nguồn: N G • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: GRANITE / BASALT? • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - GRAPHIC • Cross-section with waves bending at a boundary, labels granite above and basalt below • *Schematic • not to scale unless stated*
   - AI_STILL • Paper seismograph traces unrolled across a desk, one sudden step in the lines • *Reconstruction*
 
-**EN** For decades, scientists had been sending vibrations into the ground and listening to the echoes. And a few miles down, there was a line. The waves sped up. So they drew a map. Above the line, granite. Below it, a different rock, basalt. It was in every textbook. Now they had a drill headed right for it. Would you bet against the textbook?
+**EN** For decades, scientists had been sending vibrations into the ground and listening to the echoes. A few miles down, there was a line. The waves sped up. So they drew a map. Above the line, granite. Below it, a different rock, basalt. It was in every textbook. Now they had a drill headed right for it. Would you bet against the textbook?
 
 **VI** Suốt nhiều thập kỷ, các nhà khoa học truyền rung động xuống đất rồi lắng nghe tiếng vọng. Và ở độ sâu vài cây số, có một đường ranh. Sóng chạy nhanh hơn. Vậy là họ vẽ bản đồ. Trên đường đó là đá granit. Dưới đó là loại đá khác, bazan. Sách giáo khoa nào cũng ghi thế. Giờ họ có một mũi khoan đang tiến thẳng tới đó. Bạn có dám cược ngược với sách giáo khoa không?
 
-### C15 · 00:06:54.601 – 00:07:20.101
+### C16 · 00:07:27.485 – 00:07:52.985
 
 - Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: KNOCK, KNOCK • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -184,7 +195,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cách đó không hề ngớ ngẩn. Chính bạn cũng làm vậy. Bạn gõ lên tường để tìm thanh gỗ bên trong. Bạn vỗ vào quả dưa hấu. Không nhìn được vào trong, nhưng âm thanh đổi, nên bạn biết có gì đó đã đổi. Điều bạn không biết là cái gì. Tiếng gõ cho bạn biết ở đâu. Nó không bao giờ cho bạn biết đó là gì.
 
-### C16 · 00:07:20.101 – 00:07:49.332
+### C17 · 00:07:52.985 – 00:08:22.216
 
 - Nguồn: N G • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: NO BASALT • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -196,7 +207,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Mũi khoan tới đường ranh. Nó mang lên granit. Họ khoan tiếp. Vẫn granit. Không hề có bazan. Tiếng vọng không nói dối. Đá ở đó đúng là có thay đổi. Nhưng nó đổi vì áp suất và nhiệt, chứ không phải vì là loại đá khác. Bản đồ đúng về vị trí. Nó sai về thứ nằm ở đó.
 
-### C17 · 00:07:49.332 – 00:08:16.678
+### C18 · 00:08:22.216 – 00:08:49.562
 
 - Nguồn: N G • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: WATER, WHERE IT SHOULD BE DRY • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -207,7 +218,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi mọi chuyện lạ hơn nữa. Dưới năm cây số, ai cũng nghĩ sẽ gặp đá khô, đặc, bị nén chặt tới mức không gì đi qua được. Thực tế nó nứt nẻ. Và trong khe nứt có nước nóng, mặn. Nước đó không thấm từ mưa xuống. Nó bị ép ra từ chính các khoáng vật, và không có lối thoát.
 
-### C18 · 00:08:16.678 – 00:08:49.101
+### C19 · 00:08:49.562 – 00:09:24.754
+
+- Nguồn: B N • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: NOBODY BELIEVED THEM • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A stoppered bottle of cloudy water on a windowsill, snow outside • *Reconstruction*
+  - AI_STILL • A stack of foreign journals beside a crumpled reply letter, text indistinct • *Reconstruction*
+  - AI_VIDEO • A single drop swells and falls from the end of a stone core • *Reconstruction*
+
+**EN** When they told the rest of the world, the rest of the world didn't buy it. A German geologist, Uli Harms, has said that most scientists simply didn't believe the Russians had found free water that deep. Put yourself in that room in Kola. You've got it in a bottle. The experts abroad are telling you, politely, that you must have spilled something. Then other people drilled deep, too. And they found water.
+
+**VI** Khi họ báo cho thế giới, thế giới không tin. Nhà địa chất Đức Uli Harms từng nói rằng phần lớn giới khoa học đơn giản là không tin người Nga tìm thấy nước tự do ở độ sâu ấy. Hãy đặt mình vào căn phòng ở Kola. Bạn có nó trong chai. Vậy mà chuyên gia nước ngoài lịch sự bảo rằng chắc bạn đã làm đổ cái gì đó. Rồi những người khác cũng khoan sâu. Và họ cũng gặp nước.
+
+### C20 · 00:09:24.754 – 00:09:57.177
 
 - Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: HOTTER THAN BOILING • STILL WATER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -219,7 +242,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy sao nó không thành hơi? Nước sôi ở một trăm độ. Ở dưới đó còn nóng hơn. Câu trả lời nằm ngay trong bếp nhà bạn, nếu bạn có nồi áp suất. Nén nước đủ mạnh, nó vẫn là chất lỏng, dù nóng tới đâu. Dưới ấy, với hàng cây số đá và bùn đè lên, nước có thể nóng hơn mức sôi rất nhiều mà chẳng có lấy một bong bóng.
 
-### C19 · 00:08:49.101 – 00:09:19.378
+### C21 · 00:09:57.177 – 00:10:27.454
 
 - Nguồn: Z N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 2 BILLION YEARS OLD • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -231,31 +254,31 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Bùn khoan trở lên sủi bọt hydro, như thể đang sôi. Và ở độ sâu chừng sáu, bảy cây số, trong lớp đá hơn hai tỷ năm tuổi, họ thấy hóa thạch. Không phải xương. Là sinh vật phù du, nhỏ tới mức mắt không thấy. Khoảng hai mươi tư loài. Đó từng là bùn dưới đáy một vùng biển cổ. Giờ nó nằm đây, dưới đáy một cái hố ở Bắc Cực.
 
-### C20 · 00:09:19.378 – 00:09:53.647
-
-- Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: HYDROGEN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
-- Hình:
-  - GRAPHIC • Water meeting iron-rich rock, oxygen staying in the rock, hydrogen rising • *Schematic • not to scale unless stated*
-  - AI_VIDEO • Bubbles stream up through dark grey fluid in a glass column • *Reconstruction*
-
-**EN** That hydrogen has a story, too. When hot water meets rock with a lot of iron in it, the iron grabs the oxygen, and the hydrogen is left over. It had been happening down there, quietly, for longer than there's been anybody to notice. At the time it was a curiosity. Today there are companies drilling holes in the ground hoping to find that same gas, and burn it for energy.
-
-**VI** Khí hydro ấy cũng có câu chuyện riêng. Khi nước nóng gặp loại đá nhiều sắt, sắt giữ lấy oxy, còn hydro thì dư ra. Chuyện đó vẫn lặng lẽ diễn ra dưới ấy, từ rất lâu trước khi có ai để mà nhận ra. Hồi đó nó chỉ là điều lạ. Ngày nay có những công ty khoan xuống đất với hy vọng tìm được đúng thứ khí ấy, để đốt lấy năng lượng.
-
-### C21 · 00:09:53.647 – 00:10:20.070
+### C22 · 00:10:27.454 – 00:10:53.416
 
 - Nguồn: N E • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: BEFORE ANIMALS • BEFORE PLANTS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A shallow ancient sea with bare rocky shores and no vegetation, orange sky • *Reconstruction*
   - AI_VIDEO • A microscope focus wheel turns and a tiny round shape sharpens in dark stone • *Reconstruction*
 
-**EN** Sit with that for a second. When those things were alive, there were no animals. No plants. Nothing with eyes. They sank to the bottom, got buried, got squeezed and cooked for two billion years. And the shapes were still there, clear enough for somebody with a microscope to tell one kind from another.
+**EN** Sit with that for a second. When that plankton was alive, there were no animals. No plants. Nothing with eyes. They sank to the bottom, got buried, got squeezed and cooked for two billion years. The shapes were still there, clear enough for somebody with a microscope to tell one kind from another.
 
 **VI** Hãy dừng lại một giây với điều đó. Khi những sinh vật ấy còn sống, chưa hề có động vật. Chưa có cây cỏ. Chưa có loài nào có mắt. Chúng chìm xuống đáy, bị vùi, bị nén, bị nung suốt hai tỷ năm. Vậy mà hình dáng vẫn còn đó, đủ rõ để người ngồi trước kính hiển vi phân biệt loài này với loài kia.
 
-## 10:20 · The hole fights back / Cái hố chống trả
+### C23 · 00:10:53.416 – 00:11:28.608
 
-### C22 · 00:10:20.070 – 00:10:56.185
+- Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: HYDROGEN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • Water meeting iron-rich rock, oxygen staying in the rock, hydrogen rising • *Schematic • not to scale unless stated*
+  - AI_VIDEO • Bubbles stream up through dark grey fluid in a glass column • *Reconstruction*
+
+**EN** That fizzing in the mud has a story, too. When hot water meets rock with a lot of iron in it, the iron grabs the oxygen, and hydrogen is left over. It had been happening down there, quietly, for longer than there's been anybody to notice. At the time it was a curiosity. Today there are companies drilling holes in the ground hoping to find that same gas, and burn it for energy.
+
+**VI** Bọt sủi trong bùn cũng có câu chuyện riêng. Khi nước nóng gặp loại đá nhiều sắt, sắt giữ lấy oxy, còn hydro thì dư ra. Chuyện đó vẫn lặng lẽ diễn ra dưới ấy, từ rất lâu trước khi có ai để mà nhận ra. Hồi đó nó chỉ là điều lạ. Ngày nay có những công ty khoan xuống đất với hy vọng tìm được đúng thứ khí ấy, để đốt lấy năng lượng.
+
+## 11:28 · The hole fights back / Cái hố chống trả
+
+### C24 · 00:11:28.608 – 00:12:04.723
 
 - Nguồn: W N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE DRILL WAITED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -266,7 +289,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Năm 1983, họ vượt mười hai nghìn mét. Rồi họ làm một việc lạ. Họ dừng lại. Khoảng một năm. Không phải hỏng hóc. Là niềm tự hào. Giới địa chất thế giới sắp tới Moscow, hơn năm nghìn người từ một trăm mười nước. Và lần đầu tiên, người nước ngoài được phép xem cái hố. Vậy là mũi khoan đợi, khách tới, và tôi đoán đó là một ngày rất vui.
 
-### C23 · 00:10:56.185 – 00:11:30.031
+### C25 · 00:12:04.723 – 00:12:38.569
 
 - Nguồn: N W G • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 3 MILES OF PIPE LOST • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -278,7 +301,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi khách về nhà. Ngày 27 tháng 9 năm 1984, đội khoan trở lại làm việc. Họ đã qua mốc mười hai nghìn mét. Và năm cây số ống gãy rời trong bóng tối. Nhiều năm đào bới bị chính ống khoan của họ chặn lại. Không có cách nào vớt nó lên. Tôi không thể nói vì chờ lâu mà ra vậy. Nhưng bạn còn nhớ thứ đá ấy làm gì khi bị để yên.
 
-### C24 · 00:11:30.031 – 00:11:57.839
+### C26 · 00:12:38.569 – 00:13:06.377
 
 - Nguồn: N G • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 1989 • 40,230 FEET • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -289,7 +312,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy là họ lùi lên bảy nghìn mét, rồi mở một nhánh mới vòng qua. Mất năm năm mới trở lại chỗ cũ. Năm năm, để đứng yên. Năm 1989, họ vượt kỷ lục cũ thêm hơn hai trăm mét. Mười hai nghìn hai trăm sáu mươi hai mét. Và ở đó, đá mềm ra như bột nhão.
 
-### C25 · 00:11:57.839 – 00:12:32.108
+### C27 · 00:13:06.377 – 00:13:40.646
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: FIVE BRANCHES • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -301,7 +324,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy khi người ta nói “cái hố”, hãy hình dung một cái cây mọc ngược. Một thân, rồi các nhánh, nhánh nào cũng bắt đầu từ chỗ nhánh trước thất bại. Có cả thảy năm nhánh. Năm 1989, với kỷ lục mới trong tay, giới chức rất tự tin. Họ nói tới năm 1993 sẽ đạt mười lăm nghìn mét. Tháng 6 năm 1990, ở tận đáy nhánh ấy, lại có thứ gãy. Con số ấy không bao giờ lớn thêm nữa.
 
-### C26 · 00:12:32.108 – 00:12:57.146
+### C28 · 00:13:40.646 – 00:14:05.684
 
 - Nguồn: N • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 1992 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -312,18 +335,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ muốn mười lăm cây số. Họ đã tính tới nhiệt. Nhưng họ tính sai con số. Và trước khi ai kịp nghĩ ra cách khoan qua thứ đá biết chảy, đất nước trả tiền cho nó đã không còn nữa. Liên Xô tan rã năm 1991. Cuộc đua xuống đáy dừng lại năm 1992.
 
-### C27 · 00:12:57.146 – 00:13:22.808
+### C29 · 00:14:05.684 – 00:14:30.884
 
 - Nguồn: F • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: GERMANY • SAME WALL • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A tall modern drilling derrick above green Bavarian hills • *Reconstruction*
   - AI_STILL • A core shed with long wooden boxes stacked to the ceiling • *Reconstruction*
 
-**EN** And it wasn't only them. In the late eighties, a German team started its own deep hole, in Bavaria. Better equipment. A decade of lessons. They got to more than five and a half miles, and they hit the same wall. About five hundred degrees. Rock that wouldn't hold still. They stopped, too.
+**EN** It wasn't only them. In the late eighties, a German team started its own deep hole, in Bavaria. Better equipment. A decade of lessons. They got to more than five and a half miles, and they hit the same wall. About five hundred degrees. Rock that wouldn't hold still. They stopped, too.
 
 **VI** Và không chỉ riêng họ. Cuối thập niên 80, một đội ở Đức bắt đầu cái hố sâu của riêng mình, tại Bavaria. Thiết bị tốt hơn. Có sẵn bài học của người đi trước. Họ xuống được khoảng chín cây số, rồi đụng đúng bức tường ấy. Khoảng hai trăm sáu mươi độ C. Thứ đá không chịu nằm yên. Họ cũng dừng lại.
 
-### C28 · 00:13:22.808 – 00:13:48.770
+### C30 · 00:14:30.884 – 00:14:56.846
 
 - Nguồn: N • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: THEY COULDN'T KEEP IT OPEN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -334,7 +357,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Muốn cảm nhận thứ họ phải đối mặt, hãy bóp kem đánh răng ra rồi cắm một chiếc ống hút vào. Rút ống hút lên, cái lỗ biến mất. Họ cắt được thứ đá ấy. Họ không giữ được vết cắt. Và cứ xuống thêm một mét, lại nóng hơn mét trước.
 
-### C29 · 00:13:48.770 – 00:14:23.539
+### C31 · 00:14:56.846 – 00:15:31.615
 
 - Nguồn: W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 1992 • KNOCK, THEN LOOK • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -346,7 +369,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nhưng trong năm cuối ấy có một chuyện đẹp. Liên Xô không còn, và các nhà khoa học từ Scotland, Na Uy và Wyoming lên Bắc Cực làm việc cùng người Nga. Bạn còn nhớ chuyện gõ tường chứ? Lần đầu tiên, người ta có thể gõ, nghe tiếng vọng, rồi xem tận mắt chính hòn đá đã tạo ra nó. Một cái hố ấy giúp họ chỉnh lại đôi tai để nghe cả hành tinh.
 
-### C30 · 00:14:23.539 – 00:14:49.501
+### C32 · 00:15:31.615 – 00:15:57.577
 
 - Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: AUGUST 1994 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -357,9 +380,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ thử thêm một lần, năm 1994. Nhánh cuối cùng. Kéo dài từ tháng Tư tới tháng Tám. Rồi hết tiền. Không có vụ nổ nào. Không có lệnh nào bắt nhốt thứ gì lại. Chỉ là không còn ai trả tiền cho nó nữa. Với truyện kinh dị, kết thế thì chẳng hay. Tôi thấy nó buồn hơn thì đúng hơn.
 
-## 14:49 · The scream / Tiếng gào thét
+## 15:57 · The scream / Tiếng gào thét
 
-### C31 · 00:14:49.501 – 00:15:13.616
+### C33 · 00:15:57.577 – 00:16:21.692
 
 - Nguồn: N • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: “THE WELL TO HELL” • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -369,7 +392,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Giờ tới câu chuyện hẳn bạn từng nghe. Cuối thập niên 80, một kênh truyền hình tôn giáo ở Mỹ kể rằng các nhà khoa học Liên Xô đã khoan trúng Địa ngục. Họ thả micro xuống. Nhiệt độ hơn một nghìn độ C. Và có hàng triệu tiếng người gào thét. Họ còn có cả băng ghi âm.
 
-### C32 · 00:15:13.616 – 00:15:41.924
+### C34 · 00:16:21.692 – 00:16:50.000
 
 - Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: A HORROR MOVIE • 1972 • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -380,18 +403,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Cuốn băng là một đoạn lặp lấy từ phim kinh dị làm năm 1972. Một giáo viên người Na Uy nghe chương trình và thấy nó nực cười tới mức ông gửi cho họ một chi tiết tự bịa, một sinh vật có cánh bay ra khỏi hố. Ông muốn xem họ có kiểm tra không. Họ phát sóng luôn.
 
-### C33 · 00:15:41.924 – 00:16:06.962
+### C35 · 00:16:50.000 – 00:17:14.577
 
 - Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: ONE TRUE THING • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A photocopied newsletter passing between hands, text indistinct • *Reconstruction*
   - AI_STILL • A church hall with rows of folding chairs facing a television, seen from behind • *Reconstruction*
 
-**EN** Why did it work so well? Because nobody could check. It was far away. It was behind the Iron Curtain. And it had a real hole in it. That's how you build a good fake. You start with one true thing, and you put the lie right on top of it.
+**EN** Why did it work so well? Because nobody could check. It was far away. It was behind the Iron Curtain. It had a real hole in it. That's how you build a good fake. You start with one true thing, and you put the lie right on top of it.
 
 **VI** Vì sao nó hiệu quả tới vậy? Vì chẳng ai kiểm tra được. Nơi đó ở rất xa. Nó nằm sau Bức màn sắt. Và trong câu chuyện có một cái hố thật. Người ta dựng một lời bịa hay như thế đấy. Bắt đầu bằng một điều có thật, rồi đặt lời nói dối ngay lên trên.
 
-### C34 · 00:16:06.962 – 00:16:32.924
+### C36 · 00:17:14.577 – 00:17:40.539
 
 - Nguồn: N A • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 9 INCHES • FULL OF MUD • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -402,7 +425,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và hãy nghĩ về cái micro đó. Cái hố rộng hai mươi ba phân. Trong hố đầy bùn đặc, để thành hố khỏi sập. Không có miệng vực nào với ánh lửa dưới đáy. Nếu bạn có mặt ở đó, thứ bạn nghe được là tiếng động cơ, tiếng bơm, và tiếng gió.
 
-### C35 · 00:16:32.924 – 00:17:08.116
+### C37 · 00:17:40.539 – 00:18:15.731
 
 - Nguồn: N • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: STILL GOING AROUND • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -413,9 +436,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Tất nhiên nó vẫn còn lan truyền. Ngay tối nay, bạn có thể tìm thấy đoạn băng ấy trên điện thoại, với ánh lửa đỏ được vẽ thêm vào hình. Hơn ba mươi năm nay, người ta đã được bảo rằng nó lấy từ một bộ phim. Tôi không nghĩ vì mọi người khờ khạo. Tôi nghĩ vì cái hố thật rất khó để cảm nhận. Nó chỉ là một con số, và một chiếc nắp. Vậy để tôi thử cho bạn cảm nhận nó.
 
-## 17:08 · How far did we get? / Ta đã đi được bao xa?
+## 18:15 · How far did we get? / Ta đã đi được bao xa?
 
-### C36 · 00:17:08.116 – 00:17:36.424
+### C38 · 00:18:15.731 – 00:18:44.039
 
 - Nguồn: N E • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: ONE THIRD OF THE CRUST • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -426,7 +449,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Mười hai cây số. Vậy là bao xa? Nếu Trái Đất là một quả táo, ta còn chưa qua lớp vỏ. Ta mới vào được khoảng một phần ba lớp vỏ ấy. Tất cả hầm mỏ, tất cả giếng khoan, mọi thứ con người từng đào. Phần còn lại của hành tinh, hơn sáu nghìn cây số, chưa ai từng chạm tới.
 
-### C37 · 00:17:36.424 – 00:18:12.078
+### C39 · 00:18:44.039 – 00:19:17.847
+
+- Nguồn: H • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: DEEPER THAN THE OCEAN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • The Mariana Trench beside the borehole at the same scale, the hole ending lower • *Schematic • not to scale unless stated*
+  - AI_STILL • Last blue light fading into black water, seen from far below the surface • *Reconstruction*
+  - AI_STILL • A dinner plate laid over a circle drawn on concrete • *Reconstruction*
+
+**EN** Try it another way. The deepest place in the ocean is about thirty-six thousand feet down. Sunlight gives out in the first few hundred. You keep sinking for hours, past everything that has eyes, until you touch the bottom of the Mariana Trench. This hole goes farther than that. By about four thousand feet. And they did it through solid rock, with a drill no wider than a dinner plate.
+
+**VI** Thử một cách khác. Nơi sâu nhất đại dương ở khoảng mười một nghìn mét. Ánh nắng tắt dần ngay ở vài trăm mét đầu. Bạn cứ chìm mãi hàng giờ liền, qua khỏi mọi loài có mắt, tới khi chạm đáy vực Mariana. Cái hố này còn sâu hơn thế. Hơn khoảng một nghìn hai trăm mét. Và họ làm điều đó xuyên qua đá đặc, với mũi khoan không rộng hơn chiếc đĩa ăn.
+
+### C40 · 00:19:17.847 – 00:19:53.039
 
 - Nguồn: N W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NOBODY HAS TOUCHED THE MANTLE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -434,11 +469,11 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
   - AI_STILL • A dark green stone from a volcano held in an open palm • *Reconstruction*
   - AI_STILL • Lava glowing under a crust of black rock • *Reconstruction*
 
-**EN** And the thing they'd all been after, back in the sixties, the Americans in the ocean and the Soviets in the snow? The layer under the crust. The mantle. It makes up most of this planet. Volcanoes cough up pieces of it now and then. But nobody has ever drilled down and touched it where it lives. We've had robots on Mars for decades. We've never been to the bottom of our own floor.
+**EN** The thing they'd all been after, back in the sixties, the Americans in the ocean and the Soviets in the snow? The layer under the crust. The mantle. It makes up most of this planet. Volcanoes cough up pieces of it now and then. But nobody has ever drilled down and touched it where it lives. We've had robots on Mars for decades. We've never been to the bottom of our own floor.
 
 **VI** Còn thứ mà tất cả họ nhắm tới từ thập niên sáu mươi, người Mỹ ngoài đại dương và người Liên Xô trong tuyết? Lớp nằm dưới vỏ. Lớp phủ. Nó chiếm phần lớn hành tinh này. Thỉnh thoảng núi lửa khạc ra vài mảnh của nó. Nhưng chưa ai từng khoan tới và chạm vào nó ngay tại chỗ. Ta đã có robot trên Sao Hỏa suốt nhiều chục năm. Ta chưa từng xuống tới đáy sàn nhà của chính mình.
 
-### C38 · 00:18:12.078 – 00:18:30.655
+### C41 · 00:19:53.039 – 00:20:11.616
 
 - Nguồn: N Z • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: CLOSED 2008 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -448,7 +483,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trạm khoan đóng cửa hẳn năm 2008. Tòa tháp không còn. Cửa sổ vỡ nát. Giờ có những giếng dầu dài hơn, vì chúng khoan chéo ngang. Nhưng theo chiều thẳng đứng, chưa ai xuống sâu hơn những người từng làm việc ở đây.
 
-### C39 · 00:18:30.655 – 00:19:06.770
+### C42 · 00:20:11.616 – 00:20:51.885
+
+- Nguồn: H • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: THE ROCK IS STILL THERE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_VIDEO • A slow walk past long shelves of stone cylinders, labels sliding by • *Reconstruction*
+  - AI_STILL • One stone core held under a lamp, a depth mark painted on its side, digits soft • *Reconstruction*
+  - AI_STILL • An open core box with one empty slot • *Reconstruction*
+
+**EN** But somebody kept the rock. That's the part I'd go and see. Not the lid. The boxes. Harms has been there, and he's walked through them. Row after row of stone cylinders, each one marked with how deep it came from. You could start at one end, where it's just the ground outside, and walk along past the edge of the water, and the fossils, and the place where basalt was supposed to be. In a few minutes you'd have walked seven miles down.
+
+**VI** Nhưng có người đã giữ lại đá. Đó mới là thứ tôi muốn tới xem. Không phải chiếc nắp. Những chiếc hộp. Harms đã tới đó và đi giữa chúng. Hàng nối hàng những thỏi đá tròn, mỗi thỏi ghi độ sâu nơi nó được lấy lên. Bạn có thể bắt đầu từ một đầu, nơi chỉ là mặt đất ngoài kia, rồi đi dọc qua chỗ có nước, qua các hóa thạch, qua nơi lẽ ra phải có bazan. Chỉ vài phút, bạn đã đi bộ xuống mười hai cây số.
+
+### C43 · 00:20:51.885 – 00:21:28.000
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: HOW LONG? • OR HOW DEEP? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -460,7 +507,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Và người ta vẫn đang thử. Năm 2024, một giàn khoan Trung Quốc ở sa mạc Tarim vượt qua mười nghìn mét. Theo những gì tôi tìm được, đó mới là lần thứ hai có người xuống sâu tới vậy theo chiều thẳng đứng. Trong khi đó, ở Qatar có giếng dầu còn dài hơn Kola. Nhưng nó uốn sang ngang, và chưa bao giờ xuống quá một cây số rưỡi. Vậy còn tùy bạn hỏi gì. Dài bao nhiêu? Hay sâu bao nhiêu?
 
-### C40 · 00:19:06.770 – 00:19:28.193
+### C44 · 00:21:28.000 – 00:21:49.423
 
 - Nguồn: N E • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -471,7 +518,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vì sao họ bịt nó lại? Người ta muốn tin rằng vì có thứ gì đó cố chui ra. Hãy nhìn lại chiếc nắp ấy. Nó không giam giữ thứ gì cả. Nó đánh dấu nơi mặt đất không cho ta đi xa hơn nữa.
 
-### C41 · 00:19:28.193 – 00:19:34.655
+### C45 · 00:21:49.423 – 00:21:55.885
 
 - Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
 - Hình:
@@ -490,3 +537,5 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 - Z • ZME Science, nắp kim loại, bùn sủi hydro. https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole
 - F • GFZ Potsdam, kỷ niệm 30 năm KTB. https://www.gfz.de/en/press/news/details/der-tiefpunkt-in-deutschland-feierte-jubilaeum
 - W • Wikipedia, “Kola Superdeep Borehole”. Các nhánh khoan, giàn Uralmash, hố Bertha Rogers, Kola-92, nhánh 1994, hố ở Tarim và Qatar. Bản tổng hợp. https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole
+- B • Geoscopy, trích lời Uli Harms trên BBC về nước tự do không được tin. https://geoscopy.com/kola-superdeep-borehole-the-deepest-hole-on-earth/
+- H • HowStuffWorks, “Why Did the Russians Seal Up the Deepest Hole in the World?”. Harms thăm kho mẫu lõi, độ sâu vượt vực Mariana. https://science.howstuffworks.com/engineering/civil/kola-superdeep-borehole.htm

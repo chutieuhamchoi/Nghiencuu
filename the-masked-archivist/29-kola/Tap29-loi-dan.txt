@@ -26,7 +26,11 @@ Let me give you a number for how hard this is. That American project, the one in
 
 Drilling began on May twenty-fourth, 1970. The goal was fifteen thousand meters. More than nine miles. Nobody had any idea what it was like down there. That's worth stopping on. In 1970 we'd already walked on the moon. We had pieces of it in a lab. And no one had seen a rock from nine miles under their own feet.
 
-And they didn't even start with a special machine. For the first few years they used an ordinary oil rig, fixed up to go a little deeper than it was built for. The first plan was only seven thousand meters. When that began to look possible, they changed the plan. In 1974 they brought in a new rig, built for this one job, and they named it after the number they wanted. Fifteen thousand.
+Why fifteen thousand? You'd expect a scientific reason. One of the young engineers on the project, Sergei Nestrenko, was asked about it not long ago. He said they'd promised it to Khrushchev. It was a good round number. I love that. The deepest hole on the planet, twenty years of people's lives, and the target came from the same place your New Year's resolution does.
+
+[PAUSE 1.5s]
+
+And they didn't even start with a special machine. For the first few years they used an ordinary oil rig, fixed up to go a little deeper than it was built for. That rig was good for about seven thousand meters. When they'd shown it could be done, they went for the big number. In 1974 they brought in a new rig, built for this one job, and they named it after the number they wanted. Fifteen thousand.
 
 [PAUSE 1.5s]
 
@@ -44,9 +48,9 @@ About seven hundred people worked on it. And here's a way to feel how slow it wa
 
 [PAUSE 1.5s]
 
-[06:23 What wasn't there]
+[06:56 What wasn't there]
 
-For decades, scientists had been sending vibrations into the ground and listening to the echoes. And a few miles down, there was a line. The waves sped up. So they drew a map. Above the line, granite. Below it, a different rock, basalt. It was in every textbook. Now they had a drill headed right for it. Would you bet against the textbook?
+For decades, scientists had been sending vibrations into the ground and listening to the echoes. A few miles down, there was a line. The waves sped up. So they drew a map. Above the line, granite. Below it, a different rock, basalt. It was in every textbook. Now they had a drill headed right for it. Would you bet against the textbook?
 
 [PAUSE 2s]
 
@@ -62,21 +66,25 @@ Then it got stranger. Below three miles, everyone expected dry, solid rock, sque
 
 [PAUSE 1.5s]
 
+When they told the rest of the world, the rest of the world didn't buy it. A German geologist, Uli Harms, has said that most scientists simply didn't believe the Russians had found free water that deep. Put yourself in that room in Kola. You've got it in a bottle. The experts abroad are telling you, politely, that you must have spilled something. Then other people drilled deep, too. And they found water.
+
+[PAUSE 1.5s]
+
 And why wasn't it steam? Water boils at two hundred and twelve degrees. This was hotter than that. You've got the answer in your kitchen, if you own a pressure cooker. Squeeze water hard enough and it stays a liquid, however hot it gets. Down there, with miles of rock and mud on top of it, water can go far past boiling and never make a bubble.
 
 [PAUSE 1.5s]
 
 The mud came back up fizzing with hydrogen, as if it were boiling. And around four miles down, in rock more than two billion years old, they found fossils. Not bones. Plankton, too small to see. About two dozen kinds. It was mud from the floor of an ancient sea. And here it was, at the bottom of a hole in the Arctic.
 
-That hydrogen has a story, too. When hot water meets rock with a lot of iron in it, the iron grabs the oxygen, and the hydrogen is left over. It had been happening down there, quietly, for longer than there's been anybody to notice. At the time it was a curiosity. Today there are companies drilling holes in the ground hoping to find that same gas, and burn it for energy.
+Sit with that for a second. When that plankton was alive, there were no animals. No plants. Nothing with eyes. They sank to the bottom, got buried, got squeezed and cooked for two billion years. The shapes were still there, clear enough for somebody with a microscope to tell one kind from another.
 
 [PAUSE 1.5s]
 
-Sit with that for a second. When those things were alive, there were no animals. No plants. Nothing with eyes. They sank to the bottom, got buried, got squeezed and cooked for two billion years. And the shapes were still there, clear enough for somebody with a microscope to tell one kind from another.
+That fizzing in the mud has a story, too. When hot water meets rock with a lot of iron in it, the iron grabs the oxygen, and hydrogen is left over. It had been happening down there, quietly, for longer than there's been anybody to notice. At the time it was a curiosity. Today there are companies drilling holes in the ground hoping to find that same gas, and burn it for energy.
 
 [PAUSE 1.5s]
 
-[10:20 The hole fights back]
+[11:28 The hole fights back]
 
 In 1983 they passed twelve thousand meters. And then they did something strange. They stopped. For about a year. It wasn't a breakdown. It was pride. The world's geologists were coming to Moscow, more than five thousand of them, from a hundred and ten countries. And for the first time, foreigners would be allowed to see the hole. So the drill waited, and the visitors came, and I imagine it was a very good day.
 
@@ -98,7 +106,7 @@ They wanted nine miles. They'd planned for the heat. But they had planned for th
 
 [PAUSE 1.5s]
 
-And it wasn't only them. In the late eighties, a German team started its own deep hole, in Bavaria. Better equipment. A decade of lessons. They got to more than five and a half miles, and they hit the same wall. About five hundred degrees. Rock that wouldn't hold still. They stopped, too.
+It wasn't only them. In the late eighties, a German team started its own deep hole, in Bavaria. Better equipment. A decade of lessons. They got to more than five and a half miles, and they hit the same wall. About five hundred degrees. Rock that wouldn't hold still. They stopped, too.
 
 If you want to feel what they were up against, squeeze a tube of toothpaste, then try to keep a straw standing in it. Pull the straw out, and the hole's gone. They could cut that rock. They couldn't keep it cut. And every extra foot down was hotter than the last one.
 
@@ -112,7 +120,7 @@ They tried once more, in 1994. One last branch. It lasted from April to August. 
 
 [PAUSE 1.5s]
 
-[14:49 The scream]
+[15:57 The scream]
 
 Now for the story you've probably heard. In the late eighties, an American religious TV network told its viewers that Soviet scientists had drilled into Hell. They'd lowered a microphone. The temperature was over eighteen hundred degrees. And there were millions of voices, screaming. They even had a tape.
 
@@ -122,7 +130,7 @@ The tape was a loop from a horror movie made in 1972. A schoolteacher from Norwa
 
 [PAUSE 2s]
 
-Why did it work so well? Because nobody could check. It was far away. It was behind the Iron Curtain. And it had a real hole in it. That's how you build a good fake. You start with one true thing, and you put the lie right on top of it.
+Why did it work so well? Because nobody could check. It was far away. It was behind the Iron Curtain. It had a real hole in it. That's how you build a good fake. You start with one true thing, and you put the lie right on top of it.
 
 [PAUSE 1.5s]
 
@@ -134,17 +142,25 @@ It's still going around, of course. You can find that tape tonight, on your phon
 
 [PAUSE 1.5s]
 
-[17:08 How far did we get?]
+[18:15 How far did we get?]
 
 Seven and a half miles. How far is that? If the Earth were an apple, we didn't get through the skin. We got about a third of the way into it. All the mining, all the drilling, everything people have ever dug. The rest of the planet, almost four thousand miles of it, nobody has ever touched.
 
 [PAUSE 2s]
 
-And the thing they'd all been after, back in the sixties, the Americans in the ocean and the Soviets in the snow? The layer under the crust. The mantle. It makes up most of this planet. Volcanoes cough up pieces of it now and then. But nobody has ever drilled down and touched it where it lives. We've had robots on Mars for decades. We've never been to the bottom of our own floor.
+Try it another way. The deepest place in the ocean is about thirty-six thousand feet down. Sunlight gives out in the first few hundred. You keep sinking for hours, past everything that has eyes, until you touch the bottom of the Mariana Trench. This hole goes farther than that. By about four thousand feet. And they did it through solid rock, with a drill no wider than a dinner plate.
+
+[PAUSE 1.5s]
+
+The thing they'd all been after, back in the sixties, the Americans in the ocean and the Soviets in the snow? The layer under the crust. The mantle. It makes up most of this planet. Volcanoes cough up pieces of it now and then. But nobody has ever drilled down and touched it where it lives. We've had robots on Mars for decades. We've never been to the bottom of our own floor.
 
 [PAUSE 1.5s]
 
 The station closed for good in 2008. The tower's gone. The windows are broken. Some oil wells are longer now, because they run sideways. But nobody's ever gone deeper, straight down, than the people who worked here.
+
+[PAUSE 1.5s]
+
+But somebody kept the rock. That's the part I'd go and see. Not the lid. The boxes. Harms has been there, and he's walked through them. Row after row of stone cylinders, each one marked with how deep it came from. You could start at one end, where it's just the ground outside, and walk along past the edge of the water, and the fossils, and the place where basalt was supposed to be. In a few minutes you'd have walked seven miles down.
 
 [PAUSE 1.5s]
 

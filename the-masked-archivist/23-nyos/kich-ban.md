@@ -1,10 +1,10 @@
-# The Masked Archivist • Tập 23 • Lake Nyos • V0.3
+# The Masked Archivist • Tập 23 • Lake Nyos • V0.4
 
 **How Did a Lake Kill 1,746 People Without a Flood?**
 
 Thumbnail • THE LAKE TURNED RED • Mặt hồ đỏ nâu tĩnh lặng giữa đồi xanh, bản làng phía dưới không một bóng người.
 
-2422 từ EN • 19:49 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 7 chương • 45 cue
+2620 từ EN • 21:25 dự kiến ở 130 từ/phút, nới theo phụ đề Việt • 8 chương • 48 cue
 
 BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
@@ -64,18 +64,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 ## 01:46 · That night / Đêm hôm đó
 
-### C06 · 00:01:46.316 – 00:02:13.824
+### C06 · 00:01:46.316 – 00:02:13.362
 
 - Nguồn: W S • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: LAKE NYOS, CAMEROON • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • Evening village with cooking smoke rising straight up, warm light in doorways, hills behind • *Reconstruction*
   - GRAPHIC • Locator map, Cameroon in West-Central Africa, Lake Nyos marked, valleys running north • *Schematic • not to scale unless stated*
 
-**EN** Lake Nyos sits high in the hills of northwest Cameroon. It's small, about a mile across. It's very deep. And it fills the mouth of an old volcano. Below it, the valleys were green and full of life. Farmers, cattle herders, market towns. August is the rainy season. That evening, people cooked, ate, and went to bed.
+**EN** Lake Nyos sits high in the hills of northwest Cameroon. It's small, about a mile across. It's very deep. It fills the mouth of an old volcano. Below it, the valleys were green and full of life. Farmers, cattle herders, market towns. August is the rainy season. That evening, people cooked, ate, and went to bed.
 
 **VI** Hồ Nyos nằm cao trên vùng đồi tây bắc Cameroon. Hồ nhỏ, ngang chừng hơn một cây số rưỡi. Rất sâu. Và nó nằm trong miệng một núi lửa cũ. Bên dưới, các thung lũng xanh tươi và đầy sự sống. Nông dân, người chăn bò, những thị trấn họp chợ. Tháng Tám là mùa mưa. Tối hôm ấy, người ta nấu nướng, ăn cơm, rồi đi ngủ.
 
-### C07 · 00:02:13.824 – 00:02:41.332
+### C07 · 00:02:13.362 – 00:02:40.870
 
 - Nguồn: W S • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: 700 FEET DOWN • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -86,7 +86,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nếu chiều hôm đó bạn đứng bên bờ, bạn sẽ chẳng nhận ra điều gì. Nước xanh. Một vách đá ở một bên. Không hơi nóng, không mùi, không bọt khí. Mối nguy nằm sâu hơn hai trăm mét, trong bóng tối, và nó đã tích tụ suốt nhiều năm. Liệu bạn có làm gì khác đi không? Tôi nghĩ là tôi thì không.
 
-### C08 · 00:02:41.332 – 00:03:02.678
+### C08 · 00:02:40.870 – 00:03:02.216
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 300-FOOT COLUMN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -97,7 +97,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi mặt hồ chuyển động. Một cột nước và bọt phụt lên từ mặt hồ, có thể cao tới một trăm mét. Một con sóng cao hơn tòa nhà bảy tầng đập vào một bên bờ, cuốn trơ mọi thứ. Và từ trong hồ, đám khí tràn ra.
 
-### C09 · 00:03:02.678 – 00:03:38.793
+### C09 · 00:03:02.216 – 00:03:38.331
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 9 P.M. • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -109,7 +109,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ông Ephriam Che, một nông dân, có căn nhà trên vách đá phía trên hồ. Khoảng chín giờ tối, ông nghe tiếng ầm ì. Ông thấy giống tiếng đá lở. Ông nhìn ra, thấy một làn sương trắng bốc lên từ mặt nước. Bản thân khí ấy không có màu, nên đó có lẽ là hơi nước bị cuốn theo. Che bảo các con rằng hình như trời sắp mưa. Ông thấy hơi khó ở. Ông đi ngủ.
 
-### C10 · 00:03:38.793 – 00:04:03.870
+### C10 · 00:03:38.331 – 00:04:03.408
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: “MANY VOICES” • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -120,7 +120,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Phía dưới, gần bờ hồ, bà Halima Suley đang ở trong khu nhà của gia đình cùng bốn đứa con. Bà cũng nghe thấy. Bà nói nghe như nhiều người cùng hét lên một lúc. Rồi một cơn gió thổi qua các căn nhà. Đó là điều cuối cùng bà nhớ được về đêm ấy.
 
-### C11 · 00:04:03.870 – 00:04:32.601
+### C11 · 00:04:03.408 – 00:04:32.139
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: LOW GROUND • DEEPEST GAS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -131,7 +131,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Gần hồ, người ta hầu như không có thời gian. Xa hơn phía dưới, có thể vài người nghe tiếng ầm rồi bước ra cửa. Điều tàn nhẫn nằm ở đó. Khí nằm sát mặt đất, dày nhất ở chỗ trũng. Đúng nơi có nhà cửa. Bạn không nhìn thấy nó. Bạn hít một hơi, và trong đó không có ôxy.
 
-### C12 · 00:04:32.601 – 00:04:53.186
+### C12 · 00:04:32.139 – 00:04:52.724
 
 - Nguồn: W • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 15 MILES • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -142,7 +142,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nó còn đi tiếp. Nó giết chóc tới tận hơn hai mươi cây số cách hồ. Khoảng ba nghìn năm trăm con gia súc chết. Và việc bạn sống hay chết có thể chỉ cách nhau vài mét. Nhà bạn ở cao bao nhiêu trên sườn đồi. Thung lũng rẽ về hướng nào.
 
-### C13 · 00:04:53.186 – 00:05:25.686
+### C13 · 00:04:52.724 – 00:05:25.224
 
 - Nguồn: S B • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: SUBUM • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -153,7 +153,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Joseph Nkwain sống ở làng Subum. Anh chính là người tỉnh dậy trên nền nhà. Anh nhớ mình cố nói mà không thành tiếng. Anh đi sang giường con gái. Cô bé đã chết. Anh lên xe máy, chạy về phía thị trấn kế bên tìm người giúp. Sau này anh kể rằng dọc đường, anh không thấy một sinh vật nào còn sống.
 
-### C14 · 00:05:25.686 – 00:05:57.186
+### C14 · 00:05:25.224 – 00:05:56.724
 
 - Nguồn: S W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: ABOUT 4,000 ESCAPED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -164,9 +164,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Anh sống sót nhờ chỗ mình nằm, hay tư thế nằm, hay nhờ may mắn. Không ai nói chắc được. Và đó là điều những con số không cho bạn biết. Khoảng bốn nghìn người thoát được đêm đó. Nhiều người tỉnh dậy giống như anh. Trong một căn nhà im lặng, giữa ban ngày sáng rõ, và phải là người đi xem chuyện gì đã xảy ra.
 
-## 05:57 · The morning / Buổi sáng hôm sau
+## 05:56 · The morning / Buổi sáng hôm sau
 
-### C15 · 00:05:57.186 – 00:06:28.263
+### C15 · 00:05:56.724 – 00:06:27.801
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: THE WATERFALL WAS DRY • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -177,7 +177,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trên vách đá, Che dậy khi trời sáng rồi đi xuống dốc. Thứ đầu tiên ông để ý là thác nước. Có dòng suối chảy tràn từ hồ, và sáng hôm ấy nó cạn khô. Thứ hai là sự im lặng. Không chim. Không côn trùng. Ông nói đầu gối mình bắt đầu run. Rồi ông nghe một giọng nói gọi tên mình.
 
-### C16 · 00:06:28.263 – 00:06:55.263
+### C16 · 00:06:27.801 – 00:06:54.801
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 3 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -188,7 +188,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Đó là Halima Suley. Bà đã tỉnh dậy. Các con bà thì không. Hơn ba mươi người trong gia đình bà đã mất, cùng toàn bộ đàn bò. Bà đang cố lay cha mình dậy. Nhiều năm sau Che vẫn kể lại chuyện này, và có một chi tiết ông luôn nhắc tới. Không có ruồi. Chúng cũng đã chết.
 
-### C17 · 00:06:55.263 – 00:07:22.609
+### C17 · 00:06:54.801 – 00:07:22.147
 
 - Nguồn: C S • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: HIGHER GROUND • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -199,7 +199,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy vì sao Che sống, trong khi nhà ông gần hồ hơn phần lớn mọi người? Vì nó ở cao hơn. Thật ra chỉ có vậy. Khí chảy xuống thấp, giống như nước. Vách đá của ông là một hòn đảo, mà ông không hề hay. Buổi sáng, ông thức dậy, hơi khó ở, trên mảnh đất khô duy nhất trong nhiều dặm quanh đó.
 
-### C18 · 00:07:22.609 – 00:07:49.032
+### C18 · 00:07:22.147 – 00:07:48.570
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: THE ONLY ESCAPE WAS UP • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -210,9 +210,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Theo một ước tính, rìa đám khí ấy di chuyển hơn bảy mươi cây số một giờ. Bạn không thể chạy thoát. Lái xe trên những con đường ấy trong đêm cũng không kịp. Mà động cơ rồi cũng sẽ tắt. Lối thoát duy nhất là đi lên cao. Và trong thung lũng, chẳng ai biết là có thứ gì cần phải thoát.
 
-## 07:49 · Reading the clues / Đọc các dấu vết
+### C19 · 00:07:48.570 – 00:08:21.032
 
-### C19 · 00:07:49.032 – 00:08:08.694
+- Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: NOT HOME THAT NIGHT • Giữ 2 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A dirt road into a green valley at morning, a basket set down in the middle of it • *Reconstruction*
+  - AI_STILL • A market town street with a few closed stalls • *Reconstruction*
+
+**EN** And then there were the people who just weren't home. Halima Suley's husband had gone to the town of Wum on business. A girl named Mercy Bih was twelve. She'd been away from the village, too. Twenty-six people in her family were gone when she came back. Some people lived because of a hill. Some lived because of an errand. How do you carry that around?
+
+**VI** Rồi có những người đơn giản là không ở nhà. Chồng của Halima Suley đi công chuyện ở thị trấn Wum. Một cô bé tên Mercy Bih mới mười hai tuổi. Em cũng không ở trong làng. Khi em trở về, hai mươi sáu người thân đã mất. Có người sống nhờ một ngọn đồi. Có người sống nhờ một việc vặt. Làm sao mang điều đó theo cả đời?
+
+## 08:21 · Reading the clues / Đọc các dấu vết
+
+### C20 · 00:08:21.032 – 00:08:40.694
 
 - Nguồn: W S • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: GUNPOWDER? • ROTTEN EGGS? • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -222,17 +233,17 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Khi người cứu trợ tới nơi, chẳng có gì hợp lý cả. Người sống sót kể về mùi thuốc súng, hoặc mùi trứng thối. Nhiều người có vết loét trên da. Nên ý đầu tiên thật hiển nhiên. Núi lửa. Khí lưu huỳnh nóng và độc. Nó khớp với mọi điều người ta kể.
 
-### C20 · 00:08:08.694 – 00:08:31.925
+### C21 · 00:08:40.694 – 00:09:03.463
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NO BURNS • NO ACID • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • Untouched clothing on a line, green leaves, a clean metal pot outside a home • *Reconstruction*
 
-**EN** But look around the houses. If a hot, acid cloud had come through, what would you expect to find? Burned cloth. Scorched leaves. Eaten metal. They found none of it. So here's the puzzle. The witnesses smelled sulfur. And there was no sulfur. Were they wrong?
+**EN** But look around the houses. If a hot, acid cloud had come through, what would you expect to find? Burned cloth. Scorched leaves. Eaten metal. They found none of it. So here's the puzzle. The witnesses smelled sulfur. There was no sulfur. Were they wrong?
 
 **VI** Nhưng hãy nhìn quanh những ngôi nhà. Nếu một đám khí axit nóng đã quét qua, bạn sẽ chờ thấy gì? Vải cháy. Lá sém. Kim loại bị ăn mòn. Họ không thấy thứ nào cả. Vậy đây là câu đố. Nhân chứng ngửi thấy lưu huỳnh. Mà không hề có lưu huỳnh. Họ nhầm sao?
 
-### C21 · 00:08:31.925 – 00:08:58.810
+### C22 · 00:09:03.463 – 00:09:30.348
 
 - Nguồn: W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: A FALSE SMELL • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -243,7 +254,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Họ không nói dối. Ở nồng độ rất cao, chính CO₂ có thể đánh lừa giác quan. Người từng hít phải nó cũng kể đã ngửi thấy đúng những mùi đó. Manh mối tưởng chỉ về phía núi lửa thực ra là một triệu chứng. Đám khí đã viết tên nó vào ký ức nhân chứng, chỉ là phải mất một thời gian mới có người đọc ra.
 
-### C22 · 00:08:58.810 – 00:09:28.002
+### C23 · 00:09:30.348 – 00:09:59.540
 
 - Nguồn: W S • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: NOT BURNS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -254,7 +265,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Còn những vết loét? Chúng cũng đánh lừa người ta. Nếu bạn nằm bất tỉnh nghiêng một bên suốt nhiều giờ, chính sức nặng cơ thể sẽ chặn dòng máu. Da bị tổn thương. Trông như bị bỏng. Chẳng cần axit nào. Hết dấu vết này tới dấu vết khác từng chỉ về phía núi lửa, và từng cái một, chúng quay lại chỉ về cùng một thứ lặng lẽ ấy.
 
-### C23 · 00:09:28.002 – 00:09:55.810
+### C24 · 00:09:59.540 – 00:10:27.348
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: THE BOTTOM CAME UP • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -265,9 +276,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi còn màu nước. Nước dưới đáy hồ chứa đầy sắt hòa tan. Khi nó trồi lên gặp không khí, sắt bị gỉ. Vì thế hồ chuyển màu đỏ. Vậy màu đỏ không phải máu, cũng không phải thuốc độc. Nó là bằng chứng. Đáy hồ đã trồi lên mặt.
 
-## 09:55 · A bottle of soda / Một chai nước ngọt
+## 10:27 · A bottle of soda / Một chai nước ngọt
 
-### C24 · 00:09:55.810 – 00:10:11.656
+### C25 · 00:10:27.348 – 00:10:43.194
 
 - Nguồn: W S • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: PRESSURE HOLDS THE GAS • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -278,7 +289,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hãy lấy một chai nước ngọt có ga. Khi chưa mở, trông nó như nước. Không một bọt khí. Khí vẫn ở trong đó, nhưng áp suất giữ cho nó tan. Giờ lắc chai, rồi mở nắp.
 
-### C25 · 00:10:11.656 – 00:10:44.079
+### C26 · 00:10:43.194 – 00:11:15.617
 
 - Nguồn: W S • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: FILLING FOR YEARS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -289,7 +300,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Hồ Nyos chính là cái chai đó. CO₂ rỉ vào từ lớp đá núi lửa bên dưới, năm này qua năm khác. Hồ rất sâu, và sức nặng của khối nước ép khí vào lớp đáy rồi giữ nó ở đó. Ở phần lớn các hồ, nước đảo theo mùa, nên khí thoát ra từng chút một. Hồ này hầu như không trộn lẫn. Nó cứ thế đầy dần.
 
-### C26 · 00:10:44.079 – 00:11:08.194
+### C27 · 00:11:15.617 – 00:11:39.732
 
 - Nguồn: W S • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: CLEAR • AND LOADED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -300,7 +311,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Bạn có thể hình dung lực giữ ấy mạnh cỡ nào. Dưới đáy một cái hồ như thế, áp suất gấp khoảng hai mươi lần thứ bạn đang chịu lúc này. Ở đó, một lít nước có thể giữ nhiều lít khí mà trông vẫn trong veo. Nó không sủi bọt. Nó đang chờ.
 
-### C27 · 00:11:08.194 – 00:11:42.002
+### C28 · 00:11:39.732 – 00:12:13.078
 
 - Nguồn: W S H • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: THE TRIGGER • STILL DEBATED • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -308,13 +319,13 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
   - GRAPHIC • Chain reaction loop, deep water rises, bubbles form, bubbles pull up more deep water • *Schematic • not to scale unless stated*
   - AI_STILL • The cliff above the lake with a fresh pale scar in the rock • *Reconstruction*
 
-**EN** So what opened the cap? Honestly, we don't know. Most geologists suspect a landslide. Rocks fall in, deep water gets pushed up, the pressure drops, bubbles form. And the bubbles drag up more deep water, which makes more bubbles. Others think it was a small volcanic burst on the lake floor, or cold rain sinking on one side. Some say it was so full that it didn't need a push.
+**EN** So what opened the cap? Honestly, we don't know. Most geologists suspect a landslide. Rocks fall in, deep water gets pushed up, the pressure drops, bubbles form. The bubbles drag up more deep water, which makes more bubbles. Others think it was a small volcanic burst on the lake floor, or cold rain sinking on one side. Some say it was so full that it didn't need a push.
 
 **VI** Vậy cái gì đã mở nắp chai? Thật lòng mà nói, chưa ai biết chắc. Phần lớn các nhà địa chất nghi là sạt lở. Đá rơi xuống, nước sâu bị đẩy lên, áp suất giảm, bọt khí hình thành. Rồi bọt lại kéo thêm nước sâu lên, sinh thêm bọt. Người khác cho rằng có một vụ phun nhỏ dưới đáy hồ, hoặc mưa lạnh chìm xuống ở một bên. Có người nói hồ đã đầy tới mức không cần ai chạm vào.
 
-## 11:42 · The warning no one could read / Lời cảnh báo không ai đọc được
+## 12:13 · The warning no one could read / Lời cảnh báo không ai đọc được
 
-### C28 · 00:11:42.002 – 00:12:07.040
+### C29 · 00:12:13.078 – 00:12:38.116
 
 - Nguồn: M • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: LAKE MONOUN • 1984 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -324,7 +335,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Giờ tới phần khó nghe nhất. Chuyện này từng xảy ra rồi. Hai năm trước đó, cách chưa tới một trăm sáu mươi cây số, ba mươi bảy người đã chết gần một hồ miệng núi lửa khác. Hồ Monoun. Một buổi sáng, trên một con đường, trong một vạt sương thấp. Những cái chết lạ tới mức người ta nghi có kẻ tấn công.
 
-### C29 · 00:12:07.040 – 00:12:40.386
+### C30 · 00:12:38.116 – 00:13:11.462
 
 - Nguồn: C • Nhạc: BGM-MYS-001 The Window • Chữ trên hình: LAKE MONOUN • 1984 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -336,7 +347,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Một người chết ở Monoun là linh mục. Người ta thấy ông bên cạnh chiếc xe tải. Động cơ đã tắt. Đó là một manh mối, nếu biết cách nhìn. Động cơ cần thứ gì, giống hệt như bạn? Không khí. Và sáng hôm ấy, một ông lão đạp xe vào đúng chỗ trũng đó, thấy đầu óc quay cuồng, và nhờ may mắn mà ra được phía bên kia.
 
-### C30 · 00:12:40.386 – 00:12:54.809
+### C31 · 00:13:11.462 – 00:13:25.885
 
 - Nguồn: M W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 2 YEARS BEFORE NYOS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -346,18 +357,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Các nhà khoa học đã tới nghiên cứu. Họ bắt đầu nghi chính cái hồ. Nhưng thật khó biến một lời giải thích chưa ai từng nghe thành một lời cảnh báo.
 
-### C31 · 00:12:54.809 – 00:13:24.501
+### C32 · 00:13:25.885 – 00:13:55.116
 
 - Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: THE LID POPPED OFF • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_VIDEO • The cap of a glass sampling bottle pops off and water foams over the rim • *Reconstruction*
   - AI_STILL • A small boat on a still dark lake, a rope going straight down over the side • *Reconstruction*
 
-**EN** The man they sent was a volcano expert, Haraldur Sigurdsson. He went looking for an eruption, and there hadn't been one. So he lowered a bottle into the deep water, sealed it, and pulled it up. And the lake answered him. The lid popped off. The water was so full of gas that it couldn't be kept in a bottle.
+**EN** The man they sent was a volcano expert, Haraldur Sigurdsson. He went looking for an eruption, and there hadn't been one. So he lowered a bottle into the deep water, sealed it, and pulled it up. The lake answered him. The lid popped off. The water was so full of gas that it couldn't be kept in a bottle.
 
 **VI** Người được cử tới là một chuyên gia núi lửa, Haraldur Sigurdsson. Ông đi tìm một vụ phun trào, mà chẳng có vụ nào. Vậy là ông thả một cái chai xuống tầng nước sâu, đậy kín, rồi kéo lên. Và cái hồ tự cho ông câu trả lời. Nắp chai bật ra. Nước đầy khí tới mức không cái chai nào giữ nổi.
 
-### C32 · 00:13:24.501 – 00:13:48.193
+### C33 · 00:13:55.116 – 00:14:18.808
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: REJECTED • 1986 • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -367,9 +378,9 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ông viết lại thành bài. Ông nói vài cái hồ trong vùng này có thể đang nạp đầy khí, và chuyện ấy có thể xảy ra lần nữa. Ông gửi tới một trong những tạp chí khoa học quan trọng nhất thế giới. Họ từ chối. Nghe quá hoang đường. Đó là năm 1986. Cùng năm ấy.
 
-## 13:48 · A pipe / Một chiếc ống
+## 14:18 · A pipe / Một chiếc ống
 
-### C33 · 00:13:48.193 – 00:14:11.385
+### C34 · 00:14:18.808 – 00:14:42.000
 
 - Nguồn: W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: HOW DO YOU EMPTY IT? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -379,7 +390,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Sau Nyos, họ biết chính xác mình phải sợ điều gì. Vì khí vẫn đang rỉ vào. Cái chai lại đang đầy lên. Vậy làm sao tháo một quả bom như thế mà không kích nổ nó? Câu trả lời đơn giản tới mức suýt buồn cười. Một cái ống.
 
-### C34 · 00:14:11.385 – 00:14:43.970
+### C35 · 00:14:42.000 – 00:15:14.585
 
 - Nguồn: W H • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: VOLCANO? • OR LAKE? • Giữ 1.2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -390,7 +401,19 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Nhưng trước hết họ phải thống nhất chuyện gì đã xảy ra. Tháng 3 năm 1987, các nhà khoa học họp ở thủ đô Cameroon để tranh luận. Một bên nói là núi lửa. Một vụ phun từ bên dưới, bất ngờ, gần như không báo trước. Bên kia nói là cái hồ. Rò rỉ chậm, tích lại nhiều năm. Khác biệt này rất quan trọng. Nếu là núi lửa, bạn chỉ có thể bỏ chạy. Nếu là cái hồ, bạn sửa được.
 
-### C35 · 00:14:43.970 – 00:15:11.778
+### C36 · 00:15:14.585 – 00:15:47.931
+
+- Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: 1 A.M. • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - AI_STILL • A bedside telephone glowing in a dark room, clock hands at one • *Reconstruction*
+  - AI_STILL • A leather briefcase on red mud beside a field tent • *Reconstruction*
+  - AI_STILL • Researchers from behind on a crater rim, looking down at a red lake • *Reconstruction*
+
+**EN** The scientists hadn't exactly packed for this. In Japan, a chemist named Minoru Kusakabe was woken up at one in the morning by a phone call asking him to leave right away. Some of them landed in Cameroon with a briefcase and one change of clothes. They came from many countries. They were walking into the biggest mystery any of them would ever work on, in their city shoes.
+
+**VI** Các nhà khoa học đâu có chuẩn bị gì cho chuyện này. Ở Nhật, nhà hóa học Minoru Kusakabe bị đánh thức lúc một giờ sáng bởi cú điện thoại nhờ ông đi ngay. Có người tới Cameroon với một chiếc cặp và một bộ quần áo thay. Họ đến từ nhiều nước. Nhiều người chưa từng nghe tên cái hồ. Và họ bước vào bí ẩn lớn nhất đời mình, chân còn đi giày thành phố.
+
+### C37 · 00:15:47.931 – 00:16:15.739
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: HE'D BEEN THERE THE YEAR BEFORE • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -401,7 +424,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trong số nhà khoa học bay tới có một người Mỹ trẻ tên George Kling. Năm trước anh từng tới hồ Nyos. Anh lấy vài mẫu nước ven bờ và chẳng thấy gì lạ. Một người địa phương đã dẫn đường cho anh. Khi Kling quay lại, anh được tin người dẫn đường đã mất. Từ đó, đây không còn chỉ là một cái hồ thú vị nữa.
 
-### C36 · 00:15:11.778 – 00:15:44.663
+### C38 · 00:16:15.739 – 00:16:48.624
 
 - Nguồn: C • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: BOMBS? • LIME? • A TUNNEL? • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -412,7 +435,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trên bàn lúc ấy còn nhiều ý tưởng lạ hơn một chiếc ống. Có người đề nghị dùng bom. Cho nó nổ có chủ đích, khi mọi người đã đi hết. Quá nguy hiểm. Có người đề nghị đổ vôi xuống để hút khí. Quá đắt. Đào đường hầm dưới hồ cho nước rút đi. Còn đắt hơn nhiều. Họ cần thứ gì đó rẻ, chậm, mà một nhóm nhỏ có thể trông coi suốt ba mươi năm.
 
-### C37 · 00:15:44.663 – 00:16:15.740
+### C39 · 00:16:48.624 – 00:17:19.701
 
 - Nguồn: W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: SINCE 2001 • Giữ 2 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -423,7 +446,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Vậy là một chiếc ống. Người ta thả ống từ một chiếc bè xuống tận đáy. Bơm một ít nước sâu lên để khởi động. Khi nước dâng, bọt khí tách ra, và chúng tự nâng phần nước còn lại lên. Không cần động cơ. Thứ khí từng giết cả thung lũng giờ làm chạy một vòi phun, ngày cũng như đêm, và tự thoát ra từng chút một.
 
-### C38 · 00:16:15.740 – 00:16:51.855
+### C40 · 00:17:19.701 – 00:17:55.816
 
 - Nguồn: C • Nhạc: BGM-TEN-001 The Descent • Chữ trên hình: 14 YEARS LATER • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -434,7 +457,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Trên giấy thì đơn giản. Nhưng thử đứng trên chiếc bè đó xem. Bạn sắp khuấy vào cái hồ nguy hiểm nhất thế giới. Một nhà nghiên cứu cảnh báo chính chiếc ống có thể châm ngòi. Những thử nghiệm đầu dùng ống chỉ cỡ ống tưới vườn. Rồi ống to hơn. Rồi hết tiền. Phải tới tháng Giêng năm 2001, hơn mười bốn năm sau đêm ấy, chiếc ống thật mới được lắp. Đội thợ đặt sẵn bình oxy bên cạnh.
 
-### C39 · 00:16:51.855 – 00:17:23.432
+### C41 · 00:17:55.816 – 00:18:27.393
 
 - Nguồn: C • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: 150 FEET • 100 MPH • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -445,7 +468,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Rồi một kỹ sư người Pháp, Michel Halbwachs, bấm nút. Một thoáng, chẳng có gì. Rồi mặt hồ vọt lên. Một cột trắng cao gần bốn mươi lăm mét, phun khỏi miệng ống với tốc độ một trăm sáu mươi cây số một giờ. Không phải máy bơm làm việc đó. Chính là khí. Thứ từng giết cả thung lũng giờ đang tự mang mình đi.
 
-### C40 · 00:17:23.432 – 00:17:37.394
+### C42 · 00:18:27.393 – 00:18:41.355
 
 - Nguồn: W • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: 2001 • 2011 • 2019 • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -455,7 +478,20 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Sau đó có thêm hai ống nữa. Tới năm 2019, người ta đánh giá một ống là đủ giữ cho hồ an toàn. Và người dân đã có thể nghĩ tới chuyện trở về.
 
-### C41 · 00:17:37.394 – 00:18:09.356
+### C43 · 00:18:41.355 – 00:19:14.240
+
+- Nguồn: C W • Nhạc: BGM-WON-001 Hadal Life • Chữ trên hình: ONE NIGHT • THIRTY YEARS • Giữ 1.5 s sau lời, giữ nguyên khung cuối
+- Hình:
+  - GRAPHIC • One night on the left, a bar of thirty years on the right • *Schematic • not to scale unless stated*
+  - AI_STILL • The fountain at dawn, a child on the far shore watching it from behind • *Reconstruction*
+
+**EN** And do the arithmetic on that first pipe. It let out something like fifty-five hundred tons of gas a year. That sounds like a lot. At that rate, they figured, one pipe would need more than thirty years. You can't hurry it. That's the strange thing about this rescue. The lake killed all those people in one night. Making it safe is the work of a whole generation.
+
+**VI** Và thử làm phép tính với chiếc ống đầu tiên. Mỗi năm nó cho thoát chừng năm nghìn năm trăm tấn khí. Nghe thì nhiều. Với tốc độ ấy, họ tính một ống sẽ cần hơn ba mươi năm. Không thể vội được. Đó là điều lạ của cuộc giải cứu này. Cái hồ giết ngần ấy người trong một đêm. Còn làm cho nó an toàn là công việc của cả một thế hệ.
+
+## 19:14 · The man who watches the water / Người canh mặt nước
+
+### C44 · 00:19:14.240 – 00:19:46.202
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: A SIREN • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -466,7 +502,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ở Monoun, trước khi đưa máy xuống, các bô lão làm lễ. Lễ kéo dài bốn tiếng. Có lời cầu nguyện của nhiều tôn giáo, và một bữa tiệc. Một cụ già nói với các kỹ sư, đại ý rằng máy móc cũng có lúc phụ người, nên hãy làm từ từ. Họ còn có thêm một thứ chưa từng tồn tại trước năm 1984. Một máy dò khí chạy bằng nắng, có gắn còi báo động.
 
-### C42 · 00:18:09.356 – 00:18:45.087
+### C45 · 00:19:46.202 – 00:20:21.933
 
 - Nguồn: C • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: THE MAN WHO WATCHES THE WATER • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -477,18 +513,18 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Ephriam Che nhận nuôi bảy đứa con của người chú. Mâm cơm nhà ông thành mười một người. Các nhà khoa học thuê ông đo mực nước hồ và trông coi thiết bị. Vậy là người từng nghĩ trời sắp mưa giờ là người canh mặt nước. Halima Suley và chồng trở lên vùng đồi, lần này ở phía trên cao. Nhiều năm sau, một phóng viên gặp họ ở đó. Họ có năm đứa con.
 
-### C43 · 00:18:45.087 – 00:19:16.587
+### C46 · 00:20:21.933 – 00:20:52.971
 
 - Nguồn: W • Nhạc: BGM-INV-001 Evidence Board • Chữ trên hình: LAKE KIVU • Giữ 1.5 s sau lời, giữ nguyên khung cuối
 - Hình:
   - AI_STILL • A very wide lake at sunrise with small fishing boats and towns along the shore • *Reconstruction*
   - GRAPHIC • Size comparison, a dot for Nyos beside the long shape of Lake Kivu • *Schematic • not to scale unless stated*
 
-**EN** And that other question. How many more lakes like this are there? In Africa, we know of three that hold this kind of gas at depth. Monoun. Nyos. And Lake Kivu, between Rwanda and the Congo. Kivu is about two thousand times bigger than Nyos. Around two million people live beside it. Nobody can say it's about to do anything. But this time, somebody's watching.
+**EN** That other question. How many more lakes like this are there? In Africa, we know of three that hold this kind of gas at depth. Monoun. Nyos. And Lake Kivu, between Rwanda and the Congo. Kivu is about two thousand times bigger than Nyos. Around two million people live beside it. Nobody can say it's about to do anything. But this time, somebody's watching.
 
 **VI** Còn câu hỏi kia. Có bao nhiêu hồ khác như thế này? Ở châu Phi, ta biết ba hồ giữ loại khí này dưới sâu. Monoun. Nyos. Và hồ Kivu, giữa Rwanda và Congo. Kivu lớn gấp khoảng hai nghìn lần Nyos. Khoảng hai triệu người sống quanh hồ. Không ai nói được là nó sắp có chuyện. Nhưng lần này, đã có người theo dõi.
 
-### C44 · 00:19:16.587 – 00:19:43.087
+### C47 · 00:20:52.971 – 00:21:19.471
 
 - Nguồn: W S • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: — • Giữ 2.5 s sau lời, giữ nguyên khung cuối
 - Hình:
@@ -499,7 +535,7 @@ BẢN NHÁP. EN là lời thu, VI để đối chiếu. Chỉ đọc EN.
 
 **VI** Làm sao một cái hồ giết người mà không cần lũ? Nó thở ra. Một hơi dài mà nó đã nín suốt nhiều năm. Hãy nhìn cái hồ ấy hôm nay. Nó đã xanh trở lại. Và giữa hồ, một cột nước trắng vươn lên, để nó không bao giờ phải nín thở nữa.
 
-### C45 · 00:19:43.087 – 00:19:49.549
+### C48 · 00:21:19.471 – 00:21:25.933
 
 - Nguồn: ID • Nhạc: BGM-RES-001 Return to the Window • Chữ trên hình: —
 - Hình:

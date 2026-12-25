@@ -1,4 +1,4 @@
-# The Masked Archivist • Tập 24 • D. B. Cooper • V0.3
+# The Masked Archivist • Tập 24 • D. B. Cooper • V0.4
 
 **How Did D.B. Cooper's Money End Up on This Beach?**
 
@@ -6,7 +6,7 @@ Thumbnail • IT SHOULDN'T BE HERE • Ba xấp tiền 20 đô mục nát còn d
 
 **BẢN NHÁP HỒ SƠ BÀN GIAO.** Chưa thu, chưa sinh hình, chưa kiểm quyền. Cần chủ kênh duyệt trước khi khóa lời.
 
-2475 từ EN • 20:09 dự kiến • 7 chương • 44 cue • 299 mục SRT • 90 cảnh
+2788 từ EN • 22:39 dự kiến • 8 chương • 47 cue • 332 mục SRT • 100 cảnh
 
 **Câu hỏi trung tâm:** 5.800 đô tiền chuộc của D. B. Cooper tới bãi cát Tena Bar bằng cách nào và vào lúc nào?
 
@@ -27,14 +27,18 @@ Thumbnail • IT SHOULDN'T BE HERE • Ba xấp tiền 20 đô mục nát còn d
 
 | Loại | Giây | Tỷ lệ |
 |---|---:|---:|
-| AI_STILL | 972.8 | 80.4% |
-| AI_VIDEO | 70.0 | 5.8% |
-| GRAPHIC | 140.5 | 11.6% |
-| ARCHIVE | 11.3 | 0.9% |
-| TEXT_BRAND | 14.8 | 1.2% |
+| AI_STILL | 1098.3 | 80.8% |
+| AI_VIDEO | 75.0 | 5.5% |
+| GRAPHIC | 160.5 | 11.8% |
+| ARCHIVE | 11.3 | 0.8% |
+| TEXT_BRAND | 14.8 | 1.1% |
 
 ## Phải kiểm trước khi thu
 
+- ĐỌC LẠI TOÀN VĂN nguồn D (V0.4): chỉ một tờ tiền được khảo sát. Hợp nhất là đợt nở tháng 5 tới tháng 6. Bài báo kết luận tảo lớn nằm sâu trong xấp tiền loại trừ khả năng có người chôn tiền khô. V0.3 nói không phân biệt được, đã sửa.
+- Thử thả tiền ngày 13/11 và lấy nước ngày 1/3. Thử chôn cho nước tảo chảy qua, tảo chỉ vào vài milimét. Thử bể nước, xấp 100 tờ còn dây chun xòe ra rồi chìm.
+- Titan trên cà vạt: lần quét lại năm 2024 không xác nhận thêm hạt titan nào (nguồn F). Lời thu phải giữ câu đó.
+- Bài báo tự nhận phương pháp mới, chỉ một tờ tiền, cần kiểm chứng thêm.
 - Chi tiết trên máy bay (ghế 18-E, bourbon, cà vạt, dù giả) theo nguồn T. Đối chiếu biên bản FBI trước khi thu.
 - Hai xấp 100 tờ và một xấp 90 tờ, còn đúng thứ tự gốc: theo nguồn H. Lời thu không suy ra ai lấy mười tờ kia.
 - Bất đồng ai tìm thấy tiền trước giữa hai anh em họ: nguồn H ghi cả hai lời kể. Denise khi ấy 5 tuổi, không dựng mặt trẻ em.

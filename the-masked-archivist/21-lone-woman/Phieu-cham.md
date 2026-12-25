@@ -1,66 +1,68 @@
-# Tập 21 • Lone Woman • Phiếu chấm V0.2 → V0.3
+# Tập 21 • Lone Woman • Phiếu chấm V0.3 → V0.4
 
-Tèo tự chấm trên văn bản, bản kéo dài lên khoảng 20 phút. Đây là nhận định biên tập. Chưa có bản thu, chưa có người nghe thử và chưa có số liệu retention, nên điểm không dự báo lượt xem.
+Tèo tự chấm trên văn bản, bản kéo dài lên khoảng 22 phút. Đây là nhận định biên tập. Chưa có bản thu, chưa có người nghe thử và chưa có số liệu retention, nên điểm không dự báo lượt xem.
 
 ## Mười mục
 
-| # | Tiêu chí | V0.2 | V0.3 | Lý do |
+| # | Tiêu chí | V0.3 | V0.4 | Lý do |
 |---:|---|---:|---:|---|
 | 1 | Chủ đề | 8 | 8 | Giữ nguyên. |
-| 2 | Chiều sâu khoa học | 7,5 | 8 | Dòng thời gian theo Cục Công viên Quốc gia và chuỗi báo 1847, bài 1880, tiểu thuyết 1960. |
-| 3 | Tính bí ẩn | 8,5 | 8,5 | Giữ nguyên. |
-| 4 | Hook mở đầu | 8 | 8 | Giữ nguyên. |
-| 5 | Storytelling | 8,5 | 9 | Ba chuyến tìm kiếm và một tháng ở trại cho thấy bà bằng hành động. |
+| 2 | Chiều sâu khoa học | 8 | 8,5 | Nêu rõ ba nhà nghiên cứu, cách họ đối chiếu và vật còn lại. |
+| 3 | Tính bí ẩn | 8,5 | 9 | Chiếc giỏ tự được xếp lại trên một hòn đảo tưởng không có ai. |
+| 4 | Hook mở đầu | 8 | 9 | Mở bằng hành động có thật thay cho dấu chân. |
+| 5 | Storytelling | 9 | 9 | Giữ nguyên. |
 | 6 | Plot twist | 8,5 | 8,5 | Giữ nguyên. |
-| 7 | Khả năng giữ chân | 7,5 | 8 | Chiếc giỏ được xếp lại là một nấc hồi hộp thật ở phút 7. |
+| 7 | Khả năng giữ chân | 8 | 8,5 | Lời giải của cảnh mở nằm ở phút 7, kéo người xem qua phần truyền thuyết. |
 | 8 | Phù hợp kênh | 8 | 8 | Giữ nguyên. |
-| 9 | Tổng thể | 8 | 8,5 | Nửa đầu bớt phụ thuộc vào lời kể truyền thuyết. |
-| 10 | **Trung bình chín mục** | **8,1** | **8,3** | Mức cần đạt trên 7,0 |
+| 9 | Tổng thể | 8,5 | 8,5 | Giữ nguyên. |
+| 10 | **Trung bình chín mục** | **8,3** | **8,6** | Mục tiêu trên 8,5 |
 
 ## Số đo từ tệp
 
-| | V0.2 | V0.3 |
+| | V0.3 | V0.4 |
 |---|---:|---:|
-| Từ tiếng Anh | 1504 | 2394 |
-| Thời lượng dự kiến | 12:18 | 19:29 |
-| Đồ họa | 3,8% | 3,6% |
-| Video AI | 50 giây | 80 giây |
+| Từ tiếng Anh | 2394 | 2644 |
+| Thời lượng dự kiến | 19:29 | 21:30 |
+| Đồ họa | 3,6% | 3,3% |
+| Video AI | 80 giây | 85 giây |
 
 ## Từng chương
 
 A mục tiêu hoặc điều có thể mất. B dữ kiện đổi tình thế. C căn cứ và giới hạn. D cảm xúc và hình dung. E lý do nghe tiếp. Mỗi mục 0 tới 2, tổng 10.
 
-| Chương | Mốc | V0.2 | V0.3 | A B C D E (V0.3) | Ghi chú |
+| Chương | Mốc | V0.3 | V0.4 | A B C D E (V0.4) | Ghi chú |
 |---|---:|---:|---:|---|---|
-| Chiếc váy bằng lông chim | 00:00 | 10 | 10 | 2 2 2 2 2 | Giữ nguyên. |
-| Câu chuyện ai cũng biết | 01:38 | 9 | 9 | 1 2 2 2 2 | Thêm số phận con tàu và bài báo. |
-| Ba chuyến đi | 06:38 | mới | 10 | 2 2 2 2 2 | Chương mới. Bà biết họ đang tìm. |
-| Bảy tuần | 08:12 | 9 | 10 | 2 2 2 2 2 | Con dao làm từ đai thùng, bầy chó, chiếc bình. |
-| Những cuốn sổ | 12:15 | 10 | 10 | 2 2 2 2 2 | Giữ nguyên. |
-| Không chỉ một mình | 14:10 | 10 | 10 | 2 2 2 2 2 | Vì sao có chuyện chó hoang. |
-| Không phải người cuối cùng | 16:49 | 8 | 9 | 1 2 2 2 2 | Hơn bốn trăm năm mươi tài liệu. |
+| Chiếc váy bằng lông chim | 00:00 | 10 | 10 | 2 2 2 2 2 | Hook mới. |
+| Câu chuyện ai cũng biết | 01:43 | 9 | 9 | 1 2 2 2 2 | Đời sống trên đảo và con tàu. |
+| Truyền thuyết | 04:05 | mới | 10 | 2 2 2 2 2 | Tách thành chương riêng. |
+| Ba chuyến đi | 06:44 | 10 | 10 | 2 2 2 2 2 | Giải thích hook. |
+| Bảy tuần | 08:13 | 10 | 10 | 2 2 2 2 2 | Không phóng viên nào hỏi những người kia. |
+| Những cuốn sổ | 12:53 | 10 | 10 | 2 2 2 2 2 | Hai chiếc kim xương. Không nằm dưới cát. |
+| Không chỉ một mình | 15:54 | 10 | 10 | 2 2 2 2 2 | Phép tính tuổi người con. |
+| Không phải người cuối cùng | 18:50 | 9 | 9 | 1 2 2 2 2 | Giữ nguyên. |
 
 ## Lời hứa của tiêu đề
 
 - Tiêu đề: She Spent 18 Years on an Island. We Got Her Story Wrong.
-- Câu nhận diện kênh bắt đầu ở 00:44, sau giây 30.
-- Câu trả lời đầu tiên bắt đầu ở 00:52. Phút 2. Bà không hề “không ai hiểu được”. Có người ở Santa Barbara nói chuyện được với bà ở một mức nào đó.
-- Câu trả lời đầy đủ nằm ở chương cuối, từ 16:49.
+- Câu nhận diện kênh bắt đầu ở 00:49, sau giây 30.
+- Câu trả lời đầu tiên bắt đầu ở 00:57. Phút 2. Bà không hề “không ai hiểu được”. Có người ở Santa Barbara nói chuyện được với bà ở một mức nào đó.
+- Câu trả lời đầy đủ nằm ở chương cuối, từ 18:50.
 
 ## Đã sửa trong lượt nâng cấp
 
-- Thêm chương Ba chuyến đi, với chiếc giỏ bị đổ ra rồi được xếp lại.
-- Thêm tháng ở trại. Bà là người chăm lo cho nhóm thợ săn.
-- Thêm phép thử kể chuyện bằng tay để hiểu vì sao có lời đồn về lũ chó.
+- Hook mới với chiếc giỏ bị đổ ra rồi được xếp lại.
+- V0.3 có câu “Why?” treo lơ lửng vì cảnh mới chen vào. Đã sửa.
+- Thêm hai chiếc kim xương, và những người Chumash không ai phỏng vấn.
 
 ## Ba chỗ dễ mất người xem
 
-1. Phần suy luận về ra hiệu là của kịch bản. Giữ câu “I can’t prove that’s how it happened”.
-2. Chương 2 kể lại truyền thuyết hơn hai phút. Nếu người nghe thử thấy đã biết, rút đoạn cú nhảy.
-3. Một số khán giả lớn lên với cuốn tiểu thuyết có thể thấy bị phản bác. Giữ câu khen cuốn sách.
+1. Chủ đề kén người xem hơn các tập tai nạn. Thumbnail phải là chiếc giỏ hoặc hai hàng dấu chân.
+2. Phần suy luận về ra hiệu là của kịch bản. Giữ câu “I can’t prove that’s how it happened”.
+3. Chương 2 kể lại truyền thuyết hơn hai phút. Nếu người nghe thử thấy đã biết, rút đoạn cú nhảy.
 
 ## Đoạn nên khóa
 
+- “Every piece is back in the basket.”
 - “She was watching them search for her.”
 - “But if nobody understood her, how did anybody know her story?”
 - Hai hàng dấu chân ở cảnh cuối.
