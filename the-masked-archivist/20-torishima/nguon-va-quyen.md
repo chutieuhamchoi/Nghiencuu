@@ -1,6 +1,6 @@
-# Nguồn, giới hạn và quyền · Tập 20 · V1.0
+# Nguồn, giới hạn và quyền · Tập 20 · V1.1
 
-Rà ngày 26/12/2026. V1.0 giữ nguyên lời của V0.8, chỉ sửa mã nguồn ở C38 và C43. Các trang đọc qua công cụ web, một số là bản lưu. Chưa đọc sách 漂流の島 và chưa xem trực tiếp bản viết tay.
+Rà ngày 26/12/2026. V1.1 sửa lời ở C18, C42 và C48, không thêm dữ kiện mới. Các trang đọc qua công cụ web, một số là bản lưu. Chưa đọc sách 漂流の島 và chưa xem trực tiếp bản viết tay.
 
 ## Danh mục nguồn
 
@@ -24,7 +24,7 @@ Rà ngày 26/12/2026. V1.0 giữ nguyên lời của V0.8, chỉ sửa mã ngu�
 
 | Chỗ | Tình trạng |
 |---|---|
-| C21 “Nineteen years and three months.” | Số tính từ các mốc 1/1720 và khoảng 5/1739 theo lịch cũ. LTQG viết khoảng 20 năm. V1.0 giữ nguyên lời |
+| C21 “Nineteen years and three months.” | Số tính từ các mốc 1/1720 và khoảng 5/1739 theo lịch cũ. LTQG viết khoảng 20 năm. V1.1 giữ nguyên lời |
 | C38 | Mã nguồn đã sửa thành YAM, WJ vì KTB không nhắc hài cốt. Nên đọc sách 漂流の島 tr. 252 trước khi thu |
 | C43 | Mã nguồn đã sửa thành KTB, WJ vì trang YAM không có chuyện lễ. Giữ nhãn LOCAL TRADITION |
 | C45 VI “Khoảng bảy mươi năm sau” | EN là “Seventy years later”. Lệch nhẹ ở bản Việt, giữ nguyên |
@@ -50,7 +50,7 @@ Rà ngày 26/12/2026. V1.0 giữ nguyên lời của V0.8, chỉ sửa mã ngu�
 | C15 | Chim rời đảo cuối xuân, trở lại mùa thu | NIP | Khớp | Bản chuẩn chưa ghi mã nguồn cho cue này |
 | C16 | Bạn cùng thuyền chết trong hai năm. Hang, áo lông, đếm trăng | KTB, KON, WJ, YAM | Khớp | KTB và WJ ghi 3 bạn, KON ghi 5. Lời đã nói hồ sơ không thống nhất |
 | C17 | Lịch trăng, sườn đảo đổi màu theo mùa chim | WJ, NIP | Khớp một phần | Đếm trăng có nguồn. Đảo như chiếc đồng hồ lớn là cách kể của kênh |
-| C18 | Người sống sót mới kể lại được | Suy luận | Suy luận | Bản chuẩn không ghi nguồn. Lời dùng "could" và "might" |
+| C18 | Theo được chuyện Chōhei, biết ít về bạn cùng thuyền | KTB, KON | Khớp | KTB và KON còn lệch nhau về số bạn cùng thuyền. Bản chuẩn không ghi mã nguồn |
 | C19 | Khẩu phần mùa hè | Giả định | Giả định | Lời mở bằng "Suppose". Hình gắn nhãn ILLUSTRATION |
 | C20 | 12 người dạt năm 1720, 3 người còn sống khi tàu 1739 tới. Người mới bỏ chạy | LTQG | Khớp | LTQG ghi tàu gặp nạn 11/1719, tới đảo 1/1720 |
 | C21 | 19 năm 3 tháng. 17 người mới, thuyền nhỏ, cả 20 tới Hachijō | LTQG, JM | Khớp, có phép tính | Từ 1/1720 tới lúc rời đảo khoảng 5/1739 theo lịch cũ. LTQG chỉ viết khoảng 20 năm. Trang NIP đang dẫn không có số này |

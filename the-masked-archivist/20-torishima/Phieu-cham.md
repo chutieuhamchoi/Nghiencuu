@@ -1,27 +1,27 @@
-# Phiếu chấm · Tập 20 · V1.0
+# Phiếu chấm · Tập 20 · V1.1
 
-Tèo chấm trên văn bản. Chưa có bản thu, chưa ai nghe thử, chưa có số liệu giữ chân. Lời V1.0 giống V0.8, do Tí viết. V0.6 là bản Tèo tự sửa và tự chấm.
+Tèo chấm trên văn bản. Chưa có bản thu, chưa ai nghe thử, chưa có số liệu giữ chân. V1.0 do Tí viết. V1.1 do Tèo sửa ba cue rồi tự chấm, nên cần Tí hoặc người khác chấm lại.
 
-| # | Tiêu chí | V0.6 | V1.0 | Lý do |
+| # | Tiêu chí | V1.0 | V1.1 | Lý do |
 |---:|---|---:|---:|---|
-| 1 | Chủ đề | 8,5 | 8,5 | Giữ như V0.6. Một người, một đảo, một câu hỏi dễ hiểu. |
-| 2 | Chiều sâu khoa học | 8 | 8 | Giữ. Hải lưu và mùa chim giải thích được chuyện, cơ chế vẫn kể ngắn. |
-| 3 | Tính bí ẩn | 7,5 | 8 | Tăng 0,5. Tàu đắm vừa giam người vừa cứu người được nêu ngay ở hook. |
-| 4 | Hook mở đầu | 8,5 | 9 | Tăng 0,5. Có người, có tàu và có con số 1 rồi 11 trong 12 giây đầu. |
-| 5 | Storytelling | 8,5 | 8,5 | Giữ. Chi tiết con tàu nhỏ, vỏ trứng và biển chỉ đường đều được trả lại sau. |
-| 6 | Plot twist | 8,5 | 8,5 | Giữ. Gỗ tàu đắm và lễ năm thứ 13 là hai cú đổi nghĩa mạnh nhất. |
-| 7 | Khả năng giữ chân người xem | 7,5 | 7,5 | Giữ 7,5. Lời hỏi người xem hơi dày, xem mục ba chỗ dễ mất người. |
+| 1 | Chủ đề | 8,5 | 8,5 | Giữ. |
+| 2 | Chiều sâu khoa học | 8 | 8 | Giữ. |
+| 3 | Tính bí ẩn | 8 | 8 | Giữ. |
+| 4 | Hook mở đầu | 9 | 9 | Giữ. |
+| 5 | Storytelling | 8,5 | 8,5 | Giữ. |
+| 6 | Plot twist | 8,5 | 8,5 | Giữ. |
+| 7 | Khả năng giữ chân người xem | 7,5 | 8 | Tăng 0,5. C18 cắt phần nói chung về hồ sơ, C42 còn một câu hỏi, C48 nối thẳng từ đàn chim ở C47. |
 | 8 | Phù hợp chủ đề kênh | 8,5 | 8,5 | Giữ. |
 | 9 | Tổng thể | 8,5 | 8,5 | Giữ. |
-| 10 | **Trung bình** | **8,2** | **8,3** | 75/90, làm tròn một lần |
+| 10 | **Trung bình** | **8,3** | **8,4** | 75,5/90, làm tròn một lần |
 
 ## Lời hứa của tiêu đề
 
 - Câu hỏi: làm sao anh sống sót 12 năm. Hook hỏi thêm: làm sao tàu đắm lại giúp anh thoát.
 - Câu trả lời đầu tiên ở C10 và C13 (02:36 tới 03:58): vỏ trứng hứng nước, thịt chim phơi khô.
-- Câu trả lời đầy đủ ở C29 tới C31 (từ 10:37): gỗ, sắt, thợ và quần áo của những người bị đắm.
+- Câu trả lời đầy đủ ở C29 tới C31 (từ 10:22): gỗ, sắt, thợ và quần áo của những người bị đắm.
 - Câu nhận diện bắt đầu ở 00:31, sau câu hỏi trung tâm và sau giây 30.
-- Lời mời đăng ký ở 20:05, sau câu kết.
+- Lời mời đăng ký ở 19:43, sau câu kết.
 
 ## Mốc 3–15–30
 
@@ -39,20 +39,20 @@ A điều có thể mất. B dữ kiện đổi tình thế. C căn cứ. D hìn
 |---|---|---|---:|---|---|
 | Con tàu phía chân trời | 00:00 | 2 2 2 2 2 | 10 | Không có gì để hứng nước thì sống bằng gì? | C04 và C05 nối ba lời mời hình dung. Nghe thử xem có chậm sau hook không |
 | Mười hai ngày trôi dạt | 01:34 | 2 2 2 2 2 | 10 | Đảo nuôi người đúng mùa ném người vào. Mùa hè thì sao? | C09 dài 28 giây trên bản đồ. Thử bỏ tiếng và xem hình có đủ hiểu không |
-| Mùa đảo trống | 03:39 | 2 1 1 2 1 | 7 | Con người cầm cự được bao lâu? | C17 tới C19 gần 80 giây mà ít sự việc mới |
-| Tiếng chân người | 06:28 | 2 2 2 2 2 | 10 | Không có thuyền nhỏ thì về bằng gì? | Nhảy 1785, 1720, 1739, 1788. Cần chữ năm trên hình |
-| Đóng tàu từ những con tàu đắm | 09:54 | 2 2 2 2 2 | 10 | Thứ gì họ để lại? | C33 và C35 đều mời người xem tự hỏi. Nếu thấy lặp, rút khoảng nghỉ của C33 trước |
-| Thứ họ để lại | 13:56 | 2 2 2 2 2 | 10 | Ai sẽ chỉ cho người tới sau? | C42 có bốn câu hỏi liền nhau |
-| Những người tới sau | 17:07 | 1 2 2 2 2 | 9 | Đàn chim sẽ ra sao? | Đã có đoạn về nhà nên người xem có thể tưởng hết phim ở C44 |
-| Món nợ | 18:03 | 1 2 2 2 2 | 9 | Kết | Chuyện bảo tồn chim là đề tài mới ở phút 18. Phải giữ hình áo lông ở C50 |
+| Mùa đảo trống | 03:39 | 2 1 1 2 1 | 7 | Con người cầm cự được bao lâu? | C17 tới C19 đã ngắn hơn nhưng vẫn ít sự việc mới |
+| Tiếng chân người | 06:13 | 2 2 2 2 2 | 10 | Không có thuyền nhỏ thì về bằng gì? | Nhảy 1785, 1720, 1739, 1788. Cần chữ năm trên hình |
+| Đóng tàu từ những con tàu đắm | 09:39 | 2 2 2 2 2 | 10 | Thứ gì họ để lại? | C33 và C35 đều mời người xem tự hỏi. Nếu thấy lặp, rút khoảng nghỉ của C33 trước |
+| Thứ họ để lại | 13:41 | 2 2 2 2 2 | 10 | Ai sẽ chỉ cho người tới sau? | C42 đã gọn. Nghe thử xem đoạn thẩm vấn có trôi quá nhanh không |
+| Những người tới sau | 16:47 | 1 2 2 2 2 | 9 | Đàn chim sẽ ra sao? | Đã có đoạn về nhà nên người xem có thể tưởng hết phim ở C44 |
+| Món nợ | 17:42 | 1 2 2 2 2 | 9 | Kết | Chuyện bảo tồn chim là đề tài mới ở phút 18. Phải giữ hình áo lông ở C50 |
 
 ## Ba chỗ dễ mất người xem
 
-1. **C17 tới C19, 05:05 tới 06:28.** Neo “Suppose it's midsummer.” Phần lớn là hình dung. Dựng nhanh hơn, mỗi câu hỏi một hình thật. Thử: người nghe có kể lại được việc gì vừa xảy ra không.
-2. **C44 sang C45, 17:07.** Câu chuyện của Chōhei đã khép. Giữ hang và biển chỉ đường trong khoảng nghỉ để nối sang 1868. Thử: hỏi người nghe còn chờ điều gì.
-3. **C48, 18:03.** Đổi từ người sang chim. Neo “This time people came to Torishima to make money.” Mở bằng bao lông chim, đừng mở bằng bản đồ.
+1. **C17 tới C19, 05:05 tới 06:13.** Neo “Suppose it's midsummer.” Phần lớn là hình dung. Dựng nhanh hơn, mỗi câu hỏi một hình thật. Thử: người nghe có kể lại được việc gì vừa xảy ra không.
+2. **C44 sang C45, 16:47.** Câu chuyện của Chōhei đã khép. Giữ hang và biển chỉ đường trong khoảng nghỉ để nối sang 1868. Thử: hỏi người nghe còn chờ điều gì.
+3. **C48, 17:42.** Đổi từ người sang chim. Neo “This time, people came for the feathers.” Lời đã nối thẳng từ đàn chim ở C47. Mở bằng người mang bao và dụng cụ, đừng mở bằng bản đồ.
 
-Lời thu có 20 dấu hỏi trong 2499 từ. Đây chỉ là tín hiệu để nghe thử, không phải lỗi.
+Lời thu có 17 dấu hỏi trong 2452 từ. Đây chỉ là tín hiệu để nghe thử, không phải lỗi.
 
 ## Đoạn nên giữ khi dựng
 
