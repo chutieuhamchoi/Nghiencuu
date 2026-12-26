@@ -1,6 +1,6 @@
 # Nguồn và việc cần kiểm · Tập 02 V1.8
 
-Bản chờ duyệt, chưa thu hoặc khóa lời. 1785 từ EN · 14:23 dự kiến · 41 cue · 12 chương. Bản nền là [V1.6 ghim tại 7024c24](https://github.com/chutieuhamchoi/Nghiencuu/blob/7024c24/kenh-nha-tu/tap-02-luat-ngam/v1.6/kich-ban.md).
+Đã bàn giao. Lời V1.8 dùng để thu, các mốc sẽ căn theo bản thu. 1785 từ EN · 14:23 dự kiến · 41 cue · 12 chương. Bản nền là [V1.6 ghim tại 7024c24](https://github.com/chutieuhamchoi/Nghiencuu/blob/7024c24/kenh-nha-tu/tap-02-luat-ngam/v1.6/kich-ban.md).
 
 - Giữ nguyên lời Anh–Việt và khoảng nghỉ của hook C01–C02 và câu kết C39. Số 15 xuất hiện với Corbin ở C03, trở lại ở C39.
 - Nhắc người từ chối ở cuối C16A, nêu tên Dixon ở C22. Trả lời trực tiếp yêu cầu đến từ ai ở C36.
@@ -25,7 +25,7 @@ Bản chờ duyệt, chưa thu hoặc khóa lời. 1785 từ EN · 14:23 dự ki
 | [DOL](https://williamsinstitute.law.ucla.edu/wp-content/uploads/Two-Models-of-Prison-Jan-2013.pdf) | C34, C34A, C36 |
 | [ABC](https://abc7.com/post/executive-chef-alta-adams-restaurant-soul-food-redemption-story/12814004/) | C37 |
 
-## Chỗ cần chốt trước khi khóa lời hoặc dựng
+## Điểm nguồn và quyền cần đối chiếu khi dựng
 
 - Tội danh cụ thể và người bị hại trong lần kết án liên quan đến Calipatria chưa xác minh được từ hồ sơ tòa. V1.8 không suy ra từ các tội danh Corbin nhắc về nhiều lần chấp hành án. Số dân trại và phân loại ở C05/C11 quy rõ cho hồi ký.
 - Phán quyết Bivert, tr. 1–3, là nguồn cho C01–C02 và C22–C24. Không dựng lại hành vi tấn công. C22–C23 làm rõ cách Dixon hiểu lời Bivert.

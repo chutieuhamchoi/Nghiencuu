@@ -1,6 +1,6 @@
 # Tập 02 · The Unwritten Rules of the Prison Yard · V1.8
 
-**Luật ngầm trong sân tù** · Bản chờ ông chủ duyệt, chưa khóa lời · 1785 từ EN · 130 từ/phút · 39.0 giây nghỉ · **14:23 dự kiến** · 41 cue · 12 chương
+**Luật ngầm trong sân tù** · Đã bàn giao · chờ thu và dựng · 1785 từ EN · 130 từ/phút · 39.0 giây nghỉ · **14:23 dự kiến** · 41 cue · 12 chương
 
 - **Câu hỏi:** Người tù nói không năm 1996 đã phạm luật của ai?
 - **Trả lời:** Theo lời Dixon, yêu cầu đến từ Bivert và gắn với điều kiện gia nhập nhóm. Chính sách xếp buồng trong vụ Johnson đến từ bang. Corbin cho thấy một người sống giữa những yêu cầu ấy phải quan sát sân như thế nào.

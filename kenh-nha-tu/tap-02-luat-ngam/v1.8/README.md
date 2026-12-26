@@ -2,11 +2,11 @@
 
 **The Unwritten Rules of the Prison Yard** / **Luật ngầm trong sân tù**
 
-Gói bàn giao sản xuất · lời đang chờ duyệt, chưa có bản thu · 1.785 từ EN · 14:23 dự kiến · 41 cue, 12 chương · 77 shot dự kiến và 144 khối phụ đề Việt tạm.
+Gói bàn giao sản xuất · đã bàn giao lời thu, chờ thu và dựng · 1.785 từ EN · 14:23 dự kiến · 41 cue, 12 chương · 77 shot dự kiến và 144 khối phụ đề Việt tạm.
 
 ## Dùng hồ sơ
 
-1. Duyệt lời trong `Tap02-loi-doc-VI.txt` và `kich-ban.md`. Đoạn mở C01–C02 và câu kết C39 giữ nguyên từ V1.6 ghim. Sau khi duyệt, thu từ `Tap02-loi-dan-EN.txt` theo `Voice-Guide.md`.
+1. Đối chiếu lời Việt trong `Tap02-loi-doc-VI.txt` và `kich-ban.md`. Đoạn mở C01–C02 và câu kết C39 giữ nguyên từ V1.6 ghim. Thu từ `Tap02-loi-dan-EN.txt` theo `Voice-Guide.md`.
 2. Lấy bản thu làm mốc. Căn lại `Tap02-moc-dung.csv`, chapters, `Tap02-phu-de-vi.srt`, `Visual-Plan.csv` và `Music-Plan.csv`. `Review.html` là trang xem nhanh, không phát âm thanh.
 3. Xem `Budget.md`, `Character-Consistency.md`, `AI-Still-Prompts.md` và `Render-Log.csv` khi chọn hình. Chưa có ảnh hay video được tạo cho bộ hồ sơ này. Kế hoạch hiện tại dùng mô hình tĩnh, sơ đồ, tài liệu và chuyển động máy trong phần mềm dựng. Video AI dự kiến 0 giây.
 4. Đối chiếu `NGUON-VA-KIEM.md` trước khi dùng trích đoạn tài liệu hoặc dựng cảnh nơi thật. Nhạc chỉ có mã, mốc và đường dẫn kho hiện có. Xác nhận quyền và bản cắt trước khi dùng.

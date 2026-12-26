@@ -126,16 +126,16 @@
       "pilot": false,
       "title": "The Unwritten Rules of the Prison Yard",
       "vi": "Luật ngầm trong sân tù",
-      "stage": "Viết kịch bản",
+      "stage": "Đã bàn giao",
       "q": "Một tù nhân từ chối lệnh đâm người và bị đâm. Anh đã phạm luật của ai?",
       "axis": "Keith Corbin ở nhà tù Calipatria năm 2005, Garrison Johnson (Johnson v. California) và Rick Dixon ở Salinas Valley.",
       "opening": "In nineteen ninety-six, a man in a California prison was given an order. Stab somebody. It didn't come from an officer. It came from another prisoner. He said no.\n\nThat November, walking back to his cell, he was stabbed seven times. No official rule said he'd done anything wrong. So whose rule did he break?",
       "openingLabel": "Đoạn mở V1.8 (giữ nguyên từ V1.6)",
       "script": "tap-02-luat-ngam/v1.8/",
-      "scriptNote": "V1.8 · hồ sơ đã đóng gói, chờ duyệt lời, chưa thu · 14:23 dự kiến, 1.785 từ",
+      "scriptNote": "V1.8 · đã bàn giao, chờ thu và dựng · 14:23 dự kiến, 1.785 từ",
       "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-02-luat-ngam/v1.8/kich-ban.md",
       "todo": [
-        "Duyệt lời V1.8 rồi thu giọng. Căn lại timeline, phụ đề và chương theo bản thu.",
+        "Thu giọng từ lời EN V1.8. Căn lại timeline, phụ đề và chương theo bản thu.",
         "Rà các điểm nguồn và quyền trong hồ sơ trước khi dùng tài liệu, hình và nhạc.",
         "Dựng thử đoạn mở, cảnh chiếc giường và lần đếm lại ở cuối."
       ],
@@ -172,8 +172,8 @@
       "handoff": {
         "version": "V1.8",
         "date": "2026-12-26",
-        "filterStatus": "Chờ duyệt lời",
-        "status": "Đã đóng gói hồ sơ · chờ duyệt lời · chưa thu",
+        "filterStatus": "Đã bàn giao",
+        "status": "Đã bàn giao · chờ thu và dựng",
         "type": "Đời sống trong tù, hồ sơ tòa và hồi ký",
         "duration": "14:23",
         "words": 1785,
@@ -195,12 +195,12 @@
           "Prompt minh họa, ngân sách hình và nhật ký tạo hình"
         ],
         "partner": [
-          "Duyệt lời V1.8 rồi thu giọng. Căn lại timeline, phụ đề và chương theo bản thu.",
+          "Thu giọng từ lời EN V1.8. Căn lại timeline, phụ đề và chương theo bản thu.",
           "Rà các điểm nguồn và quyền trong hồ sơ trước khi dùng tài liệu, hình và nhạc.",
           "Dựng thử đoạn mở, cảnh chiếc giường và lần đếm lại ở cuối."
         ],
         "open": [
-          "Lời đang chờ duyệt. Mốc dựng và phụ đề sẽ căn lại theo bản thu.",
+          "Chưa có bản thu. Mốc dựng và phụ đề sẽ căn theo bản thu.",
           "Hình, nhạc và quyền tư liệu cần kiểm trước khi xuất bản."
         ]
       }
