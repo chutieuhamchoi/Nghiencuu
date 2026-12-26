@@ -327,7 +327,7 @@ Mốc tính theo lời, chưa căn bản thu. Hình người thật dùng mô h�
 
 **Audio** · BGM-TEN-001
 
-**Nguồn** · [NBC](https://www.nbcnews.com/id/wbna32382976) · [DOM](https://www.prisonlegalnews.org/news/publications/chapter-5-article-47-integ-housing/)
+**Nguồn** · [AP](https://www.sfgate.com/bayarea/article/California-struggles-to-desegregate-inmates-3290088.php) · [DOM](https://www.prisonlegalnews.org/media/publications/chapter_5%2C_article_47_integ_housing.pdf)
 
 ### C18 · 06:35
 
@@ -344,13 +344,13 @@ Mốc tính theo lời, chưa căn bản thu. Hình người thật dùng mô h�
 
 **Audio** · DRY VO · nghỉ 2 giây sau câu cuối
 
-**Nguồn** · [NBC](https://www.nbcnews.com/id/wbna32382976)
+**Nguồn** · [AP](https://www.sfgate.com/bayarea/article/California-struggles-to-desegregate-inmates-3290088.php)
 
 ### C18A · 07:05
 
-**EN** Heffernan was describing a rule people around him still recognized. The other man's presence in the cell showed what had changed under the housing policy. The way Heffernan talked about it showed how much of the old division was still part of life inside.
+**EN** Heffernan was describing a rule people around him still recognized. The two men could talk across adjacent bunks while the prison was changing its policy. The way Heffernan talked about it showed how much of the old division was still part of life inside.
 
-**VI** Heffernan đang nói về một quy tắc mà những người quanh ông vẫn hiểu. Việc người kia có mặt trong buồng cho thấy chính sách xếp chỗ đã thay đổi điều gì. Cách Heffernan nói về chuyện đó cho thấy những ranh giới cũ vẫn còn hiện diện trong đời sống bên trong.
+**VI** Heffernan đang nói về một quy tắc mà những người quanh ông vẫn hiểu. Hai người có thể ngồi trò chuyện ở hai giường cạnh nhau trong lúc nhà tù thay đổi chính sách xếp chỗ. Cách Heffernan nói về chuyện đó cho thấy những ranh giới cũ vẫn còn hiện diện trong đời sống bên trong.
 
 **Picture**
 
@@ -360,7 +360,7 @@ Mốc tính theo lời, chưa căn bản thu. Hình người thật dùng mô h�
 
 **Audio** · DRY VO · nghỉ 0.8 giây sau câu cuối
 
-**Nguồn** · [NBC](https://www.nbcnews.com/id/wbna32382976)
+**Nguồn** · [AP](https://www.sfgate.com/bayarea/article/California-struggles-to-desegregate-inmates-3290088.php)
 
 ## 07:26 · A Debt Has Many Owners / Món nợ có nhiều chủ
 
