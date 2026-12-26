@@ -36,7 +36,7 @@ Tôi là Người Lưu Trữ Đeo Mặt Nạ. Kênh này mở những hồ sơ c
 
 The answer starts long before those other crews arrived, on Chōhei's first day on Torishima. There was water in every direction, and none of it was fit to drink. The island had no stream he could count on. His life would depend on rain.
 
-Câu trả lời bắt đầu từ rất lâu trước khi hai nhóm kia đến, vào ngày đầu tiên của Chōhei trên đảo Torishima. Nhìn hướng nào cũng thấy nước, mà chẳng có ngụm nào uống được. Trên đảo không có con suối nào trông cậy được. Mạng sống của anh trông cả vào mưa.
+Câu trả lời bắt đầu từ rất lâu trước khi hai nhóm kia đến, vào ngày đầu tiên của Chōhei trên đảo Torishima. Nhìn hướng nào cũng thấy nước, mà chẳng có ngụm nào uống được. Trên đảo không có con suối nào trông cậy được. Mạng sống của anh phụ thuộc vào mưa.
 
 *Nguồn · YAM*
 
@@ -172,7 +172,7 @@ Ta lần theo được câu chuyện Chōhei. Nhưng về những người lên 
 
 Every summer brought the same arithmetic. If he ate too little, he might not have the strength to fetch water. If he ate too much, the stores could run out before the birds returned. No record tells us how he divided the food. How long could anyone keep that up? On this very island, three men had already given an extraordinary answer.
 
-Mùa hè nào cũng là một bài toán ấy. Ăn ít quá, có khi anh chẳng còn sức đi lấy nước. Ăn nhiều quá, thức ăn có thể hết trước ngày chim về. Không hồ sơ nào cho biết anh đã chia khẩu phần ra sao. Con người có thể cầm cự như thế bao lâu? Ngay trên đảo này, ba người đã từng đưa ra một câu trả lời khó tin.
+Mùa hè nào cũng lặp lại một bài toán. Ăn ít quá, có khi anh chẳng còn sức đi lấy nước. Ăn nhiều quá, thức ăn có thể hết trước ngày chim về. Không hồ sơ nào cho biết anh đã chia khẩu phần ra sao. Con người có thể cầm cự như thế bao lâu? Ngay trên đảo này, ba người đã từng đưa ra một câu trả lời khó tin.
 
 [PAUSE 2s]
 

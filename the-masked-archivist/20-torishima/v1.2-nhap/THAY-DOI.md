@@ -7,7 +7,7 @@ Từ 2452 còn 2323 từ, từ 19:50 còn 18:50. Câu mời người xem hình d
 - V1.1 EN: The answer starts long before those other crews arrived. Go back to Chōhei's first day on Torishima. Stand on the shore and turn all the way around. Water in every direction. Now try to find enough fresh water to get you through tomorrow.
 - V1.2 EN: The answer starts long before those other crews arrived, on Chōhei's first day on Torishima. There was water in every direction, and none of it was fit to drink. The island had no stream he could count on. His life would depend on rain.
 - V1.1 VI: Muốn biết câu trả lời, ta phải quay lại trước khi hai nhóm thủy thủ kia đến. Ngày đầu tiên của Chōhei trên đảo Torishima. Đứng trên bờ, bạn thử xoay một vòng. Nhìn về hướng nào cũng thấy nước. Giờ hãy thử kiếm đủ nước ngọt để uống qua ngày mai.
-- V1.2 VI: Câu trả lời bắt đầu từ rất lâu trước khi hai nhóm kia đến, vào ngày đầu tiên của Chōhei trên đảo Torishima. Nhìn hướng nào cũng thấy nước, mà chẳng có ngụm nào uống được. Trên đảo không có con suối nào trông cậy được. Mạng sống của anh trông cả vào mưa.
+- V1.2 VI: Câu trả lời bắt đầu từ rất lâu trước khi hai nhóm kia đến, vào ngày đầu tiên của Chōhei trên đảo Torishima. Nhìn hướng nào cũng thấy nước, mà chẳng có ngụm nào uống được. Trên đảo không có con suối nào trông cậy được. Mạng sống của anh phụ thuộc vào mưa.
 
 ## C06
 
@@ -63,7 +63,7 @@ Từ 2452 còn 2323 từ, từ 19:50 còn 18:50. Câu mời người xem hình d
 - V1.1 EN: Suppose it's midsummer. You open your stores and some of the meat has spoiled. Do you cut today's ration? Eat too little and you may not have the strength to fetch water. Eat too much and you could run out before the birds return. How long could anyone keep that up? On this very island, three men had already given an extraordinary answer.
 - V1.2 EN: Every summer brought the same arithmetic. If he ate too little, he might not have the strength to fetch water. If he ate too much, the stores could run out before the birds returned. No record tells us how he divided the food. How long could anyone keep that up? On this very island, three men had already given an extraordinary answer.
 - V1.1 VI: Giả sử đang giữa mùa hè. Mở kho ra, bạn thấy một phần thịt đã hỏng. Có nên bớt khẩu phần hôm nay không? Ăn ít quá, có khi bạn chẳng còn sức đi lấy nước. Ăn nhiều quá, thức ăn có thể hết trước ngày chim về. Con người có thể cầm cự như thế bao lâu? Ngay trên đảo này, ba người đã từng đưa ra một câu trả lời khó tin.
-- V1.2 VI: Mùa hè nào cũng là một bài toán ấy. Ăn ít quá, có khi anh chẳng còn sức đi lấy nước. Ăn nhiều quá, thức ăn có thể hết trước ngày chim về. Không hồ sơ nào cho biết anh đã chia khẩu phần ra sao. Con người có thể cầm cự như thế bao lâu? Ngay trên đảo này, ba người đã từng đưa ra một câu trả lời khó tin.
+- V1.2 VI: Mùa hè nào cũng lặp lại một bài toán. Ăn ít quá, có khi anh chẳng còn sức đi lấy nước. Ăn nhiều quá, thức ăn có thể hết trước ngày chim về. Không hồ sơ nào cho biết anh đã chia khẩu phần ra sao. Con người có thể cầm cự như thế bao lâu? Ngay trên đảo này, ba người đã từng đưa ra một câu trả lời khó tin.
 
 ## C21
 
