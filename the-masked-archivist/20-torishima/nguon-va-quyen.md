@@ -1,6 +1,6 @@
-# Nguồn, giới hạn và quyền · Tập 20 · V1.2
+# Nguồn, giới hạn và quyền · Tập 20 · V1.3
 
-Rà ngày 26/12/2026. V1.2 viết lại lời EN ở 22 cue và toàn bộ lời VI, không thêm dữ kiện mới. Các trang đọc qua công cụ web, một số là bản lưu. Chưa đọc sách 漂流の島 và chưa xem trực tiếp bản viết tay.
+Rà ngày 26/12/2026. V1.3 viết lại lời EN ở 22 cue và toàn bộ lời VI, không thêm dữ kiện mới. Các trang đọc qua công cụ web, một số là bản lưu. Chưa đọc sách 漂流の島 và chưa xem trực tiếp bản viết tay.
 
 ## Danh mục nguồn
 
@@ -24,7 +24,7 @@ Rà ngày 26/12/2026. V1.2 viết lại lời EN ở 22 cue và toàn bộ lời
 
 | Chỗ | Tình trạng |
 |---|---|
-| C21 “Nineteen years and three months.” | Số tính từ các mốc 1/1720 và khoảng 5/1739 theo lịch cũ. LTQG viết khoảng 20 năm. V1.2 giữ nguyên lời |
+| C21 “Nineteen years and three months.” | Số tính từ các mốc 1/1720 và khoảng 5/1739 theo lịch cũ. LTQG viết khoảng 20 năm. V1.3 giữ nguyên lời |
 | C38 | Mã nguồn đã sửa thành YAM, WJ vì KTB không nhắc hài cốt. Nên đọc sách 漂流の島 tr. 252 trước khi thu |
 | C43 | Mã nguồn đã sửa thành KTB, WJ vì trang YAM không có chuyện lễ. Giữ nhãn LOCAL TRADITION |
 | C41, C52 VI | Diễn đạt tự nhiên hơn, không bám từng chữ EN. Nghĩa không đổi |
@@ -61,7 +61,7 @@ Rà ngày 26/12/2026. V1.2 viết lại lời EN ở 22 cue và toàn bộ lời
 | C26 | Mỗi nhóm có người đứng đầu, chia việc, dựng chỗ ở, đào ao | KTB, WJ | Khớp | Lời nói rõ không biết cách chia khẩu phần |
 | C27 | So với nhóm 1739 | LTQG, KTB | Khớp | — |
 | C28 | Đảo không có cây lấy gỗ | YAM, KTB | Khớp | Bản chuẩn chưa ghi mã nguồn |
-| C29 | Gỗ lấy từ tàu đắm và gỗ trôi | KTB, WJ | Khớp | Chuyện ván từng chở gạo là suy luận, lời dùng "may". Lời V1.2 không nói họ tháo tàu |
+| C29 | Gỗ lấy từ tàu đắm và gỗ trôi | KTB, WJ | Khớp | Chuyện ván từng chở gạo là suy luận, lời dùng "may". Lời V1.3 không nói họ tháo tàu |
 | C30 | Bão đem gỗ tới | Suy luận từ C29 | Suy luận | — |
 | C31 | Thợ rèn, ống bễ, sắt vụn thành đinh và móc nối, buồm bằng quần áo | KTB, WJ | Khớp | WJ kể thêm mỏ neo cũ và đinh tàu cũ. Lời không dùng vì chưa có nguồn thứ hai |
 | C32 | Mất nhiều năm, 4 người chết, thuyền khoảng 9 m, đóng trên cao | KTB, WJ | Khớp | LTQG ghi 6 năm. Bốn người mất trong 1789 tới 1793 |
@@ -72,8 +72,8 @@ Rà ngày 26/12/2026. V1.2 viết lại lời EN ở 22 cue và toàn bộ lời
 | C37 | Để lại cho người dạt vào sau | KTB, WJ | Khớp | Cả hai nguồn đều nói mục đích này. Bản chuẩn chưa ghi mã nguồn |
 | C38 | Mang hài cốt theo thuyền | YAM, WJ | Khớp, hai nguồn khác nhau | YAM nói hài cốt những người chết trên đảo. WJ dẫn sách Takahashi tr. 252, 9 người dạt vào từ trước. KTB không nhắc chuyện này |
 | C39 | 1797, 14 người ra khơi, hơn 12 năm | KTB, YAM, LTQG | Khớp | CAM ghi 13 năm |
-| C40 | Bản thuật của nhóm 6 người, Aogashima | LTQG | Khớp | 無人嶋談話, tới Aogashima 13/6 năm Kansei 9 |
-| C41 | Vài ngày tới Aogashima, rồi Hachijō, rồi Edo bằng tàu chính quyền | LTQG, KTB | Khớp | Rời đảo 8/6, tới Aogashima 13/6 |
+| C40 | Mùng 8 rời đảo, ngày 13 tới Aogashima, tháng 6 theo lịch Nhật đương thời | KTB, LTQG mục 7 | Hai nguồn | Phân biệt lời kể địa phương với hồ sơ lưu trữ |
+| C41 | Chênh lệch năm ngày và đường về qua Hachijō, Edo | KTB, LTQG | Đối chiếu | Không quy thành đúng 120 giờ |
 | C42 | Thẩm vấn ở Edo rồi được về quê | KTB | Khớp | Bản chuẩn chưa ghi mã nguồn |
 | C43 | Về làng 1798, đúng lúc làm lễ năm thứ 13 | KTB, WJ | Lời kể địa phương | KTB viết "とされ", nghĩa là được kể lại. Trang YAM không có chi tiết lễ này. Lời "There's a story still told" đúng mức |
 | C44 | Biệt danh Đảo Hoang trên bia mộ | KTB, WJ, YAM | Khớp | — |
@@ -98,3 +98,6 @@ Rà ngày 26/12/2026. V1.2 viết lại lời EN ở 22 cue và toàn bộ lời
 | Bản đồ, sơ đồ | Tự vẽ | Dữ liệu có nguồn ghi trên hình | Bản tĩnh theo từng cue |
 | Nhạc | Có trong kho của kênh | Suno Pro, chủ kênh xác nhận | Để lời và tiếng nền |
 | Tiếng nền | Chưa có | Lấy từ thư viện có giấy phép, ghi lại từng tệp | Room tone |
+
+
+V1.3 · C18 và C33 là lời bình hình dung, không có nhật ký về sáng hôm sau hoặc lời tự thuật tâm lý. C42 dùng phép so sánh giả định. Ghi RECONSTRUCTION cho hình dựng. C40–41 đối chiếu ngày 8 theo KTB và ngày 13 theo LTQG mục 7, cùng tháng 6 lịch Nhật năm 1797.

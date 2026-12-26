@@ -42,61 +42,61 @@ Negative prompt • watermark, readable lettering, samurai armor, swords, palm t
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, penguins, gulls in close-up, flamingos, people
 
-## C20 shot 84 • 388115–393115 ms
+## C20 shot 84 • 404730–409730 ms
 
 5 second realistic cinematic reenactment, one continuous action. A group of shipwrecked sailors stop, recoil and scramble back down the rocks as three long-haired men in bird skins step out of a cave. Setting: Torishima in 1720 and 1739, black rock, worn cave used for many years. Camera: Wide shot, 24 mm look, subject on a third, one continuous shot from behind the newcomers. Light: cold spring light outside, dim cave interior. Continuity: Three long-term survivors with waist-length tangled hair, untrimmed beards, coats of bird skins, sun-dark skin, calm posture. Newcomers wear clean 1730s work clothes. Chōhei is not in these scenes. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, monster look, weapons, feather coat of Chōhei
 
-## C23 shot 97 • 463615–468615 ms
+## C23 shot 97 • 480231–485231 ms
 
 5 second realistic cinematic reenactment, one continuous action. A man in a feather coat raises one open hand and speaks, and the climbing sailors freeze, then lean toward him. Setting: Black lava shore of Torishima, winter 1788 to 1790, white nesting birds far up the slope, no trees. Camera: Over-the-shoulder view, 50 mm look, one continuous shot over a newcomer's shoulder. Light: overcast sea light, soft and cold, faces readable as shapes on a phone. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Chōhei keeps one fixed look: lean man, early to mid twenties at first and mid thirties by 1797, coat of overlapping white and grey albatross feathers over torn indigo cotton, straw cord belt, face in shadow. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, Western rigging
 
-## C29 shot 126 • 610385–614385 ms
+## C29 shot 126 • 627001–631001 ms
 
 4 second realistic cinematic reenactment, one continuous action. Wet hands grip a weathered plank and pull it out of the foam onto black sand. Setting: Black sand tide line on Torishima after winter storms, early 1790s. Camera: Close-up, 85 mm look, shallow focus, one continuous action, low to the water. Light: clearing storm light, wet sand reflecting the sky. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Planks are old ship timber with square nail holes and worn joints. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, fresh sawn lumber, plywood, screws
 
-## C34 shot 152 • 716615–721615 ms
+## C34 shot 152 • 743384–748384 ms
 
 5 second realistic cinematic reenactment, one continuous action. Men swing mallets onto chisels and split black rock, chips jumping, the sea visible below them. Setting: Rough ramp cut through black rock from ridge to sea, Torishima, 1797. Camera: Medium shot, eye level, 35 mm look, one continuous shot at shoulder height. Light: bright side light on chipped rock, sea glare below. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Same 9 m patchwork boat. Chisels and wooden mallets only. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, explosives, pickaxes, machinery
 
-## C39 shot 171 • 820577–825577 ms
+## C39 shot 171 • 847346–852346 ms
 
 5 second realistic cinematic reenactment, one continuous action. The patched wooden boat slides down the rock cut on rollers and meets the first wave as men haul and jump aboard. Setting: Sea off Torishima, June 1797. Camera: Wide shot, 24 mm look, subject on a third, one continuous shot from the waterline. Light: clear early summer light, high thin cloud. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Same 9 m patchwork boat, sail stitched from many indigo and brown garments. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, white factory-made sail, second mast, Western ship
 
-## C39 shot 172 • 825577–830577 ms
+## C39 shot 172 • 852346–857346 ms
 
 5 second realistic cinematic reenactment, one continuous action. A sail stitched from many worn garments snaps open and fills, and the boat leans and begins to move. Setting: Sea off Torishima, June 1797. Camera: Low angle near the ground, 28 mm look, one continuous shot looking up the mast. Light: clear early summer light, high thin cloud. Continuity: No people in frame. Same 9 m patchwork boat, sail stitched from many indigo and brown garments. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, white factory-made sail, second mast, Western ship, people
 
-## C43 shot 189 • 912192–916192 ms
+## C43 shot 189 • 981423–985423 ms
 
 4 second realistic cinematic reenactment, one continuous action. A mourner in plain dark clothes turns around, sees someone at the gate and slowly lowers his hands. Setting: Kishimoto, a coastal village in Tosa, January 1798, thatched farmhouse. Camera: Medium shot, eye level, 35 mm look, one continuous shot from inside the courtyard. Light: low winter sun, thin incense smoke. Continuity: Chōhei in plain travel clothes, mid thirties, seen from behind or in shadow. Villagers in ordinary dark clothes. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, Western mourning dress, crowd weeping theatrically, readable gravestone
 
-## C49 shot 214 • 1031192–1036192 ms
+## C49 shot 214 • 1100423–1105423 ms
 
 5 second realistic cinematic reenactment, one continuous action. Field workers carry ventilated crates across short grass, a chick visible through one opening, a helicopter with slowing rotor beyond. Setting: Albatross relocation on grassy clifftops of Mukojima, Ogasawara, 2008 to 2016. Camera: Medium shot, eye level, 35 mm look, one continuous shot walking beside the crates. Light: clear Pacific daylight, green grass, blue sea. Continuity: Field workers in plain unbranded outdoor clothing and caps, faces turned away. Chicks large, dark and downy. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, gore, fake archival stamps, extra fingers, distorted hands, logos, readable signs, drones, real institute uniforms
 
-## C52 shot 227 • 1100885–1105885 ms
+## C52 shot 227 • 1170115–1175115 ms
 
 5 second realistic cinematic reenactment, one continuous action. A man in a feather coat watches from black rock as a wooden vessel comes apart in the surf in front of him. Setting: Open sea or outer rocks off Torishima, 1780s, winter, black lava shore, no harbor, no trees. Camera: Over-the-shoulder view, 50 mm look, one continuous shot, same angle as V01. Light: flat cold storm light, bright white surf, subject clearly lighter than the background. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Chōhei keeps one fixed look: lean man, early to mid twenties at first and mid thirties by 1797, coat of overlapping white and grey albatross feathers over torn indigo cotton, straw cord belt, face in shadow. Vessel is the same broad wooden Edo coastal type with one square sail, rudder at the stern. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
 Negative prompt • watermark, readable lettering, samurai armor, swords, palm trees, green jungle, modern gear, gore, fake archival stamps, extra fingers, distorted hands, Western rigging, cannon
 
-## C52 shot 229 • 1110193–1115193 ms
+## C52 shot 229 • 1179424–1184424 ms
 
 5 second realistic cinematic reenactment, one continuous action. Planks and iron nails roll up the black sand in clean foam and come to rest near the camera. Setting: Open sea or outer rocks off Torishima, 1780s, winter, black lava shore, no harbor, no trees. Camera: Low angle near the ground, 28 mm look, one continuous low shot, match cut from the hull. Light: flat cold storm light, bright white surf, subject clearly lighter than the background. Continuity: No people in frame. Vessel is the same broad wooden Edo coastal type with one square sail, rudder at the stern. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 

@@ -1,8 +1,8 @@
-# Tập 20 · Torishima · V1.2
+# Tập 20 · Torishima · V1.3
 
 **How Did He Survive 12 Years on a Volcanic Island?**
 
-Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút, gồm 58 giây nghỉ · 53 cue · 8 chương · 231 cảnh. Lời đã chốt ngày 26/12/2026. Chưa có bản thu nên mốc là dự kiến. Cue dựng đầy đủ nằm trong kich-ban-san-xuat.md.
+Thumbnail **ANOTHER WRECK** · 2462 từ · 19:54 dự kiến ở 130 từ/phút, gồm 58 giây nghỉ · 53 cue · 8 chương · 231 cảnh. Bản bàn giao V1.3. Chưa có bản thu nên mốc là dự kiến. Cue dựng đầy đủ nằm trong kich-ban-san-xuat.md.
 
 ## 00:00 · Con tàu phía chân trời
 
@@ -217,11 +217,11 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P051
 - Nguồn: WJ
 
-### C18 · 05:17 – 05:31
+### C18 · 05:17 – 05:47
 
-**EN** We can follow Chōhei's story. We know far less about the men who came ashore beside him. At some point, he was drying food for one.
+**EN** We can follow Chōhei's story. We know far less about the men who came ashore beside him. Think of the work that still had to be done the morning after the last of them died. The rainwater still had to be collected. The meat still had to be dried. Only now, when Chōhei laid it out, he was drying food for one.
 
-**VI** Chuyện của Chōhei thì ta còn lần theo được. Những người lên bờ cùng anh thì ta biết rất ít. Chỉ biết đến một ngày, anh phơi thịt cho một người ăn.
+**VI** Ta lần theo được câu chuyện của Chōhei, còn về những người cùng anh lên đảo, ta biết rất ít. Thử nghĩ đến buổi sáng sau khi người bạn cuối cùng qua đời. Nước mưa vẫn phải hứng. Thịt chim vẫn phải phơi. Chỉ có điều, từ hôm ấy, Chōhei phơi thức ăn cho một người.
 
 - P052 AI_STILL · One clear line of footprints runs up wet black sand from the sea to the cave path
 - P053 AI_STILL · Several faint sets of footprints cross wet black sand, the sea already taking all but one
@@ -229,7 +229,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P054
 - Nguồn: —
 
-### C19 · 05:31 – 06:01
+### C19 · 05:47 – 06:18
 
 **EN** Every summer brought the same arithmetic. If he ate too little, he might not have the strength to fetch water. If he ate too much, the stores could run out before the birds returned. No record tells us how he divided the food. How long could anyone keep that up? On this very island, three men had already given an extraordinary answer.
 
@@ -244,9 +244,9 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P060
 - Nguồn: —
 
-## 06:01 · Tiếng chân người
+## 06:18 · Tiếng chân người
 
-### C20 · 06:01 – 06:51
+### C20 · 06:18 – 07:07
 
 **EN** He wasn't the first person to live in these caves. Sixty-five years earlier, in 1720, a twelve-man crew had washed ashore on this same island. Nobody came for them either. And three of those men were still alive nineteen years later, when yet another wreck drifted in. We even know what happened when those two crews met. The newcomers took one look at the three men and ran away. The account in Japan's National Archives describes long hair, untrimmed beards, skin darkened by the sun. All three were dressed in bird skins. For the men who'd just landed, it took a moment to recognize another human being.
 
@@ -265,7 +265,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - P067 AI_STILL · A newcomer turns back and looks again, his fear giving way
 - Nguồn: LTQG
 
-### C21 · 06:51 – 07:16
+### C21 · 07:07 – 07:32
 
 **EN** Nineteen years and three months. If one of those men had left a newborn at home, that child would have been grown by then. And the seventeen newcomers had brought something precious with them. Their ship still carried a small boat. All twenty men made it to Hachijō in it.
 
@@ -278,7 +278,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P070
 - Nguồn: LTQG NIP
 
-### C22 · 07:16 – 07:33
+### C22 · 07:32 – 07:50
 
 **EN** Now we're back in 1788, on the shore where our story began. For the first time since his companions died, Chōhei had company. But this time, there was no little boat to take everyone home.
 
@@ -290,7 +290,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P073
 - Nguồn: KTB
 
-### C23 · 07:33 – 07:49
+### C23 · 07:50 – 08:05
 
 **EN** Picture the meeting from the other side. You've just survived a wreck. You're climbing over the rocks looking for help. And a man in a coat of feathers speaks to you in Japanese.
 
@@ -301,7 +301,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - V09 AI_VIDEO · A man in a feather coat raises one open hand and speaks, and the climbing sailors freeze, then lean toward him
 - Nguồn: —
 
-### C24 · 07:49 – 08:16
+### C24 · 08:05 – 08:33
 
 **EN** What could Chōhei offer eleven hungry men? Three years of experience. To a newcomer, a hillside covered in birds might look like food forever. Chōhei knew what that hillside would look like in August. Every strip of meat they put away now was a meal for a day when there wouldn't be a bird in sight.
 
@@ -316,7 +316,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P081
 - Nguồn: KTB NIP
 
-### C25 · 08:16 – 08:35
+### C25 · 08:33 – 08:52
 
 **EN** When the last six men arrived in 1790, the island had eighteen mouths to feed. But between them, the three crews now had pots, flint to start a fire, and carpenter's tools. And one of those eighteen men had built ships before.
 
@@ -327,7 +327,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - P084 AI_STILL · An older man lifts a plane and sights along its edge while others watch
 - Nguồn: KTB WJ
 
-### C26 · 08:35 – 09:13
+### C26 · 08:52 – 09:30
 
 **EN** Eighteen people to feed meant eighteen people to do the work. Each crew had a leader. They shared the work of gathering food, built shelters and dug a pond to hold rainwater. An eggshell makes a good cup. It's a poor place to store water for a village. With a shell in each hand, one man can catch a drink for himself. Eighteen pairs of hands can dig a basin that still holds water days after the rain stops.
 
@@ -344,9 +344,9 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P090
 - Nguồn: KTB WJ
 
-## 09:13 · Đóng tàu từ những con tàu đắm
+## 09:30 · Đóng tàu từ những con tàu đắm
 
-### C27 · 09:13 – 09:35
+### C27 · 09:30 – 09:51
 
 **EN** The twenty men who got away in 1739 had a small boat to leave in. Chōhei's group had a shipbuilder and a set of tools. If they wanted a boat, they'd have to build it. On Torishima, that must have sounded ridiculous.
 
@@ -359,7 +359,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P094
 - Nguồn: LTQG KTB
 
-### C28 · 09:35 – 09:52
+### C28 · 09:51 – 10:09
 
 **EN** So here's the problem they set themselves, and I'd like you to try it. You need to build a boat that can cross open ocean. The island has no trees. What would you use?
 
@@ -371,7 +371,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P097
 - Nguồn: —
 
-### C29 · 09:52 – 10:16
+### C29 · 10:09 – 10:33
 
 **EN** They started with what the wrecks had left them. They saved the sound planks. Then they walked the shore for driftwood and pieces of other ships. Some of those planks may once have carried a whole cargo of rice. Now a man could lift one with one hand.
 
@@ -386,7 +386,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P102
 - Nguồn: KTB
 
-### C30 · 10:16 – 10:38
+### C30 · 10:33 – 10:55
 
 **EN** Now the morning after a storm meant something new. For years, they had looked out to sea, hoping for a sail. Now there was a reason to look down, at the tide line. A bad night at sea had become the only lumberyard they had.
 
@@ -399,7 +399,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P106
 - Nguồn: —
 
-### C31 · 10:38 – 11:02
+### C31 · 10:55 – 11:18
 
 **EN** Planks alone don't make a boat. They needed nails. One man in the group had worked as a blacksmith. They made bellows and gathered scraps of iron. The scraps went into the fire. Nails and fittings came out. Then came the sail. They made it from their own clothes, stitched together.
 
@@ -415,7 +415,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - P114 AI_STILL · Men sit in a row sewing many different patched garments into one wide sheet
 - Nguồn: KTB WJ
 
-### C32 · 11:02 – 11:27
+### C32 · 11:18 – 11:44
 
 **EN** It took years. Four men died before it was done. The survivors kept going. By the end, the boat was about thirty feet long. And it was sitting in the wrong place. They'd built it up on high ground, so the waves couldn't take it. Now they had to get it down.
 
@@ -431,11 +431,11 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P120
 - Nguồn: KTB WJ
 
-### C33 · 11:27 – 11:51
+### C33 · 11:44 – 12:18
 
-**EN** On the island, they knew where the water was. They knew when the birds came back. In that boat, one bad seam could put the sea at their feet. And the only way to find out how well she'd hold together was to put her in the water.
+**EN** For Chōhei, the choice had changed. In 1785, he'd have given almost anything for a boat. Now there was a pond on the island. There were shelters. He knew when to start putting food away for summer. All of that would be behind him the moment they pushed off. Ahead of him, fourteen lives would depend on how well a handful of men had joined one plank to the next.
 
-**VI** Ở lại đảo, họ biết nước ở đâu, biết bao giờ chim về. Lên thuyền, chỉ cần một mối ghép hở là nước biển ngập chân. Mà muốn biết thuyền có chắc không thì chỉ có một cách, là thả nó xuống nước.
+**VI** Giờ đây, Chōhei đã có thứ để mất. Hồi mới dạt vào đảo, có lẽ anh sẵn lòng đánh đổi gần như mọi thứ để có một con thuyền. Giờ trên đảo đã có ao nước, có chỗ trú. Anh biết lúc nào phải bắt đầu tích trữ thức ăn cho mùa hè. Vừa đẩy thuyền ra khơi, họ sẽ bỏ lại tất cả. Mạng sống của mười bốn người sẽ phụ thuộc vào những mối ghép giữa từng tấm ván.
 
 - P121 AI_STILL · The quiet pond with a shell beside it
 - P122 AI_STILL · First few albatrosses returning over the ridge
@@ -444,7 +444,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P124
 - Nguồn: —
 
-### C34 · 11:51 – 12:13
+### C34 · 12:18 – 12:40
 
 **EN** Between the boat and the water was solid rock. They took up chisels and cut a road through it, about sixteen feet wide. One spur left standing could tear the hull open. After years of work, they could still lose her on the way down.
 
@@ -457,7 +457,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P127
 - Nguồn: KTB WJ
 
-### C35 · 12:13 – 12:43
+### C35 · 12:40 – 13:10
 
 **EN** Then they had to load her. Fourteen adults. Water for the crossing. Food for a voyage whose length they could only guess. Every extra jar of water added weight. Every jar left on the beach was a risk if the wind died. And there was one thing they chose to leave behind. The very thing that had made the voyage possible.
 
@@ -471,9 +471,9 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P132
 - Nguồn: —
 
-## 12:43 · Thứ họ để lại
+## 13:10 · Thứ họ để lại
 
-### C36 · 12:43 – 13:01
+### C36 · 13:10 – 13:28
 
 **EN** Their tools. Later accounts say they put a whole set in a cave, along with a record of what they'd learned about staying alive here. Outside, they put up a sign telling people where to look.
 
@@ -485,7 +485,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P135
 - Nguồn: KTB WJ
 
-### C37 · 13:01 – 13:21
+### C37 · 13:28 – 13:48
 
 **EN** The sign was for strangers. The next crew might come ashore in summer, when the birds were gone. This time there'd be nobody to explain where to find water, or when the birds would come back. So they left instructions.
 
@@ -498,7 +498,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P139
 - Nguồn: —
 
-### C38 · 13:21 – 13:41
+### C38 · 13:48 – 14:07
 
 **EN** But they didn't leave everything. Men had died on this island. Later accounts say the survivors gathered their bones and took them along. Fourteen living men in a thirty-foot boat, and they found room for the dead.
 
@@ -511,7 +511,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2.5s] Giữ P143
 - Nguồn: YAM WJ
 
-### C39 · 13:41 – 14:04
+### C39 · 14:07 – 14:31
 
 **EN** In 1797, all fourteen survivors put to sea. Chōhei had spent more than twelve years on Torishima. The first time he'd left home, he'd been on a short trip along the coast. Now he was heading north across open water under a sail pieced together from clothes.
 
@@ -524,36 +524,36 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P145
 - Nguồn: KTB CAM
 
-### C40 · 14:04 – 14:27
+### C40 · 14:31 – 15:07
 
-**EN** In the National Archives of Japan, there's an account of this voyage from the last of the three crews. Six men. When they first came ashore, they found twelve people already living there. Now, in the record of the journey out, there's a new island name. Aogashima.
+**EN** Two dates survive in accounts of the crossing. The first comes from a retelling in Chōhei's home region. The eighth day of the sixth month, by the Japanese calendar of the time. The day they put to sea. The second date comes from an account preserved in the National Archives of Japan, from the crew of six who'd been the last to arrive. The thirteenth day of that same month. Beside that date, a name. Aogashima.
 
-**VI** Lưu trữ Quốc gia Nhật Bản còn giữ lời kể về chuyến đi này, của nhóm tới sau cùng. Nhóm ấy có sáu người. Ngày họ dạt vào, trên đảo đã có mười hai người. Và trong phần kể về chuyến rời đảo, có tên một hòn đảo khác. Aogashima.
+**VI** Hai mốc ngày được ghi lại trong những câu chuyện về chuyến vượt biển. Theo lời kể ở quê Chōhei, họ rời đảo vào mùng tám tháng sáu, tính theo lịch Nhật Bản thời ấy. Mốc thứ hai nằm trong tư liệu được Lưu trữ Quốc gia Nhật Bản lưu giữ, từ nhóm sáu người đến đảo sau cùng. Ngày mười ba, cũng tháng ấy. Đi cùng ngày đó là một cái tên. Aogashima.
 
 - A02 ARCHIVE · Map of Torishima by Sō Han from the account given by the Sumiyoshi-maru crew, National Archives of Japan, digital exhibition page 03, item 7
 - P146 AI_STILL · Six men on the shore look up at twelve waiting on the slope
 - G15 GRAPHIC · Dark map with Torishima lit at the bottom. A second island name appears to the north
 - [PAUSE 1.5s] Giữ G15
-- Nguồn: LTQG
+- Nguồn: KTB, LTQG
 
-### C41 · 14:27 – 14:46
+### C41 · 15:07 – 15:42
 
-**EN** It had taken them years to build the boat. It took them just days to reach Aogashima. From there they went on to Hachijō. Officials questioned them, then sent them aboard a government vessel to Edo, the city we now call Tokyo.
+**EN** Five days. Think of what had to happen for those five days to be possible. A shipwright had to wash up on an island with no timber. A blacksmith had to find scrap iron. And men who'd lost their own boats had to trust one they'd built together. They'd reached Aogashima. From there they went on to Hachijō. Officials questioned them and sent them aboard a government vessel to Edo, the city we now call Tokyo.
 
-**VI** Đóng thuyền mất mấy năm. Tới Aogashima chỉ mất mấy ngày. Từ đó họ đi tiếp sang Hachijō. Quan chức hỏi chuyện họ, rồi đưa họ lên tàu của chính quyền về Edo, tức Tokyo bây giờ.
+**VI** Năm ngày. Để có được năm ngày ấy, một người thợ đóng tàu đã phải dạt vào hòn đảo chẳng có cây lấy gỗ. Một người thợ rèn đã phải kiếm sắt vụn. Và những người từng mất thuyền phải dám giao cả mạng sống cho chiếc thuyền họ cùng đóng. Họ đã tới Aogashima. Từ đó, họ đi tiếp đến Hachijō. Sau khi thẩm vấn, quan chức trên đảo đưa họ lên tàu của chính quyền tới Edo, tức Tokyo ngày nay.
 
 - P147 AI_STILL · The patched sail close under a steep green island
 - P148 AI_STILL · Fourteen thin, sunburned men stare at trees
 - G16 GRAPHIC · Four place names light in order: Torishima, Aogashima, Hachijō, Edo. No line joins them
 - P149 AI_STILL · Officials sit behind low writing desks while ragged men kneel on mats, seen from behind
 - P150 AI_STILL · A larger, well-kept coastal vessel with a clean square sail enters a wide bay
-- Nguồn: LTQG KTB
+- Nguồn: KTB, LTQG
 
-### C42 · 14:46 – 15:02
+### C42 · 15:42 – 16:11
 
-**EN** In Edo they had to tell their story again. How do you explain where you've been for twelve years? Eventually the questioning ended. Each man was allowed to go back to his own village.
+**EN** In Edo they had to tell their story again. How do you explain where you've been for twelve years? Chōhei had left home to deliver rice. By the time he got permission to go back, even a child born the week he sailed would be old enough to hear the whole story. What had the people in his village been told about him?
 
-**VI** Đến Edo, họ lại phải kể từ đầu. Mười hai năm qua mình ở đâu, biết nói sao cho người ta hiểu? Rồi việc tra hỏi cũng xong. Ai nấy được về làng mình.
+**VI** Đến Edo, họ lại phải kể đầu đuôi câu chuyện. Làm sao kể hết mười hai năm xa nhà? Chōhei ra đi chỉ để giao một chuyến gạo. Đến khi anh được phép trở về, một đứa trẻ sinh đúng tuần anh xuống thuyền cũng đã đủ lớn để nghe trọn câu chuyện. Còn người làng, suốt ngần ấy năm họ đã nghe gì về anh?
 
 - P151 AI_STILL · A plain interview room in Edo, brush and paper ready, morning light through paper screens
 - P152 AI_STILL · A kneeling man opens his mouth to speak and stops, seen from the side in shadow
@@ -561,7 +561,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - P154 AI_STILL · Men bow to one another at a fork in a country road
 - Nguồn: —
 
-### C43 · 15:02 – 15:21
+### C43 · 16:11 – 16:30
 
 **EN** By the time Chōhei reached his village, it was 1798. There's a story still told back home about the day he arrived. People had already gathered for a memorial service. The thirteenth-year service. For him.
 
@@ -574,7 +574,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2.5s] Giữ P157
 - Nguồn: KTB WJ
 
-### C44 · 15:21 – 15:43
+### C44 · 16:30 – 16:52
 
 **EN** In his village, Chōhei came to be known by a nickname that meant “uninhabited island.” It's carved on his gravestone. But there's something missing from the story of his homecoming. Back on Torishima, who would be there to show the next crew how to survive?
 
@@ -587,9 +587,9 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P161
 - Nguồn: KTB
 
-## 15:43 · Những người tới sau
+## 16:52 · Những người tới sau
 
-### C45 · 15:43 – 15:57
+### C45 · 16:52 – 17:06
 
 **EN** Seventy years later, in the spring of 1868, an American ship approached Torishima. Its crew spotted the remains of a wreck. Then they found seven men alive.
 
@@ -601,7 +601,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P164
 - Nguồn: CAM
 
-### C46 · 15:57 – 16:15
+### C46 · 17:06 – 17:24
 
 **EN** The men had been there for eighteen months. Captain Nye followed them up the valley. Cut into the rock were shelters with fireplaces and bunks. And there, among the shelters, was something we've seen before.
 
@@ -614,7 +614,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 1.5s] Giữ P168
 - Nguồn: CAM
 
-### C47 · 16:15 – 16:39
+### C47 · 17:24 – 17:48
 
 **EN** Eggshells. Hundreds of them. Some held water, others oil. We don't know who taught these men to save the shells, or whether they worked it out for themselves. But once again, people owed their lives to the birds. Within a few decades, those birds would be in trouble.
 
@@ -628,9 +628,9 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P173
 - Nguồn: CAM
 
-## 16:39 · Món nợ
+## 17:48 · Món nợ
 
-### C48 · 16:39 – 17:06
+### C48 · 17:48 – 18:15
 
 **EN** This time, people came for the feathers. There was a market for them, and millions of short-tailed albatrosses were killed. Then, in 1902, the volcano erupted. All one hundred and twenty-five people living there died. For a bird that nested in such numbers on a single island, another eruption like that could be the end.
 
@@ -645,7 +645,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P179
 - Nguồn: NIP
 
-### C49 · 17:06 – 17:34
+### C49 · 18:15 – 18:44
 
 **EN** How do you persuade a seabird to call another island home? In 2008, a team flew ten chicks from Torishima to Mukojima by helicopter. The researchers fed them by hand until the young birds could fly out to sea. Then came the long wait. When the time came to return to land, which island would they choose?
 
@@ -660,7 +660,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ G17
 - Nguồn: NIP YI
 
-### C50 · 17:34 – 18:00
+### C50 · 18:44 – 19:10
 
 **EN** Three years later, the first of them found its way back to the new island. In 2016, one of those hand-raised birds hatched a chick of its own there. For two hundred years, the birds had carried people off this rock, one meal at a time. Now people were carrying the birds.
 
@@ -673,7 +673,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P187
 - Nguồn: NIP YI
 
-### C51 · 18:00 – 18:21
+### C51 · 19:10 – 19:30
 
 **EN** The old records count at least ninety-eight people stranded on Torishima. Eighty made it home. For Chōhei, first came the eleven men, then the six. We counted the people who came ashore. Now look at what came ashore with them.
 
@@ -686,7 +686,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2s] Giữ P190
 - Nguồn: NIP JM
 
-### C52 · 18:21 – 18:39
+### C52 · 19:30 – 19:48
 
 **EN** A man in a feather coat watches a ship come apart on the rocks. The first time, it looks like the end of somebody's voyage. Look again. It's timber. It's nails. It's company.
 
@@ -699,7 +699,7 @@ Thumbnail **ANOTHER WRECK** · 2312 từ · 18:45 dự kiến ở 130 từ/phút
 - [PAUSE 2.5s] Giữ P192
 - Nguồn: —
 
-### C53 · 18:39 – 18:45
+### C53 · 19:48 – 19:54
 
 **EN** If you want the next file opened, subscribe. The archive is far from empty.
 

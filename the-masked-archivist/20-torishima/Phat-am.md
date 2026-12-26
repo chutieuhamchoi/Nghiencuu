@@ -1,4 +1,4 @@
-# Bảng phát âm · Tập 20 · V1.2
+# Bảng phát âm · Tập 20 · V1.3
 
 Cách đọc gần đúng cho người đọc tiếng Anh. Chưa có người bản ngữ nghe kiểm.
 

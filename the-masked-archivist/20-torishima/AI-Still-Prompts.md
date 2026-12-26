@@ -614,7 +614,7 @@ Label: RECONSTRUCTION
 
 Fallback: Two-row strip with moon phases above and slope color below. It shows two clocks.
 
-## P052 · C18 · 2.308 s
+## P052 · C18 · 5.047 s
 
 Photorealistic editorial still. One clear line of footprints runs up wet black sand from the sea to the cave path. Setting: Black sand tide line on Torishima after winter storms, early 1790s. Camera: High overhead view, 35 mm look. Light: clearing storm light, wet sand reflecting the sky. Continuity: No people in frame. Planks are old ship timber with square nail holes and worn joints. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -626,7 +626,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn shore with one dark line of footprints and several pale ones fading into the sea. The unknown crew stays unseen.
 
-## P053 · C18 · 5.538 s
+## P053 · C18 · 12.111 s
 
 Photorealistic editorial still. Several faint sets of footprints cross wet black sand, the sea already taking all but one. Setting: Black sand tide line on Torishima after winter storms, early 1790s. Camera: High overhead view, 35 mm look. Light: clearing storm light, wet sand reflecting the sky. Continuity: No people in frame. Planks are old ship timber with square nail holes and worn joints. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -638,7 +638,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn shore with one dark line of footprints and several pale ones fading into the sea. The unknown crew stays unseen.
 
-## P054 · C18 · 6.154 s
+## P054 · C18 · 13.457 s
 
 Photorealistic editorial still. A single strip of meat hangs on a cord made for many more. Setting: Shallow lava cave above the shore, Torishima, late 1780s to 1797, dry grass floor. Camera: Close-up, 85 mm look, shallow focus. Light: soft side light from the cave mouth, warm tone only near embers. Continuity: No people in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -674,7 +674,7 @@ Label: ILLUSTRATION
 
 Fallback: Drawn cutaway of a food store with a level line that falls against a summer calendar. No amounts given.
 
-## P057 · C19 · 6.461 s
+## P057 · C19 · 6.462 s
 
 Photorealistic editorial still. The stone pit empty except for a few crumbs, sunlight moving across it. Setting: Torishima in midsummer, 1786 to 1787, bare black slope and a stone food pit. Camera: High overhead view, 35 mm look. Light: hard white daylight, warm rock, deep small shadows. Continuity: No people in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -770,7 +770,7 @@ Label: RECONSTRUCTION
 
 Fallback: Five drawn frames of the meeting, from footprint to recoil to recognition, with the two dates as captions.
 
-## P065 · C20 · 5.154 s
+## P065 · C20 · 5.153 s
 
 Photorealistic editorial still. One newcomer stops, his arm out to hold back the man behind him. Setting: Torishima in 1720 and 1739, black rock, worn cave used for many years. Camera: Medium shot, eye level, 35 mm look. Light: cold spring light outside, dim cave interior. Continuity: Three long-term survivors with waist-length tangled hair, untrimmed beards, coats of bird skins, sun-dark skin, calm posture. Newcomers wear clean 1730s work clothes. Chōhei is not in these scenes. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -890,7 +890,7 @@ Label: RECONSTRUCTION
 
 Fallback: Two-panel drawing seen from the newcomers' side, first rocks and then the figure.
 
-## P075 · C23 · 4.692 s
+## P075 · C23 · 4.693 s
 
 Photorealistic editorial still. Men climb in single file over sharp lava, looking up. Setting: Black lava shore of Torishima, winter 1788 to 1790, white nesting birds far up the slope, no trees. Camera: Medium shot, eye level, 35 mm look. Light: overcast sea light, soft and cold, faces readable as shapes on a phone. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -938,7 +938,7 @@ Label: RECONSTRUCTION
 
 Fallback: Two drawn hillsides labelled January and August, with a cord of dried strips between them.
 
-## P079 · C24 · 4.615 s
+## P079 · C24 · 4.614 s
 
 Photorealistic editorial still. The identical hillside, black and empty in hard summer sun. Setting: Black lava shore of Torishima, midsummer, slopes bare of birds. Camera: Wide shot, 24 mm look, subject on a third. Light: high hard sun, short shadows, bleached sky. Continuity: No people in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -986,7 +986,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn inventory sheet with pots, flint, tools and one marked figure. It pays off as a list.
 
-## P083 · C25 · 7.846 s
+## P083 · C25 · 7.847 s
 
 Photorealistic editorial still. An iron pot, a flint and striker, a saw, a plane and chisels laid out on a mat. Setting: Shared camp of eighteen castaways on Torishima, 1790 to 1792, low stone and driftwood shelters. Camera: High overhead view, 35 mm look. Light: late afternoon side light, small warm fire. Continuity: No people in frame. Always a group effort, never one hero. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1058,7 +1058,7 @@ Label: RECONSTRUCTION
 
 Fallback: Side-by-side drawing of one man with two shells and many hands around a basin, with the water level marked.
 
-## P089 · C26 · 7.385 s
+## P089 · C26 · 7.384 s
 
 Photorealistic editorial still. One white shell full of water on a flat stone. Setting: Shared camp of eighteen castaways on Torishima, 1790 to 1792, low stone and driftwood shelters. Camera: Close-up, 85 mm look, shallow focus. Light: late afternoon side light, small warm fire. Continuity: No people in frame. Always a group effort, never one hero. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1094,7 +1094,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn split frame. The 1739 group has a small boat and the 1790 group has a toolbox.
 
-## P092 · C27 · 4.615 s
+## P092 · C27 · 4.616 s
 
 Photorealistic editorial still. Hands close around a chisel and a wooden mallet. Setting: Black lava shore of Torishima, winter 1788 to 1790, white nesting birds far up the slope, no trees. Camera: Close-up, 85 mm look, shallow focus. Light: overcast sea light, soft and cold, faces readable as shapes on a phone. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1142,7 +1142,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn empty workbench on the island with a question mark where the timber should be.
 
-## P096 · C28 · 5.076 s
+## P096 · C28 · 5.075 s
 
 Photorealistic editorial still. Heavy open-ocean swell beyond the black headland. Setting: Black lava shore of Torishima, winter 1788 to 1790, white nesting birds far up the slope, no trees. Camera: Wide shot, 24 mm look, subject on a third. Light: overcast sea light, soft and cold, faces readable as shapes on a phone. Continuity: No people in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1190,7 +1190,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn exploded view of a wrecked hull with sound planks marked in white.
 
-## P100 · C29 · 5.538 s
+## P100 · C29 · 5.539 s
 
 Photorealistic editorial still. Three men search the tide line of black sand, one carrying a short board. Setting: Black sand tide line on Torishima after winter storms, early 1790s. Camera: Wide shot, 24 mm look, subject on a third. Light: clearing storm light, wet sand reflecting the sky. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Planks are old ship timber with square nail holes and worn joints. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1250,7 +1250,7 @@ Label: RECONSTRUCTION
 
 Fallback: Two drawn views from the same spot, first out to sea and then down to the tide line.
 
-## P105 · C30 · 5.539 s
+## P105 · C30 · 5.538 s
 
 Photorealistic editorial still. The same man bends to turn over a board in the seaweed line. Setting: Black sand tide line on Torishima after winter storms, early 1790s. Camera: Medium shot, eye level, 35 mm look. Light: clearing storm light, wet sand reflecting the sky. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Planks are old ship timber with square nail holes and worn joints. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1310,7 +1310,7 @@ Label: RECONSTRUCTION
 
 Fallback: Six-step drawn process of plank, scrap, bellows, nail, cloth and sail with one arrow.
 
-## P110 · C31 · 1.847 s
+## P110 · C31 · 1.848 s
 
 Photorealistic editorial still. Rusted nails, broken iron strips and bent scraps in a heap on canvas. Setting: Improvised forge between stones on Torishima, about 1792 to 1797. Camera: High overhead view, 35 mm look. Light: ember glow against grey daylight. Continuity: No people in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1442,7 +1442,7 @@ Label: RECONSTRUCTION
 
 Fallback: Four drawn stages of the hull with grave stones added beside it and a scale figure at the end.
 
-## P121 · C33 · 4.154 s
+## P121 · C33 · 5.937 s
 
 Photorealistic editorial still. The quiet pond with a shell beside it. Setting: Shared camp of eighteen castaways on Torishima, 1790 to 1792, low stone and driftwood shelters. Camera: Wide shot, 24 mm look, subject on a third. Light: late afternoon side light, small warm fire. Continuity: No people in frame. Always a group effort, never one hero. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1454,7 +1454,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn split between the safe pond on one side and an open seam at foot level on the other.
 
-## P122 · C33 · 3.231 s
+## P122 · C33 · 4.618 s
 
 Photorealistic editorial still. First few albatrosses returning over the ridge. Setting: Albatross colony on the black slope of Torishima, winter to spring, 1780s. Camera: Wide shot, 24 mm look, subject on a third. Light: cool bright cloud light, white birds against black ash. Continuity: No people in frame. Short-tailed albatross: large, white body, pale golden head, pink bill with blue tip. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1466,7 +1466,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn split between the safe pond on one side and an open seam at foot level on the other.
 
-## P123 · C33 · 6 s
+## P123 · C33 · 8.575 s
 
 Photorealistic editorial still. A fingertip runs along a tarred seam and stops at a hairline gap. Setting: High ground above the sea on Torishima, about 1792 to 1797, building site of the boat. Camera: Close-up, 85 mm look, shallow focus. Light: wide sky light, wind-blown cloud shadow. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. The boat is about 9 m long, visibly made of mismatched old planks, one mast. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1478,7 +1478,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn split between the safe pond on one side and an open seam at foot level on the other.
 
-## P124 · C33 · 10.269 s
+## P124 · C33 · 14.677 s
 
 Photorealistic editorial still. Men look from the hull on the ridge to the surf below. Setting: High ground above the sea on Torishima, about 1792 to 1797, building site of the boat. Camera: Over-the-shoulder view, 50 mm look. Light: wide sky light, wind-blown cloud shadow. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. The boat is about 9 m long, visibly made of mismatched old planks, one mast. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1598,7 +1598,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn cave shelf with a tool set, a wooden tablet and an arrow post outside.
 
-## P134 · C36 · 5.538 s
+## P134 · C36 · 5.539 s
 
 Photorealistic editorial still. Hands place a flat wooden tablet beside the tools, its marks too soft to read. Setting: Shallow lava cave above the shore, Torishima, late 1780s to 1797, dry grass floor. Camera: Close-up, 85 mm look, shallow focus. Light: soft side light from the cave mouth, warm tone only near embers. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1646,7 +1646,7 @@ Label: ILLUSTRATION
 
 Fallback: Drawn point of view from a future castaway, going from an empty shore to a post to the cave.
 
-## P138 · C37 · 8.307 s
+## P138 · C37 · 8.306 s
 
 Photorealistic editorial still. The flat stone where the feathered man used to stand, empty. Setting: Black lava shore of Torishima, midsummer, slopes bare of birds. Camera: Medium shot, eye level, 35 mm look. Light: high hard sun, short shadows, bleached sky. Continuity: No people in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1742,7 +1742,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn launch in three frames, then a patched sail filling, dated 1797.
 
-## P146 · C40 · 6.462 s
+## P146 · C40 · 10.191 s
 
 Photorealistic editorial still. Six men on the shore look up at twelve waiting on the slope. Setting: Black lava shore of Torishima, winter 1788 to 1790, white nesting birds far up the slope, no trees. Camera: Wide shot, 24 mm look, subject on a third. Light: overcast sea light, soft and cold, faces readable as shapes on a phone. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1754,7 +1754,7 @@ Label: RECONSTRUCTION
 
 Fallback: Newly drawn island sketch clearly marked REDRAWN, with six and twelve marks. It never imitates the original sheet.
 
-## P147 · C41 · 4.154 s
+## P147 · C41 · 7.517 s
 
 Photorealistic editorial still. The patched sail close under a steep green island. Setting: Off and on Aogashima, a steep green volcanic island, June 1797. Camera: Wide shot, 24 mm look, subject on a third. Light: bright early summer light, wet green slopes. Continuity: No people in frame. Same 9 m patchwork boat with its patched sail, same fourteen men. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1766,7 +1766,7 @@ Label: RECONSTRUCTION
 
 Fallback: Static map with four place names joined only by numbers 1 to 4 and no route line.
 
-## P148 · C41 · 3.692 s
+## P148 · C41 · 6.681 s
 
 Photorealistic editorial still. Fourteen thin, sunburned men stare at trees. Setting: Off and on Aogashima, a steep green volcanic island, June 1797. Camera: Medium shot, eye level, 35 mm look. Light: bright early summer light, wet green slopes. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Same 9 m patchwork boat with its patched sail, same fourteen men. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1778,7 +1778,7 @@ Label: RECONSTRUCTION
 
 Fallback: Static map with four place names joined only by numbers 1 to 4 and no route line.
 
-## P149 · C41 · 1.846 s
+## P149 · C41 · 3.34 s
 
 Photorealistic editorial still. Officials sit behind low writing desks while ragged men kneel on mats, seen from behind. Setting: Plain official room in Edo and a country road, autumn 1797. Camera: Over-the-shoulder view, 50 mm look. Light: soft daylight through paper screens. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Travelers now washed and in simple borrowed clothes. Officials in plain dark kimono, no swords in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1790,7 +1790,7 @@ Label: RECONSTRUCTION
 
 Fallback: Static map with four place names joined only by numbers 1 to 4 and no route line.
 
-## P150 · C41 · 6.461 s
+## P150 · C41 · 11.692 s
 
 Photorealistic editorial still. A larger, well-kept coastal vessel with a clean square sail enters a wide bay. Setting: Off the coast of Tosa and southern Japan, early 1785, green winter hills. Camera: Wide shot, 24 mm look, subject on a third. Light: clear low winter sun, calm and open. Continuity: No people in frame. Same broad cargo boat with one square sail as in the storm scenes. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1802,7 +1802,7 @@ Label: RECONSTRUCTION
 
 Fallback: Static map with four place names joined only by numbers 1 to 4 and no route line.
 
-## P151 · C42 · 4.154 s
+## P151 · C42 · 7.697 s
 
 Photorealistic editorial still. A plain interview room in Edo, brush and paper ready, morning light through paper screens. Setting: Plain official room in Edo and a country road, autumn 1797. Camera: Wide shot, 24 mm look, subject on a third. Light: soft daylight through paper screens. Continuity: No people in frame. Travelers now washed and in simple borrowed clothes. Officials in plain dark kimono, no swords in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1814,7 +1814,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn room with an empty mat in the center and a door opening on a street.
 
-## P152 · C42 · 4.615 s
+## P152 · C42 · 8.552 s
 
 Photorealistic editorial still. A kneeling man opens his mouth to speak and stops, seen from the side in shadow. Setting: Plain official room in Edo and a country road, autumn 1797. Camera: Medium shot, eye level, 35 mm look. Light: soft daylight through paper screens. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Travelers now washed and in simple borrowed clothes. Officials in plain dark kimono, no swords in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1826,7 +1826,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn room with an empty mat in the center and a door opening on a street.
 
-## P153 · C42 · 1.846 s
+## P153 · C42 · 3.42 s
 
 Photorealistic editorial still. A screen slides open on a sunlit street. Setting: Plain official room in Edo and a country road, autumn 1797. Camera: Medium shot, eye level, 35 mm look. Light: soft daylight through paper screens. Continuity: No people in frame. Travelers now washed and in simple borrowed clothes. Officials in plain dark kimono, no swords in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1838,7 +1838,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn room with an empty mat in the center and a door opening on a street.
 
-## P154 · C42 · 5.077 s
+## P154 · C42 · 9.408 s
 
 Photorealistic editorial still. Men bow to one another at a fork in a country road. Setting: Plain official room in Edo and a country road, autumn 1797. Camera: Wide shot, 24 mm look, subject on a third. Light: soft daylight through paper screens. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Travelers now washed and in simple borrowed clothes. Officials in plain dark kimono, no swords in frame. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1910,7 +1910,7 @@ Label: ILLUSTRATION · NOT THE ACTUAL STONE
 
 Fallback: Drawn plain gravestone with no lettering and the translated nickname set as a caption beside it.
 
-## P160 · C44 · 4.615 s
+## P160 · C44 · 4.614 s
 
 Photorealistic editorial still. The man's hand rests on a folded coat of old feathers. Setting: Kishimoto, a coastal village in Tosa, January 1798, thatched farmhouse. Camera: Close-up, 85 mm look, shallow focus. Light: low winter sun, thin incense smoke. Continuity: Chōhei in plain travel clothes, mid thirties, seen from behind or in shadow. Villagers in ordinary dark clothes. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -1946,7 +1946,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn ship approaching the island with the date and seven marks on the ridge.
 
-## P163 · C45 · 3.692 s
+## P163 · C45 · 3.693 s
 
 Photorealistic editorial still. Sailors at the rail look at broken timbers on the rocks through a brass telescope. Setting: Torishima, spring 1868, rock-cut shelters in a narrow valley. Camera: Over-the-shoulder view, 50 mm look. Light: clear spring light outside, shaded rock interior. Continuity: American whaling crew in 1860s work clothes, castaways in worn mixed Japanese clothing. Captain Nye only from behind. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -2258,7 +2258,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn count of ninety-eight small marks with eighty staying lit, then the numbers 11 and 6.
 
-## P189 · C51 · 4.615 s
+## P189 · C51 · 4.614 s
 
 Photorealistic editorial still. Six men wade in, the same frame as in the opening. Setting: Black lava shore of Torishima, winter 1788 to 1790, white nesting birds far up the slope, no trees. Camera: Medium shot, eye level, 35 mm look. Light: overcast sea light, soft and cold, faces readable as shapes on a phone. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
@@ -2282,7 +2282,7 @@ Label: RECONSTRUCTION
 
 Fallback: Drawn count of ninety-eight small marks with eighty staying lit, then the numbers 11 and 6.
 
-## P191 · C52 · 4.308 s
+## P191 · C52 · 4.309 s
 
 Photorealistic editorial still. The feathered man does not run or wave. He watches the shore below the wreck. Setting: Open sea or outer rocks off Torishima, 1780s, winter, black lava shore, no harbor, no trees. Camera: Medium shot, eye level, 35 mm look. Light: flat cold storm light, bright white surf, subject clearly lighter than the background. Continuity: Edo-period Japanese sailors with varied ages and builds, hair tied but growing out, patched indigo cotton, weathered hands, faces turned away or in shadow, never a portrait of a real person. Chōhei keeps one fixed look: lean man, early to mid twenties at first and mid thirties by 1797, coat of overlapping white and grey albatross feathers over torn indigo cotton, straw cord belt, face in shadow. Vessel is the same broad wooden Edo coastal type with one square sail, rudder at the stern. 16:9, keep a 15 percent safe crop on both sides and leave the lower fifth clear for subtitles.
 
