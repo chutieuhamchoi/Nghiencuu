@@ -17,8 +17,8 @@
 | [BIV](https://scocal.stanford.edu/opinion/people-v-bivert-33990/) | C02, C03, C22, C23, C24, C36 |
 | [ECO](https://www.econtalk.org/david-skarbek-on-prison-gangs-and-the-social-order-of-the-underworld/) | C09, C20, C21, C29 |
 | [JOH](https://supreme.justia.com/cases/federal/us/543/499/) | C14, C15, C16, C16A, C31A, C36 |
-| [NBC](https://www.nbcnews.com/id/wbna32382976) | C17, C18, C18A |
-| [DOM](https://www.prisonlegalnews.org/news/publications/chapter-5-article-47-integ-housing/) | C17 |
+| [AP](https://www.sfgate.com/bayarea/article/California-struggles-to-desegregate-inmates-3290088.php) | C17, C18, C18A |
+| [DOM](https://www.prisonlegalnews.org/media/publications/chapter_5%2C_article_47_integ_housing.pdf) | C17 |
 | [CSM](https://www.csmonitor.com/USA/Society/2008/0613/p01s01-ussc.html) | C17 |
 | [PRI](https://www.penalreform.org/blog/californias-prison-gang-problem-role-prison-size/) | C20, C31, C31A, C36 |
 | [AST](https://asteriskmag.com/issues/08/why-we-have-prison-gangs) | C21 |
@@ -28,11 +28,13 @@
 | [DOL](https://williamsinstitute.law.ucla.edu/wp-content/uploads/Two-Models-of-Prison-Jan-2013.pdf) | C34, C34A, C36 |
 | [ABC](https://abc7.com/post/executive-chef-alta-adams-restaurant-soul-food-redemption-story/12814004/) | C37 |
 
+| [OIG](https://www.oig.ca.gov/wp-content/uploads/2019/05/Warden-Ivan-D.-Clay-One-Year-Audit-Sierra-Conservation-Center.pdf) | C17 |
+
 ## Trước khi khóa lời
 
 - **COR** là hồi ký cho khoảng 10–15 phút và các số liệu Calipatria theo ký ức Corbin. Giữ quy nguồn ở C05/C11. Chưa có bảng dân số chính thức Calipatria năm 2005 hay bảng chấm điểm cá nhân.
 - **BIV** tr. 1–3 và phần phân tích động cơ. Giữ lời khai của Dixon và phán quyết về Bivert ở hai mức bằng chứng riêng. Lời thu bỏ chi tiết số vết thương khác nhau giữa hai tài liệu.
-- **JOH** xác nhận phạm vi tiếp nhận và kết quả trả hồ sơ theo chuẩn strict scrutiny. Chính sách thí điểm năm 2008 ở C17–18 cần đối chiếu lại toàn văn **DOM/NBC** trước khi khóa lời. Hai đường dẫn đó không mở trực tiếp được trong lượt kiểm này. Dùng bản lưu hoặc nguồn tương đương để kiểm phạm vi hai cơ sở, quyền có thể bị mất và lời Heffernan.
+- **JOH** xác nhận phạm vi tiếp nhận và kết quả trả hồ sơ theo chuẩn strict scrutiny. Báo cáo **OIG** xác nhận Sierra Conservation Center là một trong hai nơi thí điểm vào tháng 10/2008. Bản PDF **DOM** xác nhận việc xếp giường có xét từng hồ sơ và từ chối khi đủ điều kiện có thể bị xử lý kỷ luật. Bài **AP** xác nhận đợt phản đối và lời Heffernan. Ảnh và bài báo mô tả hai người ở các giường liền kề, nên lời không gọi họ là bạn cùng buồng.
 - **PRI** mô tả danh sách 28 điều. Hình chỉ là minh họa, chưa có bản chụp danh sách. Đối chiếu lại trang 997–999 của **DOL** về điện thoại trước khi dùng khung minh họa. Việc có người đứng trước máy là tình huống minh họa, không phải hành động gán cho một người thật.
 - Xác nhận quyền âm thanh và tư liệu trên bản dựng, không dùng đoạn phỏng vấn gốc khi chưa có quyền. Với tài liệu tòa, chỉ hiện đúng phần đã đối chiếu và kiểm thông tin nhận dạng trước khi đặt lên hình.
 
