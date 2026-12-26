@@ -1,983 +1,1002 @@
 {
- "updated": "2026-12-25",
- "stages": [
-  "Chờ nghiên cứu",
-  "Kiểm chứng nguồn",
-  "Viết kịch bản",
-  "Đã chốt kịch bản",
-  "Dựng video",
-  "Đã bàn giao",
-  "Đã xuất bản"
- ],
- "episodes": [
-  {
-   "n": 1,
-   "title": "The Man Missouri Forgot to Call",
-   "vi": "Người đàn ông Missouri quên gọi trình diện",
-   "stage": "Đã xuất bản",
-   "pilot": true,
-   "opener": true,
-   "q": "Vì sao Missouri chuẩn bị trả tự do cho Mike Anderson khi ông đang ở nhà, và 4.794 ngày đã được tính thế nào?",
-   "axis": "Cornealious “Mike” Anderson và Dennis. Hồ sơ kháng cáo của Missouri, tường thuật phiên xử và phỏng vấn cho thấy cùng một sự cố đã ảnh hưởng khác nhau tới người trong cuộc.",
-   "opening": "In July of twenty thirteen, Missouri prison officials were preparing to release Mike Anderson. On paper, his thirteen-year sentence was almost over. Anderson had spent nearly all of those years at home.\n\nA court had let him out on bond while he appealed. He lost the appeal. He waited for orders to report back to prison. They never came.",
-   "outline": [
-    "Ngày ra tù của người đang ở nhà",
-    "Chuyến gửi tiền đêm của Dennis",
-    "Tại ngoại và kết quả kháng cáo",
-    "Năm từ trong lá đơn năm 2004",
-    "Một cái tên ngoài đời và trong hồ sơ",
-    "Khoảng 22 giờ trong buồng ở Fulton",
-    "Đề nghị trả tự do và khả năng tính thời gian",
-    "Dennis đọc bài báo và đổi ý",
-    "Mười phút tại tòa, 4.794 ngày được công nhận"
-   ],
-   "facts": [
+  "updated": "2026-12-26",
+  "stages": [
+    "Chờ nghiên cứu",
+    "Kiểm chứng nguồn",
+    "Viết kịch bản",
+    "Đã chốt kịch bản",
+    "Dựng video",
+    "Đã bàn giao",
+    "Đã xuất bản"
+  ],
+  "episodes": [
     {
-     "t": "Anderson bị kết án mười năm về tội cướp cấp độ một, cộng ba năm về tội liên quan đến vũ khí. Tòa Tối cao Missouri giữ nguyên hai phán quyết.",
-     "u": "https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html"
+      "n": 1,
+      "title": "The Man Missouri Forgot to Call",
+      "vi": "Người đàn ông Missouri quên gọi trình diện",
+      "stage": "Đã xuất bản",
+      "pilot": true,
+      "opener": true,
+      "q": "Vì sao Missouri chuẩn bị trả tự do cho Mike Anderson khi ông đang ở nhà, và 4.794 ngày đã được tính thế nào?",
+      "axis": "Cornealious “Mike” Anderson và Dennis. Hồ sơ kháng cáo của Missouri, tường thuật phiên xử và phỏng vấn cho thấy cùng một sự cố đã ảnh hưởng khác nhau tới người trong cuộc.",
+      "opening": "In July of twenty thirteen, Missouri prison officials were preparing to release Mike Anderson. On paper, his thirteen-year sentence was almost over. Anderson had spent nearly all of those years at home.\n\nA court had let him out on bond while he appealed. He lost the appeal. He waited for orders to report back to prison. They never came.",
+      "outline": [
+        "Ngày ra tù của người đang ở nhà",
+        "Chuyến gửi tiền đêm của Dennis",
+        "Tại ngoại và kết quả kháng cáo",
+        "Năm từ trong lá đơn năm 2004",
+        "Một cái tên ngoài đời và trong hồ sơ",
+        "Khoảng 22 giờ trong buồng ở Fulton",
+        "Đề nghị trả tự do và khả năng tính thời gian",
+        "Dennis đọc bài báo và đổi ý",
+        "Mười phút tại tòa, 4.794 ngày được công nhận"
+      ],
+      "facts": [
+        {
+          "t": "Anderson bị kết án mười năm về tội cướp cấp độ một, cộng ba năm về tội liên quan đến vũ khí. Tòa Tối cao Missouri giữ nguyên hai phán quyết.",
+          "u": "https://caselaw.findlaw.com/court/mo-supreme-court/1067330.html"
+        },
+        {
+          "t": "Vướng mắc bị phát hiện khi Missouri chuẩn bị trả tự do. AP dẫn giải thích của phía bang về thông báo bị bỏ sót.",
+          "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
+        },
+        {
+          "t": "Jessica Lussenhop dẫn một dòng trong văn bản nộp tòa năm 2004 ghi rằng Anderson hiện không bị giam.",
+          "u": "https://www.riverfronttimes.com/full/"
+        },
+        {
+          "t": "Tòa sơ thẩm bác yêu cầu xem lại vụ án ngày 31/8/2004. Kháng cáo bị đình chỉ ngày 23/3/2005 vì không hoàn tất thủ tục, theo đơn habeas của Anderson.",
+          "u": "https://www.brownstonelaw.com/wp-content/uploads/2014/01/Michael-Anderson-Cornealious-Petition-for-Writ-of-Habeas-Corpus.pdf#page=5"
+        },
+        {
+          "t": "Lussenhop thuật rằng khi bà đến thăm Fulton, Anderson ở trong buồng khoảng 22 giờ mỗi ngày. Dennis cũng kể về tác động của vụ cướp và cách ông đổi ý.",
+          "u": "https://www.thisamericanlife.org/518/transcript"
+        },
+        {
+          "t": "Tại phiên xử ngày 5/5/2014, theo AP, thẩm phán công nhận 4.794 ngày vào án và cho Anderson ra về.",
+          "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ: buồng giam trống với áo cam trên móc, căn nhà sáng đèn, khe gửi tiền. Số 4.794 hiện ở khung đầu, trở lại ở C19 và được giải nghĩa tại phiên xử.",
+      "refs": [
+        {
+          "t": "GabeSweats, video ngắn: 454 nghìn lượt xem",
+          "u": "https://www.youtube.com/watch?v=Pfh1DCJKyl0"
+        },
+        {
+          "t": "The Young Turks, 2014: 437 nghìn",
+          "u": "https://www.youtube.com/watch?v=N1aRbdpZfmA"
+        },
+        {
+          "t": "CBS Evening News, 2014: 172 nghìn",
+          "u": "https://www.youtube.com/watch?v=NonL0EfCRAk"
+        },
+        {
+          "t": "The Odd Docket, 10 phút 43: 44 lượt xem",
+          "u": "https://www.youtube.com/watch?v=F3ZDcHZlsYI"
+        }
+      ],
+      "script": "tap-01-nguoi-bi-quen/v1.7/",
+      "openingLabel": "Đoạn mở",
+      "handoff": {
+        "version": "V1.7",
+        "date": "2026-12-24",
+        "status": "Đã khóa lời · chờ đối tác thu giọng và dựng",
+        "type": "Vụ việc có thật, hồ sơ tòa",
+        "duration": "11:45",
+        "words": 1416,
+        "cues": 34,
+        "chapters": 9,
+        "shots": 108,
+        "stills": 81,
+        "videoSec": 11,
+        "subs": 151,
+        "score": "8.1",
+        "zip": "tap-01-nguoi-bi-quen/v1.7/The-4-PM-Count-T01-V1.7-Handoff.zip",
+        "review": "tap-01-nguoi-bi-quen/v1.7/Review.html",
+        "notes": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.7/README.md",
+        "summary": "Năm 2013, Missouri chuẩn bị thả một tù nhân sau mười ba năm, rồi phát hiện gần như suốt thời gian đó ông sống ở nhà. Tập đi từ vụ cướp năm 1999, một lá đơn không ai để ý, tới mười phút tại tòa và 4.794 ngày.",
+        "contains": [
+          "Lời thu tiếng Anh",
+          "Kịch bản song ngữ 34 cue",
+          "Hướng dẫn giọng đọc",
+          "Timeline và chapters",
+          "Phụ đề Việt",
+          "Kế hoạch hình và chuyển động",
+          "Prompt ảnh và video",
+          "Bảng nhất quán nhân vật",
+          "Kế hoạch nhạc",
+          "Ngân sách và nhật ký tạo hình",
+          "Nguồn và quyền",
+          "Phiếu chấm"
+        ],
+        "partner": [
+          "Thu lời theo hướng dẫn giọng, rồi căn lại timeline, phụ đề và chapters.",
+          "Tạo hình, điền nhật ký tạo hình, giữ trong trần 100 giây video AI.",
+          "Làm thumbnail.",
+          "Gửi bản dựng để nghiệm thu theo danh sách trong ghi chú bàn giao."
+        ],
+        "open": [
+          "Chưa có lệnh tòa ngày 5/5/2014 và văn bản có câu trích năm 2004. Không chặn việc thu."
+        ]
+      }
     },
     {
-     "t": "Vướng mắc bị phát hiện khi Missouri chuẩn bị trả tự do. AP dẫn giải thích của phía bang về thông báo bị bỏ sót.",
-     "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
+      "n": 2,
+      "pilot": false,
+      "title": "The Unwritten Rules of the Prison Yard",
+      "vi": "Luật ngầm trong sân tù",
+      "stage": "Viết kịch bản",
+      "q": "Một tù nhân từ chối lệnh đâm người và bị đâm. Anh đã phạm luật của ai?",
+      "axis": "Keith Corbin ở nhà tù Calipatria năm 2005, Garrison Johnson (Johnson v. California) và Rick Dixon ở Salinas Valley.",
+      "opening": "In nineteen ninety-six, a man in a California prison was given an order. Stab somebody. It didn't come from an officer. It came from another prisoner. He said no.\n\nThat November, walking back to his cell, he was stabbed seven times. No official rule said he'd done anything wrong. So whose rule did he break?",
+      "openingLabel": "Đoạn mở V1.8 (giữ nguyên từ V1.6)",
+      "script": "tap-02-luat-ngam/v1.8/",
+      "scriptNote": "V1.8 · hồ sơ đã đóng gói, chờ duyệt lời, chưa thu · 14:23 dự kiến, 1.785 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-02-luat-ngam/v1.8/kich-ban.md",
+      "todo": [
+        "Duyệt lời V1.8 rồi thu giọng. Căn lại timeline, phụ đề và chương theo bản thu.",
+        "Rà các điểm nguồn và quyền trong hồ sơ trước khi dùng tài liệu, hình và nhạc.",
+        "Dựng thử đoạn mở, cảnh chiếc giường và lần đếm lại ở cuối."
+      ],
+      "outline": [
+        "Một mệnh lệnh",
+        "Mười lăm phút",
+        "Nhìn trước đã",
+        "Tìm chiếc xe của mình",
+        "Để lại ngoài cổng",
+        "Bang cũng có một luật ngầm",
+        "Món nợ có nhiều chủ",
+        "Nói không",
+        "Một từ",
+        "Hai mươi tám điều",
+        "Ai đặt ra luật?",
+        "Lại mười lăm phút"
+      ],
+      "topic": 9,
+      "facts": [
+        {
+          "t": "Theo hồi ký Corbin, Calipatria được xây cho khoảng 2.300 người và có hơn 4.000 người khi ông tới.",
+          "u": "https://lithub.com/the-patterns-routines-and-pervasive-fear-of-daily-life-in-prison"
+        },
+        {
+          "t": "Bang California thừa nhận khả năng được xếp chung với người khác màu da gần như bằng không.",
+          "u": "https://caselaw.findlaw.com/us-supreme-court/543/499.html"
+        },
+        {
+          "t": "Báo cáo Surenos 2008 chép lại 28 quy tắc thu được trong một buồng ở Nhà giam quận Los Angeles.",
+          "u": "https://info.publicintelligence.net/surenosreport.pdf#page=41"
+        }
+      ],
+      "visuals": "Mô hình cắt lớp với 77 shot dự kiến. Số 15 hiện lần đầu ở C03 và trở lại ở C39. Video AI dự kiến 0 giây.",
+      "handoff": {
+        "version": "V1.8",
+        "date": "2026-12-26",
+        "filterStatus": "Chờ duyệt lời",
+        "status": "Đã đóng gói hồ sơ · chờ duyệt lời · chưa thu",
+        "type": "Đời sống trong tù, hồ sơ tòa và hồi ký",
+        "duration": "14:23",
+        "words": 1785,
+        "cues": 41,
+        "chapters": 12,
+        "shots": 77,
+        "videoSec": 0,
+        "subs": 144,
+        "visualNote": "77 shot dự kiến, 0 giây video AI",
+        "zip": "tap-02-luat-ngam/v1.8/The-4-PM-Count-T02-V1.8-Handoff.zip",
+        "review": "tap-02-luat-ngam/v1.8/Review.html",
+        "reading": "tap-02-luat-ngam/v1.8/Tap02-loi-doc-VI.txt",
+        "notes": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-02-luat-ngam/v1.8/README.md",
+        "summary": "Một tù nhân từ chối mệnh lệnh rồi bị tấn công. Qua vụ Dixon, chính sách xếp buồng của California và mười lăm phút Keith Corbin quan sát sân, tập giải thích ai đặt ra những luật không có trong cuốn nội quy.",
+        "contains": [
+          "Kịch bản song ngữ và lời sạch EN–VI",
+          "Hướng dẫn thu, mốc dựng, chương và phụ đề Việt tạm",
+          "Kế hoạch hình, chuyển động, nhạc và nguồn",
+          "Prompt minh họa, ngân sách hình và nhật ký tạo hình"
+        ],
+        "partner": [
+          "Duyệt lời V1.8 rồi thu giọng. Căn lại timeline, phụ đề và chương theo bản thu.",
+          "Rà các điểm nguồn và quyền trong hồ sơ trước khi dùng tài liệu, hình và nhạc.",
+          "Dựng thử đoạn mở, cảnh chiếc giường và lần đếm lại ở cuối."
+        ],
+        "open": [
+          "Lời đang chờ duyệt. Mốc dựng và phụ đề sẽ căn lại theo bản thu.",
+          "Hình, nhạc và quyền tư liệu cần kiểm trước khi xuất bản."
+        ]
+      }
     },
     {
-     "t": "Jessica Lussenhop dẫn một dòng trong văn bản nộp tòa năm 2004 ghi rằng Anderson hiện không bị giam.",
-     "u": "https://www.riverfronttimes.com/full/"
+      "n": 3,
+      "title": "The Prison With No Fence",
+      "vi": "Nhà tù không có hàng rào",
+      "topic": 2,
+      "stage": "Viết kịch bản",
+      "pilot": true,
+      "q": "Không có hàng rào giữ lại, vì sao người ta không bỏ đi, và điều gì xảy ra với người đã bỏ đi?",
+      "facts": [
+        {
+          "t": "Trại giam liên bang an ninh tối thiểu có nhà ở tập thể, ít nhân viên và hàng rào hạn chế hoặc không có.",
+          "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
+        },
+        {
+          "t": "Nhiều trại nằm cạnh nhà tù chính và cung cấp lao động cho nơi đó.",
+          "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
+        },
+        {
+          "t": "Sổ tay trại Ashland (bản lưu 2012): điểm danh lúc nửa đêm, 3 giờ, 5 giờ, 16 giờ và 21 giờ; lần 16 giờ phải đứng.",
+          "u": "https://webarchive.library.unt.edu/web/20121014004254/http://www.bop.gov/locations/institutions/ash/ASH_camp_aohandbook.pdf"
+        }
+      ],
+      "opening": "At four in the afternoon, a man puts down his book and stands beside his bunk. So does everyone else in the room. Nobody talks. An officer walks the row, looks at each of them, and counts. Outside the window there is no wall and no fence. Beyond the grass is a road.\n\nHe could reach that road in a few minutes. He has years left to serve. And he does not move. Now go back to nineteen fifty-nine. On a prison farm in Ohio, another man had much the same view. One day in September, he was gone.",
+      "visuals": "Sơ đồ so sánh năm mức an ninh, đồng hồ điểm danh, ảnh AI nhà tập thể.",
+      "todo": [
+        "C18: mức án tối đa năm năm theo 18 U.S.C. 751. Mở điều luật để dẫn đúng chữ.",
+        "C28: lời Freshwaters khi xem ảnh cũ. Báo chí 2015 thuật lại qua cảnh sát hạt Brevard, cần tìm đúng bài trước khi khóa.",
+        "C24: lý do thống đốc West Virginia từ chối giao người chưa có văn bản gốc, nên lời chỉ nói việc từ chối.",
+        "Chưa có lời gia đình Flynt. Nên tìm biên bản phiên ân xá 2016; đây là khoảng trống lớn nhất của tập.",
+        "Trại của Freshwaters thuộc bang Ohio, không phải trại liên bang. Lời đã tách hai hệ thống."
+      ],
+      "axis": "Frank Freshwaters, rời nông trại tù ở Ohio năm 1959, bị bắt lại năm 2015. Đây là trại của bang, không phải liên bang.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-03-nha-tu-khong-hang-rao/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:11 dự kiến, 1794 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-03-nha-tu-khong-hang-rao/v1.0/kich-ban.md",
+      "outline": [
+        "Lần đếm bốn giờ",
+        "Nhà tù không tường",
+        "Frank Freshwaters",
+        "Nông trại danh dự",
+        "Điều gì giữ một người",
+        "William Cox",
+        "Dấu vân tay",
+        "Đếm lại"
+      ]
     },
     {
-     "t": "Tòa sơ thẩm bác yêu cầu xem lại vụ án ngày 31/8/2004. Kháng cáo bị đình chỉ ngày 23/3/2005 vì không hoàn tất thủ tục, theo đơn habeas của Anderson.",
-     "u": "https://www.brownstonelaw.com/wp-content/uploads/2014/01/Michael-Anderson-Cornealious-Petition-for-Writ-of-Habeas-Corpus.pdf#page=5"
+      "n": 4,
+      "title": "How Your Past Reaches Prison Before You Do",
+      "vi": "Quá khứ của bạn tới nhà tù trước bạn bằng cách nào",
+      "topic": 5,
+      "stage": "Viết kịch bản",
+      "pilot": true,
+      "q": "Thông tin về một tù nhân lan tới nơi giam mới qua những con đường nào?",
+      "facts": [
+        {
+          "t": "Hơn 100 nhân viên BOP biết trước việc chuyển James “Whitey” Bulger tới Hazelton.",
+          "u": "https://live-doj.oversight.gov/sites/default/files/2022-12/12-07-2022.pdf"
+        },
+        {
+          "t": "Nhân viên nói công khai về việc này trước mặt tù nhân, trái chính sách. OIG không thấy ý đồ xấu.",
+          "u": "https://oig.justice.gov/news/doj-oig-releases-report-investigation-and-review-federal-bureau-prisons-handling-transfer"
+        },
+        {
+          "t": "Bulger chết trong vòng 12 giờ sau khi tới. Tù nhân đã cá cược ông sống được bao lâu.",
+          "u": "https://www.nhpr.org/2022-12-07/doj-watchdog-finds-missteps-by-prison-officials-ahead-of-whitey-bulgers-killing"
+        },
+        {
+          "t": "Cựu cảnh sát Derek Chauvin bị cáo buộc là bị đâm 22 nhát trong thư viện luật ở FCI Tucson, tháng 11/2023.",
+          "u": "https://npr.org/2023/12/01/1216687698/derek-chauvin-inmate-stabbed-charged-attempted-murder"
+        }
+      ],
+      "opening": "James Bulger had not reached the prison yet. But well over a hundred officials already knew he was coming. So did men locked inside it. Some of them were betting on how long he would live.\n\nThen he arrived, an eighty-nine-year-old man in a wheelchair. In less than twelve hours, he was dead. The door had been locked behind him. His name had gotten there first.",
+      "visuals": "Trích trang báo cáo OIG (tài liệu liên bang), bản đồ đường chuyển trại, dòng thời gian 12 giờ.",
+      "todo": [
+        "C03, C05: phán quyết 2013 (11 vụ giết người), Michael Donahue, vai trò người cấp tin cho FBI. Sự kiện phổ biến nhưng đợt này chưa mở nguồn; dẫn hồ sơ tòa Massachusetts trước khi khóa.",
+        "C29: vụ Chauvin mới ở mức cáo buộc theo nguồn đang có. Kiểm kết quả xét xử John Turscak trước khi thu.",
+        "Cần đọc toàn văn báo cáo OIG để thêm mốc giờ đến, buồng giam và email của tù nhân. Lời hiện không nêu các chi tiết đó.",
+        "Nhiều kênh đã kể vụ Bulger. Góc riêng của tập là đường đi của thông tin."
+      ],
+      "axis": "James “Whitey” Bulger, theo báo cáo OIG. Góc riêng là đường đi của thông tin.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-04-qua-khu-toi-truoc/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:09 dự kiến, 1788 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-04-qua-khu-toi-truoc/v1.0/kich-ban.md",
+      "outline": [
+        "Trước khi ông ta tới",
+        "Cái tên",
+        "Tám tháng một mình",
+        "Đường đi của giấy tờ",
+        "Nói thành tiếng",
+        "Hazelton",
+        "Khuôn mặt ai cũng biết",
+        "Một trăm lối vào"
+      ]
     },
     {
-     "t": "Lussenhop thuật rằng khi bà đến thăm Fulton, Anderson ở trong buồng khoảng 22 giờ mỗi ngày. Dennis cũng kể về tác động của vụ cướp và cách ông đổi ý.",
-     "u": "https://www.thisamericanlife.org/518/transcript"
+      "n": 5,
+      "title": "Growing Old Behind Bars",
+      "vi": "Già đi sau song sắt",
+      "topic": 8,
+      "stage": "Viết kịch bản",
+      "q": "Nhà tù làm gì khi một tù nhân không còn leo nổi giường, không nhớ nổi mệnh lệnh?",
+      "facts": [
+        {
+          "t": "Số tù nhân liên bang từ 50 tuổi tăng 25%: từ 24.857 (2009) lên 30.962 (2013).",
+          "u": "https://nicic.gov/impact-aging-inmate-population-federal-bureau-prisons"
+        },
+        {
+          "t": "Chi phí trung bình 24.538 USD mỗi người, so với 22.676 USD ở người trẻ hơn.",
+          "u": "https://oig.justice.gov/news/doj-oig-releases-report-impact-aging-inmate-population-federal-bureau-prisons"
+        },
+        {
+          "t": "Thiếu giường tầng dưới và phòng cho người khuyết tật vì quá tải.",
+          "u": "https://oig.justice.gov/news/doj-oig-releases-report-impact-aging-inmate-population-federal-bureau-prisons"
+        }
+      ],
+      "visuals": "Biểu đồ tuổi, ảnh AI hành lang và xe lăn.",
+      "todo": [
+        "Chuyện ở California Men's Colony chủ yếu dựa vào một bài báo năm 2012. Cần kiểm chương trình Gold Coats hiện nay và số phận các nhân vật trước khi khóa.",
+        "Số liệu liên bang dừng ở 2013. Nên thêm số mới của BOP hoặc BJS.",
+        "Bài báo không có ý kiến gia đình nạn nhân. Nếu tìm được, thêm vào chương Montgomery.",
+        "Cruz mắc bệnh và không thể đồng ý cho kể về mình. Ông chủ cân nhắc chỉ gọi \"Cruz\" hoặc bỏ tên đầy đủ."
+      ],
+      "axis": "Secel Montgomery, Joaquin Cruz và sáu tù nhân áo vàng ở California Men’s Colony.",
+      "pilot": false,
+      "opening": "In a prison on the California coast, one man is shaving another. He tilts the chin with two fingers. He goes slowly around the mouth. The one in the chair is sixty. He is serving time for killing a man, and he no longer knows how to do this for himself.\n\nIn twenty twelve, when a reporter visited, there were six men doing this work. There were about forty who needed it. The prison had cells, counts, towers and rules for almost everything. It had very little written down for a prisoner who had forgotten why he was there.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-05-gia-di-sau-song-sat/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:19 dự kiến, 1822 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-05-gia-di-sau-song-sat/v1.0/kich-ban.md",
+      "outline": [
+        "Cạo râu",
+        "Giường tầng trên",
+        "Joaquin Cruz",
+        "Những chiếc áo vàng",
+        "Secel Montgomery",
+        "Chờ ở cổng",
+        "Hóa đơn",
+        "Lộ diện",
+        "Sáu cho bốn mươi"
+      ]
     },
     {
-     "t": "Tại phiên xử ngày 5/5/2014, theo AP, thẩm phán công nhận 4.794 ngày vào án và cho Anderson ra về.",
-     "u": "https://www.ksl.com/article/news/us/man-freed-in-missouri-delayed-imprisonment-case/29765661"
+      "n": 6,
+      "title": "Who Pays When a Prisoner Goes to a Funeral?",
+      "vi": "Ai trả tiền khi tù nhân đi dự tang lễ?",
+      "topic": 14,
+      "stage": "Viết kịch bản",
+      "q": "Khi cha mẹ một tù nhân mất, ai quyết định và ai trả tiền cho lần gặp cuối?",
+      "facts": [
+        {
+          "t": "Quy định liên bang cho phép chuyến đi có áp giải tới tang lễ hoặc thăm người thân ruột thịt hấp hối; giám đốc nhà tù duyệt.",
+          "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
+        },
+        {
+          "t": "Chính phủ trả lương người áp giải trong 8 giờ đầu mỗi ngày. Phần còn lại, gồm đi lại, do tù nhân hoặc gia đình trả và phải nộp trước.",
+          "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
+        },
+        {
+          "t": "Người áp giải phải luôn nhìn thấy tù nhân; có thể dùng còng.",
+          "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
+        }
+      ],
+      "visuals": "Mẫu đơn, đồng hồ 8 giờ, ảnh AI nhà tang lễ.",
+      "todo": [
+        "Phép tính 208 USD và khoảng 26.000 USD là của Tèo: 2 người × 13 USD × 8 giờ, nhân 124 chuyến. Chưa gồm xe, xăng, làm thêm giờ. Lời đã nói rõ đây là ước tính.",
+        "Bài báo không cho biết Hagler có nhận cuộc gọi hay lượt thăm thay thế không. Nên tìm hiểu tiếp về cô và ông Levitt.",
+        "Chính sách Michigan và Kentucky có thể đã đổi. Mở bản hiện hành trước khi thu.",
+        "Cảnh chuyến đi liên bang là minh họa một người không tên, dựa trên từng điều khoản."
+      ],
+      "axis": "Maureen Hagler, mẹ mất tám ngày sau khi Maryland đổi quy định, tháng 11/1990.",
+      "pilot": false,
+      "opening": "On the seventeenth of November, nineteen ninety, the state of Maryland changed a rule. Most of its prisoners would no longer be taken to a parent's funeral. On the twenty-fifth, Maude Solomon died. Her daughter was in a Maryland prison. The rule had been in place for eight days.\n\nHer name was Maureen Hagler. She was asking to leave for a few hours and come back. Nine days earlier, the state would have considered it. Now it told her that it couldn't afford the guards.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-06-tang-le/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:15 dự kiến, 1807 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-06-tang-le/v1.0/kich-ban.md",
+      "outline": [
+        "Tám ngày",
+        "Maureen Hagler",
+        "Trước kia thế nào",
+        "Tờ thông báo",
+        "Lời đề nghị",
+        "Người được đi một mình",
+        "Quy định liên bang",
+        "Chuyến đi",
+        "Phải chọn",
+        "Những người đưa tang khác"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "25 Photos and a Plain Ring",
+      "vi": "25 tấm ảnh và một chiếc nhẫn trơn",
+      "topic": 13,
+      "stage": "Viết kịch bản",
+      "q": "Một đời người còn lại gì khi phải vừa trong một ngăn tủ, và ai bảo vệ những thứ còn lại đó?",
+      "facts": [
+        {
+          "t": "Quy định liên bang tháng 5/2026: tối đa 25 ảnh rời và một album; không nhận ảnh Polaroid.",
+          "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
+        },
+        {
+          "t": "Một nhẫn cưới trơn, không đá, không chạm khắc cầu kỳ.",
+          "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
+        },
+        {
+          "t": "Không được giữ món đồ trị giá trên 100 USD.",
+          "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
+        }
+      ],
+      "visuals": "Cảnh mở đầu: xếp từng món lên bàn, ảnh AI từ trên xuống.",
+      "todo": [
+        "Mở lại nguyên văn mục 2, 4, 6, 7 của PS 5580.10 trước khi thu, vì quy định mới ban hành tháng 5/2026.",
+        "Người áo cam xếp hộp là minh họa. Taylor và Palmer là người thật, ở nhà tù bang, không thuộc hệ thống liên bang. Lời đã tách rõ.",
+        "Chưa rõ Taylor và Palmer cuối cùng có được bồi thường không. Lời nói rõ là chưa thấy trong bản án.",
+        "Mức chênh 5–4 ở phần Tu chính án thứ Tư suy từ cách Justice Stevens nhắc số phiếu. Kiểm lại syllabus."
+      ],
+      "axis": "Bert Taylor (Parratt v. Taylor) và Russell Palmer (Hudson v. Palmer). Người xếp ảnh là minh họa.",
+      "pilot": false,
+      "opening": "Twenty-five photographs. That is how many loose pictures a federal prisoner may keep, under the rule in force since May of twenty twenty-six. He has thirty-one. They are spread out on a steel table, and an officer is waiting. Six of the people in his life have to go back in the envelope.\n\nHe may keep a wedding ring, if it is plain. He may keep a watch, if it is cheap. Everything he owns in this place will have to fit in a space assigned to him in a housing unit. And one day, somebody may open that space, and he will have to find out what those things were worth.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-07-25-tam-anh/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:08 dự kiến, 1798 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-07-25-tam-anh/v1.0/kich-ban.md",
+      "outline": [
+        "Mặt bàn",
+        "Danh sách",
+        "Ngày vào trại",
+        "Bộ đồ thủ công",
+        "Lần khám xét",
+        "Một lá thư đáng giá bao nhiêu",
+        "Chuyển trại",
+        "Người thân nhận lại"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Why Some Men Asked to Go to Alcatraz",
+      "vi": "Vì sao có người xin được chuyển tới Alcatraz",
+      "topic": 1,
+      "stage": "Viết kịch bản",
+      "pilot": false,
+      "q": "Nhà tù nổi tiếng nghiêm khắc này có gì mà vài tù nhân lại xin tới?",
+      "facts": [
+        {
+          "t": "Tù nhân có bốn quyền: ăn, mặc, chỗ ở, chăm sóc y tế. Mọi thứ khác là đặc quyền phải giành lấy.",
+          "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+        },
+        {
+          "t": "Nhiều tù nhân coi điều kiện sống ở đây tốt hơn nhà tù liên bang khác vì mỗi người một phòng; vài người đã xin chuyển tới.",
+          "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+        },
+        {
+          "t": "Trung bình 260–275 tù nhân, chưa bao giờ đầy sức chứa 336. Đóng cửa ngày 21/3/1963.",
+          "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+        },
+        {
+          "t": "Năm 1959, chi phí mỗi người mỗi ngày là 10,10 USD, so với 3,00 USD ở USP Atlanta.",
+          "u": "https://www.bop.gov/about/history/alcatraz.jsp"
+        },
+        {
+          "t": "Báo cáo lịch sử của NPS có Phụ lục B: lịch ngày và nội quy tù nhân năm 1956.",
+          "u": "https://www.nps.gov/parkhistory/online_books/goga/alcatraz_hfr.pdf"
+        }
+      ],
+      "opening": "Alcatraz promised a man four things. Food. Clothing. Shelter. Medical care. Everything else he would have to earn. The government built it for prisoners that other federal prisons couldn't manage. And according to the Bureau of Prisons, several inmates asked to be sent there.\n\nThey already had prison. They had a bed, three meals, and in some places a good deal more freedom. They were asking to trade that for an island with cold water around it and a guard for every handful of men. There was something out there they couldn't get where they were.",
+      "visuals": "Ảnh bảo tàng Alcatraz của NPS, ảnh lưu trữ liên bang; ảnh AI cho sinh hoạt trong phòng giam. Phải kiểm quyền từng ảnh.",
+      "todo": [
+        "Chưa tìm được tên hay hồ sơ của một người đã xin tới Alcatraz. Lời nói thẳng điều này. Nếu National Archives có đơn xin, tập sẽ mạnh hơn hẳn.",
+        "Lời Radkay và chuyện Persful đang dựa vào nguồn thứ cấp. Phải mở sách Ward và Kassebaum, Alcatraz: The Gangster Years, trước khi khóa.",
+        "Persful từng tự làm mình bị thương trên đảo. Lời cố ý không nhắc.",
+        "The Masked Archivist vừa có tập về vụ vượt ngục Alcatraz. Tập này không kể vụ đó; nên đăng cách xa ngày nhau."
+      ],
+      "axis": "Chưa có tên người nào đã xin tới. Dùng Rufe Persful và Willie Radkay làm đối chiếu.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-08-xin-toi-alcatraz/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:14 dự kiến, 1812 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-08-xin-toi-alcatraz/v1.0/kich-ban.md",
+      "outline": [
+        "Lời xin",
+        "Hòn đảo đá",
+        "Cuốn nội quy",
+        "Cánh cửa của riêng mình",
+        "Những cái tên ta không có",
+        "Cái giá của một mình",
+        "Mười đô la một ngày",
+        "Thứ thứ năm"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Why Some Prisoners Are Left Alone",
+      "vi": "Vì sao có người được để yên trong tù",
+      "topic": 10,
+      "stage": "Viết kịch bản",
+      "q": "Điều gì bảo vệ một người không có cơ bắp hay băng nhóm?",
+      "facts": [
+        {
+          "t": "Theo David Skarbek, băng nhóm hình thành để hạn chế bạo lực bột phát, không phải để gây hỗn loạn.",
+          "u": "https://blog.oup.com/?p=72854"
+        },
+        {
+          "t": "Khi nhà tù còn nhỏ, danh tiếng cá nhân đủ giữ trật tự; dân số tù tăng làm cơ chế này mất tác dụng.",
+          "u": "https://asteriskmag.com/issues/08/why-we-have-prison-gangs"
+        }
+      ],
+      "visuals": "Sơ đồ mạng lưới danh tiếng, đồ họa động.",
+      "todo": [
+        "Đổi tựa từ \"Why Some Prisoners Are Never Attacked\". \"Never\" là lời hứa không nguồn nào đỡ được.",
+        "Nguồn lệch nhau về tuổi của Duncan khi bị bắt (19 hoặc 20). Lời chỉ nói năm 1982.",
+        "Không nguồn nào nói thẳng rằng việc làm luật bảo vệ ông. Lời ghi rõ đây là điều chưa chứng minh. Đọc cả cuốn sách để tìm lời của chính ông.",
+        "Tên nạn nhân của vụ án năm 1981 chưa có trong các nguồn đã đọc. Cần bổ sung và nêu tên trong lời.",
+        "Kiểm lại kết quả bầu cử 2025 và tình trạng chức vụ sau đó trước khi thu."
+      ],
+      "axis": "Calvin Duncan, 23 năm làm trợ lý pháp lý tại Angola.",
+      "pilot": false,
+      "opening": "Four rows of beds. Fifteen in each row. In nineteen eighty-six, Calvin Duncan walked into a dormitory at the Louisiana State Penitentiary and looked for the one that was his. That made about sixty men in a single room. He had been told what could happen to him there.\n\nHe was twenty-five. He had no gang, and he wasn't looking for one. The prison was called Angola, and people who had never seen it were afraid of it. He would be there for more than two decades. Years later he would say that he had hardly been touched by the violence around him.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-09-duoc-de-yen/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:40 dự kiến, 1867 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-09-duoc-de-yen/v1.0/kich-ban.md",
+      "outline": [
+        "Sáu mươi chiếc giường",
+        "Điều người ta dặn",
+        "Vì sao người ta bị hại",
+        "Thư viện",
+        "Joe Writs",
+        "Hai mươi xu một giờ",
+        "Điều gì đã bảo vệ ông",
+        "Đường ra",
+        "Bốn dãy mười lăm"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "47 Beds for the Men Other Prisoners Want to Hurt",
+      "vi": "47 giường cho những người mà tù nhân khác muốn hại",
+      "topic": 7,
+      "stage": "Viết kịch bản",
+      "q": "Nhà tù bảo vệ người bị ghét nhất bằng cách nào, và khi không bảo vệ thì ai phải chịu trách nhiệm?",
+      "facts": [
+        {
+          "t": "Corcoran (California) có khu giam bảo vệ 47 giường, dành cho người có thể bị tù nhân khác tấn công. Đây không phải khu chỉ dành cho sát nhân hàng loạt.",
+          "u": "https://www.corrections1.com/arrests-and-sentencing/articles/charles-manson-isnt-the-only-high-profile-criminal-in-this-calif-prison-KuvzayQfHRjgN2vk"
+        },
+        {
+          "t": "Số tù nhân diện bảo vệ ở California tăng từ 24.000 (2008) lên 41.000 (2016).",
+          "u": "https://katu.com/news/nation-world/dismantling-california-at-risk-inmate-housing-brings-hurdles"
+        }
+      ],
+      "visuals": "Sơ đồ phân khu, ảnh AI; không dùng ảnh nạn nhân.",
+      "todo": [
+        "Toàn bộ các cue ghi nguồn FAR phải đối chiếu với bản án gốc trước khi khóa. Trang nguồn báo quá tải khi em mở.",
+        "Khu 47 giường ở Corcoran: số liệu năm 2017. Xác minh khu này còn hoạt động không.",
+        "Lý do California bỏ dần khu giam bảo vệ riêng và mốc thời gian: đọc toàn bài KATU/AP.",
+        "Dee Farmer là phụ nữ chuyển giới. Lời gọi \"she\" theo cách bà tự nhận, và nói rõ hồ sơ tòa năm 1994 dùng từ khác. Vụ tấn công chỉ nhắc một câu.",
+        "Chưa có kết quả vụ kiện sau khi trả về tòa dưới. Lời nói rõ Tòa Tối cao không kết luận ai có lỗi."
+      ],
+      "axis": "Dee Farmer (Farmer v. Brennan) và khu bảo vệ 47 giường ở Corcoran.",
+      "pilot": false,
+      "opening": "In a California prison that held more than three thousand men, there was a unit with forty-seven beds. The people in it had done some of the most hated things in the state. The state wouldn't say who they were. It had put them there so that the other prisoners couldn't reach them.\n\nA man could make his name by killing one of them. The reports called it “bragging rights.” So the prison spent guards and money to keep them alive. It sounds like a favor. The country's highest court has said it's a debt, and it said so in the case of somebody who didn't get one of those beds.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-10-47-giuong/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:34 dự kiến, 1847 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-10-47-giuong/v1.0/kich-ban.md",
+      "outline": [
+        "Bốn mươi bảy",
+        "Corcoran",
+        "Dee Farmer",
+        "Viết ra giấy",
+        "Chín thẩm phán",
+        "Bốn mươi mốt nghìn",
+        "Nghĩa vụ"
+      ]
+    },
+    {
+      "n": 11,
+      "pilot": false,
+      "title": "Every Prison Call Has a Listener",
+      "vi": "Cuộc gọi nào từ nhà tù cũng có người nghe",
+      "stage": "Viết kịch bản",
+      "q": "Ai nghe, ai thu tiền và ai trả giá cho một cuộc gọi từ nhà tù?",
+      "axis": "Bà Martha Wright và cháu trai Ulandis Forte.",
+      "opening": "On Sundays, after church, an old woman in Washington, D.C., sat down by the telephone. She was blind. She couldn't read a letter, and she couldn't travel to a prison. When it rang, she would have fifteen minutes. They could cost her as much as seventeen dollars.\n\nHer name was Martha Wright. She was a retired nurse, and the boy she had helped raise was in prison. Other people were on the line as well, though they never spoke. One was listening. One was sending the bill. She would spend the rest of her life arguing with the second one.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-11-cuoc-goi/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:36 dự kiến, 1854 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-11-cuoc-goi/v1.0/kich-ban.md",
+      "todo": [
+        "C16, C17: phần giám sát cuộc gọi viết theo hiểu biết về quy định liên bang. Mở 28 CFR 540 để dẫn đúng.",
+        "C29: diễn biến giá trần năm 2024 và 2025 chưa mở nguồn FCC. Đây là phần dễ lỗi thời nhất, cập nhật sát ngày thu.",
+        "Forte thụ án vì tội giết người. Nguồn đã đọc chưa nêu tên nạn nhân; cần bổ sung.",
+        "Tuổi và năm bắt đầu án của Forte lệch nhau giữa các nguồn (1992 hoặc 1994). Lời không nêu năm."
+      ],
+      "outline": [
+        "Chủ nhật",
+        "Ulandis Forte",
+        "Đồng hồ tính tiền",
+        "Thứ bà đã bỏ",
+        "Người nghe thứ hai",
+        "Đơn kiến nghị",
+        "Cuộc bỏ phiếu",
+        "Tên bà trên đạo luật"
+      ],
+      "topic": 15,
+      "facts": [
+        {
+          "t": "Một cuộc gọi liên bang 15 phút có thể tốn tới 17 USD.",
+          "u": "https://docs.fcc.gov/public/attachments/DOC-316432A1.pdf"
+        },
+        {
+          "t": "Phí kết nối 3,95 USD và 0,89 USD một phút.",
+          "u": "https://www.prisonlegalnews.org/25544_displayArticle.aspx"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 15 MINUTES."
+    },
+    {
+      "n": 12,
+      "pilot": false,
+      "title": "Why Ramen Became Prison Money",
+      "vi": "Vì sao mì gói thành tiền trong tù",
+      "stage": "Viết kịch bản",
+      "q": "Điều gì làm một gói mì có giá hơn cả thuốc lá?",
+      "axis": "Chưa có người thật có tên. Dựa trên nghiên cứu của Michael Gibson-Light.",
+      "opening": "A package of instant noodles sits on a gray blanket. It cost fifty-nine cents. On the bunk across from it is a sweatshirt that cost almost eleven dollars. The two men look at each other. One more package goes down on the blanket. The sweatshirt changes hands, and both of them think they did well.\n\nOutside, that trade makes no sense. A sociologist named Michael Gibson-Light saw deals like it for a year, in a state prison with more than five thousand men. He had come to study work. He kept running into soup. And when he followed the soup, it led him to the kitchen.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-12-mi-goi/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:42 dự kiến, 1877 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-12-mi-goi/v1.0/kich-ban.md",
+      "todo": [
+        "Tập này chưa có một tù nhân có tên. Nghiên cứu giấu tên nhà tù và người được phỏng vấn, nên người áo cam là nhân vật minh họa. Đọc toàn văn bài báo khoa học của Gibson-Light để tìm một người có bí danh làm trục.",
+        "Nghiên cứu làm ở một nhà tù bang, giai đoạn 2015–2016. Lời đã giới hạn đúng phạm vi. Không nói \"mọi nhà tù Mỹ\".",
+        "Tỷ giá (hai gói đổi một áo nỉ, một gói đổi năm điếu thuốc) lấy qua bài dẫn The Guardian. Cần mở bài gốc.",
+        "C07: lịch sử thuốc lá làm tiền trong trại tù binh dựa vào bài của R. A. Radford năm 1945, chưa mở trong đợt này."
+      ],
+      "outline": [
+        "Năm mươi chín xu",
+        "Tiền khi không có tiền",
+        "Khay cơm",
+        "Cái đói định giá",
+        "Cửa hàng",
+        "Nợ nần",
+        "Tiết kiệm như hình phạt"
+      ],
+      "topic": 17,
+      "facts": [
+        {
+          "t": "Một gói mì giá 59 xu ở cửa hàng nhà tù; ngoài siêu thị khoảng 20 xu.",
+          "u": "https://www.cbsnews.com/news/forget-cigarettes-theres-a-new-prison-currency"
+        },
+        {
+          "t": "Chi phí mỗi khay ăn giảm từ 2 USD xuống 1,25 USD.",
+          "u": "https://www.cbsnews.com/news/forget-cigarettes-theres-a-new-prison-currency"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 59 CENTS."
+    },
+    {
+      "n": 13,
+      "pilot": false,
+      "title": "The First Night in Prison, Hour by Hour",
+      "vi": "Đêm đầu tiên trong tù, từng giờ một",
+      "stage": "Viết kịch bản",
+      "q": "Hệ thống biến một con người thành một con số như thế nào trong vòng một ngày?",
+      "axis": "Thomas Mott Osborne, tự vào nhà tù Auburn một tuần năm 1913, và Jack Murphy.",
+      "opening": "At ten in the morning, on the last Monday of September, nineteen thirteen, a man walked up to the gate of Auburn Prison in New York and asked to be let in. He was fifty-four. He had shaved off his mustache an hour before. By that night he would be a number, thirty-three thousand three hundred thirty-three, with an x at the end.\n\nHe hadn't been convicted of anything. Thomas Mott Osborne was rich. He had been mayor of the town outside those walls. The governor had put him in charge of a commission on prison reform, and he had decided that he couldn't write about a thing he had only visited. So he would serve a week, and he would do it as Tom Brown.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-13-dem-dau-tien/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:24 dự kiến, 1832 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-13-dem-dau-tien/v1.0/kich-ban.md",
+      "todo": [
+        "C24: đêm trong buồng phạt nằm ở chương XIII, phần chưa đọc trong đợt này. Đọc chương đó để kiểm chi tiết và thêm lời các tù nhân.",
+        "C25: buổi nói chuyện ở nhà nguyện và phản ứng của tù nhân, đọc chương XIV.",
+        "Sách xuất bản năm 1914, thuộc phạm vi công cộng tại Mỹ, được trích dài. Lời của các nhân vật lấy nguyên văn từ sách.",
+        "Osborne là người giàu, tự nguyện, và mọi người đều biết ông là ai. Lời nhắc điều này nhiều lần để không coi trải nghiệm của ông là trải nghiệm của tù nhân thật."
+      ],
+      "outline": [
+        "Mười giờ sáng",
+        "\"Đi lối này, Brown\"",
+        "Buồng số mười lăm",
+        "Hành lang",
+        "Jack Murphy",
+        "Bánh mì và trà",
+        "Thanh sắt",
+        "Những ngày còn lại",
+        "Chữ x"
+      ],
+      "topic": 16,
+      "facts": [
+        {
+          "t": "Ngày 29/9/1913, Osborne vào nhà tù Auburn với tên Tom Brown, buồng số 15.",
+          "u": "https://www.gutenberg.org/files/33255/33255-h/33255-h.htm"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: No. 33,333x."
+    },
+    {
+      "n": 14,
+      "pilot": false,
+      "title": "Range 13: Thirty Years Alone",
+      "vi": "Range 13: Ba mươi năm một mình",
+      "stage": "Viết kịch bản",
+      "q": "Nhà tù có thể giữ một người trong cô lập bao lâu, và đã đủ hay chưa thì ai quyết định?",
+      "axis": "Thomas Silverstein và nhân viên Merle Clutts, theo bản án năm 2014.",
+      "opening": "A prisoner can usually tell you a date. It may be next spring, or it may be so far away that he'll be dead before it comes. For thirty years, Thomas Silverstein lived by himself in a series of locked rooms, and there wasn't a date for that. Every few months, somebody looked at his file, and it went on.\n\nHe had killed people. That was why he was there, and nobody argued about it. One of the rooms was in a corridor inside the most restrictive prison in the country, a place called Range 13. When he finally asked a court how long it could last, the judges had to look for the answer, and found that nobody had written one down.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-14-range-13/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:10 dự kiến, 1794 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-14-range-13/v1.0/kich-ban.md",
+      "todo": [
+        "C28: ngày và hoàn cảnh ông qua đời năm 2019 viết theo hiểu biết, chưa mở nguồn trong đợt này.",
+        "C07: tuổi, số năm công tác và gia đình của nhân viên Merle Clutts chưa có trong bản án đã đọc. Nên tìm trang tưởng niệm của BOP để thêm.",
+        "Mô tả vụ giết ông Clutts chỉ nêu mức tối thiểu theo bản án. Không thêm chi tiết cách ra tay.",
+        "Đề tài ADX đã bão hòa. Góc riêng của tập là câu hỏi ai quyết định ngày kết thúc, không phải tham quan phòng giam.",
+        "Bản án là phán quyết không công bố làm tiền lệ. Kiểm lại trước khi ghi \"án lệ\" trong mô tả video."
+      ],
+      "outline": [
+        "Người không có ngày",
+        "Marion",
+        "Merle Clutts",
+        "Atlanta",
+        "Leavenworth",
+        "Range 13",
+        "Vụ kiện",
+        "Phán quyết",
+        "Không có ngày"
+      ],
+      "topic": 18,
+      "facts": [
+        {
+          "t": "Tòa phúc thẩm khu vực 10 bác đơn ngày 22/5/2014.",
+          "u": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/01019253486.pdf"
+        },
+        {
+          "t": "Ở Range 13 từ tháng 7/2005 tới tháng 4/2008.",
+          "u": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/01019253486.pdf"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 30 YEARS."
+    },
+    {
+      "n": 15,
+      "pilot": false,
+      "title": "Two Cents an Hour: The Prison That Was a Plantation",
+      "vi": "Hai xu một giờ: nhà tù từng là đồn điền",
+      "stage": "Viết kịch bản",
+      "q": "Từ đồn điền thành nhà tù, điều gì đã đổi và điều gì vẫn còn?",
+      "axis": "Bốn tù nhân và tổ chức VOTE trong vụ VOTE v. LeBlanc.",
+      "opening": "It isn't a typing error. A man can work an hour in the fields at the Louisiana State Penitentiary, with a hoe, in July, and be paid two cents. He may have done it for his first three years for nothing. If he gets sick out there and asks for help, he can be charged six dollars.\n\nAt two cents, six dollars is three hundred hours. The place where he's standing is called Angola. It had that name before it was a prison. People were made to work that same ground then, too, and they weren't paid anything. In twenty twenty-six, a judge was asked how much of that had changed.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-15-angola/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:32 dự kiến, 1852 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-15-angola/v1.0/kich-ban.md",
+      "todo": [
+        "Vụ kiện còn đang chạy: nguyên đơn xin xét lại từ tháng 6/2026. Phải cập nhật kết quả ngay trước khi thu.",
+        "Chưa đọc chính văn phán quyết 60 trang (số 3:23-cv-01304). Đang dựa vào bài tóm tắt và thông cáo của phía nguyên đơn. Cần thêm tiếng nói của bang Louisiana.",
+        "C04, C06: lịch sử Isaac Franklin, tên Angola và chế độ thuê tù viết theo hiểu biết, cần nguồn lưu trữ.",
+        "Chủ đề chủng tộc và nô lệ: lời giữ ở mức dữ kiện, không gán động cơ. Ông chủ nên cho một người bản ngữ đọc lại trước khi thu.",
+        "C11: cảnh minh họa một người không tên, dựa trên mô tả của báo chí."
+      ],
+      "outline": [
+        "Hai xu",
+        "Mảnh đất",
+        "Hàng người ngoài đồng",
+        "Giá của một giờ",
+        "Vụ kiện",
+        "Thắng mà không được gì",
+        "Điều gì đã đổi"
+      ],
+      "topic": 20,
+      "facts": [
+        {
+          "t": "Ba năm đầu không lương, sau đó 2 tới 4 xu một giờ.",
+          "u": "https://www.usnews.com/news/best-states/louisiana/articles/2026-05-28/louisiana-wins-suit-over-angola-farm-line-working-conditions"
+        },
+        {
+          "t": "Phán quyết ngày 26/5/2026: điều kiện nóng vi phạm Hiến pháp nhưng không ra lệnh khắc phục.",
+          "u": "https://rebeccamcollins.substack.com/p/federal-court-allows-forced-labor"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 2 CENTS AN HOUR."
+    },
+    {
+      "n": 16,
+      "pilot": false,
+      "title": "How Do You Sleep When the Lights Never Go Off?",
+      "vi": "Ngủ thế nào khi đèn không bao giờ tắt?",
+      "stage": "Viết kịch bản",
+      "q": "Vì sao nhà tù để đèn suốt đêm, và ánh sáng tới mức nào thì thành hình phạt?",
+      "axis": "Neil Grenning (Grenning v. Miller-Stout) và Charles Keenan.",
+      "opening": "A man is lying on his bunk with a towel wrapped around his head. He has folded it over four times. The light still comes in. It's a fluorescent tube, on the ceiling, seven feet away from his eyes, and there isn't a switch for it. He has no idea what time it is. He'll be here for thirteen days.\n\nEvery prison has a place like that, and in a lot of them the light stays on. There's a reason for it, and it isn't cruelty, or it isn't supposed to be. The prisoner's name was Neil Grenning. He went to court over a light bulb. It took the judges years to say whether being unable to find the dark could be a punishment.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-16-den-khong-tat/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:30 dự kiến, 1850 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-16-den-khong-tat/v1.0/kich-ban.md",
+      "todo": [
+        "C03: tội danh của Grenning chưa có trong hai văn bản đã đọc. Phải tìm và nêu rõ, vì kênh không được để người xem thiếu thông tin về nạn nhân.",
+        "C23: chỉ đọc trích đoạn bản ghi nhớ năm 2018. Đọc trọn để nói đúng lý do ông thua.",
+        "C07: phần khoa học về melatonin và nhịp sinh học là kiến thức phổ thông; thêm một nguồn y khoa trước khi khóa.",
+        "Hai vụ kiện là án dân sự về điều kiện giam. Không nói rằng đèn sáng liên tục \"bị cấm\"."
+      ],
+      "outline": [
+        "Không có đêm",
+        "Khu giam",
+        "Nó làm gì",
+        "Đêm của nhân viên",
+        "Keenan",
+        "Mười ba ngày ra tòa",
+        "Ngọn đèn mờ hơn"
+      ],
+      "topic": 22,
+      "facts": [
+        {
+          "t": "Grenning ở khu giam luôn sáng đèn khoảng 13 ngày; tòa phúc thẩm trả hồ sơ năm 2014.",
+          "u": "https://cases.justia.com/federal/appellate-courts/ca9/11-35579/9125680990/0.pdf"
+        },
+        {
+          "t": "Năm 2018, tòa phúc thẩm giữ phán quyết có lợi cho nhà tù.",
+          "u": "https://cdn.ca9.uscourts.gov/datastore/memoranda/2018/09/21/16-35903.pdf"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 13 DAYS."
+    },
+    {
+      "n": 17,
+      "pilot": false,
+      "title": "The Prison Cell That Becomes an Oven",
+      "vi": "Buồng giam thành lò nung",
+      "stage": "Viết kịch bản",
+      "q": "Nóng tới mức nào thì thành hình phạt trái Hiến pháp?",
+      "axis": "Larry McCollum và Bernie Tiede.",
+      "opening": "In Texas, there's a number for how hot it can get in a county jail. It's eighty-five degrees. Above that, the jail is breaking the rules. Then a man is convicted, and he's put on a bus, and he goes through the gate of a state prison. It's the same man, in the same state, in the same month of July. The number doesn't come with him.\n\nInside, there isn't any air conditioning for most of them. The walls are concrete and brick, and they take in heat all day, and give it back all night. In some cells it has been over a hundred. People have died in there. For years, the argument in court has been about when a hot room stops being uncomfortable, and starts to be a sentence nobody gave.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-17-lo-nung/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:57 dự kiến, 1898 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-17-lo-nung/v1.0/kich-ban.md",
+      "todo": [
+        "C04, C07, C08: toàn bộ chuyện Larry McCollum viết theo hiểu biết. Phải mở hồ sơ McCollum v. Livingston để kiểm ngày, thân nhiệt, tội danh và tiền dàn xếp.",
+        "C25: lệnh năm 2029 mới thấy qua một trích đoạn của trang tin nhỏ. Phải tìm văn bản lệnh và tình trạng kháng cáo trước khi thu.",
+        "C01: giới hạn 65–85°F cho nhà tạm giam hạt, mở Texas Administrative Code để dẫn đúng điều.",
+        "C12, C20: chuyện chuồng lợn có làm mát (2013) và vụ Pack Unit (kiện 2014, dàn xếp 2018) viết theo hiểu biết, phải tìm nguồn báo chí và hồ sơ.",
+        "Bernie Tiede giết bà Marjorie Nugent năm 1996. Lời nêu tên bà và không biện hộ cho ông ta.",
+        "Phiên tòa tháng 3/2026 đã loại Tiede khỏi danh sách nguyên đơn; lời có nói điều này."
+      ],
+      "outline": [
+        "Tám mươi lăm độ",
+        "Larry McCollum",
+        "Bernie Tiede",
+        "Một đêm trong đó",
+        "Đếm người chết",
+        "Phán quyết",
+        "Cánh cổng"
+      ],
+      "topic": 24,
+      "facts": [
+        {
+          "t": "Tháng 3/2025, thẩm phán Pitman gọi cái nóng trong nhà tù Texas là rõ ràng trái Hiến pháp.",
+          "u": "https://www.corrections1.com/legal/extreme-heat-in-texas-prisons-is-plainly-unconstitutional-federal-judge-rules"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 85°F."
+    },
+    {
+      "n": 18,
+      "pilot": false,
+      "title": "The Prison Built by Its Own Prisoners",
+      "vi": "Nhà tù do chính tù nhân xây",
+      "stage": "Viết kịch bản",
+      "q": "Một trăm người đã xây nhà tù giam chính mình như thế nào, và vì sao họ không bỏ chạy?",
+      "axis": "Một trăm tù nhân do Elam Lynds đưa tới năm 1825. Chưa có tên ai trong số họ.",
+      "opening": "On the fourteenth of May, eighteen twenty-five, a boat put in on the east bank of the Hudson River, thirty miles above New York City. A hundred convicts got off. There was a hill there, and a quarry, and some trees. There was no prison. There wasn't a wall, or a cell, or a door. That was why they'd been brought.\n\nThey would build it themselves, out of the ground they were standing on, and then they'd be locked up in it. It took them more than three years. For most of the first one, there was hardly anything to stop a man from walking into the woods. They cut the stone. They carried it up the hill. They put bars in the doors.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-18-sing-sing/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:59 dự kiến, 1906 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-18-sing-sing/v1.0/kich-ban.md",
+      "todo": [
+        "C17, C19: số liệu 900 tù nhân, 30 lính canh và lời Lynds nói với hai người Pháp viết theo hiểu biết. Mở bản dịch Lieber 1833 để dẫn đúng trang.",
+        "C10: việc đánh roi và lệnh cấm về sau cần một nguồn lưu trữ bang New York.",
+        "Chưa có tên người nào trong 100 người đầu tiên. Lưu trữ bang New York có sổ nhập trại Auburn; tìm được một cái tên thì tập sẽ mạnh hơn hẳn.",
+        "Nguồn lệch nhau về chiều dài nhà giam (476 hoặc 487 feet) và ngày hoàn thành (tháng 10 hoặc 11/1828). Lời dùng 476 feet và \"mùa thu năm 1828\"."
+      ],
+      "outline": [
+        "Bãi đất ven sông",
+        "Viên đại úy",
+        "Không có tường",
+        "Đá",
+        "Những người khách",
+        "Ngược dòng sông",
+        "Còn lại gì"
+      ],
+      "topic": 25,
+      "facts": [
+        {
+          "t": "Lynds chọn 100 tù nhân từ Auburn; họ tới ngày 14/5/1825. Khu giam xong năm 1828.",
+          "u": "https://www.correctionhistory.org/html/chronicl/state/singsing/html/building.html"
+        },
+        {
+          "t": "Mỗi buồng sâu 7 feet, rộng 3 feet 3 inch.",
+          "u": "https://www.singsingprisonmuseum.org/history-of-sing-sing-prison.html"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 100 MEN."
+    },
+    {
+      "n": 19,
+      "pilot": false,
+      "title": "Why Japan's Prisons Are So Quiet",
+      "vi": "Vì sao nhà tù Nhật im lặng đến thế",
+      "stage": "Viết kịch bản",
+      "q": "Trật tự gần như tuyệt đối trong nhà tù Nhật phải trả giá bằng gì?",
+      "axis": "Akiko S. và những phụ nữ Human Rights Watch phỏng vấn.",
+      "opening": "A woman is sitting in a small room, facing a door. She isn't reading. She isn't asleep, because that isn't allowed yet. There's a calendar pinned to the door, and she looks at it. She has to ask before she can use the toilet. She sat like that for twenty-eight days. Out in the corridor, there was hardly a sound.\n\nPeople who visit prisons in Japan often come away talking about how calm they are. Nobody shouts. The floors shine. There are lines, and everyone is in them. It can look like something that the rest of the world ought to learn. She was part of how it was done. Somebody had decided that she'd broken a rule, and this was what came next.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-19-nhat-ban/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:52 dự kiến, 1892 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-19-nhat-ban/v1.0/kich-ban.md",
+      "todo": [
+        "Trục của tập dựa nhiều vào một báo cáo của Human Rights Watch. Cần thêm nguồn của Bộ Tư pháp Nhật và ít nhất một phóng sự độc lập để cân bằng.",
+        "Akiko S., Maki F., Kyoko M., Junko T., Kazuko C. là tên HRW dùng, có thể là bí danh. Báo cáo chỉ nói về phụ nữ; lời đã giới hạn đúng phạm vi khi dẫn họ.",
+        "C23: ngày luật có hiệu lực (1/6/2025) và nội dung chương trình mới viết theo hiểu biết, cần nguồn Bộ Tư pháp.",
+        "C25: việc gọi tù nhân kèm \"san\" viết theo hiểu biết, cần nguồn Bộ Tư pháp hoặc báo Nhật.",
+        "C13: nhận định về bạo lực giữa tù nhân thấp và tỷ lệ giam thấp là kiến thức chung, cần số liệu.",
+        "Tránh giọng coi đây là \"tính cách Nhật\". Lời chỉ nói về quy định và người chịu quy định."
+      ],
+      "outline": [
+        "Hai mươi tám ngày",
+        "Những quy định",
+        "Cuộc điều tra",
+        "Nó mua được gì",
+        "Nagoya",
+        "Già đi",
+        "Luật mới"
+      ],
+      "topic": 26,
+      "facts": [
+        {
+          "t": "Akiko S. kể 28 ngày biệt giam.",
+          "u": "https://www.hrw.org/report/2023/11/14/they-dont-treat-us-human-beings/abuse-imprisoned-women-japan"
+        },
+        {
+          "t": "Năm 2021, 20% phụ nữ vào tù từ 65 tuổi trở lên.",
+          "u": "https://www.hrw.org/report/2023/11/14/they-dont-treat-us-human-beings/abuse-imprisoned-women-japan"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 28 DAYS."
+    },
+    {
+      "n": 20,
+      "pilot": false,
+      "title": "Christmas Behind Bars: Convict No. 9653",
+      "vi": "Giáng sinh sau song sắt: Tù nhân số 9653",
+      "stage": "Viết kịch bản",
+      "q": "Ngày lễ khác ngày thường ở điểm nào với người ở lại trong tù?",
+      "axis": "Eugene Debs, tù nhân số 9653.",
+      "opening": "On Christmas Day, nineteen twenty-one, in the federal penitentiary at Atlanta, an old man took off a prison uniform with a number on it. The number was nine thousand six hundred fifty-three. The year before, more than nine hundred thousand people had voted for him to be president of the United States. He'd been in his cell when they counted.\n\nHis name was Eugene Debs. He was being let out. There were more than two thousand other men in that building, and they weren't. It was the one day of the year when each of them knew exactly what his family was doing. They had heard that he was leaving. When he got to the front walk, they did something that the rules didn't allow.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-20-giang-sinh-9653/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:54 dự kiến, 1893 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-20-giang-sinh-9653/v1.0/kich-ban.md",
+      "todo": [
+        "Nguồn lệch nhau về ngày ra tù: 24/12 (American Heritage, bài CORE) hoặc 25/12/1921 (AJC, Spark, Bulwark, Salon). Lời dùng ngày 25. Tìm bản tin New York Times ngày 26/12/1921 để chốt.",
+        "Số phiếu lệch: 913.693 hoặc 919.799. Lời nói \"hơn chín trăm nghìn\".",
+        "C14, C23, C24, C25: chuyến đi Washington một mình, 5 đô la tiền ra trại, lời Harding và sách Walls and Bars viết theo hiểu biết, phải kiểm.",
+        "Đây là nhân vật chính trị. Lời nêu cả lý do người ta ủng hộ và lý do người ta phản đối việc thả ông, không đánh giá chủ nghĩa của ông.",
+        "Tập theo mùa: đăng trước Giáng sinh 2 đến 3 tuần."
+      ],
+      "outline": [
+        "Sáng Giáng sinh",
+        "Bài diễn văn",
+        "Atlanta",
+        "Tù nhân tranh cử tổng thống",
+        "Chuyến tàu một mình",
+        "Tháng Mười Hai",
+        "Lối đi",
+        "Những người ở lại"
+      ],
+      "topic": 28,
+      "facts": [
+        {
+          "t": "Hơn 2.000 tù nhân reo hò khi Debs rời nhà tù Atlanta.",
+          "u": "https://core.ac.uk/download/214111956.pdf"
+        },
+        {
+          "t": "Khoảng 913.000 tới 920.000 phiếu bầu tổng thống năm 1920.",
+          "u": "https://www.inquirer.com/politics/election/eugene-v-debs-presidential-campaign-prison-20230331.html"
+        }
+      ],
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: No. 9653."
     }
-   ],
-   "visuals": "Mô hình thu nhỏ: buồng giam trống với áo cam trên móc, căn nhà sáng đèn, khe gửi tiền. Số 4.794 hiện ở khung đầu, trở lại ở C19 và được giải nghĩa tại phiên xử.",
-   "refs": [
-    {
-     "t": "GabeSweats, video ngắn: 454 nghìn lượt xem",
-     "u": "https://www.youtube.com/watch?v=Pfh1DCJKyl0"
-    },
-    {
-     "t": "The Young Turks, 2014: 437 nghìn",
-     "u": "https://www.youtube.com/watch?v=N1aRbdpZfmA"
-    },
-    {
-     "t": "CBS Evening News, 2014: 172 nghìn",
-     "u": "https://www.youtube.com/watch?v=NonL0EfCRAk"
-    },
-    {
-     "t": "The Odd Docket, 10 phút 43: 44 lượt xem",
-     "u": "https://www.youtube.com/watch?v=F3ZDcHZlsYI"
-    }
-   ],
-   "script": "tap-01-nguoi-bi-quen/v1.7/",
-   "openingLabel": "Đoạn mở",
-   "handoff": {
-    "version": "V1.7",
-    "date": "2026-12-24",
-    "status": "Đã khóa lời · chờ đối tác thu giọng và dựng",
-    "type": "Vụ việc có thật, hồ sơ tòa",
-    "duration": "11:45",
-    "words": 1416,
-    "cues": 34,
-    "chapters": 9,
-    "shots": 108,
-    "stills": 81,
-    "videoSec": 11,
-    "subs": 151,
-    "score": "8.1",
-    "zip": "tap-01-nguoi-bi-quen/v1.7/The-4-PM-Count-T01-V1.7-Handoff.zip",
-    "review": "tap-01-nguoi-bi-quen/v1.7/Review.html",
-    "notes": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-01-nguoi-bi-quen/v1.7/README.md",
-    "summary": "Năm 2013, Missouri chuẩn bị thả một tù nhân sau mười ba năm, rồi phát hiện gần như suốt thời gian đó ông sống ở nhà. Tập đi từ vụ cướp năm 1999, một lá đơn không ai để ý, tới mười phút tại tòa và 4.794 ngày.",
-    "contains": [
-     "Lời thu tiếng Anh",
-     "Kịch bản song ngữ 34 cue",
-     "Hướng dẫn giọng đọc",
-     "Timeline và chapters",
-     "Phụ đề Việt",
-     "Kế hoạch hình và chuyển động",
-     "Prompt ảnh và video",
-     "Bảng nhất quán nhân vật",
-     "Kế hoạch nhạc",
-     "Ngân sách và nhật ký tạo hình",
-     "Nguồn và quyền",
-     "Phiếu chấm"
-    ],
-    "partner": [
-     "Thu lời theo hướng dẫn giọng, rồi căn lại timeline, phụ đề và chapters.",
-     "Tạo hình, điền nhật ký tạo hình, giữ trong trần 100 giây video AI.",
-     "Làm thumbnail.",
-     "Gửi bản dựng để nghiệm thu theo danh sách trong ghi chú bàn giao."
-    ],
-    "open": [
-     "Chưa có lệnh tòa ngày 5/5/2014 và văn bản có câu trích năm 2004. Không chặn việc thu."
-    ]
-   }
-  },
-  {
-   "n": 2,
-   "pilot": false,
-   "title": "The Unwritten Rules of the Prison Yard",
-   "vi": "Luật ngầm trong sân tù",
-   "stage": "Viết kịch bản",
-   "q": "Một tù nhân từ chối lệnh đâm người và bị đâm. Anh đã phạm luật của ai?",
-   "axis": "Keith Corbin ở nhà tù Calipatria năm 2005, Garrison Johnson (Johnson v. California) và Rick Dixon ở Salinas Valley.",
-   "opening": "In nineteen ninety-six, a man in a California prison was given an order. Stab somebody. It didn't come from an officer. It came from another prisoner. He said no.\n\nThat November, walking back to his cell, he was stabbed seven times. No official rule said he'd done anything wrong. So whose rule did he break?",
-   "openingLabel": "Đoạn mở V1.6",
-   "script": "tap-02-luat-ngam/v1.6/",
-   "scriptNote": "V1.6, chờ duyệt, chưa khóa lời · 16:50 dự kiến, 2112 từ · Tèo tự chấm 8,4/10",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-02-luat-ngam/v1.6/kich-ban.md",
-   "todo": [
-    "Tội danh của Corbin: báo năm 2026 ghi các cáo buộc cướp, tàng trữ ma túy và súng, đốt phá; hai người đọc sách trên Goodreads ghi vào tù vì cướp. V1.0 chỉ nói ma túy là thiếu. Vẫn phải mở sách hoặc hồ sơ tòa để biết tội nào dẫn tới án năm 2004, và có nạn nhân nào cần nêu tên không.",
-    "Thời gian tù lệch: ABC7 ghi ba lần, tổng mười năm; mô tả trên Apple Books ghi sáu năm, ra năm 2010; Beverly Press và báo năm 2026 ghi ra tù năm 2014. Lời dùng ba lần, khoảng mười năm và 2014.",
-    "Hook kể Dixon chưa nêu tên; C22 nêu tên. Lời không nói mấy ngày giữa lúc từ chối và lúc bị đâm vì phán quyết không ghi. \"No official rule said he'd done anything wrong\" là nhận xét của kịch bản, không phải lời tòa.",
-    "Vụ Dixon theo phán quyết của Tòa Tối cao California. Riêng việc lúc đầu ông nêu một lý do khác (món nợ của bạn cùng buồng cũ) lấy từ bản biện hộ, dẫn 47 RT 9247–9252. Số vết thương lệch: phán quyết ghi bảy nhát, bản biện hộ ghi một vết ở ngực và vết xước ở cổ. Lời theo phán quyết. Đọc bản PDF đầy đủ để dẫn trang.",
-    "KCRW không nói chuyện bếp xảy ra ở nhà tù nào, năm nào. Lời chỉ nói \"one prison kitchen\".",
-    "Dân số tù 1944 và 1969 lấy từ bài báo của Skarbek, ông dẫn CDCR. Bài cũng ghi số vụ đâm tăng gấp sáu trong 1960–1973; lời chỉ nói số vụ tăng, không nói đó là nguyên nhân.",
-    "Corbin viết \"mười tới mười lăm phút\" mỗi ngày. Số 15 trên hình là mốc trên của khoảng đó; C04 nói rõ khoảng này.",
-    "Sức chứa Calipatria: Corbin ghi 2.300 và hơn 4.000 người. Wikipedia dẫn số CDCR 2.308 chỗ, 4.180 người vào 9/2007. Tìm báo cáo dân số CDCR năm 2005.",
-    "Trích đoạn hồi ký không ghi lời nào của Cisco. Lời không được thêm lời dặn của ông.",
-    "Chuyện nhân viên hỏi đi hỏi lại về ở chung khác màu da là do Corbin dẫn từ sách của Trammell. Khảo sát là của năm 2008, nên C19 đặt sau mốc 2008. Mở sách để lấy trang và cỡ mẫu.",
-    "Bốn người gặp Trammell ở Long Beach thuộc một nhóm đầu trọc da trắng (PENI). Lời có nói rõ nhóm này, không làm nhẹ và không ca ngợi.",
-    "Trong vụ Johnson, chính CDC là bên nêu lý do ngăn bạo lực. C16 phải giữ câu này để công bằng. Tòa chưa phán chính sách trái Hiến pháp, chỉ buộc xét theo chuẩn chặt hơn rồi trả hồ sơ.",
-    "Mức phạt từ chối ở chung: văn bản CDCR năm 2008 ghi mất quyền điện thoại, căng tin, gói hàng tới 90 ngày cho lần đầu. NBC ghi có thể kéo dài án tới 90 ngày. Lời theo văn bản gốc. Văn bản có nhắc mất tín chỉ giảm án nhưng không ghi số ngày.",
-    "Corbin nói nhà giam quận nguy hiểm hơn nhà tù ít nhất mười lần. Đó là cảm nhận của ông, lời phải giữ \"he has said\". Không nguồn nào cho biết ông từng thấy danh sách 28 điều.",
-    "Số buồng ở chung khác màu da (31 trên 100) là một cánh ở Mule Creek năm 2010, không phải toàn bang. CDCR nói không thống kê tỷ lệ này. Tìm số mới hơn.",
-    "Tìm bản gốc danh sách 28 quy tắc trong sách The Social Order of the Underworld. Bài của Skarbek chỉ ghi Nhà tù quận Los Angeles, không nêu tên nhóm.",
-    "Phán quyết không nói Dixon là người da trắng; lời không được gọi ông như vậy.",
-    "Phần nhà tù nữ và nước Anh là nhận định của một nhà nghiên cứu. Trammell ghi một số phụ nữ kể có đánh nhau vì màu da; C35 đã nói theo mức của Skarbek, nên thêm ý của Trammell nếu còn chỗ.",
-    "Các quy tắc nói ở đây gắn với California, chủ yếu 2004–2010. Không nói thành luật chung của mọi nhà tù Mỹ."
-   ],
-   "outline": [
-    "Một mệnh lệnh",
-    "Mười lăm phút",
-    "Nhìn trước đã",
-    "Tìm chiếc xe của mình",
-    "Để lại ngoài cổng",
-    "Bang cũng có một luật ngầm",
-    "Món nợ có nhiều chủ",
-    "Nói không",
-    "Một từ",
-    "Hai mươi tám điều",
-    "Nơi không cần tới nó",
-    "Lại mười lăm phút"
-   ],
-   "topic": 9,
-   "facts": [
-    {
-     "t": "Calipatria xây cho 2.300 người, giữ hơn 4.000 khi Corbin tới năm 2005.",
-     "u": "https://lithub.com/the-patterns-routines-and-pervasive-fear-of-daily-life-in-prison"
-    },
-    {
-     "t": "Bang California thừa nhận khả năng được xếp chung với người khác màu da gần như bằng không.",
-     "u": "https://caselaw.findlaw.com/us-supreme-court/543/499.html"
-    },
-    {
-     "t": "Một băng ở Nhà tù quận Los Angeles phát danh sách 28 quy tắc cho người mới.",
-     "u": "https://www.penalreform.org/blog/californias-prison-gang-problem-role-prison-size/"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 15 MINUTES."
-  },
-  {
-   "n": 3,
-   "title": "The Prison With No Fence",
-   "vi": "Nhà tù không có hàng rào",
-   "topic": 2,
-   "stage": "Viết kịch bản",
-   "pilot": true,
-   "q": "Không có hàng rào giữ lại, vì sao người ta không bỏ đi, và điều gì xảy ra với người đã bỏ đi?",
-   "facts": [
-    {
-     "t": "Trại giam liên bang an ninh tối thiểu có nhà ở tập thể, ít nhân viên và hàng rào hạn chế hoặc không có.",
-     "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
-    },
-    {
-     "t": "Nhiều trại nằm cạnh nhà tù chính và cung cấp lao động cho nơi đó.",
-     "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
-    },
-    {
-     "t": "Sổ tay trại Ashland (bản lưu 2012): điểm danh lúc nửa đêm, 3 giờ, 5 giờ, 16 giờ và 21 giờ; lần 16 giờ phải đứng.",
-     "u": "https://webarchive.library.unt.edu/web/20121014004254/http://www.bop.gov/locations/institutions/ash/ASH_camp_aohandbook.pdf"
-    }
-   ],
-   "opening": "At four in the afternoon, a man puts down his book and stands beside his bunk. So does everyone else in the room. Nobody talks. An officer walks the row, looks at each of them, and counts. Outside the window there is no wall and no fence. Beyond the grass is a road.\n\nHe could reach that road in a few minutes. He has years left to serve. And he does not move. Now go back to nineteen fifty-nine. On a prison farm in Ohio, another man had much the same view. One day in September, he was gone.",
-   "visuals": "Sơ đồ so sánh năm mức an ninh, đồng hồ điểm danh, ảnh AI nhà tập thể.",
-   "todo": [
-    "C18: mức án tối đa năm năm theo 18 U.S.C. 751. Mở điều luật để dẫn đúng chữ.",
-    "C28: lời Freshwaters khi xem ảnh cũ. Báo chí 2015 thuật lại qua cảnh sát hạt Brevard, cần tìm đúng bài trước khi khóa.",
-    "C24: lý do thống đốc West Virginia từ chối giao người chưa có văn bản gốc, nên lời chỉ nói việc từ chối.",
-    "Chưa có lời gia đình Flynt. Nên tìm biên bản phiên ân xá 2016; đây là khoảng trống lớn nhất của tập.",
-    "Trại của Freshwaters thuộc bang Ohio, không phải trại liên bang. Lời đã tách hai hệ thống."
-   ],
-   "axis": "Frank Freshwaters, rời nông trại tù ở Ohio năm 1959, bị bắt lại năm 2015. Đây là trại của bang, không phải liên bang.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-03-nha-tu-khong-hang-rao/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:11 dự kiến, 1794 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-03-nha-tu-khong-hang-rao/v1.0/kich-ban.md",
-   "outline": [
-    "Lần đếm bốn giờ",
-    "Nhà tù không tường",
-    "Frank Freshwaters",
-    "Nông trại danh dự",
-    "Điều gì giữ một người",
-    "William Cox",
-    "Dấu vân tay",
-    "Đếm lại"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "How Your Past Reaches Prison Before You Do",
-   "vi": "Quá khứ của bạn tới nhà tù trước bạn bằng cách nào",
-   "topic": 5,
-   "stage": "Viết kịch bản",
-   "pilot": true,
-   "q": "Thông tin về một tù nhân lan tới nơi giam mới qua những con đường nào?",
-   "facts": [
-    {
-     "t": "Hơn 100 nhân viên BOP biết trước việc chuyển James “Whitey” Bulger tới Hazelton.",
-     "u": "https://live-doj.oversight.gov/sites/default/files/2022-12/12-07-2022.pdf"
-    },
-    {
-     "t": "Nhân viên nói công khai về việc này trước mặt tù nhân, trái chính sách. OIG không thấy ý đồ xấu.",
-     "u": "https://oig.justice.gov/news/doj-oig-releases-report-investigation-and-review-federal-bureau-prisons-handling-transfer"
-    },
-    {
-     "t": "Bulger chết trong vòng 12 giờ sau khi tới. Tù nhân đã cá cược ông sống được bao lâu.",
-     "u": "https://www.nhpr.org/2022-12-07/doj-watchdog-finds-missteps-by-prison-officials-ahead-of-whitey-bulgers-killing"
-    },
-    {
-     "t": "Cựu cảnh sát Derek Chauvin bị cáo buộc là bị đâm 22 nhát trong thư viện luật ở FCI Tucson, tháng 11/2023.",
-     "u": "https://npr.org/2023/12/01/1216687698/derek-chauvin-inmate-stabbed-charged-attempted-murder"
-    }
-   ],
-   "opening": "James Bulger had not reached the prison yet. But well over a hundred officials already knew he was coming. So did men locked inside it. Some of them were betting on how long he would live.\n\nThen he arrived, an eighty-nine-year-old man in a wheelchair. In less than twelve hours, he was dead. The door had been locked behind him. His name had gotten there first.",
-   "visuals": "Trích trang báo cáo OIG (tài liệu liên bang), bản đồ đường chuyển trại, dòng thời gian 12 giờ.",
-   "todo": [
-    "C03, C05: phán quyết 2013 (11 vụ giết người), Michael Donahue, vai trò người cấp tin cho FBI. Sự kiện phổ biến nhưng đợt này chưa mở nguồn; dẫn hồ sơ tòa Massachusetts trước khi khóa.",
-    "C29: vụ Chauvin mới ở mức cáo buộc theo nguồn đang có. Kiểm kết quả xét xử John Turscak trước khi thu.",
-    "Cần đọc toàn văn báo cáo OIG để thêm mốc giờ đến, buồng giam và email của tù nhân. Lời hiện không nêu các chi tiết đó.",
-    "Nhiều kênh đã kể vụ Bulger. Góc riêng của tập là đường đi của thông tin."
-   ],
-   "axis": "James “Whitey” Bulger, theo báo cáo OIG. Góc riêng là đường đi của thông tin.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-04-qua-khu-toi-truoc/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:09 dự kiến, 1788 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-04-qua-khu-toi-truoc/v1.0/kich-ban.md",
-   "outline": [
-    "Trước khi ông ta tới",
-    "Cái tên",
-    "Tám tháng một mình",
-    "Đường đi của giấy tờ",
-    "Nói thành tiếng",
-    "Hazelton",
-    "Khuôn mặt ai cũng biết",
-    "Một trăm lối vào"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Growing Old Behind Bars",
-   "vi": "Già đi sau song sắt",
-   "topic": 8,
-   "stage": "Viết kịch bản",
-   "q": "Nhà tù làm gì khi một tù nhân không còn leo nổi giường, không nhớ nổi mệnh lệnh?",
-   "facts": [
-    {
-     "t": "Số tù nhân liên bang từ 50 tuổi tăng 25%: từ 24.857 (2009) lên 30.962 (2013).",
-     "u": "https://nicic.gov/impact-aging-inmate-population-federal-bureau-prisons"
-    },
-    {
-     "t": "Chi phí trung bình 24.538 USD mỗi người, so với 22.676 USD ở người trẻ hơn.",
-     "u": "https://oig.justice.gov/news/doj-oig-releases-report-impact-aging-inmate-population-federal-bureau-prisons"
-    },
-    {
-     "t": "Thiếu giường tầng dưới và phòng cho người khuyết tật vì quá tải.",
-     "u": "https://oig.justice.gov/news/doj-oig-releases-report-impact-aging-inmate-population-federal-bureau-prisons"
-    }
-   ],
-   "visuals": "Biểu đồ tuổi, ảnh AI hành lang và xe lăn.",
-   "todo": [
-    "Chuyện ở California Men's Colony chủ yếu dựa vào một bài báo năm 2012. Cần kiểm chương trình Gold Coats hiện nay và số phận các nhân vật trước khi khóa.",
-    "Số liệu liên bang dừng ở 2013. Nên thêm số mới của BOP hoặc BJS.",
-    "Bài báo không có ý kiến gia đình nạn nhân. Nếu tìm được, thêm vào chương Montgomery.",
-    "Cruz mắc bệnh và không thể đồng ý cho kể về mình. Ông chủ cân nhắc chỉ gọi \"Cruz\" hoặc bỏ tên đầy đủ."
-   ],
-   "axis": "Secel Montgomery, Joaquin Cruz và sáu tù nhân áo vàng ở California Men’s Colony.",
-   "pilot": false,
-   "opening": "In a prison on the California coast, one man is shaving another. He tilts the chin with two fingers. He goes slowly around the mouth. The one in the chair is sixty. He is serving time for killing a man, and he no longer knows how to do this for himself.\n\nIn twenty twelve, when a reporter visited, there were six men doing this work. There were about forty who needed it. The prison had cells, counts, towers and rules for almost everything. It had very little written down for a prisoner who had forgotten why he was there.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-05-gia-di-sau-song-sat/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:19 dự kiến, 1822 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-05-gia-di-sau-song-sat/v1.0/kich-ban.md",
-   "outline": [
-    "Cạo râu",
-    "Giường tầng trên",
-    "Joaquin Cruz",
-    "Những chiếc áo vàng",
-    "Secel Montgomery",
-    "Chờ ở cổng",
-    "Hóa đơn",
-    "Lộ diện",
-    "Sáu cho bốn mươi"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Who Pays When a Prisoner Goes to a Funeral?",
-   "vi": "Ai trả tiền khi tù nhân đi dự tang lễ?",
-   "topic": 14,
-   "stage": "Viết kịch bản",
-   "q": "Khi cha mẹ một tù nhân mất, ai quyết định và ai trả tiền cho lần gặp cuối?",
-   "facts": [
-    {
-     "t": "Quy định liên bang cho phép chuyến đi có áp giải tới tang lễ hoặc thăm người thân ruột thịt hấp hối; giám đốc nhà tù duyệt.",
-     "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
-    },
-    {
-     "t": "Chính phủ trả lương người áp giải trong 8 giờ đầu mỗi ngày. Phần còn lại, gồm đi lại, do tù nhân hoặc gia đình trả và phải nộp trước.",
-     "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
-    },
-    {
-     "t": "Người áp giải phải luôn nhìn thấy tù nhân; có thể dùng còng.",
-     "u": "https://www.ecfr.gov/current/title-28/chapter-V/subchapter-D/part-570/subpart-D"
-    }
-   ],
-   "visuals": "Mẫu đơn, đồng hồ 8 giờ, ảnh AI nhà tang lễ.",
-   "todo": [
-    "Phép tính 208 USD và khoảng 26.000 USD là của Tèo: 2 người × 13 USD × 8 giờ, nhân 124 chuyến. Chưa gồm xe, xăng, làm thêm giờ. Lời đã nói rõ đây là ước tính.",
-    "Bài báo không cho biết Hagler có nhận cuộc gọi hay lượt thăm thay thế không. Nên tìm hiểu tiếp về cô và ông Levitt.",
-    "Chính sách Michigan và Kentucky có thể đã đổi. Mở bản hiện hành trước khi thu.",
-    "Cảnh chuyến đi liên bang là minh họa một người không tên, dựa trên từng điều khoản."
-   ],
-   "axis": "Maureen Hagler, mẹ mất tám ngày sau khi Maryland đổi quy định, tháng 11/1990.",
-   "pilot": false,
-   "opening": "On the seventeenth of November, nineteen ninety, the state of Maryland changed a rule. Most of its prisoners would no longer be taken to a parent's funeral. On the twenty-fifth, Maude Solomon died. Her daughter was in a Maryland prison. The rule had been in place for eight days.\n\nHer name was Maureen Hagler. She was asking to leave for a few hours and come back. Nine days earlier, the state would have considered it. Now it told her that it couldn't afford the guards.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-06-tang-le/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:15 dự kiến, 1807 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-06-tang-le/v1.0/kich-ban.md",
-   "outline": [
-    "Tám ngày",
-    "Maureen Hagler",
-    "Trước kia thế nào",
-    "Tờ thông báo",
-    "Lời đề nghị",
-    "Người được đi một mình",
-    "Quy định liên bang",
-    "Chuyến đi",
-    "Phải chọn",
-    "Những người đưa tang khác"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "25 Photos and a Plain Ring",
-   "vi": "25 tấm ảnh và một chiếc nhẫn trơn",
-   "topic": 13,
-   "stage": "Viết kịch bản",
-   "q": "Một đời người còn lại gì khi phải vừa trong một ngăn tủ, và ai bảo vệ những thứ còn lại đó?",
-   "facts": [
-    {
-     "t": "Quy định liên bang tháng 5/2026: tối đa 25 ảnh rời và một album; không nhận ảnh Polaroid.",
-     "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
-    },
-    {
-     "t": "Một nhẫn cưới trơn, không đá, không chạm khắc cầu kỳ.",
-     "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
-    },
-    {
-     "t": "Không được giữ món đồ trị giá trên 100 USD.",
-     "u": "https://www.bop.gov/policy/progstat/5580_010.pdf"
-    }
-   ],
-   "visuals": "Cảnh mở đầu: xếp từng món lên bàn, ảnh AI từ trên xuống.",
-   "todo": [
-    "Mở lại nguyên văn mục 2, 4, 6, 7 của PS 5580.10 trước khi thu, vì quy định mới ban hành tháng 5/2026.",
-    "Người áo cam xếp hộp là minh họa. Taylor và Palmer là người thật, ở nhà tù bang, không thuộc hệ thống liên bang. Lời đã tách rõ.",
-    "Chưa rõ Taylor và Palmer cuối cùng có được bồi thường không. Lời nói rõ là chưa thấy trong bản án.",
-    "Mức chênh 5–4 ở phần Tu chính án thứ Tư suy từ cách Justice Stevens nhắc số phiếu. Kiểm lại syllabus."
-   ],
-   "axis": "Bert Taylor (Parratt v. Taylor) và Russell Palmer (Hudson v. Palmer). Người xếp ảnh là minh họa.",
-   "pilot": false,
-   "opening": "Twenty-five photographs. That is how many loose pictures a federal prisoner may keep, under the rule in force since May of twenty twenty-six. He has thirty-one. They are spread out on a steel table, and an officer is waiting. Six of the people in his life have to go back in the envelope.\n\nHe may keep a wedding ring, if it is plain. He may keep a watch, if it is cheap. Everything he owns in this place will have to fit in a space assigned to him in a housing unit. And one day, somebody may open that space, and he will have to find out what those things were worth.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-07-25-tam-anh/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:08 dự kiến, 1798 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-07-25-tam-anh/v1.0/kich-ban.md",
-   "outline": [
-    "Mặt bàn",
-    "Danh sách",
-    "Ngày vào trại",
-    "Bộ đồ thủ công",
-    "Lần khám xét",
-    "Một lá thư đáng giá bao nhiêu",
-    "Chuyển trại",
-    "Người thân nhận lại"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Why Some Men Asked to Go to Alcatraz",
-   "vi": "Vì sao có người xin được chuyển tới Alcatraz",
-   "topic": 1,
-   "stage": "Viết kịch bản",
-   "pilot": false,
-   "q": "Nhà tù nổi tiếng nghiêm khắc này có gì mà vài tù nhân lại xin tới?",
-   "facts": [
-    {
-     "t": "Tù nhân có bốn quyền: ăn, mặc, chỗ ở, chăm sóc y tế. Mọi thứ khác là đặc quyền phải giành lấy.",
-     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
-    },
-    {
-     "t": "Nhiều tù nhân coi điều kiện sống ở đây tốt hơn nhà tù liên bang khác vì mỗi người một phòng; vài người đã xin chuyển tới.",
-     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
-    },
-    {
-     "t": "Trung bình 260–275 tù nhân, chưa bao giờ đầy sức chứa 336. Đóng cửa ngày 21/3/1963.",
-     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
-    },
-    {
-     "t": "Năm 1959, chi phí mỗi người mỗi ngày là 10,10 USD, so với 3,00 USD ở USP Atlanta.",
-     "u": "https://www.bop.gov/about/history/alcatraz.jsp"
-    },
-    {
-     "t": "Báo cáo lịch sử của NPS có Phụ lục B: lịch ngày và nội quy tù nhân năm 1956.",
-     "u": "https://www.nps.gov/parkhistory/online_books/goga/alcatraz_hfr.pdf"
-    }
-   ],
-   "opening": "Alcatraz promised a man four things. Food. Clothing. Shelter. Medical care. Everything else he would have to earn. The government built it for prisoners that other federal prisons couldn't manage. And according to the Bureau of Prisons, several inmates asked to be sent there.\n\nThey already had prison. They had a bed, three meals, and in some places a good deal more freedom. They were asking to trade that for an island with cold water around it and a guard for every handful of men. There was something out there they couldn't get where they were.",
-   "visuals": "Ảnh bảo tàng Alcatraz của NPS, ảnh lưu trữ liên bang; ảnh AI cho sinh hoạt trong phòng giam. Phải kiểm quyền từng ảnh.",
-   "todo": [
-    "Chưa tìm được tên hay hồ sơ của một người đã xin tới Alcatraz. Lời nói thẳng điều này. Nếu National Archives có đơn xin, tập sẽ mạnh hơn hẳn.",
-    "Lời Radkay và chuyện Persful đang dựa vào nguồn thứ cấp. Phải mở sách Ward và Kassebaum, Alcatraz: The Gangster Years, trước khi khóa.",
-    "Persful từng tự làm mình bị thương trên đảo. Lời cố ý không nhắc.",
-    "The Masked Archivist vừa có tập về vụ vượt ngục Alcatraz. Tập này không kể vụ đó; nên đăng cách xa ngày nhau."
-   ],
-   "axis": "Chưa có tên người nào đã xin tới. Dùng Rufe Persful và Willie Radkay làm đối chiếu.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-08-xin-toi-alcatraz/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:14 dự kiến, 1812 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-08-xin-toi-alcatraz/v1.0/kich-ban.md",
-   "outline": [
-    "Lời xin",
-    "Hòn đảo đá",
-    "Cuốn nội quy",
-    "Cánh cửa của riêng mình",
-    "Những cái tên ta không có",
-    "Cái giá của một mình",
-    "Mười đô la một ngày",
-    "Thứ thứ năm"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Why Some Prisoners Are Left Alone",
-   "vi": "Vì sao có người được để yên trong tù",
-   "topic": 10,
-   "stage": "Viết kịch bản",
-   "q": "Điều gì bảo vệ một người không có cơ bắp hay băng nhóm?",
-   "facts": [
-    {
-     "t": "Theo David Skarbek, băng nhóm hình thành để hạn chế bạo lực bột phát, không phải để gây hỗn loạn.",
-     "u": "https://blog.oup.com/?p=72854"
-    },
-    {
-     "t": "Khi nhà tù còn nhỏ, danh tiếng cá nhân đủ giữ trật tự; dân số tù tăng làm cơ chế này mất tác dụng.",
-     "u": "https://asteriskmag.com/issues/08/why-we-have-prison-gangs"
-    }
-   ],
-   "visuals": "Sơ đồ mạng lưới danh tiếng, đồ họa động.",
-   "todo": [
-    "Đổi tựa từ \"Why Some Prisoners Are Never Attacked\". \"Never\" là lời hứa không nguồn nào đỡ được.",
-    "Nguồn lệch nhau về tuổi của Duncan khi bị bắt (19 hoặc 20). Lời chỉ nói năm 1982.",
-    "Không nguồn nào nói thẳng rằng việc làm luật bảo vệ ông. Lời ghi rõ đây là điều chưa chứng minh. Đọc cả cuốn sách để tìm lời của chính ông.",
-    "Tên nạn nhân của vụ án năm 1981 chưa có trong các nguồn đã đọc. Cần bổ sung và nêu tên trong lời.",
-    "Kiểm lại kết quả bầu cử 2025 và tình trạng chức vụ sau đó trước khi thu."
-   ],
-   "axis": "Calvin Duncan, 23 năm làm trợ lý pháp lý tại Angola.",
-   "pilot": false,
-   "opening": "Four rows of beds. Fifteen in each row. In nineteen eighty-six, Calvin Duncan walked into a dormitory at the Louisiana State Penitentiary and looked for the one that was his. That made about sixty men in a single room. He had been told what could happen to him there.\n\nHe was twenty-five. He had no gang, and he wasn't looking for one. The prison was called Angola, and people who had never seen it were afraid of it. He would be there for more than two decades. Years later he would say that he had hardly been touched by the violence around him.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-09-duoc-de-yen/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:40 dự kiến, 1867 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-09-duoc-de-yen/v1.0/kich-ban.md",
-   "outline": [
-    "Sáu mươi chiếc giường",
-    "Điều người ta dặn",
-    "Vì sao người ta bị hại",
-    "Thư viện",
-    "Joe Writs",
-    "Hai mươi xu một giờ",
-    "Điều gì đã bảo vệ ông",
-    "Đường ra",
-    "Bốn dãy mười lăm"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "47 Beds for the Men Other Prisoners Want to Hurt",
-   "vi": "47 giường cho những người mà tù nhân khác muốn hại",
-   "topic": 7,
-   "stage": "Viết kịch bản",
-   "q": "Nhà tù bảo vệ người bị ghét nhất bằng cách nào, và khi không bảo vệ thì ai phải chịu trách nhiệm?",
-   "facts": [
-    {
-     "t": "Corcoran (California) có khu giam bảo vệ 47 giường, dành cho người có thể bị tù nhân khác tấn công. Đây không phải khu chỉ dành cho sát nhân hàng loạt.",
-     "u": "https://www.corrections1.com/arrests-and-sentencing/articles/charles-manson-isnt-the-only-high-profile-criminal-in-this-calif-prison-KuvzayQfHRjgN2vk"
-    },
-    {
-     "t": "Số tù nhân diện bảo vệ ở California tăng từ 24.000 (2008) lên 41.000 (2016).",
-     "u": "https://katu.com/news/nation-world/dismantling-california-at-risk-inmate-housing-brings-hurdles"
-    }
-   ],
-   "visuals": "Sơ đồ phân khu, ảnh AI; không dùng ảnh nạn nhân.",
-   "todo": [
-    "Toàn bộ các cue ghi nguồn FAR phải đối chiếu với bản án gốc trước khi khóa. Trang nguồn báo quá tải khi em mở.",
-    "Khu 47 giường ở Corcoran: số liệu năm 2017. Xác minh khu này còn hoạt động không.",
-    "Lý do California bỏ dần khu giam bảo vệ riêng và mốc thời gian: đọc toàn bài KATU/AP.",
-    "Dee Farmer là phụ nữ chuyển giới. Lời gọi \"she\" theo cách bà tự nhận, và nói rõ hồ sơ tòa năm 1994 dùng từ khác. Vụ tấn công chỉ nhắc một câu.",
-    "Chưa có kết quả vụ kiện sau khi trả về tòa dưới. Lời nói rõ Tòa Tối cao không kết luận ai có lỗi."
-   ],
-   "axis": "Dee Farmer (Farmer v. Brennan) và khu bảo vệ 47 giường ở Corcoran.",
-   "pilot": false,
-   "opening": "In a California prison that held more than three thousand men, there was a unit with forty-seven beds. The people in it had done some of the most hated things in the state. The state wouldn't say who they were. It had put them there so that the other prisoners couldn't reach them.\n\nA man could make his name by killing one of them. The reports called it “bragging rights.” So the prison spent guards and money to keep them alive. It sounds like a favor. The country's highest court has said it's a debt, and it said so in the case of somebody who didn't get one of those beds.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-10-47-giuong/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:34 dự kiến, 1847 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-10-47-giuong/v1.0/kich-ban.md",
-   "outline": [
-    "Bốn mươi bảy",
-    "Corcoran",
-    "Dee Farmer",
-    "Viết ra giấy",
-    "Chín thẩm phán",
-    "Bốn mươi mốt nghìn",
-    "Nghĩa vụ"
-   ]
-  },
-  {
-   "n": 11,
-   "pilot": false,
-   "title": "Every Prison Call Has a Listener",
-   "vi": "Cuộc gọi nào từ nhà tù cũng có người nghe",
-   "stage": "Viết kịch bản",
-   "q": "Ai nghe, ai thu tiền và ai trả giá cho một cuộc gọi từ nhà tù?",
-   "axis": "Bà Martha Wright và cháu trai Ulandis Forte.",
-   "opening": "On Sundays, after church, an old woman in Washington, D.C., sat down by the telephone. She was blind. She couldn't read a letter, and she couldn't travel to a prison. When it rang, she would have fifteen minutes. They could cost her as much as seventeen dollars.\n\nHer name was Martha Wright. She was a retired nurse, and the boy she had helped raise was in prison. Other people were on the line as well, though they never spoke. One was listening. One was sending the bill. She would spend the rest of her life arguing with the second one.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-11-cuoc-goi/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:36 dự kiến, 1854 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-11-cuoc-goi/v1.0/kich-ban.md",
-   "todo": [
-    "C16, C17: phần giám sát cuộc gọi viết theo hiểu biết về quy định liên bang. Mở 28 CFR 540 để dẫn đúng.",
-    "C29: diễn biến giá trần năm 2024 và 2025 chưa mở nguồn FCC. Đây là phần dễ lỗi thời nhất, cập nhật sát ngày thu.",
-    "Forte thụ án vì tội giết người. Nguồn đã đọc chưa nêu tên nạn nhân; cần bổ sung.",
-    "Tuổi và năm bắt đầu án của Forte lệch nhau giữa các nguồn (1992 hoặc 1994). Lời không nêu năm."
-   ],
-   "outline": [
-    "Chủ nhật",
-    "Ulandis Forte",
-    "Đồng hồ tính tiền",
-    "Thứ bà đã bỏ",
-    "Người nghe thứ hai",
-    "Đơn kiến nghị",
-    "Cuộc bỏ phiếu",
-    "Tên bà trên đạo luật"
-   ],
-   "topic": 15,
-   "facts": [
-    {
-     "t": "Một cuộc gọi liên bang 15 phút có thể tốn tới 17 USD.",
-     "u": "https://docs.fcc.gov/public/attachments/DOC-316432A1.pdf"
-    },
-    {
-     "t": "Phí kết nối 3,95 USD và 0,89 USD một phút.",
-     "u": "https://www.prisonlegalnews.org/25544_displayArticle.aspx"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 15 MINUTES."
-  },
-  {
-   "n": 12,
-   "pilot": false,
-   "title": "Why Ramen Became Prison Money",
-   "vi": "Vì sao mì gói thành tiền trong tù",
-   "stage": "Viết kịch bản",
-   "q": "Điều gì làm một gói mì có giá hơn cả thuốc lá?",
-   "axis": "Chưa có người thật có tên. Dựa trên nghiên cứu của Michael Gibson-Light.",
-   "opening": "A package of instant noodles sits on a gray blanket. It cost fifty-nine cents. On the bunk across from it is a sweatshirt that cost almost eleven dollars. The two men look at each other. One more package goes down on the blanket. The sweatshirt changes hands, and both of them think they did well.\n\nOutside, that trade makes no sense. A sociologist named Michael Gibson-Light saw deals like it for a year, in a state prison with more than five thousand men. He had come to study work. He kept running into soup. And when he followed the soup, it led him to the kitchen.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-12-mi-goi/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:42 dự kiến, 1877 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-12-mi-goi/v1.0/kich-ban.md",
-   "todo": [
-    "Tập này chưa có một tù nhân có tên. Nghiên cứu giấu tên nhà tù và người được phỏng vấn, nên người áo cam là nhân vật minh họa. Đọc toàn văn bài báo khoa học của Gibson-Light để tìm một người có bí danh làm trục.",
-    "Nghiên cứu làm ở một nhà tù bang, giai đoạn 2015–2016. Lời đã giới hạn đúng phạm vi. Không nói \"mọi nhà tù Mỹ\".",
-    "Tỷ giá (hai gói đổi một áo nỉ, một gói đổi năm điếu thuốc) lấy qua bài dẫn The Guardian. Cần mở bài gốc.",
-    "C07: lịch sử thuốc lá làm tiền trong trại tù binh dựa vào bài của R. A. Radford năm 1945, chưa mở trong đợt này."
-   ],
-   "outline": [
-    "Năm mươi chín xu",
-    "Tiền khi không có tiền",
-    "Khay cơm",
-    "Cái đói định giá",
-    "Cửa hàng",
-    "Nợ nần",
-    "Tiết kiệm như hình phạt"
-   ],
-   "topic": 17,
-   "facts": [
-    {
-     "t": "Một gói mì giá 59 xu ở cửa hàng nhà tù; ngoài siêu thị khoảng 20 xu.",
-     "u": "https://www.cbsnews.com/news/forget-cigarettes-theres-a-new-prison-currency"
-    },
-    {
-     "t": "Chi phí mỗi khay ăn giảm từ 2 USD xuống 1,25 USD.",
-     "u": "https://www.cbsnews.com/news/forget-cigarettes-theres-a-new-prison-currency"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 59 CENTS."
-  },
-  {
-   "n": 13,
-   "pilot": false,
-   "title": "The First Night in Prison, Hour by Hour",
-   "vi": "Đêm đầu tiên trong tù, từng giờ một",
-   "stage": "Viết kịch bản",
-   "q": "Hệ thống biến một con người thành một con số như thế nào trong vòng một ngày?",
-   "axis": "Thomas Mott Osborne, tự vào nhà tù Auburn một tuần năm 1913, và Jack Murphy.",
-   "opening": "At ten in the morning, on the last Monday of September, nineteen thirteen, a man walked up to the gate of Auburn Prison in New York and asked to be let in. He was fifty-four. He had shaved off his mustache an hour before. By that night he would be a number, thirty-three thousand three hundred thirty-three, with an x at the end.\n\nHe hadn't been convicted of anything. Thomas Mott Osborne was rich. He had been mayor of the town outside those walls. The governor had put him in charge of a commission on prison reform, and he had decided that he couldn't write about a thing he had only visited. So he would serve a week, and he would do it as Tom Brown.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-13-dem-dau-tien/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:24 dự kiến, 1832 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-13-dem-dau-tien/v1.0/kich-ban.md",
-   "todo": [
-    "C24: đêm trong buồng phạt nằm ở chương XIII, phần chưa đọc trong đợt này. Đọc chương đó để kiểm chi tiết và thêm lời các tù nhân.",
-    "C25: buổi nói chuyện ở nhà nguyện và phản ứng của tù nhân, đọc chương XIV.",
-    "Sách xuất bản năm 1914, thuộc phạm vi công cộng tại Mỹ, được trích dài. Lời của các nhân vật lấy nguyên văn từ sách.",
-    "Osborne là người giàu, tự nguyện, và mọi người đều biết ông là ai. Lời nhắc điều này nhiều lần để không coi trải nghiệm của ông là trải nghiệm của tù nhân thật."
-   ],
-   "outline": [
-    "Mười giờ sáng",
-    "\"Đi lối này, Brown\"",
-    "Buồng số mười lăm",
-    "Hành lang",
-    "Jack Murphy",
-    "Bánh mì và trà",
-    "Thanh sắt",
-    "Những ngày còn lại",
-    "Chữ x"
-   ],
-   "topic": 16,
-   "facts": [
-    {
-     "t": "Ngày 29/9/1913, Osborne vào nhà tù Auburn với tên Tom Brown, buồng số 15.",
-     "u": "https://www.gutenberg.org/files/33255/33255-h/33255-h.htm"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: No. 33,333x."
-  },
-  {
-   "n": 14,
-   "pilot": false,
-   "title": "Range 13: Thirty Years Alone",
-   "vi": "Range 13: Ba mươi năm một mình",
-   "stage": "Viết kịch bản",
-   "q": "Nhà tù có thể giữ một người trong cô lập bao lâu, và đã đủ hay chưa thì ai quyết định?",
-   "axis": "Thomas Silverstein và nhân viên Merle Clutts, theo bản án năm 2014.",
-   "opening": "A prisoner can usually tell you a date. It may be next spring, or it may be so far away that he'll be dead before it comes. For thirty years, Thomas Silverstein lived by himself in a series of locked rooms, and there wasn't a date for that. Every few months, somebody looked at his file, and it went on.\n\nHe had killed people. That was why he was there, and nobody argued about it. One of the rooms was in a corridor inside the most restrictive prison in the country, a place called Range 13. When he finally asked a court how long it could last, the judges had to look for the answer, and found that nobody had written one down.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-14-range-13/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:10 dự kiến, 1794 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-14-range-13/v1.0/kich-ban.md",
-   "todo": [
-    "C28: ngày và hoàn cảnh ông qua đời năm 2019 viết theo hiểu biết, chưa mở nguồn trong đợt này.",
-    "C07: tuổi, số năm công tác và gia đình của nhân viên Merle Clutts chưa có trong bản án đã đọc. Nên tìm trang tưởng niệm của BOP để thêm.",
-    "Mô tả vụ giết ông Clutts chỉ nêu mức tối thiểu theo bản án. Không thêm chi tiết cách ra tay.",
-    "Đề tài ADX đã bão hòa. Góc riêng của tập là câu hỏi ai quyết định ngày kết thúc, không phải tham quan phòng giam.",
-    "Bản án là phán quyết không công bố làm tiền lệ. Kiểm lại trước khi ghi \"án lệ\" trong mô tả video."
-   ],
-   "outline": [
-    "Người không có ngày",
-    "Marion",
-    "Merle Clutts",
-    "Atlanta",
-    "Leavenworth",
-    "Range 13",
-    "Vụ kiện",
-    "Phán quyết",
-    "Không có ngày"
-   ],
-   "topic": 18,
-   "facts": [
-    {
-     "t": "Tòa phúc thẩm khu vực 10 bác đơn ngày 22/5/2014.",
-     "u": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/01019253486.pdf"
-    },
-    {
-     "t": "Ở Range 13 từ tháng 7/2005 tới tháng 4/2008.",
-     "u": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/01019253486.pdf"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 30 YEARS."
-  },
-  {
-   "n": 15,
-   "pilot": false,
-   "title": "Two Cents an Hour: The Prison That Was a Plantation",
-   "vi": "Hai xu một giờ: nhà tù từng là đồn điền",
-   "stage": "Viết kịch bản",
-   "q": "Từ đồn điền thành nhà tù, điều gì đã đổi và điều gì vẫn còn?",
-   "axis": "Bốn tù nhân và tổ chức VOTE trong vụ VOTE v. LeBlanc.",
-   "opening": "It isn't a typing error. A man can work an hour in the fields at the Louisiana State Penitentiary, with a hoe, in July, and be paid two cents. He may have done it for his first three years for nothing. If he gets sick out there and asks for help, he can be charged six dollars.\n\nAt two cents, six dollars is three hundred hours. The place where he's standing is called Angola. It had that name before it was a prison. People were made to work that same ground then, too, and they weren't paid anything. In twenty twenty-six, a judge was asked how much of that had changed.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-15-angola/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:32 dự kiến, 1852 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-15-angola/v1.0/kich-ban.md",
-   "todo": [
-    "Vụ kiện còn đang chạy: nguyên đơn xin xét lại từ tháng 6/2026. Phải cập nhật kết quả ngay trước khi thu.",
-    "Chưa đọc chính văn phán quyết 60 trang (số 3:23-cv-01304). Đang dựa vào bài tóm tắt và thông cáo của phía nguyên đơn. Cần thêm tiếng nói của bang Louisiana.",
-    "C04, C06: lịch sử Isaac Franklin, tên Angola và chế độ thuê tù viết theo hiểu biết, cần nguồn lưu trữ.",
-    "Chủ đề chủng tộc và nô lệ: lời giữ ở mức dữ kiện, không gán động cơ. Ông chủ nên cho một người bản ngữ đọc lại trước khi thu.",
-    "C11: cảnh minh họa một người không tên, dựa trên mô tả của báo chí."
-   ],
-   "outline": [
-    "Hai xu",
-    "Mảnh đất",
-    "Hàng người ngoài đồng",
-    "Giá của một giờ",
-    "Vụ kiện",
-    "Thắng mà không được gì",
-    "Điều gì đã đổi"
-   ],
-   "topic": 20,
-   "facts": [
-    {
-     "t": "Ba năm đầu không lương, sau đó 2 tới 4 xu một giờ.",
-     "u": "https://www.usnews.com/news/best-states/louisiana/articles/2026-05-28/louisiana-wins-suit-over-angola-farm-line-working-conditions"
-    },
-    {
-     "t": "Phán quyết ngày 26/5/2026: điều kiện nóng vi phạm Hiến pháp nhưng không ra lệnh khắc phục.",
-     "u": "https://rebeccamcollins.substack.com/p/federal-court-allows-forced-labor"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 2 CENTS AN HOUR."
-  },
-  {
-   "n": 16,
-   "pilot": false,
-   "title": "How Do You Sleep When the Lights Never Go Off?",
-   "vi": "Ngủ thế nào khi đèn không bao giờ tắt?",
-   "stage": "Viết kịch bản",
-   "q": "Vì sao nhà tù để đèn suốt đêm, và ánh sáng tới mức nào thì thành hình phạt?",
-   "axis": "Neil Grenning (Grenning v. Miller-Stout) và Charles Keenan.",
-   "opening": "A man is lying on his bunk with a towel wrapped around his head. He has folded it over four times. The light still comes in. It's a fluorescent tube, on the ceiling, seven feet away from his eyes, and there isn't a switch for it. He has no idea what time it is. He'll be here for thirteen days.\n\nEvery prison has a place like that, and in a lot of them the light stays on. There's a reason for it, and it isn't cruelty, or it isn't supposed to be. The prisoner's name was Neil Grenning. He went to court over a light bulb. It took the judges years to say whether being unable to find the dark could be a punishment.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-16-den-khong-tat/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:30 dự kiến, 1850 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-16-den-khong-tat/v1.0/kich-ban.md",
-   "todo": [
-    "C03: tội danh của Grenning chưa có trong hai văn bản đã đọc. Phải tìm và nêu rõ, vì kênh không được để người xem thiếu thông tin về nạn nhân.",
-    "C23: chỉ đọc trích đoạn bản ghi nhớ năm 2018. Đọc trọn để nói đúng lý do ông thua.",
-    "C07: phần khoa học về melatonin và nhịp sinh học là kiến thức phổ thông; thêm một nguồn y khoa trước khi khóa.",
-    "Hai vụ kiện là án dân sự về điều kiện giam. Không nói rằng đèn sáng liên tục \"bị cấm\"."
-   ],
-   "outline": [
-    "Không có đêm",
-    "Khu giam",
-    "Nó làm gì",
-    "Đêm của nhân viên",
-    "Keenan",
-    "Mười ba ngày ra tòa",
-    "Ngọn đèn mờ hơn"
-   ],
-   "topic": 22,
-   "facts": [
-    {
-     "t": "Grenning ở khu giam luôn sáng đèn khoảng 13 ngày; tòa phúc thẩm trả hồ sơ năm 2014.",
-     "u": "https://cases.justia.com/federal/appellate-courts/ca9/11-35579/9125680990/0.pdf"
-    },
-    {
-     "t": "Năm 2018, tòa phúc thẩm giữ phán quyết có lợi cho nhà tù.",
-     "u": "https://cdn.ca9.uscourts.gov/datastore/memoranda/2018/09/21/16-35903.pdf"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 13 DAYS."
-  },
-  {
-   "n": 17,
-   "pilot": false,
-   "title": "The Prison Cell That Becomes an Oven",
-   "vi": "Buồng giam thành lò nung",
-   "stage": "Viết kịch bản",
-   "q": "Nóng tới mức nào thì thành hình phạt trái Hiến pháp?",
-   "axis": "Larry McCollum và Bernie Tiede.",
-   "opening": "In Texas, there's a number for how hot it can get in a county jail. It's eighty-five degrees. Above that, the jail is breaking the rules. Then a man is convicted, and he's put on a bus, and he goes through the gate of a state prison. It's the same man, in the same state, in the same month of July. The number doesn't come with him.\n\nInside, there isn't any air conditioning for most of them. The walls are concrete and brick, and they take in heat all day, and give it back all night. In some cells it has been over a hundred. People have died in there. For years, the argument in court has been about when a hot room stops being uncomfortable, and starts to be a sentence nobody gave.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-17-lo-nung/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:57 dự kiến, 1898 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-17-lo-nung/v1.0/kich-ban.md",
-   "todo": [
-    "C04, C07, C08: toàn bộ chuyện Larry McCollum viết theo hiểu biết. Phải mở hồ sơ McCollum v. Livingston để kiểm ngày, thân nhiệt, tội danh và tiền dàn xếp.",
-    "C25: lệnh năm 2029 mới thấy qua một trích đoạn của trang tin nhỏ. Phải tìm văn bản lệnh và tình trạng kháng cáo trước khi thu.",
-    "C01: giới hạn 65–85°F cho nhà tạm giam hạt, mở Texas Administrative Code để dẫn đúng điều.",
-    "C12, C20: chuyện chuồng lợn có làm mát (2013) và vụ Pack Unit (kiện 2014, dàn xếp 2018) viết theo hiểu biết, phải tìm nguồn báo chí và hồ sơ.",
-    "Bernie Tiede giết bà Marjorie Nugent năm 1996. Lời nêu tên bà và không biện hộ cho ông ta.",
-    "Phiên tòa tháng 3/2026 đã loại Tiede khỏi danh sách nguyên đơn; lời có nói điều này."
-   ],
-   "outline": [
-    "Tám mươi lăm độ",
-    "Larry McCollum",
-    "Bernie Tiede",
-    "Một đêm trong đó",
-    "Đếm người chết",
-    "Phán quyết",
-    "Cánh cổng"
-   ],
-   "topic": 24,
-   "facts": [
-    {
-     "t": "Tháng 3/2025, thẩm phán Pitman gọi cái nóng trong nhà tù Texas là rõ ràng trái Hiến pháp.",
-     "u": "https://www.corrections1.com/legal/extreme-heat-in-texas-prisons-is-plainly-unconstitutional-federal-judge-rules"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 85°F."
-  },
-  {
-   "n": 18,
-   "pilot": false,
-   "title": "The Prison Built by Its Own Prisoners",
-   "vi": "Nhà tù do chính tù nhân xây",
-   "stage": "Viết kịch bản",
-   "q": "Một trăm người đã xây nhà tù giam chính mình như thế nào, và vì sao họ không bỏ chạy?",
-   "axis": "Một trăm tù nhân do Elam Lynds đưa tới năm 1825. Chưa có tên ai trong số họ.",
-   "opening": "On the fourteenth of May, eighteen twenty-five, a boat put in on the east bank of the Hudson River, thirty miles above New York City. A hundred convicts got off. There was a hill there, and a quarry, and some trees. There was no prison. There wasn't a wall, or a cell, or a door. That was why they'd been brought.\n\nThey would build it themselves, out of the ground they were standing on, and then they'd be locked up in it. It took them more than three years. For most of the first one, there was hardly anything to stop a man from walking into the woods. They cut the stone. They carried it up the hill. They put bars in the doors.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-18-sing-sing/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:59 dự kiến, 1906 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-18-sing-sing/v1.0/kich-ban.md",
-   "todo": [
-    "C17, C19: số liệu 900 tù nhân, 30 lính canh và lời Lynds nói với hai người Pháp viết theo hiểu biết. Mở bản dịch Lieber 1833 để dẫn đúng trang.",
-    "C10: việc đánh roi và lệnh cấm về sau cần một nguồn lưu trữ bang New York.",
-    "Chưa có tên người nào trong 100 người đầu tiên. Lưu trữ bang New York có sổ nhập trại Auburn; tìm được một cái tên thì tập sẽ mạnh hơn hẳn.",
-    "Nguồn lệch nhau về chiều dài nhà giam (476 hoặc 487 feet) và ngày hoàn thành (tháng 10 hoặc 11/1828). Lời dùng 476 feet và \"mùa thu năm 1828\"."
-   ],
-   "outline": [
-    "Bãi đất ven sông",
-    "Viên đại úy",
-    "Không có tường",
-    "Đá",
-    "Những người khách",
-    "Ngược dòng sông",
-    "Còn lại gì"
-   ],
-   "topic": 25,
-   "facts": [
-    {
-     "t": "Lynds chọn 100 tù nhân từ Auburn; họ tới ngày 14/5/1825. Khu giam xong năm 1828.",
-     "u": "https://www.correctionhistory.org/html/chronicl/state/singsing/html/building.html"
-    },
-    {
-     "t": "Mỗi buồng sâu 7 feet, rộng 3 feet 3 inch.",
-     "u": "https://www.singsingprisonmuseum.org/history-of-sing-sing-prison.html"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 100 MEN."
-  },
-  {
-   "n": 19,
-   "pilot": false,
-   "title": "Why Japan's Prisons Are So Quiet",
-   "vi": "Vì sao nhà tù Nhật im lặng đến thế",
-   "stage": "Viết kịch bản",
-   "q": "Trật tự gần như tuyệt đối trong nhà tù Nhật phải trả giá bằng gì?",
-   "axis": "Akiko S. và những phụ nữ Human Rights Watch phỏng vấn.",
-   "opening": "A woman is sitting in a small room, facing a door. She isn't reading. She isn't asleep, because that isn't allowed yet. There's a calendar pinned to the door, and she looks at it. She has to ask before she can use the toilet. She sat like that for twenty-eight days. Out in the corridor, there was hardly a sound.\n\nPeople who visit prisons in Japan often come away talking about how calm they are. Nobody shouts. The floors shine. There are lines, and everyone is in them. It can look like something that the rest of the world ought to learn. She was part of how it was done. Somebody had decided that she'd broken a rule, and this was what came next.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-19-nhat-ban/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:52 dự kiến, 1892 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-19-nhat-ban/v1.0/kich-ban.md",
-   "todo": [
-    "Trục của tập dựa nhiều vào một báo cáo của Human Rights Watch. Cần thêm nguồn của Bộ Tư pháp Nhật và ít nhất một phóng sự độc lập để cân bằng.",
-    "Akiko S., Maki F., Kyoko M., Junko T., Kazuko C. là tên HRW dùng, có thể là bí danh. Báo cáo chỉ nói về phụ nữ; lời đã giới hạn đúng phạm vi khi dẫn họ.",
-    "C23: ngày luật có hiệu lực (1/6/2025) và nội dung chương trình mới viết theo hiểu biết, cần nguồn Bộ Tư pháp.",
-    "C25: việc gọi tù nhân kèm \"san\" viết theo hiểu biết, cần nguồn Bộ Tư pháp hoặc báo Nhật.",
-    "C13: nhận định về bạo lực giữa tù nhân thấp và tỷ lệ giam thấp là kiến thức chung, cần số liệu.",
-    "Tránh giọng coi đây là \"tính cách Nhật\". Lời chỉ nói về quy định và người chịu quy định."
-   ],
-   "outline": [
-    "Hai mươi tám ngày",
-    "Những quy định",
-    "Cuộc điều tra",
-    "Nó mua được gì",
-    "Nagoya",
-    "Già đi",
-    "Luật mới"
-   ],
-   "topic": 26,
-   "facts": [
-    {
-     "t": "Akiko S. kể 28 ngày biệt giam.",
-     "u": "https://www.hrw.org/report/2023/11/14/they-dont-treat-us-human-beings/abuse-imprisoned-women-japan"
-    },
-    {
-     "t": "Năm 2021, 20% phụ nữ vào tù từ 65 tuổi trở lên.",
-     "u": "https://www.hrw.org/report/2023/11/14/they-dont-treat-us-human-beings/abuse-imprisoned-women-japan"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 28 DAYS."
-  },
-  {
-   "n": 20,
-   "pilot": false,
-   "title": "Christmas Behind Bars: Convict No. 9653",
-   "vi": "Giáng sinh sau song sắt: Tù nhân số 9653",
-   "stage": "Viết kịch bản",
-   "q": "Ngày lễ khác ngày thường ở điểm nào với người ở lại trong tù?",
-   "axis": "Eugene Debs, tù nhân số 9653.",
-   "opening": "On Christmas Day, nineteen twenty-one, in the federal penitentiary at Atlanta, an old man took off a prison uniform with a number on it. The number was nine thousand six hundred fifty-three. The year before, more than nine hundred thousand people had voted for him to be president of the United States. He'd been in his cell when they counted.\n\nHis name was Eugene Debs. He was being let out. There were more than two thousand other men in that building, and they weren't. It was the one day of the year when each of them knew exactly what his family was doing. They had heard that he was leaving. When he got to the front walk, they did something that the rules didn't allow.",
-   "openingLabel": "Đoạn mở V1.0",
-   "script": "tap-20-giang-sinh-9653/v1.0/",
-   "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:54 dự kiến, 1893 từ",
-   "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-20-giang-sinh-9653/v1.0/kich-ban.md",
-   "todo": [
-    "Nguồn lệch nhau về ngày ra tù: 24/12 (American Heritage, bài CORE) hoặc 25/12/1921 (AJC, Spark, Bulwark, Salon). Lời dùng ngày 25. Tìm bản tin New York Times ngày 26/12/1921 để chốt.",
-    "Số phiếu lệch: 913.693 hoặc 919.799. Lời nói \"hơn chín trăm nghìn\".",
-    "C14, C23, C24, C25: chuyến đi Washington một mình, 5 đô la tiền ra trại, lời Harding và sách Walls and Bars viết theo hiểu biết, phải kiểm.",
-    "Đây là nhân vật chính trị. Lời nêu cả lý do người ta ủng hộ và lý do người ta phản đối việc thả ông, không đánh giá chủ nghĩa của ông.",
-    "Tập theo mùa: đăng trước Giáng sinh 2 đến 3 tuần."
-   ],
-   "outline": [
-    "Sáng Giáng sinh",
-    "Bài diễn văn",
-    "Atlanta",
-    "Tù nhân tranh cử tổng thống",
-    "Chuyến tàu một mình",
-    "Tháng Mười Hai",
-    "Lối đi",
-    "Những người ở lại"
-   ],
-   "topic": 28,
-   "facts": [
-    {
-     "t": "Hơn 2.000 tù nhân reo hò khi Debs rời nhà tù Atlanta.",
-     "u": "https://core.ac.uk/download/214111956.pdf"
-    },
-    {
-     "t": "Khoảng 913.000 tới 920.000 phiếu bầu tổng thống năm 1920.",
-     "u": "https://www.inquirer.com/politics/election/eugene-v-debs-presidential-campaign-prison-20230331.html"
-    }
-   ],
-   "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: No. 9653."
-  }
- ]
+  ]
 }

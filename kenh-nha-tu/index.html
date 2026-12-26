@@ -125,7 +125,7 @@ tbody th{white-space:nowrap;font-weight:650}
 </div>
 
 <div id="ban-giao" role="tabpanel" aria-labelledby="t-ban-giao" hidden>
-<section class="b"><h2>Hồ sơ bàn giao</h2><p class="lead" id="ds"></p><div id="done">Đang tải…</div></section>
+<section class="b"><h2>Hồ sơ bàn giao</h2><p class="lead" id="ds" role="status"></p><label for="handoff-status">Trạng thái</label> <select id="handoff-status" disabled><option value="">Tất cả trạng thái</option></select><div id="done">Đang tải…</div></section>
 </div>
 
 <div id="nhac-nen" role="tabpanel" aria-labelledby="t-nhac-nen" hidden>
@@ -171,16 +171,26 @@ Promise.all([get('du-lieu/de-tai.json'),get('du-lieu/ke-hoach.json'),vids]).then
 get('du-lieu/ke-hoach.json').then(p=>{const di=p.stages.indexOf('Đã bàn giao'),isDone=e=>p.stages.indexOf(e.stage)>=di;
  const card=e=>el('details',{id:'tap-'+e.n},el('summary',{},el('span',{className:'r',textContent:String(e.n).padStart(2,'0')}),el('span',{},el('b',{lang:'en',textContent:e.title}),el('small',{textContent:e.vi+(e.opener?' · tập mở đầu đề xuất':e.pilot?' · tập thử':'')})),el('span',{className:'st'+(e.stage===p.stages[0]?'':' on'),textContent:e.stage})),
   el('div',{className:'in'},e.script?el('p',{},el('a',{className:'btn',href:e.script,textContent:'Đọc kịch bản'}),'  '+(e.scriptNote||''),e.scriptSource?' · ':null,e.scriptSource?link(e.scriptSource,'Tệp Markdown'):null):null,h4('Câu hỏi trung tâm',el('p',{textContent:e.q})),e.axis?h4('Người thật làm trục câu chuyện',el('p',{textContent:e.axis})):null,e.opening?h4(e.openingLabel||'Đoạn mở nháp, khoảng 30 giây',el('blockquote',{lang:'en',textContent:e.opening})):null,e.outline?h4('Mạch câu chuyện',el('ol',{},...e.outline.map(t=>el('li',{textContent:t})))):null,h4('Dữ kiện đã có nguồn',el('ul',{},...e.facts.map(f=>el('li',{},f.t+' ',link(f.u,'Nguồn'))))),e.refs?h4('Video đã có về vụ này',el('ul',{},...e.refs.map(f=>el('li',{},link(f.u,f.t))))):null,h4('Hình dự kiến',el('p',{textContent:e.visuals})),h4('Việc còn lại',el('ul',{},...e.todo.map(t=>el('li',{textContent:t})))),e.package?el('p',{},link(e.package,e.packageLabel||'Tải gói bàn giao')):null));
- const w=p.episodes.filter(e=>!isDone(e)),d=p.episodes.filter(isDone);
+ const w=p.episodes.filter(e=>!isDone(e)),d=p.episodes.filter(e=>e.handoff?.zip||isDone(e));
  $('ps').textContent=w.length+' tập, '+w.filter(e=>e.script).length+' tập đã có kịch bản. Cập nhật '+dt(p.updated)+'.';
  $('eps').replaceChildren(...w.map(card));
- const ho=e=>{const h=e.handoff||{},btn=(u,t,c='',dl)=>u?el('a',Object.assign({className:'btn '+c,href:u,textContent:t},dl?{download:''}:{})):null,rows=[['Loại chủ đề',h.type],['Bản bàn giao',h.version&&h.version+' · '+dt(h.date)],['Tình trạng',h.status],['Thời lượng',h.duration&&h.duration+' dự kiến, '+num(h.words)+' từ'],['Kịch bản',h.cues&&h.chapters+' chương, '+h.cues+' cue, '+h.subs+' khối phụ đề Việt'],['Hình',h.shots&&h.shots+' cảnh, '+h.stills+' ảnh AI, '+h.videoSec+' giây video AI dự kiến'],['Điểm kịch bản',h.score&&h.score.replace('.',',')+'/10, Tèo tự chấm']].filter(r=>r[1]);
-  return el('article',{className:'ho',id:'tap-'+e.n},el('div',{className:'hd'},el('b',{textContent:'Tập '+String(e.n).padStart(2,'0')}),el('span',{className:'st on',textContent:e.stage})),el('div',{},el('h3',{lang:'en',textContent:e.title}),el('p',{textContent:e.vi})),h.summary?el('p',{textContent:h.summary}):null,
+ const handoffState=e=>e.stage==='Đã xuất bản'?e.stage:(e.handoff?.filterStatus||e.stage);
+ const ho=e=>{const h=e.handoff||{},btn=(u,t,c='',dl)=>u?el('a',Object.assign({className:'btn '+c,href:u,textContent:t},dl?{download:''}:{})):null,rows=[['Loại chủ đề',h.type],['Bản bàn giao',h.version&&h.version+' · '+dt(h.date)],['Tình trạng',h.status],['Thời lượng',h.duration&&h.duration+' dự kiến, '+num(h.words)+' từ'],['Kịch bản',h.cues&&h.chapters+' chương, '+h.cues+' cue, '+h.subs+' khối phụ đề Việt'],['Hình',h.visualNote||(h.shots&&h.shots+' cảnh, '+h.stills+' ảnh AI, '+h.videoSec+' giây video AI dự kiến')],['Điểm kịch bản',h.score&&h.score.replace('.',',')+'/10, Tèo tự chấm']].filter(r=>r[1]);
+  return el('article',{className:'ho',id:'tap-'+e.n},el('div',{className:'hd'},el('b',{textContent:'Tập '+String(e.n).padStart(2,'0')}),el('span',{className:'st on',textContent:handoffState(e)})),el('div',{},el('h3',{lang:'en',textContent:e.title}),el('p',{textContent:e.vi})),h.summary?el('p',{textContent:h.summary}):null,
    el('dl',{},...rows.flatMap(([a,b])=>[el('dt',{textContent:a}),el('dd',{textContent:b})])),
-   el('div',{className:'act'},btn(h.zip,'Tải hồ sơ bàn giao '+(h.version||'')+' (ZIP)','main',1),btn(e.script,'Đọc kịch bản'),btn(h.review,'Xem nhịp dựng'),btn(h.notes,'Đọc ghi chú bàn giao')),
+   el('div',{className:'act'},btn(h.zip,'Tải hồ sơ bàn giao '+(h.version||'')+' (ZIP)','main',1),btn(e.script,'Đọc kịch bản'),btn(h.reading,'Đọc lời Việt'),btn(h.review,'Xem nhịp dựng'),btn(h.notes,'Đọc ghi chú bàn giao')),
    h.contains?h4('Gói gồm',el('ul',{className:'pk'},...h.contains.map(t=>el('li',{textContent:t})))):null,h.partner?h4('Phần đối tác thực hiện',el('ol',{},...h.partner.map(t=>el('li',{textContent:t})))):null,h.open?h4('Còn mở',el('ul',{},...h.open.map(t=>el('li',{textContent:t})))):null)};
- $('ds').textContent=d.length+' tập đã khóa lời và đóng gói. Mỗi hồ sơ có đủ lời thu, kế hoạch hình, nhạc, phụ đề và nguồn.';
- $('done').replaceChildren(...(d.length?d.map(ho):[el('p',{className:'empty',textContent:'Chưa có tập nào bàn giao. Khi một tập khóa lời, kịch bản và gói ZIP sẽ nằm ở đây.'})]))}).catch(e=>fail('eps',e));
+ const filter=$('handoff-status');
+ const states=[...new Set(d.map(handoffState))].filter(Boolean);
+ for(const state of states)filter.append(el('option',{value:state,textContent:state}));
+ filter.disabled=states.length===0;
+ const renderHandoffs=()=>{
+  const visible=filter.value?d.filter(e=>handoffState(e)===filter.value):d;
+  $('ds').textContent=visible.length+' trên '+d.length+' hồ sơ.';
+  $('done').replaceChildren(...(visible.length?visible.map(ho):[el('p',{className:'empty',textContent:d.length?'Không có hồ sơ ở trạng thái đã chọn.':'Chưa có hồ sơ bàn giao.'})]));
+ };
+ filter.addEventListener('change',renderHandoffs);
+ renderHandoffs();}).catch(e=>fail('eps',e));
 Promise.all([get('../nhac-nen/catalog.json'),get('du-lieu/nhac-nen.json'),get('du-lieu/ke-hoach.json')]).then(([c,f,p])=>{
  const none={order:99,role:'Chưa gán vai trò',use:'Bài mới trong kho, chưa đánh giá cho kênh này.',cuts:{}};
  const l=c.tracks.map(t=>({...t,from:t.channel==='the-alien-trail'?'The Alien Trail':'The Masked Archivist',r:f.roles[t.code]||none})).sort((a,b)=>a.r.order-b.r.order);
