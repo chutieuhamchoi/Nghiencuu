@@ -1,15 +1,15 @@
 # Visual audit • planned
-Duration 1310.888 s • 96 shots
+Duration 1271.731 s • 210 shots
 | Type | Shots | Seconds | % | Target / cap |
 |---|---:|---:|---:|---:|
-| AI_VIDEO | 17 | 85 | 6.48 | ≤100 s |
-| AI_STILL | 58 | 1043.425 | 79.60 | flexible |
-| ARCHIVE | 2 | 26.885 | 2.05 | 10 |
-| GRAPHIC | 17 | 140.808 | 10.74 | 12 |
-| TEXT_BRAND | 2 | 14.77 | 1.13 | 3 |
-Clips 17 • timeline 85 s • logged 0 s • remaining plan 85 s • free 15 s
-PLANNED • 1310.888 s
+| AI_VIDEO | 19 | 95 | 7.47 | ≤100 s |
+| AI_STILL | 158 | 974.567 | 76.63 | flexible |
+| ARCHIVE | 0 | 0 | 0.00 | 10 |
+| GRAPHIC | 31 | 187.394 | 14.74 | 12 |
+| TEXT_BRAND | 2 | 14.77 | 1.16 | 3 |
+Clips 19 • timeline 95 s • logged 0 s • remaining plan 95 s • free 5 s
+PLANNED • 1271.731 s
 READY • 0 s
 FALLBACK • 0 s
-Input SHA256 • cc9acfbc70959223155f4de5049c523dab4c65b4346a5bedca1b19a23660b94e
+Input SHA256 • 27b3dda8ee8e0296ef8d10384b50363839bfd838d5e1b9d4ab07c7981ee723ee
 Manual review required for realism, prompt quality, rights and exception evidence.

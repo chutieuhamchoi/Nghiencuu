@@ -1,1477 +1,1719 @@
 1
-00:00:00,000 --> 00:00:04,282
-Bốn phút. Chuyến bay chỉ còn chừng đó.
+00:00:00,000 --> 00:00:02,200
+Mười một người thiệt mạng khi một
 
 2
-00:00:04,282 --> 00:00:09,691
-Nhân viên vô tuyến gõ giờ
-hạ cánh bằng mã Morse.
+00:00:02,200 --> 00:00:04,200
+chiếc máy bay chở khách của Anh
 
 3
-00:00:09,691 --> 00:00:12,283
-Rồi anh gõ thêm một từ.
+00:00:04,200 --> 00:00:06,462
+đâm vào một ngọn núi trên dãy Andes.
 
 4
-00:00:12,283 --> 00:00:16,678
-Người trực ở Santiago không hiểu từ đó.
+00:00:06,462 --> 00:00:08,750
+Năm mươi mốt năm sau, những nhà leo núi
 
 5
-00:00:16,678 --> 00:00:19,385
-Anh ta yêu cầu nhắc lại.
+00:00:08,750 --> 00:00:11,538
+tìm thấy mảnh vỡ cách sân bay 91 kilômét.
 
 6
-00:00:20,385 --> 00:00:22,662
-Vẫn từ đó phát lại. Hai lần.
+00:00:11,538 --> 00:00:14,200
+Với tốc độ tổ bay từng báo cáo,
 
 7
-00:00:22,662 --> 00:00:25,997
-To, rõ và rất nhanh. S, T, E, N, D, E, C.
+00:00:14,200 --> 00:00:18,000
+bay hết quãng đường ấy mất
+khoảng mười lăm phút.
 
 8
-00:00:25,997 --> 00:00:29,413
-Rồi im bặt. Máy bay không bao giờ hạ cánh.
+00:00:18,000 --> 00:00:20,100
+Vậy mà theo bức điện cuối cùng,
 
 9
-00:00:29,413 --> 00:00:34,863
-Đội tìm kiếm rà khắp dãy núi mà
-không thấy xác máy bay, không khói,
+00:00:20,100 --> 00:00:22,615
+chỉ bốn phút nữa họ sẽ hạ cánh.
 
 10
-00:00:34,863 --> 00:00:36,815
-không một mảnh kim loại.
+00:00:23,615 --> 00:00:25,923
+Bức điện ấy kết thúc bằng bảy chữ cái.
 
 11
-00:00:36,815 --> 00:00:43,000
-Làm sao một máy bay chở khách biến mất
-khi chỉ còn cách đường băng bốn phút?
+00:00:25,923 --> 00:00:29,154
+S. T. E. N. D. E. C.
 
 12
-00:00:44,500 --> 00:00:47,008
-Tôi là Người Lưu Trữ Đeo Mặt Nạ.
+00:00:29,154 --> 00:00:30,950
+Santiago yêu cầu nhắc lại.
 
 13
-00:00:47,008 --> 00:00:51,397
-Kênh này mở những hồ sơ có
-thật về Trái Đất và khoa học.
+00:00:30,950 --> 00:00:31,750
+STENDEC.
 
 14
-00:00:51,397 --> 00:00:52,808
-Cùng mở hồ sơ này.
+00:00:31,750 --> 00:00:32,600
+Thêm một lần nữa.
 
 15
-00:00:52,808 --> 00:00:59,190
-Điều đầu tiên bạn cần biết là
-điều phi hành đoàn không hề biết.
+00:00:32,600 --> 00:00:33,400
+STENDEC.
 
 16
-00:00:59,190 --> 00:01:02,634
-Họ không cách đường băng bốn phút.
+00:00:33,400 --> 00:00:34,231
+Rồi im lặng.
 
 17
-00:01:02,634 --> 00:01:10,435
-Khi bức điện phát đi, gần như chắc chắn
-máy bay vẫn ở phía bên kia dãy Andes.
+00:00:35,231 --> 00:00:38,000
+Rốt cuộc, họ nghĩ mình đang ở đâu?
 
 18
-00:01:10,435 --> 00:01:17,020
-Cách đường băng mà họ tưởng ngay
-bên dưới khoảng tám mươi cây số.
+00:00:38,000 --> 00:00:40,532
+Tôi là Người Lưu Trữ Đeo Mặt Nạ.
 
 19
-00:01:17,020 --> 00:01:21,885
-Dãy núi mà họ định bay
-qua vẫn còn ở phía trước.
+00:00:40,532 --> 00:00:43,222
+Kênh này mở những hồ sơ có thật về
 
 20
-00:01:23,085 --> 00:01:25,646
-Vậy hồ sơ này có hai bí ẩn.
+00:00:43,222 --> 00:00:44,884
+Trái Đất và khoa học.
 
 21
-00:01:25,646 --> 00:01:32,381
-Làm sao một phi hành đoàn dày dạn
-lại lạc xa đến thế mà không hay biết?
+00:00:44,884 --> 00:00:46,308
+Cùng mở hồ sơ này.
 
 22
-00:01:32,381 --> 00:01:38,737
-Và làm sao một ngọn núi giấu được
-cả chiếc máy bay suốt nửa thế kỷ,
+00:00:46,308 --> 00:00:49,099
+Người nhận bảy chữ cái ấy là một
 
 23
-00:01:38,737 --> 00:01:40,162
-rồi lại trả ra?
+00:00:49,099 --> 00:00:51,541
+điện báo viên của Không quân
 
 24
-00:01:41,662 --> 00:01:44,341
-Ngày 2 tháng 8 năm 1947. Buenos Aires.
+00:00:51,541 --> 00:00:54,332
+Chile. Ông kể tín hiệu truyền đi
 
 25
-00:01:44,341 --> 00:01:46,103
-Máy bay tên là Star Dust.
+00:00:54,332 --> 00:00:57,036
+rất nhanh, nhưng nghe to và rõ.
 
 26
-00:01:46,103 --> 00:01:51,321
-Nó dựa trên một mẫu máy bay ném bom
-thời chiến, được cải tạo để chở khách.
+00:00:57,036 --> 00:00:59,478
+Ông nhận điện lúc 17 giờ 41.
 
 27
-00:01:51,321 --> 00:01:53,506
-Trên máy bay có mười một người.
+00:00:59,478 --> 00:01:02,269
+Tổ bay báo giờ đến dự kiến là 17
 
 28
-00:01:53,506 --> 00:01:56,326
-Năm người phi hành đoàn. Sáu hành khách.
+00:01:02,269 --> 00:01:04,798
+giờ 45. Có một điều còn thiếu
 
 29
-00:01:56,326 --> 00:01:59,922
-Một trong số đó là người
-đưa thư của Hoàng gia Anh,
+00:01:04,798 --> 00:01:06,804
+trong bức điện cuối ấy.
 
 30
-00:01:59,922 --> 00:02:01,970
-mang theo giấy tờ ngoại giao.
+00:01:06,804 --> 00:01:08,462
+Vị trí của máy bay.
 
 31
-00:02:02,970 --> 00:02:08,585
-Cơ trưởng Reginald Cook là phi công
-chiến đấu từng được trao huân chương.
+00:01:09,462 --> 00:01:12,341
+Tám phút trước đó, ông đã nhận
 
 32
-00:02:08,585 --> 00:02:11,123
-Sĩ quan thứ hai của ông cũng vậy.
+00:01:12,341 --> 00:01:15,029
+đúng giờ đến ấy một lần rồi.
 
 33
-00:02:11,123 --> 00:02:12,969
-Họ không phải người mới.
+00:01:15,029 --> 00:01:18,292
+Nhưng lùi thêm một chút trong nhật
 
 34
-00:02:12,969 --> 00:02:17,738
-Họ cất cánh lúc một giờ bốn mươi
-sáu chiều và bay về phía tây.
+00:01:18,292 --> 00:01:21,267
+ký điện báo, chuyến bay này lại
 
 35
-00:02:17,738 --> 00:02:21,432
-Giữa họ và Santiago là
-dãy núi cao nhất châu Mỹ.
+00:01:21,267 --> 00:01:23,283
+hẹn đến vào giờ khác.
 
 36
-00:02:22,432 --> 00:02:27,691
-Nhưng trong báo cáo chính thức
-có một dòng bạn nên biết.
+00:01:23,283 --> 00:01:26,450
+Chỉ trong ba mươi ba phút, tổ bay
 
 37
-00:02:27,691 --> 00:02:33,420
-Đây là lần đầu Cook vượt dãy
-Andes với tư cách người chỉ huy.
+00:01:26,450 --> 00:01:28,658
+đã hai lần lùi giờ đến.
 
 38
-00:02:33,420 --> 00:02:36,519
-Và dự báo chiều hôm đó không tốt.
+00:01:28,658 --> 00:01:31,154
+Điều gì khiến họ chậm lại?
 
 39
-00:02:36,519 --> 00:02:38,679
-Trời quang tới Mendoza.
+00:01:32,654 --> 00:01:34,358
+Ngày 2 tháng 8 năm 1947.
 
 40
-00:02:38,679 --> 00:02:43,844
-Rồi trong các đèo núi, mây
-sát đất, bão tuyết, gió xóc.
+00:01:34,358 --> 00:01:36,701
+Buenos Aires. Máy bay tên là Star
 
 41
-00:02:43,844 --> 00:02:48,352
-Báo cáo ghi là không thích
-hợp để bay xuyên qua.
+00:01:36,701 --> 00:01:39,044
+Dust. Nó dựa trên một mẫu máy bay
 
 42
-00:02:48,352 --> 00:02:50,981
-Có những đường vòng dài hơn.
+00:01:39,044 --> 00:01:41,316
+ném bom thời chiến, được cải tạo
 
 43
-00:02:50,981 --> 00:02:54,740
-Ông chọn đường thẳng, bay lên trên đỉnh.
+00:01:41,316 --> 00:01:43,730
+để chở khách. Trên máy bay có mười
 
 44
-00:02:56,240 --> 00:03:03,075
-Ngồi phía trước cùng ông là cơ phó
-và nhân viên vô tuyến Dennis Harmer.
+00:01:43,730 --> 00:01:47,351
+một người. Năm người phi hành
+đoàn. Sáu hành khách.
 
 45
-00:03:03,075 --> 00:03:07,215
-Trong khoang khách là
-tiếp viên Iris Evans,
+00:01:47,351 --> 00:01:49,623
+Một trong số đó là người đưa thư
 
 46
-00:03:07,215 --> 00:03:11,451
-từng phục vụ trong Hải
-quân hồi chiến tranh.
+00:01:49,623 --> 00:01:51,966
+của Hoàng gia Anh, mang theo giấy
 
 47
-00:03:11,451 --> 00:03:18,479
-Và một hành khách, bà Marta Limpert,
-đã vượt cả Đại Tây Dương để tới đây.
+00:01:51,966 --> 00:01:52,962
+tờ ngoại giao.
 
 48
-00:03:18,479 --> 00:03:21,367
-Bà đổi máy bay ở Buenos Aires.
+00:01:52,962 --> 00:01:56,297
+Cơ trưởng Reginald Cook đã bay qua
 
 49
-00:03:21,367 --> 00:03:25,317
-Đây là chặng cuối. Vài tiếng nữa là xong.
+00:01:56,297 --> 00:01:59,534
+dãy Andes tám lần. Cả tám lần ông
 
 50
-00:03:26,517 --> 00:03:30,437
-Hãy nhìn khoang khách lâu hơn một chút,
+00:01:59,534 --> 00:02:01,496
+đều là phi công phụ.
 
 51
-00:03:30,437 --> 00:03:34,357
-vì ghế nào ở đó cũng có một câu chuyện.
+00:02:01,496 --> 00:02:04,635
+Hôm nay, lần đầu tiên trên chặng
 
 52
-00:03:34,357 --> 00:03:38,579
-Marta Limpert mang theo tro cốt của chồng.
+00:02:04,635 --> 00:02:07,774
+vượt núi này, ông là người quyết
 
 53
-00:03:38,579 --> 00:03:41,092
-Bà đang đưa ông về Chile.
+00:02:07,774 --> 00:02:11,109
+định cuối cùng. Còn cơ phó của ông
 
 54
-00:03:41,092 --> 00:03:48,330
-Gần đó là một thương nhân người
-Palestine, vừa đi thăm gia đình trở lại.
+00:02:11,109 --> 00:02:13,269
+chưa từng bay qua đây.
 
 55
-00:03:48,330 --> 00:03:52,049
-Ông mang theo một viên kim cương lớn.
+00:02:14,769 --> 00:02:17,307
+Hãng có ba đường vượt núi.
 
 56
-00:03:52,049 --> 00:03:56,979
-Ông đã nhờ khâu nó vào áo
-khoác để khỏi đánh mất.
+00:02:17,307 --> 00:02:20,235
+Hai đường phải vòng xa, một về
 
 57
-00:03:58,479 --> 00:04:00,183
-Còn chiếc máy bay?
+00:02:20,235 --> 00:02:22,773
+phía bắc, một về phía nam.
 
 58
-00:04:00,183 --> 00:04:04,443
-Hãy lấy một chiếc máy
-bay ném bom thời chiến.
+00:02:22,773 --> 00:02:26,092
+Đường ngắn nhất qua Mendoza, thẳng
 
 59
-00:04:04,443 --> 00:04:05,957
-Bỏ súng, bỏ bom.
+00:02:26,092 --> 00:02:28,727
+về phía những đỉnh núi cao.
 
 60
-00:04:05,957 --> 00:04:09,838
-Đặt một dãy ghế vào, sơn cái tên lên mũi.
+00:02:28,727 --> 00:02:31,655
+Đó là đường ghi trong kế hoạch
 
 61
-00:04:09,838 --> 00:04:11,163
-Nó là như thế.
+00:02:31,655 --> 00:02:34,778
+bay. Ở London, rồi một lần nữa ở
 
 62
-00:04:11,163 --> 00:04:18,168
-Nó ồn, nó lạnh, và nó làm được một việc
-mà phần lớn máy bay khách năm 1947
+00:02:34,778 --> 00:02:37,706
+Buenos Aires, Cook đã được dặn
 
 63
-00:04:18,168 --> 00:04:22,049
-không làm được. Nó bay cao hơn dãy Andes.
+00:02:37,706 --> 00:02:40,829
+không đi đường này khi thời tiết
 
 64
-00:04:22,049 --> 00:04:27,445
-Harmer, người phụ trách vô
-tuyến, đã vượt qua đó sáu lần.
+00:02:40,829 --> 00:02:44,148
+xấu. Ở các đèo, dự báo cho biết có
 
 65
-00:04:27,445 --> 00:04:31,710
-Với anh, đây là một ngày
-thứ Bảy bình thường.
+00:02:44,148 --> 00:02:47,077
+bão tuyết và mây thấp sát đất.
 
 66
-00:04:33,210 --> 00:04:36,336
-Thời tiết trên núi rất xấu. Mây dày.
+00:02:47,077 --> 00:02:50,071
+Trong khoang hành khách, tiếp viên
 
 67
-00:04:36,336 --> 00:04:38,507
-Cook cho máy bay lên cao.
+00:02:50,071 --> 00:02:52,889
+Iris Evans cũng lần đầu vượt dãy
 
 68
-00:04:38,507 --> 00:04:45,021
-Ở độ cao hơn bảy nghìn mét, ông sẽ ở
-trên các đỉnh núi và trên cả tầng mây.
+00:02:52,889 --> 00:02:55,795
+núi này. Cô mới vào nghề được vài
 
 69
-00:04:45,021 --> 00:04:47,539
-An toàn. Nhưng phải đánh đổi.
+00:02:55,795 --> 00:02:58,789
+tháng. Một nữ hành khách đang mang
 
 70
-00:04:47,539 --> 00:04:50,578
-Từ trên đó, ông không thấy mặt đất.
+00:02:58,789 --> 00:03:00,815
+tro cốt chồng về Chile.
 
 71
-00:04:50,578 --> 00:04:56,748
-Không sông, không thị trấn, không
-dãy núi nào cho biết mình đang ở đâu.
+00:03:00,815 --> 00:03:03,809
+Còn với một hành khách khác, Peter
 
 72
-00:04:57,748 --> 00:05:04,011
-Vậy khi không nhìn thấy gì,
-làm sao biết mình đang ở đâu?
+00:03:03,809 --> 00:03:06,539
+Young, những gì ta biết rõ nhất
 
 73
-00:05:04,011 --> 00:05:07,527
-Năm 1947, người ta dùng đồng hồ.
+00:03:06,539 --> 00:03:09,181
+lại đến từ gia đình ông, những
 
 74
-00:05:07,527 --> 00:05:11,702
-Biết tốc độ. Biết hướng bay. Rồi tính.
+00:03:09,181 --> 00:03:12,000
+người sau này đằng đẵng chờ tin.
 
 75
-00:05:11,702 --> 00:05:16,210
-Sau từng này phút, hẳn ta đã qua dãy núi.
+00:03:13,500 --> 00:03:16,334
+Một thành viên tổ bay là tiếng nói
 
 76
-00:05:17,710 --> 00:05:20,906
-Và phép tính đó đáng ra phải đúng.
+00:03:16,334 --> 00:03:18,584
+của chuyến bay với mặt đất.
 
 77
-00:05:20,906 --> 00:05:22,504
-Chỉ trừ một điều.
+00:03:18,584 --> 00:03:21,251
+Điện báo viên Harmer phải chuyển
 
 78
-00:05:22,504 --> 00:05:26,734
-Ở độ cao ấy, có thứ gì
-đó đang đẩy ngược lại.
+00:03:21,251 --> 00:03:24,002
+các báo cáo của chuyến bay về mặt
 
 79
-00:05:26,734 --> 00:05:31,434
-Hãy hình dung bạn đi ngược
-chiều trên băng chuyền.
+00:03:24,002 --> 00:03:26,586
+đất. Ông đã sáu lần bay qua dãy
 
 80
-00:05:31,434 --> 00:05:32,750
-Chân vẫn bước.
+00:03:26,586 --> 00:03:29,420
+Andes. Trong câu chuyện về bảy chữ
 
 81
-00:05:32,750 --> 00:05:35,382
-Bạn thấy như mình đang tiến.
+00:03:29,420 --> 00:03:32,254
+cái cuối cùng, chính lời kể từ đầu
 
 82
-00:05:35,382 --> 00:05:38,018
-Rồi bạn nhìn sang bức tường.
+00:03:32,254 --> 00:03:34,755
+dây của ông là phần còn thiếu.
 
 83
-00:05:39,518 --> 00:05:43,051
-Ngày nay ta gọi đó là dòng xiết trên cao.
+00:03:34,755 --> 00:03:37,422
+Người trực đài ở Santiago có thể
 
 84
-00:05:43,051 --> 00:05:49,429
-Một con sông không khí nằm cao hàng
-cây số, có thể chảy nhanh hơn gió bão.
+00:03:37,422 --> 00:03:40,173
+kể cho điều tra viên mình đã nghe
 
 85
-00:05:49,429 --> 00:05:52,359
-Giờ hãng bay nào cũng tính tới nó.
+00:03:40,173 --> 00:03:44,423
+gì. Harmer chẳng bao giờ có dịp
+nói mình đã gửi gì.
 
 86
-00:05:52,359 --> 00:05:55,978
-Năm 1947, ít máy bay bay đủ cao để gặp nó,
+00:03:45,923 --> 00:03:48,651
+Mọi mốc giờ trong báo cáo đều là
 
 87
-00:05:55,978 --> 00:05:59,770
-và phi hành đoàn dân
-dụng biết rất ít về nó.
+00:03:48,651 --> 00:03:51,464
+giờ GMT. Ở Santiago, đồng hồ chậm
 
 88
-00:05:59,770 --> 00:06:06,406
-Theo một ước tính, Star Dust đang bay
-thẳng vào luồng gió khoảng một trăm sáu
+00:03:51,464 --> 00:03:54,277
+hơn vài tiếng. Theo giờ GMT, Star
 
 89
-00:06:06,406 --> 00:06:08,133
-mươi cây số một giờ.
+00:03:54,277 --> 00:03:57,005
+Dust rời Buenos Aires lúc 13 giờ
 
 90
-00:06:09,333 --> 00:06:11,398
-Ta thử lấy vài con số tròn.
+00:03:57,005 --> 00:03:59,904
+46. Theo kế hoạch, chỉ riêng chặng
 
 91
-00:06:11,398 --> 00:06:17,288
-Giả sử máy bay của bạn bay ba trăm cây
-số một giờ, và bạn còn ba trăm cây số.
+00:03:59,904 --> 00:04:02,803
+tới Mendoza đã mất ba giờ mười hai
 
 92
-00:06:17,288 --> 00:06:18,971
-Một tiếng, đúng không?
+00:04:02,803 --> 00:04:05,446
+phút. Từ đó qua một trong những
 
 93
-00:06:18,971 --> 00:06:24,173
-Giờ cho cơn gió một trăm năm mươi
-cây số một giờ thổi ngược vào mũi.
+00:04:05,446 --> 00:04:08,259
+vùng núi cao nhất thế giới để tới
 
 94
-00:06:24,173 --> 00:06:29,757
-Trong một tiếng ấy bạn chỉ đi được
-một trăm năm mươi cây số trên mặt đất.
+00:04:08,259 --> 00:04:12,692
+Santiago, thời gian dự kiến chỉ
+còn ba mươi ba phút.
 
 95
-00:06:29,757 --> 00:06:31,516
-Đồng hồ bảo bạn đã tới.
+00:04:14,692 --> 00:04:17,767
+Lúc 15 giờ 07, tổ bay báo vị trí,
 
 96
-00:06:31,516 --> 00:06:33,734
-Bạn mới đi được đúng một nửa.
+00:04:17,767 --> 00:04:20,749
+độ cao mười nghìn feet và giờ dự
 
 97
-00:06:33,734 --> 00:06:37,487
-Và trong buồng lái, chẳng
-có gì báo cho bạn biết.
+00:04:20,749 --> 00:04:23,637
+kiến đến Santiago là 17 giờ 30.
 
 98
-00:06:39,487 --> 00:06:43,697
-Ta nói vậy với chút chắc
-chắn, vì nhiều năm sau,
+00:04:23,637 --> 00:04:26,525
+Đúng 16 giờ, họ báo vị trí mới.
 
 99
-00:06:43,697 --> 00:06:47,381
-các điều tra viên đã làm một việc rất hay.
+00:04:26,525 --> 00:04:29,507
+Độ cao vẫn vậy. Giờ đến vẫn vậy.
 
 100
-00:06:47,381 --> 00:06:53,609
-Họ tìm lại bản đồ thời tiết của tuần
-ấy năm 1947 rồi dựng lại bầu trời.
+00:04:29,507 --> 00:04:34,538
+Gần một tiếng trôi qua, con số
+cuối cùng ấy không đổi.
 
 101
-00:06:53,609 --> 00:06:56,854
-Áp suất, nhiệt độ, toàn bộ hình thái.
+00:04:34,538 --> 00:04:37,612
+Đến bức điện lúc 17 giờ, máy bay
 
 102
-00:06:56,854 --> 00:07:02,643
-Mọi điều kiện đều khớp với một dòng
-tia, cắt ngang đúng đường bay.
+00:04:37,612 --> 00:04:40,878
+đã lên hai mươi nghìn feet và đang
 
 103
-00:07:02,643 --> 00:07:09,221
-Cơn gió mà không ai trên máy bay biết
-tới hóa ra vẫn nằm trong đống giấy tờ
+00:04:40,878 --> 00:04:44,144
+lấy độ cao tới hai mươi bốn nghìn.
 
 104
-00:07:09,221 --> 00:07:09,487
-ấy.
+00:04:44,144 --> 00:04:47,410
+Giờ đến lùi mười ba phút, thành 17
 
 105
-00:07:10,987 --> 00:07:14,334
-Giờ tới con số làm tôi khựng lại.
+00:04:47,410 --> 00:04:50,292
+giờ 43. Đây là dòng cuối trong
 
 106
-00:07:14,334 --> 00:07:16,058
-Họ đâu có bay mò.
+00:04:50,292 --> 00:04:53,078
+chuỗi điện báo có ghi tọa độ.
 
 107
-00:07:16,058 --> 00:07:19,811
-Họ được đưa dự báo gió trong các đèo.
+00:04:53,078 --> 00:04:55,769
+Sau đó còn hai bức điện nữa.
 
 108
-00:07:19,811 --> 00:07:22,448
-Ba mươi ba hải lý một giờ.
+00:04:57,269 --> 00:05:00,342
+Lúc 17 giờ 33, giờ đến mới là 17
 
 109
-00:07:22,448 --> 00:07:25,593
-Khoảng sáu mươi cây số một giờ.
+00:05:00,342 --> 00:05:03,319
+giờ 45. Giờ đến ban đầu đã trôi
 
 110
-00:07:25,593 --> 00:07:27,520
-Bạn sẽ tính tới nó.
+00:05:03,319 --> 00:05:06,489
+qua. Lúc 17 giờ 41, họ lại báo 17
 
 111
-00:07:27,520 --> 00:07:32,085
-Bạn cộng thêm vài phút
-và thấy mình cẩn thận.
+00:05:06,489 --> 00:05:09,755
+giờ 45. Trong báo cáo, bên cạnh cả
 
 112
-00:07:32,085 --> 00:07:36,650
-Gió thật trên ấy có lẽ
-gần một trăm sáu mươi.
+00:05:09,755 --> 00:05:13,885
+hai lần báo giờ ấy đều không có
+tọa độ mới.
 
 113
-00:07:36,650 --> 00:07:43,756
-Nếu họ tính theo cơn gió được báo,
-thì họ mới tính khoảng một phần ba.
+00:05:15,885 --> 00:05:18,935
+Đó là khoảng trống trong hồ sơ.
 
 114
-00:07:45,756 --> 00:07:49,143
-Hãy thử làm hoa tiêu trong chốc lát.
+00:05:18,935 --> 00:05:21,985
+Ta biết vị trí tổ bay thông báo
 
 115
-00:07:49,143 --> 00:07:53,565
-Đồng hồ báo máy bay bay
-với tốc độ bình thường.
+00:05:21,985 --> 00:05:25,232
+lúc 17 giờ. Ta biết họ dự kiến có
 
 116
-00:07:53,565 --> 00:07:55,447
-Động cơ nghe vẫn ổn.
+00:05:25,232 --> 00:05:27,594
+mặt ở đâu lúc 17 giờ 45.
 
 117
-00:07:55,447 --> 00:07:59,211
-Giờ giấc cho biết dãy núi đã ở phía sau.
+00:05:27,594 --> 00:05:30,546
+Nhưng lúc 17 giờ 41, họ đang ở
 
 118
-00:07:59,211 --> 00:08:01,751
-Quanh bạn chỉ có màu trắng.
+00:05:30,546 --> 00:05:33,793
+đâu? Muốn trả lời, trước hết phải
 
 119
-00:08:01,751 --> 00:08:05,141
-Bạn bắt đầu hạ độ cao, hay chờ thêm?
+00:05:33,793 --> 00:05:35,269
+tìm ra máy bay.
 
 120
-00:08:07,141 --> 00:08:08,824
-Và đây là cái bẫy.
+00:05:35,269 --> 00:05:38,017
+Đây là một cách giải thích người
 
 121
-00:08:08,824 --> 00:08:12,378
-Trên bảng đồng hồ ấy không có gì hỏng.
+00:05:38,017 --> 00:05:40,335
+ta từng đưa ra cho STENDEC.
 
 122
-00:08:12,378 --> 00:08:14,716
-Kim tốc độ đang nói thật.
+00:05:40,335 --> 00:05:42,997
+Đảo vị trí các chữ cái, ta được
 
 123
-00:08:14,716 --> 00:08:19,673
-Nó đo xem không khí lướt
-qua máy bay nhanh bao nhiêu.
+00:05:42,997 --> 00:05:45,401
+DESCENT, nghĩa là hạ độ cao.
 
 124
-00:08:19,673 --> 00:08:26,220
-Nó không thể cho bạn biết chính khối
-không khí ấy đang chạy ngược lại.
+00:05:45,401 --> 00:05:48,235
+Vừa đủ cả bảy chữ. Mà máy bay còn
 
 125
-00:08:26,220 --> 00:08:30,896
-Nên đồng hồ trông càng ổn,
-bạn lại càng chắc chắn.
+00:05:48,235 --> 00:05:51,069
+bốn phút nữa tới nơi thì hẳn đang
 
 126
-00:08:30,896 --> 00:08:33,421
-Họ không có con số nào sai.
+00:05:51,069 --> 00:05:53,988
+hạ độ cao. Nhưng lỡ tay gõ nhầm có
 
 127
-00:08:33,421 --> 00:08:35,295
-Họ thiếu một con số.
+00:05:53,988 --> 00:05:56,392
+thể giải thích được một lần.
 
 128
-00:08:36,795 --> 00:08:39,711
-Năm giờ bốn mươi mốt, bức điện phát đi.
+00:05:56,392 --> 00:05:59,226
+Vì sao cả hai lần sau, bảy chữ ấy
 
 129
-00:08:39,711 --> 00:08:42,178
-Hạ cánh lúc năm giờ bốn mươi lăm.
+00:05:59,226 --> 00:06:01,115
+vẫn về đúng thứ tự cũ?
 
 130
-00:08:42,178 --> 00:08:45,617
-Nhiều khả năng khi đó họ
-đã bắt đầu hạ độ cao.
+00:06:03,115 --> 00:06:06,032
+17 giờ 45 trôi qua. Đài kiểm soát
 
 131
-00:08:45,617 --> 00:08:46,663
-Vào trong mây.
+00:06:06,032 --> 00:06:08,772
+vẫn chưa liên lạc được với Star
 
 132
-00:08:46,663 --> 00:08:50,180
-Còn ngọn núi không ở phía
-sau, mà ở phía trước.
+00:06:08,772 --> 00:06:11,689
+Dust. Những cuộc gọi đi đều không
 
 133
-00:08:52,180 --> 00:08:54,512
-Lúc ấy họ nhìn thấy gì?
+00:06:11,689 --> 00:06:14,694
+có hồi âm. Ngay dưới bức điện cuối
 
 134
-00:08:54,512 --> 00:08:58,365
-Có lẽ chẳng thấy gì cả. Mây màu trắng.
+00:06:14,694 --> 00:06:17,345
+cùng ấy, hồ sơ chuyến bay khép
 
 135
-00:08:58,365 --> 00:09:00,494
-Tuyết cũng màu trắng.
+00:06:17,345 --> 00:06:19,731
+lại. Cuộc tìm kiếm bắt đầu.
 
 136
-00:09:00,494 --> 00:09:05,259
-Khi bạn ở trong thứ này
-và lao về phía thứ kia,
+00:06:21,731 --> 00:06:24,875
+Phi công Frank Taylor từ Anh sang
 
 137
-00:09:05,259 --> 00:09:08,402
-giữa chúng không có đường ranh.
+00:06:24,875 --> 00:06:28,019
+hỗ trợ. Nhiều năm sau, ông vẫn kể
 
 138
-00:09:08,402 --> 00:09:14,384
-Họ đang chờ chui ra khỏi đáy
-mây và thấy ánh đèn thành phố.
+00:06:28,019 --> 00:06:30,020
+được đường họ đã bay.
 
 139
-00:09:14,384 --> 00:09:18,949
-Phía sau, có thể ai đó
-đang gấp lại tấm chăn.
+00:06:30,020 --> 00:06:32,211
+Qua lại trên đèo chính.
 
 140
-00:09:20,949 --> 00:09:23,348
-Cuộc tìm kiếm bắt đầu ngay.
+00:06:32,211 --> 00:06:35,164
+Lên phía bắc về hướng San Juan.
 
 141
-00:09:23,348 --> 00:09:26,814
-Các đội từ Chile. Các đội từ Argentina.
+00:06:35,164 --> 00:06:37,355
+Rồi lại xuống phía nam.
 
 142
-00:09:26,814 --> 00:09:28,947
-Phi công của chính hãng.
+00:06:37,355 --> 00:06:42,500
+Chỉ riêng một chuyến tìm kiếm đã
+kéo dài hơn chín giờ.
 
 143
-00:09:28,947 --> 00:09:35,079
-Ông Don Bennett, người đứng đầu
-hãng, đích thân đi tìm suốt năm ngày.
+00:06:44,000 --> 00:06:47,037
+Giữa nền tuyết ấy, thứ gì có thể
 
 144
-00:09:35,079 --> 00:09:36,501
-Nhưng tìm ở đâu?
+00:06:47,037 --> 00:06:50,169
+đập vào mắt? Một dải kim loại bắt
 
 145
-00:09:36,501 --> 00:09:38,900
-Họ nói đã gần tới Santiago.
+00:06:50,169 --> 00:06:53,111
+nắng. Một cánh máy bay sẫm màu.
 
 146
-00:09:38,900 --> 00:09:41,744
-Vậy người ta tìm quanh Santiago.
+00:06:53,111 --> 00:06:56,338
+Một đường thẳng giữa những vách đá
 
 147
-00:09:41,744 --> 00:09:46,721
-Và trên mọi sườn núi dọc đường
-bay, họ chỉ thấy một thứ.
+00:06:56,338 --> 00:06:59,375
+lởm chởm. Taylor và đồng đội trở
 
 148
-00:09:46,721 --> 00:09:47,257
-Tuyết.
+00:06:59,375 --> 00:07:02,507
+về mà chẳng tìm được mảnh vỡ nào.
 
 149
-00:09:48,457 --> 00:09:53,762
-Trong số người đi tìm có một
-phi công cũ tên Frank Taylor.
+00:07:02,507 --> 00:07:07,538
+Nửa thế kỷ sau, ông nói với mình
+đó vẫn là một bí ẩn.
 
 150
-00:09:53,762 --> 00:09:59,799
-Ông từ Anh sang và bay hơn chín
-tiếng, qua lại trên con đèo chính,
+00:07:09,038 --> 00:07:11,909
+Báo cáo điều tra của Anh đề tháng
 
 151
-00:09:59,799 --> 00:10:03,183
-rồi lên phía bắc, rồi xuống phía nam.
+00:07:11,909 --> 00:07:14,519
+Mười Hai năm 1947. Họ kiểm tra
 
 152
-00:10:03,183 --> 00:10:05,652
-Hãy hình dung công việc đó.
+00:07:14,519 --> 00:07:17,477
+được giấy phép tổ bay, lượng nhiên
 
 153
-00:10:05,652 --> 00:10:09,219
-Bóng nào cũng có thể là một chiếc cánh.
+00:07:17,477 --> 00:07:20,174
+liệu và ôxy. Họ có thể kết luận
 
 154
-00:10:09,219 --> 00:10:13,061
-Mảng đá sẫm nào cũng làm tim bạn thót lại.
+00:07:20,174 --> 00:07:23,045
+rằng trong lần đầu chỉ huy chuyến
 
 155
-00:10:13,061 --> 00:10:15,073
-Ông không tìm thấy gì.
+00:07:23,045 --> 00:07:25,829
+bay qua Andes, với thời tiết ấy,
 
 156
-00:10:15,073 --> 00:10:18,919
-Và chuyện ấy ám ông suốt năm mươi năm sau.
+00:07:25,829 --> 00:07:28,613
+Cook không nên chọn đường thẳng.
 
 157
-00:10:20,419 --> 00:10:24,893
-Bốn tháng rưỡi sau, báo cáo
-chính thức được công bố.
+00:07:28,613 --> 00:07:31,484
+Điều họ không làm được là xem xét
 
 158
-00:10:24,893 --> 00:10:28,334
-Chỉ vài trang đánh máy. Bằng lái hợp lệ.
+00:07:31,484 --> 00:07:34,181
+dù chỉ một bộ phận của máy bay.
 
 159
-00:10:28,334 --> 00:10:31,431
-Nhiên liệu đủ. Oxy kiểm tra hai lần.
+00:07:34,181 --> 00:07:36,269
+Nguyên nhân vẫn chưa rõ.
 
 160
-00:10:31,431 --> 00:10:33,238
-Rồi tới lời phán xét.
+00:07:38,269 --> 00:07:40,959
+Trên máy bay có một người đưa thư
 
 161
-00:10:33,238 --> 00:10:37,282
-Trong thời tiết ấy, ở
-lần đầu chỉ huy vượt núi,
+00:07:40,959 --> 00:07:43,731
+của Hoàng gia Anh. Chừng ấy đủ làm
 
 162
-00:10:37,282 --> 00:10:40,809
-cơ trưởng lẽ ra không nên đi đường thẳng.
+00:07:43,731 --> 00:07:46,177
+dấy lên lời đồn về số công văn
 
 163
-00:10:40,809 --> 00:10:43,562
-Còn chuyện gì thật sự đã xảy ra,
+00:07:46,177 --> 00:07:48,215
+ngoại giao ông mang theo.
 
 164
-00:10:43,562 --> 00:10:47,864
-chánh thanh tra viết rằng
-nguyên nhân vẫn chưa rõ.
+00:07:48,215 --> 00:07:50,661
+Có ai cố tình làm máy bay rơi?
 
 165
-00:10:47,864 --> 00:10:50,273
-Gia đình ông chỉ có từng ấy.
+00:07:50,661 --> 00:07:53,025
+STENDEC có phải lời cảnh báo?
 
 166
-00:10:50,273 --> 00:10:52,768
-Không máy bay. Không thi thể.
+00:07:53,025 --> 00:07:55,797
+Trong báo cáo, chẳng có gì nối bảy
 
 167
-00:10:52,768 --> 00:10:55,957
-Và một câu về điều lẽ ra ông nên làm.
+00:07:55,797 --> 00:07:57,835
+chữ ấy với người đưa thư.
 
 168
-00:10:57,957 --> 00:11:02,900
-Không có xác máy bay, người
-ta tự lấp vào khoảng trống.
+00:07:57,835 --> 00:08:00,607
+Muốn kiểm tra giả thuyết về một vụ
 
 169
-00:11:02,900 --> 00:11:03,708
-Phá hoại.
+00:08:00,607 --> 00:08:03,297
+nổ, điều tra viên cần thứ họ chưa
 
 170
-00:11:03,708 --> 00:11:07,213
-Một quả bom, để hủy giấy tờ ngoại giao.
+00:08:03,297 --> 00:08:05,500
+có. Bản đồ phân bố mảnh vỡ.
 
 171
-00:11:07,213 --> 00:11:08,830
-Về sau là đĩa bay.
+00:08:07,000 --> 00:08:10,039
+Với gia đình Peter Young, còn có
 
 172
-00:11:08,830 --> 00:11:11,526
-Và ai cũng quay lại với từ ấy.
+00:08:10,039 --> 00:08:13,268
+một khả năng khác. Nếu chưa ai tìm
 
 173
-00:11:11,526 --> 00:11:15,034
-Nếu đó là lời cuối, anh ta định nói gì?
+00:08:13,268 --> 00:08:16,117
+thấy xác máy bay, làm sao biết
 
 174
-00:11:16,034 --> 00:11:17,898
-Rồi mọi chuyện tệ hơn.
+00:08:16,117 --> 00:08:19,061
+chắc ông đã chết? Sau này, cháu
 
 175
-00:11:17,898 --> 00:11:22,051
-Sáu tháng sau, cũng hãng
-ấy mất thêm một máy bay.
+00:08:19,061 --> 00:08:22,195
+gái Peter kể với đoàn làm phim về
 
 176
-00:11:22,051 --> 00:11:24,594
-Chiếc Star Tiger, gần Bermuda.
+00:08:22,195 --> 00:08:25,044
+những năm tháng mẹ ông chờ tin
 
 177
-00:11:24,594 --> 00:11:27,137
-Một năm sau nữa là Star Ariel.
+00:08:25,044 --> 00:08:30,077
+con. Đến cuối đời, bà vẫn tin con
+trai mình còn sống.
 
 178
-00:11:27,137 --> 00:11:29,086
-Cả hai ở Đại Tây Dương.
+00:08:32,577 --> 00:08:35,617
+Theo lời người cháu, quãng chờ đợi
 
 179
-00:11:29,086 --> 00:11:31,290
-Chưa bao giờ tìm thấy xác.
+00:08:35,617 --> 00:08:38,031
+ấy kéo dài khoảng mười năm.
 
 180
-00:11:31,290 --> 00:11:35,613
-Ba chiếc máy bay của một
-hãng nhỏ, cứ thế biến mất.
+00:08:38,031 --> 00:08:41,071
+Suốt từng ấy năm, tin cuối cùng về
 
 181
-00:11:35,613 --> 00:11:39,512
-Bạn hiểu vì sao người ta
-thôi tin vào vận rủi.
+00:08:41,071 --> 00:08:43,753
+chuyến đi của Peter vẫn chỉ có
 
 182
-00:11:39,512 --> 00:11:45,111
-Có tờ tạp chí về đĩa bay còn lấy
-tên từ chính cái từ cuối cùng ấy.
+00:08:43,753 --> 00:08:46,793
+vậy. Một bức điện từ chiếc máy bay
 
 183
-00:11:46,611 --> 00:11:51,149
-Với các gia đình, chuyện này
-còn tệ hơn một vụ rơi máy bay.
+00:08:46,793 --> 00:08:49,654
+đáng lẽ bốn phút nữa sẽ tới nơi.
 
 184
-00:11:51,149 --> 00:11:53,225
-Một vụ rơi thì có địa điểm.
+00:08:52,154 --> 00:08:54,720
+Năm 1998, trên núi Tupungato, hai
 
 185
-00:11:53,225 --> 00:11:55,148
-Chuyện này chỉ có một từ.
+00:08:54,720 --> 00:08:57,209
+nhà leo núi phát hiện một thứ lẽ
 
 186
-00:11:55,148 --> 00:12:00,609
-Suốt năm mươi năm, nếu bạn từng yêu
-thương một trong mười một người đó,
+00:08:57,209 --> 00:08:59,698
+ra chẳng thể nằm trên sông băng.
 
 187
-00:12:00,609 --> 00:12:04,611
-bạn có bảy chữ cái mà không
-ai đọc nổi cho bạn nghe.
+00:08:59,698 --> 00:09:02,187
+Một động cơ máy bay Rolls-Royce.
 
 188
-00:12:06,111 --> 00:12:08,943
-Một hành khách tên là Peter Young.
+00:09:02,187 --> 00:09:04,287
+Ngọn núi nằm trên biên giới
 
 189
-00:12:08,943 --> 00:12:13,191
-Cháu gái ông còn nhớ bà
-nội mình, tức mẹ của Peter.
+00:09:04,287 --> 00:09:06,776
+Argentina và Chile. Lần đầu tiên
 
 190
-00:12:13,191 --> 00:12:15,523
-Bà sống thêm chừng mười năm.
+00:09:06,776 --> 00:09:09,187
+kể từ năm 1947, những người tìm
 
 191
-00:12:15,523 --> 00:12:19,771
-Và tới ngày mất, bà vẫn
-tin con trai mình còn sống.
+00:09:09,187 --> 00:09:11,753
+kiếm đã có một điểm cụ thể để bắt
 
 192
-00:12:19,771 --> 00:12:22,852
-Ở đâu đó ngoài kia. Có thể bị thương.
+00:09:11,753 --> 00:09:13,385
+đầu lần theo dấu vết.
 
 193
-00:12:22,852 --> 00:12:24,018
-Có thể bị lạc.
+00:09:15,385 --> 00:09:20,203
+Năm 2000, quân đội Argentina tổ
+chức đoàn thám hiểm.
 
 194
-00:12:24,018 --> 00:12:27,683
-Không ai dám chắc để
-bảo bà rằng không phải.
+00:09:20,203 --> 00:09:23,075
+Họ mang theo một trăm con la để
 
 195
-00:12:27,683 --> 00:12:31,181
-Một chiếc máy bay mất tích là như vậy đấy.
+00:09:23,075 --> 00:09:26,225
+chở đồ tiếp tế khi hết đường ô tô.
 
 196
-00:12:31,181 --> 00:12:34,265
-Nó không bao giờ cho ta thôi chờ đợi.
+00:09:26,225 --> 00:09:29,375
+Họ vượt những dòng sông lạnh buốt.
 
 197
-00:12:36,765 --> 00:12:38,414
-Năm mươi năm trôi qua.
+00:09:29,375 --> 00:09:32,062
+Có chỗ họ phải mở lối đi mới.
 
 198
-00:12:38,414 --> 00:12:42,312
-Rồi năm 1998, hai nhà leo
-núi đang ở trên Tupungato,
-
-199
-00:12:42,312 --> 00:12:45,011
-một đỉnh núi khổng lồ sát biên giới.
-
-200
-00:12:45,011 --> 00:12:50,634
-Ở độ cao khoảng bốn nghìn sáu trăm mét,
-họ thấy một vật sẫm màu trong băng.
-
-201
-00:12:50,634 --> 00:12:51,983
-Đó là một động cơ.
-
-202
-00:12:51,983 --> 00:12:53,782
-Loại Rolls-Royce Merlin.
-
-203
-00:12:53,782 --> 00:12:56,031
-Quanh nó là kim loại xoắn vặn.
-
-204
-00:12:56,031 --> 00:12:57,534
-Và vài mảnh quần áo.
-
-205
-00:12:59,034 --> 00:13:02,146
-Tới được đó lại là chuyện khác.
-
-206
-00:13:02,146 --> 00:13:07,165
-Đầu năm 2000, quân đội
-Argentina tổ chức một đoàn.
-
-207
-00:13:07,165 --> 00:13:10,879
-Một trăm người lính. Một trăm con la.
-
-208
-00:13:10,879 --> 00:13:15,798
-Đường xe hết khi còn cách
-khoảng tám mươi cây số.
-
-209
-00:13:15,798 --> 00:13:20,616
-Sau đó là những con sông
-nước băng không có cầu,
-
-210
-00:13:20,616 --> 00:13:25,635
-và những lối đi hẹp tới
-mức phải mở rộng bằng tay.
-
-211
-00:13:25,635 --> 00:13:27,743
+00:09:32,062 --> 00:09:34,008
 Vài con la bị thương.
 
+199
+00:09:34,008 --> 00:09:36,973
+Sang ngày thứ tư, ngay cả đàn la
+
+200
+00:09:36,973 --> 00:09:39,408
+cũng phải ở lại. Đoàn tiếp tục đi
+
+201
+00:09:39,408 --> 00:09:40,308
+bộ.
+
+202
+00:09:41,808 --> 00:09:44,768
+Khi tới khu vực tìm kiếm, lượng
+
+203
+00:09:44,768 --> 00:09:47,728
+tiếp tế chỉ còn đủ cho đoàn làm
+
+204
+00:09:47,728 --> 00:09:49,733
+việc khoảng hai ngày.
+
+205
+00:09:49,733 --> 00:09:52,980
+Điều tra viên tai nạn Carlos Bauza
+
+206
+00:09:52,980 --> 00:09:55,940
+cho mọi người tản ra trên băng.
+
+207
+00:09:55,940 --> 00:09:59,091
+Hai tiếng trôi qua. Rồi một người
+
+208
+00:09:59,091 --> 00:10:02,338
+chỉ về phía vệt trắng bên cạnh một
+
+209
+00:10:02,338 --> 00:10:06,731
+tảng đá đỏ. Có lẽ đó là một mảnh
+thân máy bay.
+
+210
+00:10:08,231 --> 00:10:11,132
+Cuối cùng Bauza đã có thể bắt tay
+
+211
+00:10:11,132 --> 00:10:13,945
+vào vẽ tấm bản đồ mà những người
+
 212
-00:13:27,743 --> 00:13:31,557
-Tới ngày thứ ba, la không đi được nữa.
+00:10:13,945 --> 00:10:16,319
+điều tra đầu tiên từng cần.
 
 213
-00:13:31,557 --> 00:13:34,572
-Vậy là người đi tiếp một mình.
+00:10:16,319 --> 00:10:19,132
+Ông dùng GPS ghi vị trí từng vật
 
 214
-00:13:36,072 --> 00:13:42,286
-Sau năm ngày, họ đứng trên sông
-băng, cao hơn bốn nghìn mét.
+00:10:19,132 --> 00:10:21,945
+tìm thấy. Một mảnh kim loại biến
 
 215
-00:13:42,286 --> 00:13:44,253
-Trời dưới không độ.
+00:10:21,945 --> 00:10:24,758
+dạng có thể cho biết lực va chạm
 
 216
-00:13:44,253 --> 00:13:49,121
-Lương thực chỉ đủ cho
-khoảng hai ngày làm việc.
+00:10:24,758 --> 00:10:27,483
+mạnh đến đâu. Khoảng cách từ nó
 
 217
-00:13:49,121 --> 00:13:54,196
-Sau năm mươi ba năm, họ
-chỉ có từng ấy thời gian.
+00:10:27,483 --> 00:10:30,384
+tới mảnh tiếp theo còn có thể cho
 
 218
-00:13:54,196 --> 00:13:56,681
-Họ tản ra và bắt đầu đi.
+00:10:30,384 --> 00:10:33,177
+biết máy bay có vỡ từ trên không
 
 219
-00:13:56,681 --> 00:14:00,202
-Suốt hai tiếng chỉ có đá với băng.
+00:10:33,177 --> 00:10:34,077
+hay không.
 
 220
-00:14:00,202 --> 00:14:02,380
-Rồi có người gọi lên.
+00:10:35,077 --> 00:10:37,978
+Rồi họ tìm thấy hai bánh đáp
 
 221
-00:14:04,380 --> 00:14:10,181
-Họ có hai ngày, và dùng chúng
-để tra hỏi những mảnh kim loại.
+00:10:37,978 --> 00:10:41,294
+chính. Trên một máy bay bốn động
 
 222
-00:14:10,181 --> 00:14:13,319
-Cánh quạt bị bẻ cong về phía sau.
+00:10:41,294 --> 00:10:44,817
+cơ, đó là những vật khó mà bỏ sót.
 
 223
-00:14:13,319 --> 00:14:18,264
-Nghĩa là động cơ vẫn đang
-quay, gần tốc độ bay bằng.
+00:10:44,817 --> 00:10:48,340
+Vậy mà giờ chúng nằm cách nhau chỉ
 
 224
-00:14:18,264 --> 00:14:20,072
-Động cơ không hỏng.
+00:10:48,340 --> 00:10:51,656
+vài mét. Sau hơn nửa thế kỷ trên
 
 225
-00:14:21,072 --> 00:14:23,142
-Bánh xe vẫn đang gập.
+00:10:51,656 --> 00:10:55,385
+núi, một chiếc lốp vẫn còn căng
+hơi.
 
 226
-00:14:23,142 --> 00:14:26,001
-Vậy là không ai định hạ cánh.
+00:10:57,385 --> 00:11:00,833
+Vị trí bộ càng cho thấy rất có thể
 
 227
-00:14:26,001 --> 00:14:29,057
-Một chiếc lốp vẫn còn căng hơi.
+00:11:00,833 --> 00:11:04,281
+bánh đáp vẫn còn thu khi Star Dust
 
 228
-00:14:29,057 --> 00:14:31,029
-Sau năm mươi ba năm.
+00:11:04,281 --> 00:11:07,729
+va chạm. Một chi tiết lạ với chiếc
 
 229
-00:14:31,029 --> 00:14:33,789
-Và các mảnh vỡ nằm sát nhau.
+00:11:07,729 --> 00:11:11,177
+máy bay tưởng như chỉ còn mấy phút
 
 230
-00:14:33,789 --> 00:14:38,719
-Máy bay nổ trên trời thì
-mảnh văng ra hàng cây số.
+00:11:11,177 --> 00:11:14,523
+nữa sẽ hạ cánh. Riêng nó chưa cho
 
 231
-00:14:38,719 --> 00:14:42,764
-Chiếc này đâm vào núi khi còn nguyên vẹn.
+00:11:14,523 --> 00:11:17,261
+ta biết vì sao máy bay rơi.
 
 232
-00:14:43,764 --> 00:14:47,768
-Không ai bắn rơi nó. Không có quả bom nào.
+00:11:17,261 --> 00:11:20,303
+Bauza cần tìm một phần dễ biến
 
 233
-00:14:47,768 --> 00:14:52,345
-Họ bay thẳng vào núi ở
-tốc độ cao, giữa đám mây,
+00:11:20,303 --> 00:11:23,254
+dạng hơn nhiều. Những đầu lá cánh
 
 234
-00:14:52,345 --> 00:14:55,302
-và có lẽ chưa kịp nhìn thấy nó.
+00:11:23,254 --> 00:11:24,154
+quạt.
 
 235
-00:14:57,302 --> 00:15:02,357
-Nhưng như vậy câu hỏi còn lại
-càng khó hơn, chứ không dễ đi.
+00:11:25,654 --> 00:11:28,408
+Bauza thấy những vết xước sâu trên
 
 236
-00:15:02,357 --> 00:15:05,305
-Nếu máy bay đâm vào khi còn nguyên,
+00:11:28,408 --> 00:11:31,162
+các lá cánh. Phần đầu cong về phía
 
 237
-00:15:05,305 --> 00:15:09,854
-thì trên sườn núi đó phải có
-cả một đống kim loại lớn.
+00:11:31,162 --> 00:11:33,673
+sau. Theo ông, những dấu vết ấy
 
 238
-00:15:09,854 --> 00:15:12,802
-Bốn động cơ nặng nề, cánh, bánh xe.
+00:11:33,673 --> 00:11:36,346
+cho thấy cánh quạt có lẽ vẫn quay
 
 239
-00:15:12,802 --> 00:15:16,846
-Và người ta đã tìm khắp
-dãy núi nhiều ngày liền.
+00:11:36,346 --> 00:11:39,100
+nhanh lúc va chạm. Ông mới có manh
 
 240
-00:15:16,846 --> 00:15:18,533
-Làm sao bỏ sót được?
+00:11:39,100 --> 00:11:41,692
+mối về một động cơ. Star Dust có
 
 241
-00:15:20,033 --> 00:15:21,845
-Còn lại nửa thế kỷ kia.
+00:11:41,692 --> 00:11:45,500
+bốn chiếc. Ba chiếc kia vẫn chưa
+được tìm thấy.
 
 242
-00:15:21,845 --> 00:15:26,257
-Cú va chạm có lẽ đã kéo tuyết
-phía trên đổ xuống đầu họ.
+00:11:47,500 --> 00:11:49,936
+Còn nhớ lời đồn về người đưa thư
 
 243
-00:15:26,257 --> 00:15:30,748
-Chỉ trong vài giờ, có khi vài
-phút, không còn gì để thấy.
+00:11:49,936 --> 00:11:52,524
+không? Một vụ nổ xé toạc Star Dust
 
 244
-00:15:30,748 --> 00:15:32,166
-Rồi tuyết lại rơi.
+00:11:52,524 --> 00:11:55,112
+trên cao có thể khiến mảnh vỡ văng
 
 245
-00:15:32,166 --> 00:15:36,657
-Mùa đông này nối mùa đông
-khác, tuyết nén lại thành băng.
+00:11:55,112 --> 00:11:57,624
+xa hàng dặm. Nhưng những mảnh kim
 
 246
-00:15:36,657 --> 00:15:39,493
-Và băng trên sườn dốc thì di chuyển.
+00:11:57,624 --> 00:12:00,060
+loại bị vò nát mà Bauza tìm thấy
 
 247
-00:15:39,493 --> 00:15:44,457
-Chậm rãi, như mật ong lạnh, sông
-băng mang Star Dust xuống dốc,
+00:12:00,060 --> 00:12:02,496
+lại tập trung trong một khu vực.
 
 248
-00:15:44,457 --> 00:15:45,879
-sâu trong lòng nó.
+00:12:02,496 --> 00:12:04,856
+Dấu vết nghiêng về khả năng máy
 
 249
-00:15:47,379 --> 00:15:49,730
-Nếu nghe có vẻ không thể,
+00:12:04,856 --> 00:12:07,444
+bay gần như còn nguyên khi đâm vào
 
 250
-00:15:49,730 --> 00:15:55,184
-thì ở Greenland có những chiếc
-máy bay chứng minh điều đó.
+00:12:07,444 --> 00:12:10,032
+núi ở tốc độ cao. Đến lúc ấy, chưa
 
 251
-00:15:55,184 --> 00:16:00,638
-Năm 1942, vài chiếc tiêm kích
-Mỹ phải đáp xuống chỏm băng.
+00:12:10,032 --> 00:12:12,620
+có gì họ tìm thấy cho thấy có bom.
 
 252
-00:16:00,638 --> 00:16:03,459
-Chúng nằm ngay trên mặt tuyết.
+00:12:12,620 --> 00:12:16,577
+Và cũng chưa từng có gì nối
+STENDEC với một quả bom.
 
 253
-00:16:03,459 --> 00:16:09,477
-Khoảng năm mươi năm sau, khi người
-ta quay lại tìm, họ phải đào.
+00:12:18,077 --> 00:12:21,123
+Vậy thì chuyến tìm kiếm của Frank
 
 254
-00:16:09,477 --> 00:16:12,956
-Máy bay nằm sâu hơn bảy mươi lăm mét.
+00:12:21,123 --> 00:12:23,431
+Taylor lại càng khó hiểu.
 
 255
-00:16:12,956 --> 00:16:15,119
-Chẳng ai chôn chúng cả.
+00:12:23,431 --> 00:12:26,200
+Hai bánh đáp lớn. Bốn động cơ.
 
 256
-00:16:15,119 --> 00:16:17,379
-Chỉ là tuyết cứ rơi mãi.
+00:12:26,200 --> 00:12:29,062
+Cánh. Thân máy bay. Nếu ngần ấy
 
 257
-00:16:18,879 --> 00:16:23,178
-Gần chân sông băng, nơi
-băng tan, nó nhả ra.
+00:12:29,062 --> 00:12:32,200
+mảnh vỡ tập trung một chỗ, làm sao
 
 258
-00:16:23,178 --> 00:16:24,545
-Từng mảnh một.
+00:12:32,200 --> 00:12:35,154
+một phi công bay đi bay lại trên
 
 259
-00:16:24,545 --> 00:16:30,114
-Tới năm 2000, mới khoảng một
-phần mười xác máy bay lộ ra.
+00:12:35,154 --> 00:12:37,946
+dãy núi suốt chín tiếng mà chẳng
 
 260
-00:16:30,114 --> 00:16:34,706
-Những người tìm kiếm năm
-1947 không hề cẩu thả.
+00:12:37,946 --> 00:12:38,846
+thấy gì?
 
 261
-00:16:34,706 --> 00:16:37,539
-Họ đã nhìn đúng thứ tuyết ấy.
+00:12:40,846 --> 00:12:44,342
+Có một cái bẫy khi đọc tấm bản đồ
 
 262
-00:16:37,539 --> 00:16:40,571
-Chỉ là máy bay đã nằm bên dưới.
+00:12:44,342 --> 00:12:47,414
+ấy. Mỗi dấu chấm cho biết nơi
 
 263
-00:16:41,771 --> 00:16:47,003
-Hãy nghĩ xem điều đó làm thay
-đổi cuộc tìm kiếm thế nào.
+00:12:47,414 --> 00:12:50,698
+người ta tìm thấy một mảnh Star
 
 264
-00:16:47,003 --> 00:16:50,086
-Người ta hỏi chiếc máy bay ở đâu.
+00:12:50,698 --> 00:12:54,088
+Dust vào năm 2000. Đưa chính bản
 
 265
-00:16:50,086 --> 00:16:53,730
-Như thể nó nằm yên một chỗ. Không phải.
+00:12:54,088 --> 00:12:57,160
+đồ ấy cho phi công đi tìm năm
 
 266
-00:16:53,730 --> 00:16:56,813
-Từ ngày va chạm, nó đã di chuyển.
+00:12:57,160 --> 00:13:00,231
+1947, bạn có thể chỉ sai chỗ.
 
 267
-00:16:56,813 --> 00:17:03,634
-Vài phân, vài tấc, mỗi ngày của mỗi
-năm, trong bóng tối, trong lòng băng.
+00:13:02,231 --> 00:13:05,359
+Bauza cho rằng cú va chạm có thể
 
 268
-00:17:03,634 --> 00:17:06,437
-Trong lúc người bà ấy chờ đợi.
+00:13:05,359 --> 00:13:08,096
+đã gây ra một trận tuyết lở.
 
 269
-00:17:06,437 --> 00:17:09,427
-Trong lúc các tờ báo phỏng đoán.
+00:13:08,096 --> 00:13:11,028
+Khi những máy bay đầu tiên tới
 
 270
-00:17:09,427 --> 00:17:12,233
-Nó đã trên đường xuống với họ.
+00:13:11,028 --> 00:13:14,156
+tìm, nơi chiếc phi cơ vừa rơi có
 
 271
-00:17:14,233 --> 00:17:16,273
-Vậy chỉ còn lại từ ấy.
+00:13:14,156 --> 00:13:16,893
+lẽ đã phủ một lớp tuyết mới.
 
 272
-00:17:16,273 --> 00:17:18,127
-S, T, E, N, D, E, C.
+00:13:16,893 --> 00:13:20,216
+Qua cửa sổ buồng lái, lớp tuyết ấy
 
 273
-00:17:18,127 --> 00:17:23,227
-Đảo các chữ cái, ta được
-“descent”, nghĩa là hạ độ cao.
+00:13:20,216 --> 00:13:23,148
+trông chẳng khác gì tuyết trên
 
 274
-00:17:23,227 --> 00:17:28,976
-Có người cho rằng nhân viên vô
-tuyến thiếu ôxy nên gõ lộn xộn.
+00:13:23,148 --> 00:13:27,154
+sống núi kế bên. Hay sống núi xa
+hơn nữa.
 
 275
-00:17:28,976 --> 00:17:34,079
-Nhưng như vậy anh phải gõ
-lộn đúng một kiểu tới ba lần.
+00:13:27,154 --> 00:13:30,542
+Nhưng nếu chỉ có tuyết vùi lấp, vì
 
 276
-00:17:35,079 --> 00:17:37,308
-Ai cũng từng thử giải nó.
+00:13:30,542 --> 00:13:32,734
+sao máy bay lại lộ ra?
 
 277
-00:17:37,308 --> 00:17:40,428
-Một chữ viết tắt. Một từ nghe nhầm.
+00:13:32,734 --> 00:13:35,624
+Sông băng đã mang các mảnh vỡ
 
 278
-00:17:40,428 --> 00:17:41,587
-Nhiễu do bão.
+00:13:35,624 --> 00:13:38,813
+xuống thấp. Ở phần núi thấp hơn,
 
 279
-00:17:41,587 --> 00:17:47,382
-Những người làm phim đi theo đoàn
-đã đem câu hỏi ấy tới phi công,
+00:13:38,813 --> 00:13:42,002
+lớp băng quanh kim loại dần tan.
 
 280
-00:17:47,382 --> 00:17:50,324
-chuyên gia Morse, công chúng Anh.
+00:13:42,002 --> 00:13:45,091
+Một động cơ từng nằm khuất khỏi
 
 281
-00:17:50,324 --> 00:17:52,553
-Không ai thống nhất được.
+00:13:45,091 --> 00:13:48,280
+tầm mắt những người trên máy bay
 
 282
-00:17:52,553 --> 00:17:57,100
-Nhưng hãy để ý điểm chung
-của phần lớn câu trả lời.
+00:13:48,280 --> 00:13:53,462
+cuối cùng lại hiện ra trước hai
+người đi bộ lên núi.
 
 283
-00:17:57,100 --> 00:18:02,182
-Chúng đều bắt đầu từ ý nghĩ
-rằng đang có chuyện không ổn.
+00:13:54,962 --> 00:13:58,474
+Theo ước tính của đoàn, khi họ tới
 
 284
-00:18:02,182 --> 00:18:06,464
-Nếu anh ấy chẳng hề biết
-có gì không ổn thì sao?
+00:13:58,474 --> 00:14:01,779
+nơi mới chỉ khoảng một phần mười
 
 285
-00:18:07,964 --> 00:18:11,700
-Có một ý hay hơn, và
-bạn có thể tự kiểm tra.
+00:14:01,779 --> 00:14:05,084
+máy bay lộ ra. Muốn tìm phần còn
 
 286
-00:18:11,700 --> 00:18:16,795
-Mã Morse không có chữ cái, chỉ
-có chấm, gạch và khoảng nghỉ.
+00:14:05,084 --> 00:14:08,389
+lại, họ phải lần ngược theo dòng
 
 287
-00:18:16,795 --> 00:18:23,164
-Đặt khoảng nghỉ lệch đi một chút, vẫn
-những tiếng gõ ấy lại thành thứ khác.
+00:14:08,389 --> 00:14:09,731
+băng lên dốc.
 
 288
-00:18:23,164 --> 00:18:27,664
-Mã của sân bay Santiago,
-rồi tín hiệu “hết bức điện”.
+00:14:10,731 --> 00:14:13,942
+Bao năm qua, người ta hỏi Star
 
 289
-00:18:27,664 --> 00:18:30,211
-Điều này chưa được chứng minh.
+00:14:13,942 --> 00:14:17,260
+Dust ở đâu, như thể câu trả lời
 
 290
-00:18:30,211 --> 00:18:35,391
-Nhưng nó biến bí ẩn cuối cùng
-thành một điều rất bình thường.
+00:14:17,260 --> 00:14:20,257
+chỉ là một điểm trên bản đồ.
 
 291
-00:18:35,391 --> 00:18:37,429
-Một người chào kết thúc.
+00:14:20,257 --> 00:14:23,896
+Trong những năm mẹ Peter Young chờ
 
 292
-00:18:37,429 --> 00:18:39,810
-Vì anh nghĩ mình đã tới nơi.
+00:14:23,896 --> 00:14:27,428
+tin, có lẽ sông băng đã mang từng
 
 293
-00:18:41,310 --> 00:18:45,060
-Thử đi. Hãy gõ STENDEC. Tích tích tích.
+00:14:27,428 --> 00:14:32,885
+phần chiếc máy bay chở con bà đi
+xa dần nơi nó rơi.
 
 294
-00:18:45,060 --> 00:18:48,713
-Tè. Tích. Tè tích. Tè tích tích. Tích.
+00:14:35,385 --> 00:14:37,720
+Năm mươi bảy dặm, tức khoảng 91
 
 295
-00:18:48,713 --> 00:18:50,251
-Tè tích tè tích.
+00:14:37,720 --> 00:14:40,281
+kilômét, là đường thẳng từ nơi tìm
 
 296
-00:18:50,251 --> 00:18:55,058
-Giờ quên các chữ cái đi và
-chỉ nghe tiếng gõ thôi.
+00:14:40,281 --> 00:14:42,390
+thấy mảnh vỡ đến sân bay Los
 
 297
-00:18:55,058 --> 00:18:59,481
-Gõ lại lần nữa, thật
-nhanh, như anh ấy đã làm.
+00:14:42,390 --> 00:14:44,574
+Cerrillos. Còn mười lăm phút?
 
 298
-00:18:59,481 --> 00:19:05,154
-Hiện ra bốn chữ cái của sân
-bay, rồi tới tín hiệu kết thúc.
+00:14:44,574 --> 00:14:46,984
+Đó là thời gian để bay hết quãng
 
 299
-00:19:05,154 --> 00:19:07,365
-Chấm nào cũng y nguyên.
+00:14:46,984 --> 00:14:49,319
+đường ấy theo tốc độ tổ bay báo
 
 300
-00:19:07,365 --> 00:19:09,576
-Gạch nào cũng y nguyên.
+00:14:49,319 --> 00:14:51,729
+khi ở gần Mendoza, 41 phút trước
 
 301
-00:19:09,576 --> 00:19:13,618
-Thứ duy nhất thay đổi là chỗ bạn ngắt hơi.
+00:14:51,729 --> 00:14:54,064
+bức điện cuối. Ta vẫn chưa biết
 
 302
-00:19:15,118 --> 00:19:17,323
-Còn những con người ấy?
+00:14:54,064 --> 00:14:58,056
+chính xác Star Dust ở đâu khi
+Harmer gửi bức điện ấy.
 
 303
-00:19:17,323 --> 00:19:22,117
-Phần còn lại hư hại tới
-mức không nhận ra được ai.
+00:14:58,056 --> 00:15:00,769
+Nhưng ta còn những bản đồ thời
+tiết.
 
 304
-00:19:22,117 --> 00:19:29,212
-Vậy là một phòng thí nghiệm ở Buenos
-Aires thử một cách chưa hề có vào năm
+00:15:02,269 --> 00:15:05,393
+Bắt đầu từ vị trí cuối được ghi
 
 305
-00:19:29,212 --> 00:19:30,937
-chiếc máy bay rơi.
+00:15:05,393 --> 00:15:08,719
+trong báo cáo, gần Mendoza lúc 17
 
 306
-00:19:30,937 --> 00:19:37,361
-Họ lấy ADN từ xương, nhân bản hàng
-triệu lần cho tới khi đủ để đọc,
+00:15:08,719 --> 00:15:11,339
+giờ. Máy bay đang lên cao.
 
 307
-00:19:37,361 --> 00:19:42,349
-rồi xin các gia đình ở Anh
-và nơi khác một giọt máu.
+00:15:11,339 --> 00:15:14,765
+Đủ cao thì có thể bay qua các đỉnh
 
 308
-00:19:43,849 --> 00:19:47,603
-Trong số xương ấy có
-hai mảnh là của phụ nữ.
+00:15:14,765 --> 00:15:17,788
+núi. Nhưng nếu mây che kín mặt
 
 309
-00:19:47,603 --> 00:19:50,248
-Trên máy bay chỉ có hai phụ nữ.
+00:15:17,788 --> 00:15:21,214
+đất, họ sẽ mất đi những mốc có thể
 
 310
-00:19:50,248 --> 00:19:56,050
-Tiếp viên Iris Evans, và Marta
-Limpert, người đang đưa chồng về nhà.
+00:15:21,214 --> 00:15:24,446
+cho họ biết khi nào hạ độ cao mới
 
 311
-00:19:56,050 --> 00:20:00,572
-Cuối cùng, năm trong mười
-một người được trả lại tên.
+00:15:24,446 --> 00:15:25,346
+an toàn.
 
 312
-00:20:00,572 --> 00:20:06,118
-Và năm 2000, điều tra viên Argentina
-minh oan cho cơ trưởng Cook.
+00:15:25,346 --> 00:15:28,288
+Bản đồ thời tiết cho thấy có thể
 
 313
-00:20:06,118 --> 00:20:09,019
-Họ quy nguyên nhân cho bão và mây.
+00:15:28,288 --> 00:15:31,322
+đã có gió ngược rất mạnh trên cao
 
 314
-00:20:09,019 --> 00:20:14,311
-Sau nửa thế kỷ, các gia đình rốt
-cuộc có một nơi để tưởng nhớ.
+00:15:31,322 --> 00:15:34,264
+ở vùng Andes. Trong bản tái dựng
 
 315
-00:20:16,311 --> 00:20:18,491
-Và chuyện chưa kết thúc.
+00:15:34,264 --> 00:15:37,114
+của NOVA, Star Dust gặp gió gần
 
 316
-00:20:18,491 --> 00:20:25,033
-Khi đoàn rời đi, khoảng chín mươi phần
-trăm chiếc máy bay vẫn chưa thấy.
+00:15:37,114 --> 00:15:38,953
+160 kilômét một giờ.
 
 317
-00:20:25,033 --> 00:20:26,941
-Ba trong bốn động cơ.
+00:15:38,953 --> 00:15:41,987
+Đó là ước tính dựa trên tình hình
 
 318
-00:20:26,941 --> 00:20:28,940
-Phần lớn khoang khách.
+00:15:41,987 --> 00:15:44,837
+thời tiết. Ta không có số đo từ
 
 319
-00:20:28,940 --> 00:20:35,573
-Nhà băng hà học trong đoàn cho rằng
-sẽ còn nhiều mảnh lộ ra khi băng tan.
+00:15:44,837 --> 00:15:47,500
+máy bay vào lúc mất liên lạc.
 
 320
-00:20:35,573 --> 00:20:38,480
-Vậy là đâu đó trong ngọn núi ấy,
+00:15:48,500 --> 00:15:52,134
+Dự báo cho Cook biết gió ở các đèo
 
 321
-00:20:38,480 --> 00:20:43,386
-có thể vẫn còn một chiếc áo
-khoác khâu viên kim cương.
+00:15:52,134 --> 00:15:54,913
+khoảng 60 kilômét một giờ.
 
 322
-00:20:43,386 --> 00:20:45,388
-Nó đang trên đường ra.
+00:15:54,913 --> 00:15:58,654
+Bản tái dựng đưa ra con số gần
+160.
 
 323
-00:20:46,888 --> 00:20:54,290
-Lần tới khi bay đường dài, hãy nhìn
-tấm bản đồ trên lưng ghế trước mặt.
+00:16:00,654 --> 00:16:03,556
+Giờ là 17 giờ 33. Bạn đã hai lần
 
 324
-00:20:54,290 --> 00:20:58,981
-Ở đó có một con số nhỏ
-gọi là tốc độ mặt đất.
+00:16:03,556 --> 00:16:06,368
+lùi giờ đến. Theo tính toán mới
 
 325
-00:20:58,981 --> 00:21:02,108
-Bay về phía đông, nó tăng lên.
+00:16:06,368 --> 00:16:08,907
+nhất, chỉ còn mười hai phút.
 
 326
-00:21:02,108 --> 00:21:09,927
-Bay về phía tây, nó tụt xuống, có khi
-hơn một trăm sáu mươi cây số một giờ.
+00:16:08,907 --> 00:16:10,993
+Mặt đất khuất dưới mây.
 
 327
-00:21:09,927 --> 00:21:13,263
-Đó chính là dòng sông không khí.
+00:16:10,993 --> 00:16:13,895
+Bạn đã tính đủ phần thời gian bị
 
 328
-00:21:13,263 --> 00:21:18,058
-Bạn có thể ngồi nhìn nó
-trong lúc ăn bánh quy.
+00:16:13,895 --> 00:16:16,888
+chậm chưa? Đủ để chắc chắn đã qua
 
 329
-00:21:18,058 --> 00:21:24,734
-Năm 1947, đó là con số duy nhất
-họ cần, và không ai cho họ được.
+00:16:16,888 --> 00:16:21,423
+các đỉnh núi chưa? Bạn có bắt đầu
+hạ độ cao không?
 
 330
-00:21:26,234 --> 00:21:30,972
-Làm sao một máy bay biến mất
-khi chỉ còn bốn phút là hạ cánh?
+00:16:23,923 --> 00:16:27,455
+Việc đổi giờ đến cho thấy tổ bay
 
 331
-00:21:30,972 --> 00:21:33,923
-Nó chưa bao giờ cách sân bay bốn phút.
+00:16:27,455 --> 00:16:30,987
+đã tính lại. Ta không biết lý do
 
 332
-00:21:33,923 --> 00:21:36,641
-Đồng hồ nói vậy. Phép tính nói vậy.
+00:16:30,987 --> 00:16:34,298
+hay họ đã tính đến sức gió bao
 
 333
-00:21:36,641 --> 00:21:41,926
-Chỉ có cơn gió là không đồng ý, và
-khi ấy chẳng ai biết phải hỏi nó.
+00:16:34,298 --> 00:16:37,940
+nhiêu. Không có lời đối thoại nào
 
 334
-00:21:44,426 --> 00:21:48,554
-Nếu muốn mở hồ sơ tiếp
-theo, hãy đăng ký kênh.
+00:16:37,940 --> 00:16:41,141
+từ buồng lái trong hồ sơ này.
 
 335
-00:21:48,554 --> 00:21:50,888
-Kho lưu trữ còn rất nhiều.
+00:16:41,141 --> 00:16:44,783
+Ta có giờ đến cuối cùng họ báo về
+
+336
+00:16:44,783 --> 00:16:48,408
+và ngọn núi nơi người ta tìm thấy
+
+337
+00:16:48,408 --> 00:16:49,308
+mảnh vỡ.
+
+338
+00:16:50,808 --> 00:16:54,031
+Trong bản tái dựng, Cook bắt đầu
+
+339
+00:16:54,031 --> 00:16:57,254
+hạ độ cao. Ông chờ Santiago hiện
+
+340
+00:16:57,254 --> 00:17:00,679
+ra dưới tầng mây. Nhưng phía trước
+
+341
+00:17:00,679 --> 00:17:02,794
+lại là núi Tupungato.
+
+342
+00:17:02,794 --> 00:17:06,017
+Có thể máy bay vẫn chưa vượt qua
+
+343
+00:17:06,017 --> 00:17:09,341
+dãy Andes. Và nếu tổ bay tin rằng
+
+344
+00:17:09,341 --> 00:17:12,766
+họ đã qua khỏi vùng núi, Harmer có
+
+345
+00:17:12,766 --> 00:17:16,192
+lý do gì để phát tín hiệu cầu cứu?
+
+346
+00:17:18,692 --> 00:17:21,676
+Suốt chuyến bay này, ta đã cố tìm
+
+347
+00:17:21,676 --> 00:17:24,389
+hiểu xem Harmer biết những gì.
+
+348
+00:17:24,389 --> 00:17:27,463
+Giờ hãy ngồi vào vị trí người nhận
+
+349
+00:17:27,463 --> 00:17:30,176
+ở Santiago. Bên tai bạn là một
+
+350
+00:17:30,176 --> 00:17:32,346
+chuỗi tín hiệu ngắn dài.
+
+351
+00:17:32,346 --> 00:17:35,330
+Những khoảng nghỉ rất nhỏ cho bạn
+
+352
+00:17:35,330 --> 00:17:38,224
+biết một chữ cái kết thúc ở đâu,
+
+353
+00:17:38,224 --> 00:17:40,846
+chữ tiếp theo bắt đầu từ đâu.
+
+354
+00:17:41,846 --> 00:17:44,906
+Có một cách đọc khác cho phần cuối
+
+355
+00:17:44,906 --> 00:17:47,876
+của STENDEC mà không phải đảo một
+
+356
+00:17:47,876 --> 00:17:50,936
+chữ cái nào. Lần này cứ giữ nguyên
+
+357
+00:17:50,936 --> 00:17:53,456
+thứ tự từng chấm, từng gạch.
+
+358
+00:17:53,456 --> 00:17:56,154
+Chỉ cần chú ý một khoảng nghỉ.
+
+359
+00:17:57,154 --> 00:17:59,995
+E là một chấm. C là gạch, chấm,
+
+360
+00:17:59,995 --> 00:18:03,111
+gạch, chấm. Bỏ khoảng nghỉ ở giữa.
+
+361
+00:18:03,111 --> 00:18:06,136
+Năm âm ấy liền nhau tạo thành một
+
+362
+00:18:06,136 --> 00:18:09,177
+ký hiệu quen thuộc trong mã Morse.
+
+363
+00:18:09,177 --> 00:18:10,077
+Hết điện.
+
+364
+00:18:12,077 --> 00:18:15,080
+Thoạt nghe, đó giống một lời kết
+
+365
+00:18:15,080 --> 00:18:17,989
+điện bình thường. Nhưng cách ấy
+
+366
+00:18:17,989 --> 00:18:19,866
+dùng được cho cả từ.
+
+367
+00:18:19,866 --> 00:18:22,869
+Giữ nguyên từng chấm, từng gạch,
+
+368
+00:18:22,869 --> 00:18:25,872
+chỉ dời các khoảng nghỉ, STENDEC
+
+369
+00:18:25,872 --> 00:18:28,124
+thành S C T I, hết điện.
+
+370
+00:18:28,124 --> 00:18:31,221
+S C T I là mã về sau được ghi cho
+
+371
+00:18:31,221 --> 00:18:33,473
+sân bay cũ của Santiago.
+
+372
+00:18:33,473 --> 00:18:36,195
+Năm 1947 Harmer có dùng mã ấy
+
+373
+00:18:36,195 --> 00:18:39,386
+không? Chúng tôi chưa tìm được tài
+
+374
+00:18:39,386 --> 00:18:41,263
+liệu nào chứng minh.
+
+375
+00:18:41,263 --> 00:18:45,769
+Còn người trực ở Santiago đã ghi
+lại là STENDEC.
+
+376
+00:18:47,769 --> 00:18:50,266
+Nhóm của Bauza tìm những người
+
+377
+00:18:50,266 --> 00:18:52,846
+từng bay trên loại máy bay này.
+
+378
+00:18:52,846 --> 00:18:55,426
+Họ nhờ báo chí Anh đăng lời kêu
+
+379
+00:18:55,426 --> 00:18:58,089
+gọi. Biết đâu một đồng nghiệp cũ
+
+380
+00:18:58,089 --> 00:19:00,752
+sẽ nhận ra một chữ viết tắt, một
+
+381
+00:19:00,752 --> 00:19:03,249
+cách ghi riêng trên tuyến này.
+
+382
+00:19:03,249 --> 00:19:06,079
+Khi trả lời NOVA, Bauza nói họ vẫn
+
+383
+00:19:06,079 --> 00:19:08,077
+chưa tìm ra câu trả lời.
+
+384
+00:19:09,577 --> 00:19:13,113
+Bảy chữ cái trên giấy chỉ đưa ta
+
+385
+00:19:13,113 --> 00:19:16,539
+đi được đến đây. Chúng cho biết
+
+386
+00:19:16,539 --> 00:19:20,075
+người trực đài ở Santiago đã ghi
+
+387
+00:19:20,075 --> 00:19:23,832
+lại những gì. Chúng không thể phát
+
+388
+00:19:23,832 --> 00:19:27,479
+lại từng khoảng nghỉ dài bao lâu.
+
+389
+00:19:27,479 --> 00:19:33,115
+Còn ở đầu dây bên kia, Harmer đã
+không thể trả lời.
+
+390
+00:19:35,115 --> 00:19:37,987
+Trong khi đó, tại Buenos Aires,
+
+391
+00:19:37,987 --> 00:19:41,137
+người ta cần các gia đình giúp một
+
+392
+00:19:41,137 --> 00:19:44,009
+việc rất khác. Đoàn tìm kiếm đã
+
+393
+00:19:44,009 --> 00:19:46,325
+đưa hài cốt ra khỏi băng.
+
+394
+00:19:46,325 --> 00:19:49,382
+Một mẫu máu của người thân có thể
+
+395
+00:19:49,382 --> 00:19:51,605
+giúp xác định danh tính.
+
+396
+00:19:51,605 --> 00:19:54,755
+Sau nửa thế kỷ những câu hỏi không
+
+397
+00:19:54,755 --> 00:19:57,627
+lời đáp, giờ chính các gia đình
+
+398
+00:19:57,627 --> 00:20:00,962
+lại có thứ mà các điều tra viên
+cần.
+
+399
+00:20:02,462 --> 00:20:05,024
+Năm 2002, hãng tin Argentina Télam
+
+400
+00:20:05,024 --> 00:20:07,209
+đưa tin sáu trong số mười một
+
+401
+00:20:07,209 --> 00:20:09,470
+người trên máy bay đã được xác
+
+402
+00:20:09,470 --> 00:20:11,881
+định danh tính. Năm mươi lăm năm
+
+403
+00:20:11,881 --> 00:20:14,292
+đã trôi qua kể từ chuyến bay ấy.
+
+404
+00:20:14,292 --> 00:20:16,402
+Mẹ Peter Young chỉ sống thêm
+
+405
+00:20:16,402 --> 00:20:18,813
+khoảng mười năm sau khi con trai
+
+406
+00:20:18,813 --> 00:20:21,300
+mất tích. Đến khi người ta tìm ra
+
+407
+00:20:21,300 --> 00:20:23,715
+xác máy bay, bà đã mất từ mấy chục
+
+408
+00:20:23,715 --> 00:20:24,615
+năm trước.
+
+409
+00:20:27,115 --> 00:20:30,057
+Trên cùng một dòng trong báo cáo
+
+410
+00:20:30,057 --> 00:20:32,723
+tai nạn có hai bí ẩn rất khác
+
+411
+00:20:32,723 --> 00:20:35,665
+nhau. Ở cuối dòng là bảy chữ cái
+
+412
+00:20:35,665 --> 00:20:38,055
+người trực đài không hiểu.
+
+413
+00:20:38,055 --> 00:20:41,089
+Ngay trước đó là một con số tưởng
+
+414
+00:20:41,089 --> 00:20:43,020
+chẳng cần giải thích.
+
+415
+00:20:43,020 --> 00:20:46,054
+Và chính con số ấy đến giờ vẫn dễ
+
+416
+00:20:46,054 --> 00:20:49,180
+khiến ta tưởng mình biết Star Dust
+
+417
+00:20:49,180 --> 00:20:50,192
+đang ở đâu.
+
+418
+00:20:51,692 --> 00:20:54,109
+17 giờ 45. Còn bốn phút.
+
+419
+00:20:54,109 --> 00:20:57,130
+Ta đọc nó như một khoảng cách.
+
+420
+00:20:57,130 --> 00:20:59,950
+Nhưng đó chỉ là một mốc giờ.
+
+421
+00:20:59,950 --> 00:21:02,769
+Ở giữa vẫn còn cả dãy Andes.
+
+422
+00:21:05,269 --> 00:21:08,181
+Nếu muốn mở hồ sơ tiếp theo, hãy
+
+423
+00:21:08,181 --> 00:21:10,831
+đăng ký kênh. Kho lưu trữ còn rất
+
+424
+00:21:10,831 --> 00:21:11,731
+nhiều.

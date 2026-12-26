@@ -2,576 +2,1260 @@
 
 ## C01 shot 1
 
-A gloved hand taps a Morse key rapidly in amber cockpit light • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+scattered aluminum on the glacier under Tupungato • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
 ## C01 shot 2
 
-A ground operator's pencil stopped above a notepad, headphones on, back to camera • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+1998 climbers facing a sliver of metal • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C02 shot 3
+## C01 shot 3
 
-Seven letters appear one at a time with their Morse patterns, S T E N D E C • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+WRECKAGE SITE to LOS CERRILLOS • 57 MI straight line • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C02 shot 4
+## C01 shot 4
 
-Empty runway at dusk with mountains behind • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+15 MIN at earlier reported speed vs 4 MIN estimated to arrival • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C03 shot 5
+## C02 shot 5
 
-The-Masked-Archivist-Official.png • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Santiago operator puts a pencil to paper • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C04 shot 6
+## C02 shot 6
 
-Side profile of the Andes, dotted marker “where they thought” over Santiago, solid marker “where they were” east of the peak • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+STENDEC • hold completed word for the repeats • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C04 shot 7
+## C02 shot 7
 
-A huge snow peak standing in cloud directly ahead, seen from high altitude, no aircraft • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+telegraph receiver and headset • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C05 shot 8
+## C03 shot 8
 
-A single aircraft tire standing in blue glacier ice under a huge peak • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+masked archivist channel ident • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C06 shot 9
+## C04 shot 9
 
-Photograph of an Avro Lancastrian of British South American Airways • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Chilean operator adjusts his headphones • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C06 shot 10
+## C04 shot 10
 
-Passengers' hats and coats moving across a wet apron toward the aircraft steps, seen from behind • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+pencil resting on the time column • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C07 shot 11
+## C04 shot 11
 
-The four-engined airliner lifts off a grass-edged runway and turns west • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+empty position field • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C07 shot 12
+## C04 shot 12
 
-Distant line of white peaks on the horizon seen past a wing • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+17:41 GMT → ETA 17:45 • POSITION UNKNOWN • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C08 shot 13
+## C05 shot 13
 
-Three routes across the Andes, two longer, one straight over the top • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+dispatch desk at Los Cerrillos • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C08 shot 14
+## C05 shot 14
 
-A typed weather form on a counter beside a pilot's gloves, text indistinct • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+successive reports clipped together • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C08 shot 15
+## C05 shot 15
 
-Storm cloud banked against a wall of white mountains • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+clock over a silent runway • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C09 shot 16
+## C05 shot 16
 
-Narrow 1940s airliner cabin with single seats along the windows, passengers from behind with blankets on their knees • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+17:30 → 17:43 → 17:45 GMT • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C09 shot 17
+## C06 shot 17
 
-A flight attendant's hands setting a cup on a small tray, face out of frame • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+British Avro Lancastrian on the Buenos Aires apron • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C10 shot 18
+## C06 shot 18
 
-A small wrapped urn held on a woman's lap, gloved hands resting on it • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+six passengers at the boarding steps • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C10 shot 19
+## C06 shot 19
 
-The lining of a wool jacket with one careful line of new stitches • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+sealed diplomatic pouch • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C11 shot 20
+## C06 shot 20
 
-Polished metal airliner with a bomber's narrow body on a sunny runway, crew walking toward it from behind • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+British Avro Lancastrian on the Buenos Aires apron • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C11 shot 21
+## C07 shot 21
 
-Side view of the Andes with a flight line above the peaks at 24,000 feet • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Cook in the left seat from behind • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C11 shot 22
+## C07 shot 22
 
-A small radio table with a Morse key and headphones • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+right seat and a folded chart • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C12 shot 23
+## C07 shot 23
 
-View from the cockpit over an unbroken white cloud deck to the horizon, no peaks visible • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Andean skyline above the cloud • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C12 shot 24
+## C07 shot 24
 
-Altitude scale, 24,000 ft flight level, 21,500 ft peak, cloud band between • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Cook in the left seat from behind • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C13 shot 25
+## C08 shot 25
 
-A navigator's pencil draws a short line on a chart while a wristwatch ticks beside it • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Mendoza direct route and two alternatives • SCHEMATIC • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C13 shot 26
+## C08 shot 26
 
-A paper chart of South America with a straight pencil line ending at the mountains • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+route briefing over a paper chart • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C14 shot 27
+## C08 shot 27
 
-A person seen from behind strides against a moving airport walkway, the wall beside them barely shifting • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+two sets of briefing papers • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C14 shot 28
+## C08 shot 28
 
-Ice crystals streaming past the airliner window, wing barely visible • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+snow blowing over a high pass • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C15 shot 29
+## C08 shot 29
 
-Animated stream of arrows at altitude pressing against a small aircraft icon, ground speed bar shrinking while airspeed bar stays fixed • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+route briefing over a paper chart • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C15 shot 30
+## C09 shot 30
 
-Long torn streaks of high cloud racing across a deep blue sky above snow peaks • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Iris Evans walks down a narrow cabin aisle • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C16 shot 31
+## C09 shot 31
 
-Two plane icons with the same clock, one at the destination, one at the halfway mark • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+window beside a passenger in mourning • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C16 shot 32
+## C09 shot 32
 
-A cockpit clock glowing in cloud-grey light, second hand moving • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Peter Young seen from behind • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C17 shot 33
+## C09 shot 33
 
-Old hand-drawn weather charts spread under a desk lamp, curved pressure lines • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Iris Evans walks down a narrow cabin aisle • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C17 shot 34
+## C10 shot 34
 
-A finger traces a tight band of curved lines across a faded map • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Harmer at his radio station • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C18 shot 35
+## C10 shot 35
 
-Two arrows, forecast under 40 miles an hour, probable about 100 miles an hour • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Morse key and headphones • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C18 shot 36
+## C10 shot 36
 
-A pencil adding a few minutes to a flight plan, figures indistinct • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+ground radio desk • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C19 shot 37
+## C10 shot 37
 
-Instrument panel in amber light, all needles steady, blank white windscreen above • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Harmer at his radio station • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C20 shot 38
+## C10 shot 38
 
-A swimmer seen from above strokes hard against a river current while the bank beside him hardly moves • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Morse key and headphones • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C20 shot 39
+## C11 shot 39
 
-Close view of one airspeed dial, needle steady, everything around it in darkness • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+daytime departure at Moron airfield • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C21 shot 40
+## C11 shot 40
 
-The airliner sinks into the top of a cloud layer until only its tail is visible • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+engine over the wing • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C21 shot 41
+## C11 shot 41
 
-The radio operator from behind, one hand lifting off the key, amber light • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Mendoza plain giving way to mountain ridges • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C22 shot 42
+## C11 shot 42
 
-Pure white view through a windshield, no horizon, faint frame of the cockpit window • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+daytime departure at Moron airfield • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C22 shot 43
+## C11 shot 43
 
-A folded blanket slides slightly on an empty cabin seat as the floor tilts • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+13:46 GMT • Buenos Aires → Mendoza → Santiago • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C23 shot 44
+## C12 shot 44
 
-A small search plane crossing below an immense snow face • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+navigator pencils a fix on a chart • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C23 shot 45
+## C12 shot 45
 
-Map with the search centered near Santiago and the true crash site marked far to the east • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+altimeter housing • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C24 shot 46
+## C12 shot 46
 
-A search plane's shadow slides over endless white ridges • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+15:07 GMT • ETA 17:30 • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C24 shot 47
+## C13 shot 47
 
-A pilot's gloved hand holding binoculars at a side window, snow glare outside • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Lancastrian climbs into cloud • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C25 shot 48
+## C13 shot 48
 
-A thin typed report tied with ribbon on a dark desk, text indistinct • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+navigator using dividers • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C25 shot 49
+## C13 shot 49
 
-A signature at the foot of a page, out of focus • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+radio reports beside a pencil • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C26 shot 50
+## C13 shot 50
 
-Newspaper pages with blurred headlines spread across a table • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+17:00 GMT • 194 KT • ETA 17:43 • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C27 shot 51
+## C14 shot 51
 
-Three aircraft marks disappearing one after another, Andes 1947, Atlantic 1948, Atlantic 1949 • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+operator receives a second time estimate • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C27 shot 52
+## C14 shot 52
 
-An empty airline counter with three blank slots on the arrivals board • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+unfilled position field • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C28 shot 53
+## C14 shot 53
 
-An empty chair beside a 1940s radio set and a folded telegram on a side table • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+17:33 and 17:41 GMT • ETA 17:45 • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C29 shot 54
+## C15 shot 54
 
-An old woman's chair by a window with a framed photograph turned away from us • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+last plotted fix near Mendoza • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C29 shot 55
+## C15 shot 55
 
-A front gate left on the latch at dusk • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+radio log sheet with empty space • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C30 shot 56
+## C15 shot 56
 
-Two climbers in 1990s gear kneel and brush snow from a rusted aircraft engine frozen in ice • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+LAST REPORTED POSITION • 17:00 GMT • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C30 shot 57
+## C16 shot 57
 
-Torn fabric and bent aluminum on grey ice, no remains • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+STENDEC → DESCENT • ANAGRAM ONLY • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C31 shot 58
+## C16 shot 58
 
-A line of loaded mules wades across a fast grey mountain river • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+seven loose letter tiles without markings • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C31 shot 59
+## C16 shot 59
 
-A narrow path cut into scree with soldiers from behind, single file, huge peak above • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+operator comparing groups • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C31 shot 60
+## C16 shot 60
 
-Supplies stacked on wet gravel where the mules were left behind • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+descent through unbroken cloud • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C32 shot 61
+## C17 shot 61
 
-A wide line of small figures searching a grey field of rock and ice • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+empty arrival apron at Los Cerrillos • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C32 shot 62
+## C17 shot 62
 
-A gloved hand brushes grit from a curved piece of polished metal • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+operator calling into silence • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C33 shot 63
+## C17 shot 63
 
-A bent propeller half-buried in ice, soldiers' boots beside it • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+search aircraft on the apron • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C34 shot 64
+## C18 shot 64
 
-The inflated tire standing in ice, a gloved hand pressing it • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+search plane flies parallel to a ridge • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C34 shot 65
+## C18 shot 65
 
-Two scatter patterns compared, mid-air breakup spread wide, single impact packed tight • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Taylor looks down through the side window • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C35 shot 66
+## C18 shot 66
 
-Pure white fills the frame, then the faint grey shape of rock • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+repeating snow gullies • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C36 shot 67
+## C18 shot 67
 
-A vast smooth snow slope under Tupungato, not a mark on it • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+search plane flies parallel to a ridge • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C37 shot 68
+## C19 shot 68
 
-Cross-section of a glacier, a small aircraft symbol buried at the top moves slowly down through the ice and emerges at the lower end • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+sun glints off a strip of ice • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C37 shot 69
+## C19 shot 69
 
-A slab of snow breaks loose and slides down a steep white face • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+featureless ridges through aircraft glass • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C37 shot 70
+## C19 shot 70
 
-Blue layered ice inside a glacier wall, dark fragments suspended deep within • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Taylor returning to the hangar • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C38 shot 71
+## C19 shot 71
 
-Cross-section of ice, a plane at the surface in 1942 and 250 feet down fifty years later • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+sun glints off a strip of ice • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C38 shot 72
+## C20 shot 72
 
-A shaft of blue ice going straight down into darkness, a ladder on one side • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+1947 examiner sorting flight papers • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C39 shot 73
+## C20 shot 73
 
-Meltwater running past fragments of aluminum at the foot of a glacier • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+oxygen cylinder and fuel records • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C40 shot 74
+## C20 shot 74
 
-Time-lapse of a glacier surface creeping downhill, stones riding along on it • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+direct route across snow peaks • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C40 shot 75
+## C20 shot 75
 
-A single wheel resting on grey ice at the glacier's melting edge • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+1947 examiner sorting flight papers • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C40 shot 76
+## C20 shot 76
 
-A crumpled strip of aluminum rising from melting ice • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+oxygen cylinder and fuel records • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C41 shot 77
+## C21 shot 77
 
-Letters of STENDEC rearrange into DESCENT, then back • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+diplomatic courier bag • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C41 shot 78
+## C21 shot 78
 
-A pencilled radio log page under a lamp, letters indistinct, a finger resting under the last word • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+brass clasp on the closed bag • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C42 shot 79
+## C21 shot 79
 
-A cork board of handwritten guesses, each a different reading of seven letters, text indistinct • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+unanswered questions in the inquiry file • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C42 shot 80
+## C21 shot 80
 
-A radio operator's calm hands sorting papers as if packing up at the end of a shift • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+diplomatic courier bag • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C43 shot 81
+## C22 shot 81
 
-The dot-dash string of STENDEC stays fixed while spacing marks slide, regrouping as SCTI and AR • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+mother at home in Britain by a window • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C43 shot 82
+## C22 shot 82
 
-The Morse key at rest in the empty amber cockpit • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+empty place at a table • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C44 shot 83
+## C22 shot 83
 
-A fingertip taps a table top in a quick uneven rhythm beside a sheet of paper • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+family correspondence on a shelf • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C44 shot 84
+## C22 shot 84
 
-Dots and dashes light up in time with the taps, first grouped as STENDEC, then as SCTI AR • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+mother at home in Britain by a window • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C45 shot 85
+## C23 shot 85
 
-A row of small labeled glass tubes in a laboratory rack, labels indistinct • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+family calendar and old envelope • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C45 shot 86
+## C23 shot 86
 
-A drop of blood on a square of white card beside an old family photograph turned face down • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+chair by the window • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C46 shot 87
+## C23 shot 87
 
-A small stone memorial on a high grassy slope with the glacier far behind • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+unclaimed luggage rack • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C46 shot 88
+## C24 shot 88
 
-Memorial or 2000 expedition photograph, Tupungato, rights to be cleared • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+two 1998 climbers stop on the glacier • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C47 shot 89
+## C24 shot 89
 
-Dark cloth folded deep inside clear blue ice, one stitched seam visible • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+exposed Rolls Royce piston engine • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C47 shot 90
+## C24 shot 90
 
-Meltwater runs from the glacier's edge and a small dark object tips free • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+blue ice around the casing • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C48 shot 91
+## C24 shot 91
 
-A modern seat-back screen with a simple flight map, one number glowing, brand-free • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+two 1998 climbers stop on the glacier • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C48 shot 92
+## C25 shot 92
 
-Two flights over the same route, eastbound faster, westbound slower, wind arrow between them • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Argentine mule train follows a rocky trail in 2000 • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C48 shot 93
+## C25 shot 93
 
-Night lights of a coastline far below a modern wing • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+pack ropes and boots • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C49 shot 94
+## C25 shot 94
 
-Snow blows across the inflated tire standing in the ice • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+men clear a path through scree • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C49 shot 95
+## C25 shot 95
 
-The peak clearing from cloud at evening • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Argentine mule train follows a rocky trail in 2000 • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
 
-## C50 shot 96
+## C26 shot 96
 
-The-Masked-Archivist-Official.png • High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000 • Hard white alpine light outside, dim amber instrument light in the cockpit
+Argentine search line spreads over the ice • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
 
-1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies.
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C26 shot 97
+
+white metal near a red rock • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C26 shot 98
+
+gloved hand indicating the find • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C26 shot 99
+
+Argentine search line spreads over the ice • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C27 shot 100
+
+investigator records a GPS fix • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C27 shot 101
+
+small fragments marked in snow • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C27 shot 102
+
+survey notebook on a knee • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C27 shot 103
+
+Find locations • schematic, no invented coordinates • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C28 shot 104
+
+two black main wheels emerge in frame • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C28 shot 105
+
+intact tire sidewall • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C28 shot 106
+
+valve stem in cold sunlight • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C28 shot 107
+
+two black main wheels emerge in frame • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C29 shot 108
+
+retracted gear bay on a Lancastrian • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C29 shot 109
+
+main wheel mounting detail • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C29 shot 110
+
+aluminum propeller tip in snow • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C29 shot 111
+
+Main gear retracted • schematic • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C30 shot 112
+
+bent propeller blade seen edge on • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C30 shot 113
+
+gouges in the metal • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C30 shot 114
+
+investigator inspecting a scar • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C30 shot 115
+
+bent propeller blade seen edge on • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C31 shot 116
+
+compact debris field on ice • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C31 shot 117
+
+closed diplomatic pouch in 1947 • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C31 shot 118
+
+survey flags viewed from above • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C31 shot 119
+
+compact debris field on ice • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C31 shot 120
+
+closed diplomatic pouch in 1947 • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C32 shot 121
+
+pair of wheels on a glacier • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C32 shot 122
+
+search plane window in 1947 • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C32 shot 123
+
+blank white slope • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C32 shot 124
+
+pair of wheels on a glacier • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C33 shot 125
+
+survey marker on ice • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C33 shot 126
+
+ice ridge with embedded debris • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C33 shot 127
+
+2000 • FIND SITE ≠ IMPACT SITE • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C34 shot 128
+
+snow sweeps across the slope in a possible avalanche • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C34 shot 129
+
+fresh snow from an aircraft window • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C34 shot 130
+
+next identical ridge • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C34 shot 131
+
+snow sweeps across the slope in a possible avalanche • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C35 shot 132
+
+glacier surface with embedded metal • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C35 shot 133
+
+meltwater runs around exposed metal • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C35 shot 134
+
+climber studies an engine casing • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C35 shot 135
+
+glacier surface with embedded metal • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C35 shot 136
+
+Ice transports debris downhill • schematic • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C36 shot 137
+
+small field of exposed fragments • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C36 shot 138
+
+ice leading uphill • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C36 shot 139
+
+About one tenth exposed • estimate • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C37 shot 140
+
+British mother waiting at a window • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C37 shot 141
+
+blue ice holding an aluminum seam • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C37 shot 142
+
+glacier descending toward the valley • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C37 shot 143
+
+British mother waiting at a window • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C38 shot 144
+
+wreckage in Argentina • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C38 shot 145
+
+57 MI • wreckage to airfield • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C38 shot 146
+
+194 KT reported at 17:00 • about 15 MIN at constant speed • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C38 shot 147
+
+Los Cerrillos field from above • Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C39 shot 148
+
+Lancastrian rising over foothills • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C39 shot 149
+
+mountains partly covered by cloud • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C39 shot 150
+
+ground vanishes under the nose • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C39 shot 151
+
+Mendoza • last reported fix • 17:00 GMT • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C40 shot 152
+
+meteorologist studies old pressure charts • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C40 shot 153
+
+lenticular clouds above the peaks • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C40 shot 154
+
+four engines in hazy daylight • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C40 shot 155
+
+HEADWIND • reconstruction aloft • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C41 shot 156
+
+windswept mountain pass • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C41 shot 157
+
+38 MPH forecast in passes vs ~100 MPH reconstructed aloft • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C42 shot 158
+
+pilot looking out into opaque cloud • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C42 shot 159
+
+hand hovering near throttle levers • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C42 shot 160
+
+altimeter in shallow focus • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C42 shot 161
+
+17:33 → 17:45 GMT • 12 MIN • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C43 shot 162
+
+two estimates on paper • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C43 shot 163
+
+cockpit seen from behind • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C43 shot 164
+
+Tupungato beyond a cloud bank • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C43 shot 165
+
+two estimates on paper • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C44 shot 166
+
+Lancastrian begins a shallow descent in daylight • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C44 shot 167
+
+ridge obscured by cloud • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C44 shot 168
+
+Harmer at his radio • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C44 shot 169
+
+Lancastrian begins a shallow descent in daylight • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C44 shot 170
+
+POSSIBLE ROUTE • Tupungato before Santiago • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C45 shot 171
+
+Chilean operator wearing period headphones • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C45 shot 172
+
+receiver controls • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C45 shot 173
+
+pencil above paper • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C45 shot 174
+
+Chilean operator wearing period headphones • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C46 shot 175
+
+STENDEC • isolate E and C • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C46 shot 176
+
+telegraph relay armature • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C46 shot 177
+
+two pulses on paper tape • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C47 shot 178
+
+E .  C -.-. → .-.-. • end of message • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C47 shot 179
+
+brass key contacts • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C47 shot 180
+
+Morse paper tape on a desk • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C48 shot 181
+
+radio key on a wooden desk • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C48 shot 182
+
+... - . -. -.. . -.-. → ... -.-. - .. .-.-.  • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C48 shot 183
+
+SCTI + AR • HYPOTHESIS • 1947 use unverified • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C48 shot 184
+
+Los Cerrillos control building in 1947 • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C48 shot 185
+
+operator writing down a word • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C49 shot 186
+
+former crew members reading a British newspaper • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C49 shot 187
+
+old radio equipment • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C49 shot 188
+
+empty seat at a transmitter • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C49 shot 189
+
+former crew members reading a British newspaper • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C50 shot 190
+
+operator pencil marks on paper • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C50 shot 191
+
+unoccupied radio chair • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C50 shot 192
+
+headset on a hook • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C50 shot 193
+
+operator pencil marks on paper • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C51 shot 194
+
+family correspondence in Buenos Aires • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C51 shot 195
+
+sealed laboratory samples in 2000 • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C51 shot 196
+
+family waiting outside a room • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C51 shot 197
+
+family correspondence in Buenos Aires • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C51 shot 198
+
+sealed laboratory samples in 2000 • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C52 shot 199
+
+news desk in 2002 • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C52 shot 200
+
+family envelope beside a chair • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C52 shot 201
+
+empty window in afternoon light • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C52 shot 202
+
+2002 • SIX IDENTIFIED according to Télam • Period matched to scene, postwar family home or 2000–02 investigation. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C53 shot 203
+
+report under a magnifier • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C53 shot 204
+
+clock at Santiago airport • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C53 shot 205
+
+Andes filling the horizon • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C53 shot 206
+
+ETA 1745 STENDEC • highlight 1745 • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C54 shot 207
+
+airport clock hand • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C54 shot 208
+
+17:45 GMT • FOUR MINUTES TO GO • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C54 shot 209
+
+vast Andean ridge in clear daylight • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.
+
+## C55 shot 210
+
+channel end card • 1947 South America, southern winter. British family interiors in England. • Daylight flights, cold snow bounce outdoors, subdued window light indoors.
+
+Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia.

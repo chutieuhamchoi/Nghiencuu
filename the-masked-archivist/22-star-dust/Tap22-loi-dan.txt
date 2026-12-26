@@ -1,184 +1,222 @@
 [00:00 Four minutes]
 
-Four minutes. That's all that was left of the flight. The radio operator tapped out the landing time in Morse code. Then he added one more word. The man on the ground in Santiago didn't recognize it. He asked for it again.
+Eleven people died when a British airliner crashed into a mountain in the Andes. Fifty-one years later, climbers found wreckage fifty-seven miles from the airport. At the speed the crew had reported earlier, that's about fifteen minutes of flying. Yet their final message put landing just four minutes away.
 
-The same word came back. Twice. Loud, clear and very fast. S, T, E, N, D, E, C. Then nothing. The plane never landed. Searchers combed the mountains and found no wreck, no smoke, not one piece of metal. How does an airliner disappear four minutes from the runway?
+[PAUSE 1s]
 
-[PAUSE 1.5s]
+It ended with seven letters. S. T. E. N. D. E. C. Santiago asked for a repeat. STENDEC. Once more. STENDEC. Then silence.
+
+[PAUSE 1s]
+
+Where did they think they were?
 
 I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.
 
-Here's the first thing you need to know, and the crew never did. They weren't four minutes from the runway. When that message went out, the plane was almost certainly still on the wrong side of the Andes. About fifty miles from the runway they thought was right below them. The mountain they'd planned to fly over was still in front of them.
+The man who heard those letters was a Chilean Air Force radio operator. He described the signal as loud and clear, though very fast. He received it at seventeen forty-one. The crew gave him an arrival time. Seventeen forty-five. What’s missing from that last message is a position.
 
-So this file has two mysteries in it. How could an experienced crew be that lost without knowing it? And how could a mountain hide a whole airliner for half a century, and then hand it back?
+[PAUSE 1s]
+
+That time had come through once before, eight minutes earlier. But go back just a little further and the same flight was due in at a different time. In the space of thirty-three minutes, the crew had moved their arrival back twice. What was slowing them down?
 
 [PAUSE 1.5s]
 
-[01:41 Flight CS59]
+[01:33 The last leg]
 
 August second, 1947. Buenos Aires. The aircraft is called Star Dust. She's a wartime bomber design, rebuilt to carry passengers. There are eleven people on board. Five crew. Six passengers. One of the passengers is a King's Messenger, a British courier carrying diplomatic papers.
 
-Reginald Cook, the captain, was a decorated combat pilot. So was his second officer. These weren't beginners. They took off at one forty-six in the afternoon and headed west. Between them and Santiago stood the highest mountains in the Americas.
-
-But there's a line in the official report that you should know about. This was Cook's first time crossing the Andes as the man in charge. And the forecast that afternoon wasn't good. Clear as far as Mendoza. Then, in the mountain passes, cloud to the ground, snowstorms, rough air. Not fit to fly through, it said. There were longer ways around. He took the direct one, over the top.
+Captain Reginald Cook had flown across the Andes eight times. On every one of those crossings, he'd been the second pilot. Today, for the first time over these mountains, the final decision would be his. His first officer had never crossed them at all.
 
 [PAUSE 1.5s]
 
-Up front with him were his copilot and the radio operator, Dennis Harmer. In the cabin was Iris Evans, the flight attendant, who'd served in the Navy during the war. And one of the passengers, Marta Limpert, had already crossed the Atlantic to get here. She'd changed planes in Buenos Aires. This was the last leg. A few hours, and she'd be done.
+The airline had three ways across. Two took long detours, one to the north and one to the south. The shortest went by way of Mendoza, straight toward the high peaks. That's the route on the flight plan. In London, and again in Buenos Aires, Cook had been briefed not to take it in bad weather. In the passes, the forecast warned of snowstorms and cloud down to the ground.
 
-Look a little longer at that cabin, because each of those seats had a story in it. Marta Limpert was carrying her husband's ashes. She was taking him home to Chile. Across from her was a Palestinian businessman, on his way back from seeing his family. He had a large diamond with him. He'd had it sewn into his jacket, so that he wouldn't lose it.
-
-[PAUSE 1.5s]
-
-The plane? Take a wartime bomber. Take out the guns and the bombs. Put in a row of seats, and paint a name on the nose. That's what it was. It was loud, it was cold, and it could do one thing that most airliners in 1947 couldn't. It could go higher than the Andes. The radio man, Harmer, had already made the crossing six times. For him, this was a Saturday.
+In the cabin, Iris Evans was making her first crossing too. She'd been working as a flight attendant for just a few months. One of the six passengers was bringing her husband's ashes home to Chile. For another, a man named Peter Young, it's the family waiting for news that we know most about.
 
 [PAUSE 1.5s]
 
-The weather over the mountains was bad. Thick cloud. So Cook climbed. At twenty-four thousand feet he'd be above the peaks and above the cloud. Safe. But there was a price. From up there, he couldn't see the ground. No river, no town, no ridge to tell him where he was.
-
-So how do you know where you are when you can't see? In 1947, you used a clock. You knew your speed. You knew your heading. You did the math. After this many minutes, we must be past the mountains.
+One member of the crew was the flight's voice to the ground. Radio officer Harmer had to get the flight's reports through to the ground. He'd crossed the Andes six times. When we talk about the last seven letters, it's his end of the conversation we're missing. The man in Santiago got to tell investigators what he'd heard. Harmer never got to tell them what he'd sent.
 
 [PAUSE 1.5s]
 
-[05:17 The wind nobody knew]
-
-And the math would have been right. Except for one thing. At that height, something was pushing back. Think of walking the wrong way on a moving walkway. Your legs are moving. You feel like you're getting somewhere. Then you look at the wall.
-
-[PAUSE 1.5s]
-
-Today we call it the jet stream. A river of air, miles up, that can run faster than a hurricane. Every airline plans around it now. In 1947, few planes flew high enough to meet it, and airline crews knew very little about it. By one estimate, Star Dust was flying straight into a wind of about a hundred miles an hour.
-
-Let's put rough numbers on it. Say your plane does two hundred miles an hour, and you've got two hundred miles to go. An hour, right? Now put a hundred-mile-an-hour wind on your nose. You're only covering a hundred miles of ground in that hour. Your clock says you've arrived. You're exactly halfway. And nothing in the cockpit has told you.
+Every time in the report is Greenwich Mean Time. In Santiago, it was hours earlier. By that clock, Star Dust took off from Buenos Aires at thirteen forty-six. The flight plan allowed three hours and twelve minutes just to reach Mendoza. From there to Santiago, across some of the highest ground on Earth, the estimate was thirty-three minutes.
 
 [PAUSE 2s]
 
-We can say that with some confidence, because years later investigators did something clever. They dug out the weather charts from that week in 1947 and rebuilt the sky. The pressure, the temperatures, the whole pattern. It was a perfect setup for a jet stream, right across the route. The wind that nobody on board knew about had been sitting in the paperwork all along.
+[04:15 The time keeps changing]
+
+At fifteen oh seven, the crew sent a position, a height of ten thousand feet and an expected arrival in Santiago at seventeen thirty. At sixteen hundred, another position. Same height. Same arrival time. For nearly an hour, that last number hadn't moved.
+
+Then comes the message at seventeen hundred. They're up to twenty thousand feet and climbing to twenty-four thousand. And the arrival time has slipped thirteen minutes. Seventeen forty-three. It's the last entry in this sequence that gives us coordinates. There are two more messages to come.
 
 [PAUSE 1.5s]
 
-Now here's the number that stopped me. They hadn't flown off blind. They'd been handed a forecast for the wind in the passes. Thirty-three knots. That's under forty miles an hour. You'd plan for that. You'd add a few minutes and feel careful. The real wind up there was probably closer to a hundred. If they planned for the wind they'd been given, they planned for about a third of it.
+At seventeen thirty-three, the new estimate is seventeen forty-five. The original arrival time has already come and gone. At seventeen forty-one they send seventeen forty-five again. No new position appears beside either estimate in the report.
 
 [PAUSE 2s]
 
-Try being the navigator for a moment. Your instruments say you're flying at a normal speed. The engines sound fine. The clock says the mountains are behind you. All you can see is white. Do you start down? Or do you wait?
+That's the gap in the file. We know where the crew reported being at seventeen hundred. We know where they expected to be at seventeen forty-five. Where were they at seventeen forty-one? To answer that, somebody would have to find the plane.
+
+Here's the first explanation you might hear for STENDEC. Rearrange the letters and you get DESCENT. All seven fit. And a plane due in four minutes would be coming down. But a slip of the hand might explain one odd transmission. What would make the same seven letters come through in the same order twice more?
 
 [PAUSE 2s]
 
-And here's the trap. Nothing on that panel is broken. The airspeed needle is telling the truth. It measures how fast air is going past the plane. It can't tell you that the air itself is going the other way. So the better your instruments look, the surer you get. They didn't have a wrong number. They had a missing one.
+Seventeen forty-five passed. The tower had made no contact with Star Dust. Calls went unanswered. On the page, the space below that last message is where the history of the flight ends and the search begins.
+
+[PAUSE 2s]
+
+[06:22 The people who waited]
+
+A pilot named Frank Taylor came out from Britain to help. Years later he could still describe the pattern they flew. Back and forth across the central pass. North toward San Juan. South again. More than nine hours in the air on one search alone.
 
 [PAUSE 1.5s]
 
-At five forty-one, the message goes out. Landing at five forty-five. By then they had very likely started down. Into cloud. With the mountain not behind them, but ahead.
-
-[PAUSE 2s]
-
-What would they have seen? Probably nothing at all. Cloud is white. Snow is white. When you're inside one and heading for the other, there's no edge between them. They were expecting to drop out of the bottom of the cloud and see the lights of a city. Somebody in the back may have been folding a blanket.
-
-[PAUSE 2s]
-
-[09:20 Nothing]
-
-The search began at once. Chilean teams. Argentine teams. The airline's own pilots. The head of the company, Don Bennett, spent five days looking for them himself. But where do you look? They'd said they were almost at Santiago. So people searched near Santiago. And on every ridge along the route, they saw the same thing. Snow.
-
-One of those searchers was a former pilot named Frank Taylor. He came out from Britain and spent more than nine hours in the air, going back and forth over the central pass, then north, then south. Imagine that job. Every shadow might be a wing. Every patch of dark rock makes your heart jump. He found nothing. It bothered him for the next fifty years.
+What would stand out against all that snow? A strip of metal catching the sun. A dark wing. Something straight where everything else is jagged. Taylor and the others came back without a single piece of Star Dust. Half a century later, he said it was still a mystery to him.
 
 [PAUSE 1.5s]
 
-Four and a half months later, the official report came out. It's a few typed pages. Licenses valid. Fuel sufficient. Oxygen checked twice. And then the judgment. In that weather, on his first crossing in command, the captain shouldn't have taken the direct route. As for what actually happened, the chief inspector wrote that the cause was still obscure. So that's what his family had. No plane. No body. And one sentence about what he should've done.
+The British investigation report was dated December 1947. They could check the crew's licenses. They could check fuel and oxygen supplies. They could say that on his first Andes crossing in command, in that weather, Cook should not have taken the direct route. What they couldn't do was examine a single part of the aircraft. The cause remained obscure.
 
 [PAUSE 2s]
 
-With no wreck, people filled the gap. Sabotage. A bomb, to destroy the diplomatic papers. Later, flying saucers. And everybody came back to that word. If it was a last message, what was he trying to say?
-
-Then it got worse. Six months later, the same airline lost another plane. The Star Tiger, near Bermuda. A year after that, the Star Ariel. Both over the Atlantic. No wreckage, ever. Three airliners from one small company, simply gone. You can see why people stopped believing in bad luck. A magazine about flying saucers even took its name from that last word.
+There was a King's Messenger on board. That was enough to set off rumors about the diplomatic papers he carried. Had someone brought the plane down deliberately? Was STENDEC a warning? Nothing in the report linked those letters to the courier. To test the idea of an explosion, investigators needed something they didn't have. A map of the wreckage.
 
 [PAUSE 1.5s]
 
-For the families, it was worse than a crash. A crash has a place. This had a word. For fifty years, if you'd loved one of those eleven people, you had seven letters that nobody could read to you.
-
-[PAUSE 1.5s]
-
-One of the passengers was a man named Peter Young. His niece remembered her grandmother, Peter's mother. She lived about ten more years. And until the day she died, she believed her son was alive. Out there somewhere. Hurt, maybe. Lost, maybe. Nobody could tell her she was wrong. That's what a missing plane does. It never lets you stop waiting.
+For Peter Young's family there was another possibility. If no one could produce the wreck, how could anyone be sure he'd died? His niece later told the filmmakers what that uncertainty had meant to Peter's mother. She went on believing her son was alive for the rest of her life.
 
 [PAUSE 2.5s]
 
-[12:36 The glacier gives it back]
+Her granddaughter put that wait at about ten years. In all that time the most recent news of Peter's journey was still the same. A message from a plane that was supposed to arrive in four minutes.
 
-Fifty years go by. Then, in 1998, two climbers are on Tupungato, a giant peak on the border. At about fifteen thousand feet, they see something dark in the ice. It's an engine. A Rolls-Royce Merlin. There's twisted metal around it. And scraps of clothing.
+[PAUSE 2.5s]
 
-[PAUSE 1.5s]
+[08:52 One tire still held air]
 
-Getting to it was another matter. The Argentine army put together an expedition early in 2000. A hundred soldiers. A hundred mules. The road ran out about fifty miles short. After that it was rivers full of ice water, with no bridges, and paths so narrow that they had to widen them by hand. Several of the mules were hurt. On the third day, the mules couldn't go any farther. So the men went on by themselves.
-
-[PAUSE 1.5s]
-
-Five days in, they were standing on the glacier at over thirteen thousand feet. It was below zero. They had food for about two days of work. That's all the time they'd get, after fifty-three years. They spread out and started walking. For two hours there was nothing but rock and ice. And then somebody called out.
+In 1998, two mountaineers on Tupungato spotted something that had no business being on a glacier. A Rolls-Royce aircraft engine. The mountain stands on the border between Argentina and Chile. The find gave the searchers something they'd never had in 1947. A place to start walking.
 
 [PAUSE 2s]
 
-They had two days, and they used them to ask the metal questions. The propeller blades were bent back. So the engine had been turning, at something close to cruising speed. No engine failure.
+In 2000 the Argentine army mounted an expedition. They brought a hundred mules to carry the supplies when the road ran out. They crossed icy rivers. In places they had to make new paths. Several animals were injured. By the fourth day, even the mules had to stay behind. The men went on foot.
 
-The wheels were folded up. So nobody had been trying to land. One tire still held its air. After fifty-three years. And the wreckage was packed tightly together. A plane that breaks up in the sky scatters for miles. This one hit the mountain in one piece.
+[PAUSE 1.5s]
 
-[14:43 The river of ice]
+By the time the team reached the search area, supplies allowed them about two days to work. Carlos Bauza, the crash investigator, spread his men out across the ice. For two hours they looked. Then a man pointed toward a patch of white beside a red rock. A piece of the fuselage, they thought.
 
-Nobody shot it down. There was no bomb. They flew into the mountain at full speed, inside a cloud, and they probably never saw it.
+[PAUSE 1.5s]
+
+At last, Bauza could start making the map the first investigators had needed. He logged the position of each find with GPS. A piece of twisted metal might tell him how hard it hit. The distance between that piece and the next one could tell him whether the plane was already coming apart in the air.
+
+[PAUSE 1s]
+
+Then they found the two main wheels. On a four-engined airliner, those are hard objects to overlook. Here they were lying just a few yards apart. And after more than half a century out on the mountain, one of the tires still held air.
 
 [PAUSE 2s]
 
-But that makes the other question harder, not easier. If it hit in one piece, there was a big pile of metal on the side of that mountain. Four heavy engines, wings, wheels. And people had searched the mountains for days. How do you miss that?
+The position of the landing gear suggested the wheels were still up when Star Dust hit. That's a curious detail about a plane supposedly minutes from landing. On its own it tells us very little about why the plane came down. For that, Bauza wanted a much more fragile piece of evidence. The tips of the propeller blades.
 
 [PAUSE 1.5s]
 
-That leaves the fifty years. The impact probably brought the snow above down on top of them. Within hours, maybe minutes, there was nothing to see. Then more snow fell. Winter after winter, it pressed into ice. And ice on a slope moves. Slowly, like cold honey, the glacier carried Star Dust downhill, deep inside it.
-
-[PAUSE 1.5s]
-
-If that sounds impossible, there's a plane in Greenland that proves it. In 1942, some American fighters had to land on the ice cap there. They were sitting on top of the snow. When people went back for them about fifty years later, they had to dig. The planes were two hundred and fifty feet down. Nobody had buried them. It had just kept snowing.
-
-[PAUSE 1.5s]
-
-Near the bottom, where the ice melts, it let go. Piece by piece. By 2000, only about a tenth of the wreck had come out. The searchers in 1947 hadn't been careless. They were looking at the right kind of snow. The plane was already under it.
-
-So look at the question everybody had been asking. Where is the plane? As if it were in one place. It wasn't. From the day it hit, it was moving. A few inches, a few feet, every day of every year, in the dark, inside the ice. While that grandmother was waiting. While the magazines were guessing. It was already on its way down to them.
+Bauza found deep scars on the blades. The tips were bent backward. To him, that damage suggested the propeller was spinning fast when it struck. That gave him a clue about one engine. Star Dust had four. The other three were still missing.
 
 [PAUSE 2s]
 
-[17:14 The word]
-
-So we're left with the word. S, T, E, N, D, E, C. Shuffle the letters and you get "descent." Some say the operator was short of oxygen and scrambled it. But he'd have had to scramble it the same way three times.
-
-And everybody has had a try at it. An abbreviation. A misheard word. Static from the storm. The filmmakers who followed the expedition put the question to pilots, to Morse experts, to the British public. Nobody could agree. But notice what most of those answers have in common. They all begin with the idea that something was wrong. What if he had no idea that anything was wrong?
+Remember the rumors about the courier? An explosion that tore Star Dust apart high in the air could have scattered wreckage for miles. Instead, Bauza was finding crushed metal concentrated in one area. The pattern favored a high-speed impact with the mountain, the plane largely intact. Nothing they'd found so far pointed to a bomb. And nothing had ever tied STENDEC to one.
 
 [PAUSE 1.5s]
 
-Here's a better idea, and you can check it yourself. Morse code has no letters, only dots, dashes and gaps. Put the gaps in slightly different places, and the same taps spell something else. The code for Santiago's airport, and then the signal for "end of message." It's not proven. But it turns a last mystery into something very ordinary. A man signing off. Because he thought he'd arrived.
-
-[PAUSE 1.5s]
-
-Try it. Tap out STENDEC. Dot dot dot. Dash. Dot. Dash dot. Dash dot dot. Dot. Dash dot dash dot. Now forget the letters and just listen to the taps. Send them again, fast, the way he did. Four letters for the airport come out, and then the sign-off. Every dot is the same. Every dash is the same. The only thing that changed is where you took a breath.
-
-[PAUSE 1.5s]
-
-[19:15 Five names]
-
-The people? The remains were so badly damaged that nobody could be recognized. So a laboratory in Buenos Aires tried something that hadn't existed when the plane went down. They took DNA from the bones, copied it millions of times until there was enough to read, and asked the families in Britain, and elsewhere, for a drop of blood.
-
-[PAUSE 1.5s]
-
-Two of the bones belonged to women. There'd been only two women on board. Iris Evans, the flight attendant, and Marta Limpert, who was taking her husband home. In the end, five of the eleven got their names back. And in 2000, Argentine investigators cleared Captain Cook. They blamed the storm and the cloud. After half a century, the families finally had a place to mourn.
+Which makes Frank Taylor's search even harder to understand. Two big wheels. Four engines. Wings. A fuselage. If there was that much wreckage in one place, how could a pilot fly back and forth over the mountains for nine hours and see none of it?
 
 [PAUSE 2s]
 
-And it isn't over. When the expedition left, about ninety percent of the plane was still missing. Three of the four engines. Most of the cabin. The glaciologist on the team expected more of it to come out as the ice melts. So somewhere in that mountain, there may still be a jacket with a diamond sewn into it. It's on its way.
+[12:41 The moving wreck]
+
+There's a danger in using that map. Every dot tells you where a piece of Star Dust was found in the year 2000. Give that same map to a search pilot in 1947, and you could send him to the wrong place.
+
+[PAUSE 2s]
+
+Bauza believed the impact may have set off an avalanche. By the time the first aircraft came looking, there might already have been a fresh field of snow where a plane had been. Through a cockpit window, that would have looked much like the snow on the next ridge. And the one after that.
+
+But burying a plane is only half the story. Something had to bring it back to the surface. The glacier was carrying the wreckage downhill. Farther down the mountain, the ice around the metal began to melt away. An engine that had been invisible from the air could eventually be seen by two people climbing on foot.
 
 [PAUSE 1.5s]
 
-Next time you're on a long flight, look at the map on the seat in front of you. There's a little number on it called ground speed. Fly east across the country and it goes up. Fly west and it drops, sometimes by a hundred miles an hour or more. That's the river of air. You can watch it happen while you eat your pretzels. In 1947, that number is the one thing they needed, and nobody could give it to them.
+The team estimated that only about a tenth of the aircraft had emerged by the time they got there. To look for the rest, they'd have to follow the ice back uphill.
+
+[PAUSE 1s]
+
+For years, people had been asking where Star Dust was, as though the answer were a single point on a map. While Peter Young's mother was waiting for news, the glacier may already have been carrying pieces of her son's plane away from the place where it fell.
+
+[PAUSE 2.5s]
+
+[14:35 The wrong side of the Andes]
+
+Those fifty-seven miles we measured run straight from the wreckage to Los Cerrillos Airport. The fifteen minutes? That's what the trip would take at the speed reported near Mendoza, forty-one minutes before the last message. We still don't know exactly where Star Dust was when Harmer sent it. But we do have the weather charts.
 
 [PAUSE 1.5s]
 
-How does an airliner vanish four minutes from landing? It was never four minutes from landing. The clock said so. The math said so. Only the wind disagreed, and nobody knew to ask it.
+Start with the last position in the report, near Mendoza at seventeen hundred. The crew were climbing. From high enough up, they could cross the peaks. But if the cloud closed over the ground, they'd lose the landmarks that could tell them when it was safe to come back down.
+
+The weather charts pointed to a strong headwind high over the Andes. In NOVA's reconstruction, Star Dust flew into winds close to a hundred miles an hour. That's an estimate from the weather pattern. We don't have a measurement from the plane at the moment contact was lost.
+
+[PAUSE 1s]
+
+The forecast gave Cook about thirty-eight miles an hour of wind in the passes. The reconstruction puts it close to a hundred.
+
+[PAUSE 2s]
+
+Now it's seventeen thirty-three. You've already pushed your arrival time back twice. You have twelve minutes left on your latest estimate. The ground is hidden. How much of that delay have you allowed for? Enough to put the peaks behind you? Would you start down?
+
+[PAUSE 2.5s]
+
+The changes in the arrival time tell us the crew were revising their estimate. They don't tell us why, or how much wind they allowed for. We have no record of the words exchanged in that cockpit. What we do have is the last time they sent, and the mountain where the wreckage turned up.
+
+[PAUSE 1.5s]
+
+In the reconstruction, Cook begins to descend. He's expecting Santiago to come into view below the clouds. What lies ahead is Tupungato. The plane may still have been on the wrong side of the Andes. And if the crew thought they'd cleared the mountains, what reason would Harmer have had to send a distress call?
+
+[PAUSE 2.5s]
+
+[17:19 Seven letters]
+
+We've spent most of this flight trying to work out what Harmer knew. Now sit at the other end of the radio, in Santiago. You're hearing a stream of short and long signals. The tiny pauses between them tell you where one letter ends and the next begins.
+
+[PAUSE 1s]
+
+There's a way to read the end of STENDEC without moving a single letter. This time, keep every dot and dash exactly where it is. Watch what happens to one gap.
+
+[PAUSE 1s]
+
+E is one dot. C is dash, dot, dash, dot. Take out the pause between them. Together, those five sounds form a familiar Morse sign. End of message.
+
+[PAUSE 2s]
+
+For a moment it sounds like an ordinary sign-off. But the same trick works on the whole word. Keep every dot and dash, move only the gaps, and STENDEC becomes S C T I, end of message. S C T I is the code later listed for Santiago's old airport. Did Harmer use it in nineteen forty-seven? We haven't found a document that proves it. And the man in Santiago wrote down STENDEC.
+
+[PAUSE 2s]
+
+Bauza's team went looking for people who'd flown these aircraft. They appealed through the British press. Perhaps an old colleague would recognize an abbreviation, some bit of shorthand used on the route. In his interview for NOVA, Bauza said they hadn't found an answer.
+
+[PAUSE 1.5s]
+
+[19:10 The last line]
+
+There's a limit to what we can recover from those seven letters on a page. They tell us what the man in Santiago wrote down. They can't play back the length of the pauses he heard. And there's no one left at Harmer's end of the radio to ask about them.
+
+[PAUSE 2s]
+
+Meanwhile, in Buenos Aires, the families were being asked to help with an entirely different kind of identification. Investigators had recovered human remains from the ice. A blood sample from a relative might help establish whose remains they were. After half a century of unanswered questions, the families could finally give the investigators something they needed.
+
+[PAUSE 1.5s]
+
+In 2002, the Argentine news agency Télam reported that six of the eleven people aboard had been identified. Fifty-five years had passed since the flight. Peter Young's mother lived only about ten years after he disappeared. By the time the wreckage was found, she'd been gone for decades.
+
+[PAUSE 2.5s]
+
+One line in the accident report holds two very different mysteries. At the end are seven letters the operator couldn't understand. Just before them is a number that seemed to need no explanation. And it's that number that can still fool us into thinking we know where Star Dust was.
+
+[PAUSE 1.5s]
+
+Seventeen forty-five. Four minutes to go. We read it as a distance. It was a time. And between those two things stood the Andes.
 
 [PAUSE 2.5s]
 

@@ -2,102 +2,114 @@
 
 ## C01 shot 1 • 0–5000 ms
 
-5 second realistic cinematic reenactment, one continuous action. A gloved hand taps a Morse key rapidly in amber cockpit light. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. scattered aluminum on the glacier under Tupungato. Over the shoulder, 50 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C07 shot 11 • 122970–127970 ms
+## C02 shot 5 • 23615–28615 ms
 
-5 second realistic cinematic reenactment, one continuous action. The four-engined airliner lifts off a grass-edged runway and turns west. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Santiago operator puts a pencil to paper. Detail, 85 mm with shallow focus. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C13 shot 25 • 297748–302748 ms
+## C06 shot 17 • 92654–97654 ms
 
-5 second realistic cinematic reenactment, one continuous action. A navigator's pencil draws a short line on a chart while a wristwatch ticks beside it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. British Avro Lancastrian on the Buenos Aires apron. Over the shoulder, 50 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C14 shot 27 • 317710–322710 ms
+## C09 shot 30 • 167077–172077 ms
 
-5 second realistic cinematic reenactment, one continuous action. A person seen from behind strides against a moving airport walkway, the wall beside them barely shifting. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Iris Evans walks down a narrow cabin aisle. Low side view, 40 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C17 shot 34 • 425987–430987 ms
+## C11 shot 39 • 225923–230923 ms
 
-5 second realistic cinematic reenactment, one continuous action. A finger traces a tight band of curved lines across a faded map. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. daytime departure at Moron airfield. Over the shoulder, 50 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C20 shot 38 • 487141–492141 ms
+## C13 shot 47 • 274538–279538 ms
 
-5 second realistic cinematic reenactment, one continuous action. A swimmer seen from above strokes hard against a river current while the bank beside him hardly moves. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Lancastrian climbs into cloud. High oblique view, 35 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C21 shot 40 • 516795–521795 ms
+## C18 shot 64 • 381731–386731 ms
 
-5 second realistic cinematic reenactment, one continuous action. The airliner sinks into the top of a cloud layer until only its tail is visible. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. search plane flies parallel to a ridge. High oblique view, 35 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C22 shot 43 • 555949–560949 ms
+## C24 shot 88 • 532154–537154 ms
 
-5 second realistic cinematic reenactment, one continuous action. A folded blanket slides slightly on an empty cabin seat as the floor tilts. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. two 1998 climbers stop on the glacier. Low side view, 40 mm. Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C24 shot 46 • 588457–593457 ms
+## C25 shot 92 • 555385–560385 ms
 
-5 second realistic cinematic reenactment, one continuous action. A search plane's shadow slides over endless white ridges. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Argentine mule train follows a rocky trail in 2000. Wide establishing view, 28 mm. Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C30 shot 56 • 756765–761765 ms
+## C26 shot 96 • 581808–586808 ms
 
-5 second realistic cinematic reenactment, one continuous action. Two climbers in 1990s gear kneel and brush snow from a rusted aircraft engine frozen in ice. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Over-the-shoulder view toward the subject. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Argentine search line spreads over the ice. Over the shoulder, 50 mm. Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C31 shot 58 • 779034–784034 ms
+## C28 shot 104 • 635077–640077 ms
 
-5 second realistic cinematic reenactment, one continuous action. A line of loaded mules wades across a fast grey mountain river. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. two black main wheels emerge in frame. High oblique view, 35 mm. Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C32 shot 62 • 839380–844380 ms
+## C34 shot 128 • 782231–787231 ms
 
-5 second realistic cinematic reenactment, one continuous action. A gloved hand brushes grit from a curved piece of polished metal. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. snow sweeps across the slope in a possible avalanche. Low side view, 40 mm. Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C37 shot 69 • 927033–932033 ms
+## C35 shot 132 • 807154–812154 ms
 
-5 second realistic cinematic reenactment, one continuous action. A slab of snow breaks loose and slides down a steep white face. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Eye-level medium shot, 35 mm look. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. glacier surface with embedded metal. Wide establishing view, 28 mm. Argentine Andes field investigation, expedition in 2000, first find in 1998. For flashbacks use 1947. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C40 shot 74 • 1001771–1006771 ms
+## C39 shot 148 • 902269–907269 ms
 
-5 second realistic cinematic reenactment, one continuous action. Time-lapse of a glacier surface creeping downhill, stones riding along on it. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Lancastrian rising over foothills. Low side view, 40 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C44 shot 83 • 1121310–1126310 ms
+## C42 shot 158 • 960654–965654 ms
 
-5 second realistic cinematic reenactment, one continuous action. A fingertip taps a table top in a quick uneven rhythm beside a sheet of paper. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. High three-quarter angle, detail inset. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. pilot looking out into opaque cloud. Detail, 85 mm with shallow focus. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C47 shot 90 • 1241888–1246888 ms
+## C44 shot 166 • 1010808–1015808 ms
 
-5 second realistic cinematic reenactment, one continuous action. Meltwater runs from the glacier's edge and a small dark object tips free. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Lancastrian begins a shallow descent in daylight. Low side view, 40 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
 
-## C49 shot 94 • 1286234–1291234 ms
+## C45 shot 171 • 1038692–1043692 ms
 
-5 second realistic cinematic reenactment, one continuous action. Snow blows across the inflated tire standing in the ice. High Andes in southern winter, Tupungato glacier at 15,000 feet, 1947 and 1998 to 2000. Low side angle, shallow foreground. Hard white alpine light outside, dim amber instrument light in the cockpit. 1947 British airliner, polished metal Avro Lancastrian, civil crew uniforms. No identifiable faces. 1998 climbers and 2000 Argentine soldiers in period mountain gear. Wreckage only, no bodies. 16:9, keep 15 percent safe crop and lower third clear.
+5 second documentary reenactment. Chilean operator wearing period headphones. Wide establishing view, 28 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
 
-Negative prompt • No watermark, no readable lettering, no human remains, no jet aircraft in 1947 scenes, no gore, no UFO imagery, no explosion in the sky
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
+
+## C51 shot 194 • 1175115–1180115 ms
+
+5 second documentary reenactment. family correspondence in Buenos Aires. Over the shoulder, 50 mm. Period matched to scene, postwar family home or 2000–02 investigation. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
+
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.
+
+## C54 shot 207 • 1251692–1256692 ms
+
+5 second documentary reenactment. airport clock hand. Low side view, 40 mm. 1947 South America, southern winter. British family interiors in England. Daylight flights, cold snow bounce outdoors, subdued window light indoors. Only show subjects specified. Aircraft if present: civilian silver Avro Lancastrian, four prop engines, twin tail, no turrets. Cook in dark navy, Harmer at radio. Anonymous faces. Climbers in period gear. No invented insignia. 16:9, leave 15% safe edges and space at lower left. Single continuous shot, follow the movement slowly, settle before cut
+
+Negative prompt • No jets, modern avionics, bodies, gore, legible generated text, fireballs, logos or watermark.

@@ -1,33 +1,25 @@
-# Nguồn, giới hạn và quyền • Tập 22
+# Star Dust · V1.4 · Nguồn và quyền
 
-## Nguồn
+K · Nhận diện và CTA chuẩn kênh.
 
-- W • Wikipedia, “1947 BSAA Avro Lancastrian Star Dust accident”, dẫn sách của Jay Rayner và điều tra Argentina năm 2000. Bản tổng hợp, cần đối chiếu nguồn gốc. https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident
-- T • This Day in Aviation, 2/8/1947. Vị trí, va chạm tốc độ cao, tuyết lở. https://www.thisdayinaviation.com/author/bryan/page/65/
-- N • North Texas Skeptic, 12/2010, “STENDEC Solved”. Vận tốc gió ngược khoảng 100 dặm/giờ, bánh xe còn thu, cánh quạt. https://www.ntskeptics.org/2010/2010december/december2010.htm
-- K • Sky Daily News, “Star Dust and STENDEC”. Sông băng vận chuyển và nhả xác máy bay. https://skydailynews.com/aviation-mysteries/star-dust-stendec
-- V • PBS NOVA, “Vanished!”, bản lời phim. Hành khách, thân nhân, cuộc tìm kiếm 1947, đoàn quân đội 2000, sông băng, bản đồ thời tiết. https://www.pbs.org/wgbh/nova/transcripts/2802vanished.html
-- R • Wikipedia, “BSAA Star Tiger disappearance” và Star Ariel. https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance
-- O • Báo cáo tai nạn chính thức của Anh, 22/12/1947, trang 3, bản đăng trên PBS NOVA. Kinh nghiệm phi hành đoàn, dự báo thời tiết, kết luận. https://www.pbs.org/wgbh/nova/vanished/sten_report3.html
+O · [Báo cáo điều tra Anh ký năm 1947, in năm 1948, mục 2–4](https://baaa-acro.com/sites/default/files/import/uploads/2016/02/G-AGWH.pdf). Dùng giờ ghi trong báo cáo, không tự đổi giờ địa phương.
 
-## Điểm phải kiểm trước khi thu
+V · [PBS NOVA — Vanished!](https://www.pbs.org/wgbh/nova/transcripts/2802vanished.html). Phỏng vấn, đoàn tìm kiếm và giả thuyết tái dựng. Khi ghép mã nguồn, đọc từng chữ riêng.
 
-- Dự báo gió trong đèo: 33 knot hướng tây nam (nguồn O), khoảng 38 dặm một giờ. Gió ước tính về sau khoảng 100 dặm một giờ (nguồn V). Hai số ở độ cao và cách đo khác nhau, nhờ người am hiểu khí tượng kiểm câu “about a third”.
-- Báo cáo 1947 nói đây là chuyến vượt Andes đầu tiên cơ trưởng Cook làm chỉ huy và ông không nên đi đường thẳng. Điều tra Argentina năm 2000 minh oan. Giữ cả hai.
-- Nguồn chính của tập là bản tổng hợp. Trước khi thu cần đối chiếu báo cáo Bộ Hàng không Anh 1948 và báo cáo Argentina 2000.
-- Giờ phát tin: 17:41 giờ địa phương, dự kiến hạ cánh 17:45. Lời thu dùng “four minutes”.
-- Kết luận chính thức của Argentina năm 2000 nhấn vào bão tuyết và mây dày. Dòng xiết trên cao là cách giải thích được chấp nhận rộng nhưng vẫn là suy luận.
-- Tốc độ gió khoảng 100 dặm/giờ theo nguồn N, chưa thấy dữ liệu gốc. Lời thu ghi “by one estimate”.
-- Số người được nhận dạng: năm trong tám nạn nhân người Anh theo W. Không nêu tên người đã nhận dạng.
-- Đã kiểm bằng bảng mã: STENDEC và SCTI AR cho cùng một chuỗi chấm gạch. AR là tín hiệu kết thúc bản tin. Giả thuyết khoảng ngắt vẫn chưa được chứng minh.
-- Bản tin ghi dự kiến tới Santiago 17.45, rồi STENDEC, từ này được nhắc lại hai lần (tổng cộng ba lần).
-- Phép tính gió ngược dùng số tròn để minh họa, không phải tốc độ thật của Star Dust.
-- Greenland: nguồn V chỉ nói một chiếc tiêm kích Thế chiến ở độ sâu khoảng 250 feet. Năm 1942 và nhóm P-38 là kiến thức chung, thêm nguồn Glacier Girl.
-- Mẹ của Peter Young: nguồn V kể qua lời cháu gái Stacy Marking về “grandmother”. Xác nhận quan hệ trước khi thu.
-- 2/8/1947 là thứ Bảy, đã kiểm bằng lịch.
-- Không nói viên kim cương chắc chắn còn trong băng. Lời thu dùng “may”.
-- Phát âm: Tupungato (too-poon-GAH-toh), STENDEC đọc STEN-dek.
+T · [Télam qua Diario C, 2002](https://www.diarioc.com.ar/inf_general/Identificaron_por_ADN_a_victimas_de_avion_caido_hace_55_anos/5265). Sáu danh tính theo bản tin, không gán tên cho những người đã xác định.
 
-## Quyền hình ảnh
+D · C16 · [PBS NOVA — STENDEC Theories](https://www.pbs.org/wgbh/nova/vanished/sten_theories.html) · Đảo chữ thành DESCENT là giả thuyết, không chứng minh ý định của Harmer.
 
-Chưa xin hoặc xác nhận quyền cho tư liệu nào. Mọi cue ARCHIVE có hình vẽ lại làm phương án thay thế, gắn nhãn rõ, không trình bày như bản gốc.
+S · C48 · [SAR Technology, mục 8–12, SCTI AR](https://www.sartechnology.ca/sartechnology/ST_STENDEC_ColdCase.htm) · [Los Cerrillos, lịch sử mã sân bay](https://ourairports.com/airports/CL-0021/changes.html). Cách ngắt tín hiệu khớp về chuỗi chấm gạch. Chưa có chứng cứ trong nguồn này rằng Harmer đã dùng mã ấy năm 1947. Dựng AR liền nét thành ký hiệu kết điện. Gắn nhãn HYPOTHESIS.
+
+O · C08, C11, C20, C41 · PDF trang 3, 7–8. Gió dự báo ở đèo 33 knot, khoảng 38 mph. V · C40–41 · Gần 100 mph là tái dựng trên cao. Dùng hai nhãn riêng, không biểu diễn như hai phép đo cùng vị trí.
+
+Dùng RECONSTRUCTION cho cảnh dựng và POSSIBLE ROUTE cho đường bay giả định. Không phát tín hiệu dựng như bản ghi thật. Mọi khoảng nghỉ giữ hình trước đó.
+
+M · C01, C38 · [Điều tra Argentina, tr. 8 và 15](https://asn.flightsafety.org/reports/1947/19470802_Avro691_G-AGWH.pdf#page=15) · Từ khu vực mảnh vỡ (33°21′27″ S, 69°43′44″ W) đến [Los Cerrillos](https://en.wikipedia.org/wiki/Los_Cerrillos_Airport) khoảng 91,2 km, tương đương 56,7 dặm Anh. Báo cáo Anh tr. 4 ghi 194 knots lúc 17:00 GMT. 91,2 ÷ (194 × 1,852) × 60 ≈ 15,2 phút nếu giữ tốc độ đó so với mặt đất. So sánh minh họa, không xác định thời gian bay thực tế.
+
+Dựng C01 · Hiện STENDEC ngay trên bức điện dựng lại. Trên bản đồ ghi WRECKAGE SITE và LOS CERRILLOS. Gắn 15 MIN • AT EARLIER REPORTED SPEED và 4 MIN • REPORTED ETA. Không đặt biểu tượng máy bay tại mảnh vỡ lúc 17:41. C02 đánh vần liền từng chữ, nghỉ sau Then silence.
+
+
+## Quyền sử dụng
+Các liên kết là tài liệu đối chiếu. Chưa cấp quyền dùng lại ảnh, phim NOVA, trang báo, bản ghi hay bản đồ của bên khác. Tự vẽ đồ họa từ dữ kiện. Chỉ dùng logo kênh đính kèm cho The Masked Archivist. Các cảnh tái dựng phải gắn nhãn, không mô phỏng ảnh tư liệu như chứng cứ thật. Trước xuất bản kiểm tra đầu ra AI, điều khoản công cụ, quyền âm thanh và khai báo nội dung tổng hợp khi áp dụng. Không gắn tên cho sáu người được nhận dạng nếu chưa có nguồn riêng.
