@@ -1,6 +1,8 @@
 for_date,pair,method,source_numbers,rate_15d,expected,result,came
-2026-12-26,08,Cách 5 · AB/BA lặp ≥2 (đang chạy); bỏ 80 (khan 15 kỳ),80367 (G2.2),39.0,40.8,Chờ kết quả,
-2026-12-26,23 – 32,Cách 5 · AB/BA lặp ≥2 (đang chạy),23648 (G1),39.0,40.8,Chờ kết quả,
+2026-12-27,57 – 75,Cách 10 · CABCX (đang chạy),77576 (G3.6),44.4,42.0,Chờ kết quả,
+2026-12-27,23 – 32,Cách 10 · CABCX (đang chạy),62363 (G3.1),44.4,42.0,Chờ kết quả,
+2026-12-26,08,Cách 5 · AB/BA lặp ≥2 (đang chạy); bỏ 80 (khan 15 kỳ),80367 (G2.2),39.0,40.8,Trượt,
+2026-12-26,23 – 32,Cách 5 · AB/BA lặp ≥2 (đang chạy),23648 (G1),39.0,40.8,Trúng,23 (1 nháy)
 2026-12-25,79 – 97,Cách 8 · Pascal ĐB+G1,45156 + 60752 (ĐB),66.7,40.3,Trượt,
 2026-12-24,88,Cách 1 · 0AB… (đang chạy),08845 (G2.1),44.4,40.3,Trượt,
 2026-12-24,39 – 93,Cách 8 · Pascal ĐB+G1,85622 + 82876 (ĐB),60.0,40.3,Trúng,93 (1 nháy)
