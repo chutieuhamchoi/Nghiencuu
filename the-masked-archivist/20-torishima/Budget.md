@@ -1,4 +1,4 @@
-# Ngân sách hình ảnh · Tập 20 · V1.1
+# Ngân sách hình ảnh · Tập 20 · V1.2
 
 Trần 100 giây, tính riêng cho thời lượng lên hình và cho giây bị tính phí. Kế hoạch dùng **80 giây** với 17 clip, giữ **20 giây** cho lượt lỗi hoặc làm tròn. Chưa sinh clip nào, đã tính phí 0 giây.
 

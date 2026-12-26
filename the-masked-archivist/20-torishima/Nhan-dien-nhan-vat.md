@@ -1,9 +1,9 @@
-# Nhận diện nhân vật · Tập 20 · V1.1
+# Nhận diện nhân vật · Tập 20 · V1.2
 
 ## The Masked Archivist
 
 - Ảnh duy nhất được dùng: `The-Masked-Archivist-Official.png` (có trong gói). Link gốc: https://drive.google.com/file/d/15iCDQkCCYcnLnvnFGpSltA8Z642xn6_b/view?usp=drivesdk
-- Dùng ở C03 (00:30.923) và C53 (19:43.231). Không vẽ lại mặt nạ, không cho nhân vật này đứng trên đảo.
+- Dùng ở C03 (00:30.923) và C53 (18:38.615). Không vẽ lại mặt nạ, không cho nhân vật này đứng trên đảo.
 - Câu nhận diện: “I'm the Masked Archivist. This channel opens real case files on Earth and science. Let's open this one.”
 
 ## Chōhei

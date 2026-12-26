@@ -1,11 +1,11 @@
-# Bảng phát âm · Tập 20 · V1.1
+# Bảng phát âm · Tập 20 · V1.2
 
 Cách đọc gần đúng cho người đọc tiếng Anh. Chưa có người bản ngữ nghe kiểm.
 
 | Trong lời thu | Chữ Nhật | Đọc gần như | IPA kiểu Anh | Cue | Lưu ý |
 |---|---|---|---|---|---|
-| Chōhei | 長平 | CHOH-hay | /ˈtʃoʊheɪ/ | C02, C04, C06, C07, C09, C14, C16, C18, C22, C24, C26, C27, C39, C43, C44, C51 | Âm “o” kéo dài. Không đọc CHO-high |
-| Torishima | 鳥島 | TOH-ree-shee-mah | /ˌtɔːriˈʃiːmə/ | C04, C09, C39, C44, C45, C49, C51 | Bốn âm tiết đều nhau, không nhấn mạnh âm nào |
+| Chōhei | 長平 | CHOH-hay | /ˈtʃoʊheɪ/ | C02, C04, C06, C07, C09, C14, C16, C18, C22, C24, C27, C39, C43, C44, C51 | Âm “o” kéo dài. Không đọc CHO-high |
+| Torishima | 鳥島 | TOH-ree-shee-mah | /ˌtɔːriˈʃiːmə/ | C04, C09, C27, C39, C44, C45, C49, C51 | Bốn âm tiết đều nhau, không nhấn mạnh âm nào |
 | Kuroshio | 黒潮 | koo-ROH-shee-oh | /kʊˈroʊʃioʊ/ | C09 | “Black Stream” đọc ngay sau |
 | Hachijō | 八丈 | HAH-chee-joh | /ˈhɑːtʃiˌdʒoʊ/ | C21, C41 | Âm “o” cuối kéo dài |
 | Aogashima | 青ヶ島 | ah-oh-GAH-shee-mah | /ˌaʊɡɑːˈʃiːmə/ | C40, C41 | “ao” đọc liền, năm nhịp |

@@ -1,14 +1,14 @@
-# The Masked Archivist · Tập 20 · Torishima · V1.1
+# The Masked Archivist · Tập 20 · Torishima · V1.2
 
 **How Did He Survive 12 Years on a Volcanic Island?**
 
 Thumbnail: **ANOTHER WRECK**
 
-**ĐÃ BÀN GIAO.** Chủ kênh yêu cầu sửa và đóng gói lại ngày 26/12/2026. So với V1.0, lời chỉ đổi ở C18, C42 và C48, xem `THAY-DOI.md`. **Chưa thu, chưa nghe, chưa tạo hình, chưa dựng.** Mọi mốc giờ là dự kiến.
+**ĐÃ BÀN GIAO.** Chủ kênh yêu cầu sửa và đóng gói lại ngày 26/12/2026. So với V1.1, lời EN đổi ở 22 cue, lời VI viết lại gần hết, xem `THAY-DOI.md`. **Chưa thu, chưa nghe, chưa tạo hình, chưa dựng.** Mọi mốc giờ là dự kiến.
 
-2452 từ EN · 19:50 dự kiến (130 từ/phút, 58 giây nghỉ) · câu nhận diện ở 00:31 · 8 chương · 53 cue · 264 mục SRT · 238 cảnh
+2312 từ EN · 18:45 dự kiến (130 từ/phút, 58 giây nghỉ) · câu nhận diện ở 00:31 · 8 chương · 53 cue · 244 mục SRT · 231 cảnh
 
-V1.1 thay mọi bản trước. V0.4, V0.5, V0.6, V0.8 và V1.0 nằm trong các thư mục con cùng tên trên kho để đối chiếu, không dùng làm lời thu.
+V1.2 thay mọi bản trước. V0.4, V0.5, V0.6, V0.8, V1.0 và V1.1 nằm trong các thư mục con cùng tên trên kho để đối chiếu, không dùng làm lời thu.
 
 ## Bắt đầu từ đâu
 
@@ -32,18 +32,18 @@ V1.1 thay mọi bản trước. V0.4, V0.5, V0.6, V0.8 và V1.0 nằm trong các
 | `AI-Video-Prompts.md`, `AI-Still-Prompts.md`, `Graphics-Archive-Brief.md` | Prompt và chỉ dẫn hình |
 | `Budget.md`, `Render-Log.csv` | Ngân sách và sổ clip |
 | `Thumbnail-Brief.md`, `Thumbnail-Layout.svg` | Thumbnail |
-| `THAY-DOI.md` | Khác gì so với V1.0 |
+| `THAY-DOI.md` | Khác gì so với V1.1 |
 | `Phieu-cham.md`, `Review.html`, `Bang-kiem.md` | Chấm, đọc duyệt, bảng kiểm |
 
 ## Phân bổ hình
 
 | Loại | Cảnh | Giây | Tỷ lệ |
 |---|---:|---:|---:|
-| AI_STILL | 199 | 989.0 | 83.1% |
-| AI_VIDEO | 17 | 80.0 | 6.7% |
-| GRAPHIC | 18 | 94.0 | 7.9% |
-| ARCHIVE | 2 | 12.0 | 1.0% |
-| TEXT_BRAND | 2 | 14.8 | 1.2% |
+| AI_STILL | 192 | 925.3 | 82.2% |
+| AI_VIDEO | 17 | 80.0 | 7.1% |
+| GRAPHIC | 18 | 93.0 | 8.3% |
+| ARCHIVE | 2 | 12.0 | 1.1% |
+| TEXT_BRAND | 2 | 14.8 | 1.3% |
 
 ARCHIVE dưới mục tiêu tham khảo 10% vì mới có hai tư liệu xác định được nguồn. Đây không phải ngưỡng bắt buộc.
 
