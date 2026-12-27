@@ -12,10 +12,10 @@
 |---|---|
 | Chọn đề tài | Một câu hỏi về vụ việc có thật, một vật chứng để mở và điều khán giả sẽ hiểu ở cuối. Dùng mã K đến khi chính thức bắt đầu viết kịch bản. |
 | Kiểm chứng và lên đề cương | Ghi nguồn đến trang, hình hoặc mốc cụ thể. Đánh dấu điều được xác nhận, quan sát có giới hạn, giả thuyết và cáo buộc. Tìm ít nhất một cách giải thích cạnh tranh nếu hồ sơ có tranh luận thực sự. |
-| Viết và đọc thử | Viết lời dẫn tiếng Anh phổ thông. Mỗi chương đi từ câu hỏi đến manh mối rồi chỉ ra điều đã đổi trong cách hiểu. Kiểm hook 3–15–30, hai câu nhận diện trong lời dẫn và Điểm TB **trên 7/10** trước bàn giao. |
+| Viết và đọc thử | Viết lời dẫn tiếng Anh phổ thông. Mỗi chương đi từ câu hỏi đến manh mối rồi chỉ ra điều đã đổi trong cách hiểu. Kiểm hook 3–15–30, hai câu nhận diện trong lời dẫn và Điểm TB **trên 7/10** trước bàn giao. Qua [cổng kiểm số Case](#không-đưa-số-case-vào-nội-dung-khán-giả) trước khi duyệt. |
 | Chuẩn bị dựng | Mỗi cue có câu neo, hình, nguồn, nhãn, điểm thoát, fallback và âm thanh. Cảnh chính phải có hình có thể dùng, đồ họa có thể dựng hoặc phương án thay thế trung thực. Nếu cả ba đều thiếu, sửa cue hoặc lời dẫn trước khi khóa thu. |
 | Thu và dựng thử | Khóa lời thu theo phiên bản. Dựng thử đoạn mở, cú lật và đoạn giải thích khó nhất. Căn CSV, chapter và phụ đề Việt theo bản thu. Kiểm độ dễ đọc trên điện thoại. |
-| Nghiệm thu và đăng | Kiểm dữ kiện, quyền, credit, nhạc, phụ đề, tiêu đề, thumbnail, chapter và ZIP. Ghi rõ trạng thái trên trang theo quyết định thực tế. Sau khi đăng, dùng dữ liệu giữ chân nếu có để rút kinh nghiệm cho tập sau. |
+| Nghiệm thu và đăng | Kiểm dữ kiện, quyền, credit, nhạc, phụ đề, tiêu đề, thumbnail, chapter và ZIP. Rà lại [số Case](#không-đưa-số-case-vào-nội-dung-khán-giả) trước khi đóng gói. Ghi rõ trạng thái trên trang theo quyết định thực tế. Sau khi đăng, dùng dữ liệu giữ chân nếu có để rút kinh nghiệm cho tập sau. |
 
 Ở vòng đề cương, ghi ngắn theo mẫu **câu hỏi → manh mối → phép kiểm → điều thay đổi → câu hỏi tiếp theo**. Khi đọc thử, rà theo đoạn 60–90 giây để phát hiện phần đứng ý. Các mốc nhịp trong cẩm nang là gợi ý biên tập. Quy tắc mở 3–15–30 và yêu cầu quay lại vật chứng vẫn theo tiêu chuẩn hiện hành.
 
@@ -24,6 +24,17 @@
 - Khi bổ sung chủ đề vào kho chính thức, cấp mã **K01, K02, K03…** để tra cứu. Mã K dùng cho các đề tài đang chọn, kiểm chứng nguồn hoặc lên đề cương. Chủ đề mới nhận mã K chưa dùng tiếp theo.
 - Chỉ cấp **số Tập** khi đã chọn chủ đề và chính thức bắt đầu xây dựng kịch bản. Trong giai đoạn đề cương, kể cả đề tài ưu tiên vẫn dùng mã K.
 - Khi cấp số Tập, đồng bộ trang, thư mục kịch bản và hồ sơ theo cùng số. Giữ mã K để tra cứu lịch sử. Các số Tập đã cấp tiếp tục dùng số hiện hành khi danh mục đổi thứ tự.
+
+## Không đưa số Case vào nội dung khán giả
+
+**Quy tắc thường trực, bắt buộc, từ 27/12/2026.** Tuyệt đối không nhắc, hiển thị hoặc mô tả số Case, số tập, mã hồ sơ hay mã K trong nội dung hướng tới khán giả, dù viết bằng chữ, chữ số hay số La Mã.
+
+- **Phạm vi cấm.** Kịch bản và lời thoại Anh/Việt, lời thu, phụ đề. Tiêu đề, thumbnail, mô tả video, tên chapter. Prompt tạo ảnh và video AI. Chữ trên màn hình. Intro, outro, CTA. Bìa hồ sơ, tài liệu, con dấu, đạo cụ và mọi chi tiết trong cảnh dựng.
+- **Chỉ dùng nội bộ.** Số tập, mã K và mã cue chỉ nằm trong hệ thống quản lý, tên tệp, bảng theo dõi và hồ sơ kỹ thuật bàn giao, gồm dòng tiêu đề quản lý ở đầu tệp.
+- **Cách thay thế.** Khi cần nhận diện hồ sơ trên hình, dùng tên sự kiện, địa danh hoặc bìa hồ sơ không đánh số. Trong prompt, tả bìa trơn hoặc ghi đúng tên sự kiện.
+- **Giữ nguyên.** Số liệu lịch sử, ngày tháng, số nạn nhân, khoảng cách và những con số có ý nghĩa thực tế trong câu chuyện. Giữ nguyên văn câu nhận diện đã khóa “This channel opens real case files on Earth and science. Let's open this one.”
+- **Cổng kiểm bắt buộc trước khi duyệt kịch bản và trước khi đóng gói.** Rà lời Anh/Việt, SRT, tiêu đề, thumbnail, mô tả, chapter, cột Text, mô tả hình và mọi prompt. Tìm Case, Episode, File, No., #, Tập, Hồ sơ, Vụ, Mã đi kèm số ở cả ba dạng, cùng mã K. Đọc từng kết quả để phân biệt với số liệu thật. Xem cả hình đã tạo, vì AI có thể tự thêm số lên bìa hoặc con dấu. Phát hiện vi phạm thì sửa và rà lại trước khi bàn giao.
+- **Áp dụng.** Mọi hồ sơ làm từ 27/12/2026, gồm Hồ Nyos. Không rà lại các tập trước, không sửa hồ sơ đã bàn giao.
 
 ## Bảng chấm điểm kịch bản The Masked Archivist
 

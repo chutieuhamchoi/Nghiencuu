@@ -98,6 +98,8 @@ Nếu chưa có âm thanh, căn mốc SRT theo lời thu, nhịp đọc, chươn
 
 Khi người duyệt chốt, dùng phiên bản bàn giao chính thức, ví dụ `V1.0`. Đặt tên ZIP có tên tập, phiên bản và chữ `Handoff`. Đóng đủ sáu tệp và kiểm tra lại nội dung trong ZIP. Cập nhật tiêu đề, phiên bản, trạng thái và nút tải trên Kho. Ghi rõ bản cũ đã được thay thế, giữ lại để đối chiếu. Trạng thái trên Kho cần phản ánh quyết định của người phụ trách.
 
+**Cổng bắt buộc của The Masked Archivist.** Trước khi duyệt kịch bản và trước khi đóng ZIP, rà theo quy tắc [Không đưa số Case vào nội dung khán giả](./quy-trinh-kich-ban.md#không-đưa-số-case-vào-nội-dung-khán-giả). Nếu còn số Case, số tập, mã hồ sơ hoặc mã K trong nội dung hướng tới khán giả thì sửa, đồng bộ các tệp liên quan và rà lại. Chưa đạt thì chưa bàn giao.
+
 ## 6. Checklist trước khi bàn giao
 
 - [ ] Đã điền [phiếu rà nhịp điều tra](./quy-trinh-kich-ban.md#rà-nhịp-điều-tra-trước-khi-bàn-giao) theo chương, nêu ba điểm dễ mất người xem kèm cách sửa và kiểm lại. Nếu chấm lại, giải thích từng thay đổi điểm theo bằng chứng.
@@ -110,12 +112,13 @@ Khi người duyệt chốt, dùng phiên bản bàn giao chính thức, ví d�
 - [ ] Nhận định quan trọng có nguồn và vị trí đối chiếu. Chi tiết chưa chắc được diễn đạt đúng mức.
 - [ ] Cue vào/thoát, khoảng giữ và phương án hình thay thế đủ rõ để dựng.
 - [ ] Lời thu, chương, CSV, SRT và README khớp bản hiện hành.
+- [ ] **Bắt buộc với The Masked Archivist.** Không còn số Case, số tập, mã hồ sơ hay mã K (chữ, chữ số, số La Mã) trong lời Anh/Việt, phụ đề, tiêu đề, thumbnail, mô tả, chapter, chữ trên hình, prompt AI, bìa hồ sơ, con dấu và đạo cụ. Số liệu thật và câu nhận diện giữ nguyên. Xem [quy tắc và cách rà](./quy-trinh-kich-ban.md#không-đưa-số-case-vào-nội-dung-khán-giả).
 - [ ] ZIP mở được, đủ sáu tệp, có đúng phiên bản và đường tải đã kiểm tra.
 - [ ] Người duyệt biết các phần còn chờ quyền, đọc thử hoặc căn theo âm thanh, nếu có.
 
 ## 7. Kiểm bản dựng và đăng tải
 
-Trước khi xuất, đối chiếu bản dựng với lời thu đã khóa. Xem đoạn mở, cú lật và đoạn kết ở kích thước điện thoại. Kiểm phụ đề theo bản thu, nhạc, quyền và credit của từng tư liệu sử dụng. Tiêu đề, thumbnail, mô tả và chapter phải cùng hứa hẹn nội dung thực sự có trong video. Sau khi đăng, ghi URL và xem dữ liệu giữ chân thực tế khi đã có đủ để rút kinh nghiệm.
+Trước khi xuất, đối chiếu bản dựng với lời thu đã khóa. Xem đoạn mở, cú lật và đoạn kết ở kích thước điện thoại. Với The Masked Archivist, kiểm mọi bìa hồ sơ, tài liệu, con dấu và đạo cụ không hiện số Case, số tập hay mã hồ sơ. Kiểm phụ đề theo bản thu, nhạc, quyền và credit của từng tư liệu sử dụng. Tiêu đề, thumbnail, mô tả và chapter phải cùng hứa hẹn nội dung thực sự có trong video. Sau khi đăng, ghi URL và xem dữ liệu giữ chân thực tế khi đã có đủ để rút kinh nghiệm.
 
 ## Tài liệu tham chiếu
 

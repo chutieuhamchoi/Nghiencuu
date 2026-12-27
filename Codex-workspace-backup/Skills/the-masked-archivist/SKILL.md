@@ -12,6 +12,19 @@ description: Xây dựng, so sánh, dịch, rà, chấm và bàn giao kịch b�
 - Đọc quy-trinh-kich-ban.md cho đề tài, nhịp, điểm và mã tập. Khi viết, sửa, dịch hoặc nghiệm thu, đọc thêm nhan-dien-nhan-vat.md và phần liên quan của quy-trinh-va-tieu-chuan-kich-ban-ban-giao.md, gồm bộ 10 quy tắc. Phân biệt mục bắt buộc với gợi ý. Bảng 10 quy tắc viết khác bảng 10 mục chấm. Với lời Việt, vận dụng nguyên tắc chung của storytelling-vi nếu có. Không lặp vòng gọi skill.
 - Mã K dùng trong kho đề tài và đề cương. Cấp số tập khi chính thức viết, đối chiếu số đã dùng và giữ mã K lịch sử. Không ghi lên kho công khai chỉ vì đang viết.
 
+## Không đưa số Case vào nội dung khán giả
+
+**Quy tắc thường trực, bắt buộc, từ 27/12/2026.** Tuyệt đối không nhắc, hiển thị hoặc mô tả số Case, số tập, mã hồ sơ hay mã K trong nội dung hướng tới khán giả, dù viết bằng chữ, chữ số hay số La Mã.
+
+- **Phạm vi cấm.** Kịch bản và lời thoại Anh/Việt, lời thu, phụ đề. Tiêu đề, thumbnail, mô tả video, tên chapter. Prompt tạo ảnh và video AI. Chữ trên màn hình. Intro, outro, CTA. Bìa hồ sơ, tài liệu, con dấu, đạo cụ và mọi chi tiết trong cảnh dựng.
+- **Chỉ dùng nội bộ.** Số tập, mã K và mã cue chỉ nằm trong hệ thống quản lý, tên tệp, bảng theo dõi và hồ sơ kỹ thuật bàn giao, gồm dòng tiêu đề quản lý ở đầu tệp.
+- **Cách thay thế.** Khi cần nhận diện hồ sơ trên hình, dùng tên sự kiện, địa danh hoặc bìa hồ sơ không đánh số. Trong prompt, tả bìa trơn hoặc ghi đúng tên sự kiện.
+- **Giữ nguyên.** Số liệu lịch sử, ngày tháng, số nạn nhân, khoảng cách và những con số có ý nghĩa thực tế trong câu chuyện. Giữ nguyên văn câu nhận diện đã khóa “This channel opens real case files on Earth and science. Let's open this one.”
+- **Cổng kiểm bắt buộc trước khi duyệt kịch bản và trước khi đóng gói.** Rà lời Anh/Việt, SRT, tiêu đề, thumbnail, mô tả, chapter, cột Text, mô tả hình và mọi prompt. Tìm Case, Episode, File, No., #, Tập, Hồ sơ, Vụ, Mã đi kèm số ở cả ba dạng, cùng mã K. Đọc từng kết quả để phân biệt với số liệu thật. Xem cả hình đã tạo, vì AI có thể tự thêm số lên bìa hoặc con dấu. Phát hiện vi phạm thì sửa và rà lại trước khi bàn giao.
+- **Áp dụng.** Mọi hồ sơ làm từ 27/12/2026, gồm Hồ Nyos. Không rà lại các tập trước, không sửa hồ sơ đã bàn giao.
+
+Tự áp dụng ở mọi cuộc trò chuyện, không chờ chủ kênh nhắc lại.
+
 ## Từ vật chứng đến câu chuyện
 
 1. Chọn một mâu thuẫn có thể kiểm tra. Viết một câu về điều người đã biết vụ việc vẫn muốn khám phá. Chốt cùng lúc câu hỏi trên tiêu đề, hình thumbnail, hành động mở, câu trả lời có thể bảo vệ và hệ quả với con người. Kiểm tra quyền hoặc hình thay thế cho vật chứng quyết định.
