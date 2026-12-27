@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "stages": [
     "Chờ nghiên cứu",
     "Kiểm chứng nguồn",
@@ -207,50 +207,42 @@
     },
     {
       "n": 3,
-      "title": "The Prison With No Fence",
-      "vi": "Nhà tù không có hàng rào",
-      "topic": 2,
-      "stage": "Viết kịch bản",
-      "pilot": true,
-      "q": "Không có hàng rào giữ lại, vì sao người ta không bỏ đi, và điều gì xảy ra với người đã bỏ đi?",
+      "pilot": false,
+      "title": "The Prison Cell That Becomes an Oven",
+      "vi": "Buồng giam thành lò nung",
+      "stage": "Kiểm chứng nguồn",
+      "q": "Nóng tới mức nào thì thành hình phạt trái Hiến pháp?",
+      "axis": "Larry McCollum và Bernie Tiede.",
+      "opening": "In Texas, there's a number for how hot it can get in a county jail. It's eighty-five degrees. Above that, the jail is breaking the rules. Then a man is convicted, and he's put on a bus, and he goes through the gate of a state prison. It's the same man, in the same state, in the same month of July. The number doesn't come with him.\n\nInside, there isn't any air conditioning for most of them. The walls are concrete and brick, and they take in heat all day, and give it back all night. In some cells it has been over a hundred. People have died in there. For years, the argument in court has been about when a hot room stops being uncomfortable, and starts to be a sentence nobody gave.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-03-lo-nung/v1.0/",
+      "scriptNote": "Ưu tiên sản xuất tiếp theo · V1.0, 14:57 dự kiến · kiểm chứng nguồn trước khi khóa lời",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-03-lo-nung/v1.0/kich-ban.md",
+      "todo": [
+        "C04, C07, C08: toàn bộ chuyện Larry McCollum viết theo hiểu biết. Phải mở hồ sơ McCollum v. Livingston để kiểm ngày, thân nhiệt, tội danh và tiền dàn xếp.",
+        "C25: lệnh năm 2029 mới thấy qua một trích đoạn của trang tin nhỏ. Phải tìm văn bản lệnh và tình trạng kháng cáo trước khi thu.",
+        "C01: giới hạn 65–85°F cho nhà tạm giam hạt, mở Texas Administrative Code để dẫn đúng điều.",
+        "C12, C20: chuyện chuồng lợn có làm mát (2013) và vụ Pack Unit (kiện 2014, dàn xếp 2018) viết theo hiểu biết, phải tìm nguồn báo chí và hồ sơ.",
+        "Bernie Tiede giết bà Marjorie Nugent năm 1996. Lời nêu tên bà và không biện hộ cho ông ta.",
+        "Phiên tòa tháng 3/2026 đã loại Tiede khỏi danh sách nguyên đơn; lời có nói điều này."
+      ],
+      "outline": [
+        "Tám mươi lăm độ",
+        "Larry McCollum",
+        "Bernie Tiede",
+        "Một đêm trong đó",
+        "Đếm người chết",
+        "Phán quyết",
+        "Cánh cổng"
+      ],
+      "topic": 24,
       "facts": [
         {
-          "t": "Trại giam liên bang an ninh tối thiểu có nhà ở tập thể, ít nhân viên và hàng rào hạn chế hoặc không có.",
-          "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
-        },
-        {
-          "t": "Nhiều trại nằm cạnh nhà tù chính và cung cấp lao động cho nơi đó.",
-          "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
-        },
-        {
-          "t": "Sổ tay trại Ashland (bản lưu 2012): điểm danh lúc nửa đêm, 3 giờ, 5 giờ, 16 giờ và 21 giờ; lần 16 giờ phải đứng.",
-          "u": "https://webarchive.library.unt.edu/web/20121014004254/http://www.bop.gov/locations/institutions/ash/ASH_camp_aohandbook.pdf"
+          "t": "Tháng 3/2025, thẩm phán Pitman gọi cái nóng trong nhà tù Texas là rõ ràng trái Hiến pháp.",
+          "u": "https://www.corrections1.com/legal/extreme-heat-in-texas-prisons-is-plainly-unconstitutional-federal-judge-rules"
         }
       ],
-      "opening": "At four in the afternoon, a man puts down his book and stands beside his bunk. So does everyone else in the room. Nobody talks. An officer walks the row, looks at each of them, and counts. Outside the window there is no wall and no fence. Beyond the grass is a road.\n\nHe could reach that road in a few minutes. He has years left to serve. And he does not move. Now go back to nineteen fifty-nine. On a prison farm in Ohio, another man had much the same view. One day in September, he was gone.",
-      "visuals": "Sơ đồ so sánh năm mức an ninh, đồng hồ điểm danh, ảnh AI nhà tập thể.",
-      "todo": [
-        "C18: mức án tối đa năm năm theo 18 U.S.C. 751. Mở điều luật để dẫn đúng chữ.",
-        "C28: lời Freshwaters khi xem ảnh cũ. Báo chí 2015 thuật lại qua cảnh sát hạt Brevard, cần tìm đúng bài trước khi khóa.",
-        "C24: lý do thống đốc West Virginia từ chối giao người chưa có văn bản gốc, nên lời chỉ nói việc từ chối.",
-        "Chưa có lời gia đình Flynt. Nên tìm biên bản phiên ân xá 2016; đây là khoảng trống lớn nhất của tập.",
-        "Trại của Freshwaters thuộc bang Ohio, không phải trại liên bang. Lời đã tách hai hệ thống."
-      ],
-      "axis": "Frank Freshwaters, rời nông trại tù ở Ohio năm 1959, bị bắt lại năm 2015. Đây là trại của bang, không phải liên bang.",
-      "openingLabel": "Đoạn mở V1.0",
-      "script": "tap-03-nha-tu-khong-hang-rao/v1.0/",
-      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:11 dự kiến, 1794 từ",
-      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-03-nha-tu-khong-hang-rao/v1.0/kich-ban.md",
-      "outline": [
-        "Lần đếm bốn giờ",
-        "Nhà tù không tường",
-        "Frank Freshwaters",
-        "Nông trại danh dự",
-        "Điều gì giữ một người",
-        "William Cox",
-        "Dấu vân tay",
-        "Đếm lại"
-      ]
+      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 85°F."
     },
     {
       "n": 4,
@@ -833,45 +825,6 @@
       "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 13 DAYS."
     },
     {
-      "n": 17,
-      "pilot": false,
-      "title": "The Prison Cell That Becomes an Oven",
-      "vi": "Buồng giam thành lò nung",
-      "stage": "Viết kịch bản",
-      "q": "Nóng tới mức nào thì thành hình phạt trái Hiến pháp?",
-      "axis": "Larry McCollum và Bernie Tiede.",
-      "opening": "In Texas, there's a number for how hot it can get in a county jail. It's eighty-five degrees. Above that, the jail is breaking the rules. Then a man is convicted, and he's put on a bus, and he goes through the gate of a state prison. It's the same man, in the same state, in the same month of July. The number doesn't come with him.\n\nInside, there isn't any air conditioning for most of them. The walls are concrete and brick, and they take in heat all day, and give it back all night. In some cells it has been over a hundred. People have died in there. For years, the argument in court has been about when a hot room stops being uncomfortable, and starts to be a sentence nobody gave.",
-      "openingLabel": "Đoạn mở V1.0",
-      "script": "tap-17-lo-nung/v1.0/",
-      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:57 dự kiến, 1898 từ",
-      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-17-lo-nung/v1.0/kich-ban.md",
-      "todo": [
-        "C04, C07, C08: toàn bộ chuyện Larry McCollum viết theo hiểu biết. Phải mở hồ sơ McCollum v. Livingston để kiểm ngày, thân nhiệt, tội danh và tiền dàn xếp.",
-        "C25: lệnh năm 2029 mới thấy qua một trích đoạn của trang tin nhỏ. Phải tìm văn bản lệnh và tình trạng kháng cáo trước khi thu.",
-        "C01: giới hạn 65–85°F cho nhà tạm giam hạt, mở Texas Administrative Code để dẫn đúng điều.",
-        "C12, C20: chuyện chuồng lợn có làm mát (2013) và vụ Pack Unit (kiện 2014, dàn xếp 2018) viết theo hiểu biết, phải tìm nguồn báo chí và hồ sơ.",
-        "Bernie Tiede giết bà Marjorie Nugent năm 1996. Lời nêu tên bà và không biện hộ cho ông ta.",
-        "Phiên tòa tháng 3/2026 đã loại Tiede khỏi danh sách nguyên đơn; lời có nói điều này."
-      ],
-      "outline": [
-        "Tám mươi lăm độ",
-        "Larry McCollum",
-        "Bernie Tiede",
-        "Một đêm trong đó",
-        "Đếm người chết",
-        "Phán quyết",
-        "Cánh cổng"
-      ],
-      "topic": 24,
-      "facts": [
-        {
-          "t": "Tháng 3/2025, thẩm phán Pitman gọi cái nóng trong nhà tù Texas là rõ ràng trái Hiến pháp.",
-          "u": "https://www.corrections1.com/legal/extreme-heat-in-texas-prisons-is-plainly-unconstitutional-federal-judge-rules"
-        }
-      ],
-      "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: 85°F."
-    },
-    {
       "n": 18,
       "pilot": false,
       "title": "The Prison Built by Its Own Prisoners",
@@ -997,6 +950,56 @@
         }
       ],
       "visuals": "Mô hình thu nhỏ theo sổ tay kênh, hai cảnh chính mỗi cue. Số đếm: No. 9653."
+    }
+  ],
+  "archivedEpisodes": [
+    {
+      "n": 3,
+      "title": "The Prison With No Fence",
+      "vi": "Nhà tù không có hàng rào",
+      "topic": 2,
+      "stage": "Đã gác",
+      "pilot": true,
+      "q": "Không có hàng rào giữ lại, vì sao người ta không bỏ đi, và điều gì xảy ra với người đã bỏ đi?",
+      "facts": [
+        {
+          "t": "Trại giam liên bang an ninh tối thiểu có nhà ở tập thể, ít nhân viên và hàng rào hạn chế hoặc không có.",
+          "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
+        },
+        {
+          "t": "Nhiều trại nằm cạnh nhà tù chính và cung cấp lao động cho nơi đó.",
+          "u": "https://www.bop.gov/about/facilities/federal_prisons.jsp"
+        },
+        {
+          "t": "Sổ tay trại Ashland (bản lưu 2012): điểm danh lúc nửa đêm, 3 giờ, 5 giờ, 16 giờ và 21 giờ; lần 16 giờ phải đứng.",
+          "u": "https://webarchive.library.unt.edu/web/20121014004254/http://www.bop.gov/locations/institutions/ash/ASH_camp_aohandbook.pdf"
+        }
+      ],
+      "opening": "At four in the afternoon, a man puts down his book and stands beside his bunk. So does everyone else in the room. Nobody talks. An officer walks the row, looks at each of them, and counts. Outside the window there is no wall and no fence. Beyond the grass is a road.\n\nHe could reach that road in a few minutes. He has years left to serve. And he does not move. Now go back to nineteen fifty-nine. On a prison farm in Ohio, another man had much the same view. One day in September, he was gone.",
+      "visuals": "Sơ đồ so sánh năm mức an ninh, đồng hồ điểm danh, ảnh AI nhà tập thể.",
+      "todo": [
+        "C18: mức án tối đa năm năm theo 18 U.S.C. 751. Mở điều luật để dẫn đúng chữ.",
+        "C28: lời Freshwaters khi xem ảnh cũ. Báo chí 2015 thuật lại qua cảnh sát hạt Brevard, cần tìm đúng bài trước khi khóa.",
+        "C24: lý do thống đốc West Virginia từ chối giao người chưa có văn bản gốc, nên lời chỉ nói việc từ chối.",
+        "Chưa có lời gia đình Flynt. Nên tìm biên bản phiên ân xá 2016; đây là khoảng trống lớn nhất của tập.",
+        "Trại của Freshwaters thuộc bang Ohio, không phải trại liên bang. Lời đã tách hai hệ thống."
+      ],
+      "axis": "Frank Freshwaters, rời nông trại tù ở Ohio năm 1959, bị bắt lại năm 2015. Đây là trại của bang, không phải liên bang.",
+      "openingLabel": "Đoạn mở V1.0",
+      "script": "tap-03-nha-tu-khong-hang-rao/v1.0/",
+      "scriptNote": "V1.0, chờ duyệt, chưa khóa lời · 14:11 dự kiến, 1794 từ",
+      "scriptSource": "https://github.com/chutieuhamchoi/Nghiencuu/blob/main/kenh-nha-tu/tap-03-nha-tu-khong-hang-rao/v1.0/kich-ban.md",
+      "outline": [
+        "Lần đếm bốn giờ",
+        "Nhà tù không tường",
+        "Frank Freshwaters",
+        "Nông trại danh dự",
+        "Điều gì giữ một người",
+        "William Cox",
+        "Dấu vân tay",
+        "Đếm lại"
+      ],
+      "archiveReason": "Thay bằng Buồng giam thành lò nung theo quyết định chủ kênh."
     }
   ]
 }
