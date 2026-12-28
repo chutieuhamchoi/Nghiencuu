@@ -2257,13 +2257,49 @@ byId('import').onchange = async event => {
   finally { input.value = ''; }
 };
 const deliverySearch=byId('delivery-search'), deliveryTopic=byId('delivery-topic'), deliveryStages=byId('delivery-stages')
+// A handoff can be ready before catalogue numbering is settled.
+const deliveryPackages = {
+  'archive-27': {
+    label: 'K32 · Hồ Nyos · V1.3',
+    details: '20:28 · 55 cue · 193 cảnh',
+    folder: '21-nyos/v1.3/',
+    script: 'Doc-V1.3.html',
+    zip: 'Masked-Archivist-Tap21-LakeNyos-V1.3-Handoff.zip',
+    files: 'https://github.com/chutieuhamchoi/Nghiencuu/tree/2c218c4e068fac675b5b923b7e7be149d9894cdc/the-masked-archivist/21-nyos/v1.3'
+  }
+}
+function deliveryItem(item) {
+  if (!deliveryPackages[item.id] || stages.indexOf(item.stage) >= stages.indexOf('Đã bàn giao')) return item
+  return {...item, stage:'Đã bàn giao'}
+}
+function deliveryCard(item) {
+  const card = buildFeaturedCard(item,topicType(item),item.stage)
+  const pkg = deliveryPackages[item.id]
+  if (!pkg) return card
+  card.querySelector('.ep').textContent = pkg.label
+  card.querySelector('.meta').append(el('dt','Hồ sơ'),el('dd',pkg.details))
+  const actions = card.querySelector('.actions')
+  actions.querySelectorAll('a:not([href*="youtu"])').forEach(a=>a.remove())
+  for (const [label,href,style] of [
+    ['Đọc kịch bản ↗',pkg.folder+pkg.script,'btn'],
+    ['Tải ZIP V1.3',pkg.folder+pkg.zip,'sub'],
+    ['Toàn bộ hồ sơ ↗',pkg.files,'sub']
+  ]) {
+    const a=el('a',label,style)
+    a.href=href
+    if (href.endsWith('.zip')) a.download=pkg.zip
+    else { a.target='_blank'; a.rel='noopener' }
+    actions.append(a)
+  }
+  return card
+}
 let deliveryState='Đã bàn giao'
 function renderDeliveries(){
-  const all=topics.filter(x=>numberOf(x)||dossiers[x.id]||featuredTemplates.has(x.id)).sort((a,b)=>Number(numberOf(b))-Number(numberOf(a)))
+  const all=topics.filter(x=>numberOf(x)||dossiers[x.id]||featuredTemplates.has(x.id)).map(deliveryItem).sort((a,b)=>Number(numberOf(b))-Number(numberOf(a)))
   refreshFeaturedOptions(deliveryTopic,all.map(topicType))
   const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replaceAll('đ','d')
   const term=norm(deliverySearch.value.trim())
-  const rows=all.filter(x=>(!deliveryTopic.value||topicType(x)===deliveryTopic.value)&&norm(['Tập '+numberOf(x),catalogueCode(x),x.title,x.notes,catalogueReviews[x.id]?.vi,x.id].join(' ')).includes(term))
+  const rows=all.filter(x=>(!deliveryTopic.value||topicType(x)===deliveryTopic.value)&&norm([deliveryPackages[x.id]?.label || catalogueCode(x),x.title,deliveryPackages[x.id]?.details || x.notes,catalogueReviews[x.id]?.vi,x.id].join(' ')).includes(term))
   const options=['',...stages.filter(s=>all.some(x=>x.stage===s)||s===deliveryState)]
   deliveryStages.replaceChildren(...options.map(s=>{
     const b=document.createElement('button')
@@ -2277,7 +2313,7 @@ function renderDeliveries(){
   byId('delivery-count').textContent=shown.length+' / '+all.length+' hồ sơ'
   byId('delivery-empty').hidden=shown.length>0
   byId('delivery-list').replaceChildren(...shown.map(x=>{
-    const card=buildFeaturedCard(x,topicType(x),x.stage)
+    const card=deliveryCard(x)
     card.removeAttribute('id')
     card.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'))
     card.querySelectorAll('a[data-open],a[href^="#"]').forEach(a=>a.addEventListener('click',()=>byId('tab-ho-so').click()))
