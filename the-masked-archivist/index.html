@@ -2260,13 +2260,18 @@ const deliverySearch=byId('delivery-search'), deliveryTopic=byId('delivery-topic
 // A handoff can be ready before catalogue numbering is settled.
 const deliveryPackages = {
   'archive-27': {
-    label: 'K32 · Hồ Nyos · V1.3',
-    details: '20:28 · 55 cue · 193 cảnh',
+    number: '21',
+    label: 'Tập 21 · Hồ Nyos · V1.3',
+    details: 'K32 · 20:28 · 55 cue · 193 cảnh',
     folder: '21-nyos/v1.3/',
     script: 'Doc-V1.3.html',
     zip: 'Masked-Archivist-Tap21-LakeNyos-V1.3-Handoff.zip',
     files: 'https://github.com/chutieuhamchoi/Nghiencuu/tree/2c218c4e068fac675b5b923b7e7be149d9894cdc/the-masked-archivist/21-nyos/v1.3'
   }
+}
+function deliveryNumber(item) {
+  if (item.id === 'lone-woman-21') return ''
+  return deliveryPackages[item.id]?.number || numberOf(item)
 }
 function deliveryItem(item) {
   if (!deliveryPackages[item.id] || stages.indexOf(item.stage) >= stages.indexOf('Đã bàn giao')) return item
@@ -2275,6 +2280,7 @@ function deliveryItem(item) {
 function deliveryCard(item) {
   const card = buildFeaturedCard(item,topicType(item),item.stage)
   const pkg = deliveryPackages[item.id]
+  if (item.id === 'lone-woman-21') card.querySelector('.ep').textContent='K42 · Lone Woman · Bản nháp'
   if (!pkg) return card
   card.querySelector('.ep').textContent = pkg.label
   card.querySelector('.meta').append(el('dt','Hồ sơ'),el('dd',pkg.details))
@@ -2293,13 +2299,25 @@ function deliveryCard(item) {
   }
   return card
 }
+const requestedDelivery=new URLSearchParams(location.search).get('ban-giao')
 let deliveryState='Đã bàn giao'
+if (requestedDelivery === '21' && location.hash === '#ban-giao') {
+  deliverySearch.value='Tập 21'
+  deliveryState=''
+}
 function renderDeliveries(){
-  const all=topics.filter(x=>numberOf(x)||dossiers[x.id]||featuredTemplates.has(x.id)).map(deliveryItem).sort((a,b)=>Number(numberOf(b))-Number(numberOf(a)))
+  const all=topics.filter(x=>numberOf(x)||dossiers[x.id]||featuredTemplates.has(x.id)).map(deliveryItem).sort((a,b)=>Number(deliveryNumber(b))-Number(deliveryNumber(a)))
   refreshFeaturedOptions(deliveryTopic,all.map(topicType))
   const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replaceAll('đ','d')
   const term=norm(deliverySearch.value.trim())
-  const rows=all.filter(x=>(!deliveryTopic.value||topicType(x)===deliveryTopic.value)&&norm([deliveryPackages[x.id]?.label || catalogueCode(x),x.title,deliveryPackages[x.id]?.details || x.notes,catalogueReviews[x.id]?.vi,x.id].join(' ')).includes(term))
+  const exact=term.match(/^(?:tap\s*)?0*(\d{1,2})$/)
+  const rows=all.filter(x=>{
+    if (deliveryTopic.value && topicType(x)!==deliveryTopic.value) return false
+    if (exact) return Number(deliveryNumber(x))===Number(exact[1]) && !!deliveryNumber(x)
+    const pkg=deliveryPackages[x.id]
+    const draft=x.id==='lone-woman-21'
+    return norm([pkg?.label || (draft?'K42 Lone Woman':catalogueCode(x)),x.title,pkg?.details || (draft?'Bản nháp V0.4':x.notes),catalogueReviews[x.id]?.vi,draft?'':x.id].join(' ')).includes(term)
+  })
   const options=['',...stages.filter(s=>all.some(x=>x.stage===s)||s===deliveryState)]
   deliveryStages.replaceChildren(...options.map(s=>{
     const b=document.createElement('button')
