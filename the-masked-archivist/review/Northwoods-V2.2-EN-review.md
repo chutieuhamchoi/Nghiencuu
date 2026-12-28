@@ -418,3 +418,7 @@ Word counts are whitespace-separated narration tokens, excluding headings and no
 - https://nsarchive2.gwu.edu/NSAEBB/NSAEBB103/index.htm
 
 No episode number assigned. Earlier versions preserved.
+
+- https://www.archives.gov/publications/prologue/1998/spring/spanish-american-war-marines
+- https://history.state.gov/historicaldocuments/frus1903/d332
+- https://history.state.gov/milestones/1961-1968/bay-of-pigs
