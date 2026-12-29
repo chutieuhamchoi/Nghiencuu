@@ -678,6 +678,7 @@ const stages = ['Chờ nghiên cứu','Kiểm chứng nguồn','Viết kịch b�
 const stageColors = ['#4b5257','#66737d','#8a9eac','#a0b4bd','#b3c2cc','#d8b46c','#e8cc8e','#f6e6bd'];
 const stageGroup = stage => stages.indexOf(stage) === 0 ? 'wait' : stages.indexOf(stage) >= stages.indexOf('Đã bàn giao') ? 'done' : 'work';
 const dossiers = {
+ 'northwoods': {href:"https://github.com/chutieuhamchoi/Nghiencuu/raw/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3/Northwoods-Production-V3.3.zip",label:'Hồ sơ sản xuất V3.3 · ZIP'},
   'kola-29': {href:'29-kola/Masked-Archivist-Tap29-Kola-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
   'archive-16': {href:'28-lady-be-good/Masked-Archivist-Tap28-LadyBeGood-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
   'mystery-18': {href:'27-molasses/Masked-Archivist-Tap27-Molasses-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
@@ -709,6 +710,7 @@ const dossiers = {
   'archive-2': {href: 'https://drive.google.com/file/d/1g9Zi7iz5Vs-oEeS3me9f61wCNoDBrWpd/view?usp=drivesdk', label: 'Hồ sơ sản xuất · Drive'}
 };
 const scripts = {
+ 'northwoods': {path:'northwoods/v3.3/Review.html'},
   'kola-29': {path:'29-kola/kich-ban.md?v=0.4'},
   'archive-16': {path:'28-lady-be-good/kich-ban.md?v=0.4'},
   'mystery-18': {path:'27-molasses/kich-ban.md?v=0.4'},
@@ -748,6 +750,7 @@ const stageField = form.elements.stage;
 const filter = byId('filter');
 const catalogueTopic = byId('catalogue-topic');
 const initialTopics = [
+{"id":"northwoods","title":"The Secret List of Excuses to Invade Cuba","stage":"Đã bàn giao","source":"https://github.com/chutieuhamchoi/Nghiencuu/tree/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3","due":"","notes":"Operation Northwoods · V3.3 · 1.767 từ · 13:36 dự kiến · 11 chương · 59 cue · 145 cảnh · 55 giây video AI dự kiến. Chưa cấp số tập."},
   {
     "id": "torishima-20",
     "title": "How Did He Survive 12 Years on a Volcanic Island?",
@@ -2260,6 +2263,7 @@ byId('import').onchange = async event => {
 const deliverySearch=byId('delivery-search'), deliveryTopic=byId('delivery-topic'), deliveryStages=byId('delivery-stages')
 // A handoff can be ready before catalogue numbering is settled.
 const deliveryPackages = {
+"northwoods": {"label":"Operation Northwoods · V3.3","details":"13:36 · 11 chương · 59 cue · 145 cảnh · AI video 55/100 giây · Chưa cấp số tập","external":true,"zip":"https://github.com/chutieuhamchoi/Nghiencuu/raw/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3/Northwoods-Production-V3.3.zip","files":"https://github.com/chutieuhamchoi/Nghiencuu/tree/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3","script":"northwoods/v3.3/Review.html"},
   'archive-27': {
     number: '21',
     label: 'Tập 21 · Hồ Nyos · V1.3',
@@ -2287,6 +2291,12 @@ function deliveryCard(item) {
   card.querySelector('.meta').append(el('dt','Hồ sơ'),el('dd',pkg.details))
   const actions = card.querySelector('.actions')
   actions.querySelectorAll('a:not([href*="youtu"])').forEach(a=>a.remove())
+  if (pkg.external) {
+    for (const [label,href,style] of [['Đọc kịch bản ↗',pkg.script,'btn'],['Tải ZIP V3.3',pkg.zip,'sub'],['Toàn bộ hồ sơ ↗',pkg.files,'sub']]) {
+      const a=el('a',label,style); a.href=href; a.target='_blank'; a.rel='noopener'; actions.append(a);
+    }
+    return card;
+  }
   for (const [label,href,style] of [
     ['Đọc kịch bản ↗',pkg.folder+pkg.script,'btn'],
     ['Tải ZIP V1.3',pkg.folder+pkg.zip,'sub'],
@@ -2307,7 +2317,7 @@ if (requestedDelivery === '21' && location.hash === '#ban-giao') {
   deliveryState=''
 }
 function renderDeliveries(){
-  const all=topics.filter(x=>numberOf(x)||dossiers[x.id]||featuredTemplates.has(x.id)).map(deliveryItem).sort((a,b)=>Number(deliveryNumber(b))-Number(deliveryNumber(a)))
+  const all=topics.filter(x=>numberOf(x)||deliveryPackages[x.id]||dossiers[x.id]||featuredTemplates.has(x.id)).map(deliveryItem).sort((a,b)=>Number(!!deliveryPackages[b.id]?.external)-Number(!!deliveryPackages[a.id]?.external)||Number(deliveryNumber(b))-Number(deliveryNumber(a)))
   refreshFeaturedOptions(deliveryTopic,all.map(topicType))
   const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replaceAll('đ','d')
   const term=norm(deliverySearch.value.trim())
