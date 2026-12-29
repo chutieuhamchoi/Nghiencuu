@@ -1,6 +1,8 @@
 for_date,pair,method,source_numbers,rate_15d,expected,result,came
-2026-12-29,68 – 86,"Trùng 2 cách (3+5), 1 cách đang chạy",68832 (G3.5); 68568 (G1),28.6,41.7,Chờ kết quả,
-2026-12-29,18 – 81,Trùng 2 cách (3+4),81119 (G3.2),28.6,41.7,Chờ kết quả,
+2026-12-30,11,"Trùng 2 cách (2+5), 2 cách đang chạy",90117 (G3.1); 1116 (G5.3); 1135 (G5.4),37.5,41.7,Chờ kết quả,
+2026-12-30,38 – 83,Cách 5 · AB/BA lặp ≥2 (đang chạy),83154 (ĐB),42.9,40.8,Chờ kết quả,
+2026-12-29,68 – 86,"Trùng 2 cách (3+5), 1 cách đang chạy",68832 (G3.5); 68568 (G1),28.6,41.7,Trúng,68 (1 nháy)
+2026-12-29,18 – 81,Trùng 2 cách (3+4),81119 (G3.2),28.6,41.7,Trúng,81 (1 nháy)
 2026-12-28,03,Cách 5 · AB/BA lặp ≥2 (đang chạy); bỏ 30 (khan 15 kỳ),3027 (G4.2),41.5,40.8,Trúng,03 (1 nháy)
 2026-12-28,27 – 72,Cách 5 · AB/BA lặp ≥2 (đang chạy),2788 (G4.4),41.5,40.8,Trượt,
 2026-12-27,57 – 75,Cách 10 · CABCX (đang chạy),77576 (G3.6),44.4,42.0,Trúng,57 (1 nháy)
