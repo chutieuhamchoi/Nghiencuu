@@ -685,7 +685,7 @@ const dossiers = {
   'ba9-26': {href:'26-ba9/Masked-Archivist-Tap26-Ba9-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
   'mystery-05': {href:'25-peigneur/Masked-Archivist-Tap25-Peigneur-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
   'archive-18': {href:'24-cooper/Masked-Archivist-Tap24-Cooper-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
-  'archive-27': {href:'23-nyos/Masked-Archivist-Tap23-Nyos-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
+  'archive-27': {href:'21-nyos/v1.3/Masked-Archivist-Tap21-LakeNyos-V1.3-Handoff.zip', label:'Hồ sơ bàn giao V1.3 · ZIP'},
   'archive-9': {href:'22-star-dust/Masked-Archivist-Tap22-StarDust-V1.4-Handoff.zip', label:'Hồ sơ bàn giao V1.4 · ZIP'},
   'lone-woman-21': {href:'21-lone-woman/Masked-Archivist-Tap21-LoneWoman-V0.4-Draft-Handoff.zip', label:'Hồ sơ bàn giao nháp V0.4 · ZIP'},
   'torishima-20': {href:'20-torishima/Masked-Archivist-Tap20-Torishima-V1.3-Handoff.zip', label:'Hồ sơ bàn giao V1.3 · ZIP'},
@@ -717,7 +717,7 @@ const scripts = {
   'ba9-26': {path:'26-ba9/kich-ban.md?v=0.4'},
   'mystery-05': {path:'25-peigneur/kich-ban.md?v=0.4'},
   'archive-18': {path:'24-cooper/kich-ban.md?v=0.4'},
-  'archive-27': {path:'23-nyos/kich-ban.md?v=0.4'},
+  'archive-27': {path:'21-nyos/v1.3/kich-ban.md?v=1.3'},
   'archive-9': {path:'22-star-dust/kich-ban.md?v=1.4'},
   'lone-woman-21': {path:'21-lone-woman/kich-ban.md?v=0.4'},
   'torishima-20': {path:'20-torishima/kich-ban.md?v=1.3'},
@@ -750,7 +750,7 @@ const stageField = form.elements.stage;
 const filter = byId('filter');
 const catalogueTopic = byId('catalogue-topic');
 const initialTopics = [
-{"id":"northwoods","title":"The Secret List of Excuses to Invade Cuba","stage":"Đã bàn giao","source":"https://github.com/chutieuhamchoi/Nghiencuu/tree/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3","due":"","notes":"Operation Northwoods · V3.3 · 1.767 từ · 13:36 dự kiến · 11 chương · 59 cue · 145 cảnh · 55 giây video AI dự kiến. Chưa cấp số tập."},
+{"id":"northwoods","title":"The Secret List of Excuses to Invade Cuba","stage":"Đã bàn giao","source":"https://github.com/chutieuhamchoi/Nghiencuu/tree/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3","due":"","notes":"Operation Northwoods · V3.3 · 1.767 từ · 13:36 dự kiến · 11 chương · 59 cue · 145 cảnh · 55 giây video AI dự kiến. Tập 23."},
   {
     "id": "torishima-20",
     "title": "How Did He Survive 12 Years on a Volcanic Island?",
@@ -1254,7 +1254,7 @@ const initialTopics = [
 ];
 const catalogueReviews = {
   "torishima-20": {"vi": "Anh đã sống sót 12 năm trên một hòn đảo núi lửa bằng cách nào?", "summary": "Ba năm sau khi dạt vào đảo núi lửa Torishima, Chōhei thấy một con tàu. Nó cũng bị đắm. Sau mười hai năm trên đảo, chính những vụ đắm tàu giúp anh rời đảo.", "rank": "Tập 20 · Đã xuất bản · V1.3", "check": "Xem video trên YouTube hoặc tải hồ sơ V1.3."},
-  "lone-woman-21": {"vi": "Bà sống 18 năm trên đảo. Chuyện của bà bị kể sai", "summary": "Suốt hơn một thế kỷ, người ta nói không ai hiểu người phụ nữ trên đảo San Nicolas. Những cuốn sổ trong kho lưu trữ kể khác, và bà không chỉ có một mình.", "rank": "Tập 21 · Bản nháp V0.4", "check": "Nhờ người trong cộng đồng Luiseño hoặc Chumash đọc trước khi thu."},
+  "lone-woman-21": {"vi": "Bà sống 18 năm trên đảo. Chuyện của bà bị kể sai", "summary": "Suốt hơn một thế kỷ, người ta nói không ai hiểu người phụ nữ trên đảo San Nicolas. Những cuốn sổ trong kho lưu trữ kể khác, và bà không chỉ có một mình.", "rank": "K42 · Bản nháp V0.4", "check": "Nhờ người trong cộng đồng Luiseño hoặc Chumash đọc trước khi thu."},
   "ba9-26": {"vi": "Vì sao cả bốn động cơ cùng tắt một lúc?", "summary": "Năm 1982, chuyến bay British Airways 9 mất cả bốn động cơ giữa đêm quang mây. Thứ làm chúng tắt cũng giải thích vì sao chúng nổ máy lại.", "rank": "Tập 26 · Bản nháp V0.4", "check": "Kiểm độ cao khởi động lại và chuyến KLM năm 1989."},
   "kola-29": {"vi": "Vì sao họ bịt cái hố sâu nhất Trái Đất?", "summary": "Liên Xô khoan suốt gần hai mươi năm và xuống được 12.262 mét. Tập đi tìm điều chặn họ lại, và cách một đoạn băng phim kinh dị thành tiếng địa ngục.", "rank": "Tập 29 · Bản nháp V0.4", "check": "Đối chiếu Kozlovsky về bazan và đời sống ở công trường."},
   "santa-18": {"vi":"Vì sao chúng ta cùng giả vờ rằng ông già Noel có thật?","summary":"Một đứa trẻ nhận ra nét chữ quen trên thẻ quà. Em có mười giây để quyết định có nên kể cho em trai nghe. Năm 1939, Wilson cũng từng nghi ngờ, rồi vẫn viết thư cho ông già Noel.","rank":"Tập 18 · Đã xuất bản · V1.2","check":"Xem video trên YouTube hoặc tải hồ sơ V1.2. Chưa rõ Wilson có nhận được hồi âm."},
@@ -1313,7 +1313,7 @@ const catalogueReviews = {
     "summary": "Tập dự kiến đối chiếu ghi chép về vụ va chạm Frigorifique–Rumney với chuyện con tàu tiếp tục di chuyển sau khi thủy thủ rời nó. Cần thêm hồ sơ đương thời để xác nhận trình tự.",
     "rank": "Chờ xác minh nguồn đương thời"
   },
-  "archive-27": {"vi": "Một cái hồ đã giết 1.746 người như thế nào khi không có lũ?", "summary": "Đêm 21 tháng 8 năm 1986, hồ Nyos thả ra một đám khí vô hình. Tập đọc lại từng dấu vết giả, rồi kể về chiếc ống giúp hồ thở.", "rank": "Tập 23 · Bản nháp V0.4", "check": "Đối chiếu Kling 1987 và Baxter 1989 về lượng khí, tầm lan."},
+  "archive-27": {"vi": "Một cái hồ đã giết 1.746 người như thế nào khi không có lũ?", "summary": "Đêm 21 tháng 8 năm 1986, hồ Nyos thả ra một đám khí vô hình. Tập đọc lại từng dấu vết giả, rồi kể về chiếc ống giúp hồ thở.", "rank": "Tập 21 · Đã bàn giao V1.3", "check": "Đối chiếu Kling 1987 và Baxter 1989 về lượng khí, tầm lan."},
   "archive-28": {
     "en": "How Did Tonga’s Eruption Send a Signal Around the World?",
     "vi": "Vụ phun trào Tonga phát tín hiệu vòng quanh Trái Đất thế nào?",
@@ -1489,7 +1489,7 @@ const catalogueReviews = {
 const retiredTopicIds = new Set(["archive-5","archive-7","archive-10","archive-19","archive-20","archive-21","archive-22","archive-23","archive-24","archive-25","archive-26","archive-30","archive-32","archive-33","archive-34","archive-35","archive-37","archive-38","archive-39","archive-40","archive-41","archive-42","archive-43","archive-44","archive-49","archive-50"]);
 const previousTopicFields = {
   "archive-9": {"title": "Chuyến bay Star Dust", "stage": "Chờ nghiên cứu", "source": "https://www.pbs.org/wgbh/nova/vanished/sten_report.html", "notes": "Những mảnh vỡ xuất hiện trên sông băng giúp thu hẹp cuộc tìm kiếm như thế nào?\n\nGợi ý minh họa: Bản đồ tuyến bay, sông băng và vị trí tìm thấy mảnh vỡ."},
-  "archive-27": {"title": "Hồ Nyos", "stage": "Chờ nghiên cứu", "source": "https://pubs.usgs.gov/publication/ofr8797", "notes": "Đêm 21/8/1986 · Lần theo các thung lũng bị ảnh hưởng, rồi đọc báo cáo điều tra để tìm nguồn khí CO₂."},
+  "archive-27": {"title": "Hồ Nyos", "stage": "Đã bàn giao", "source": "https://pubs.usgs.gov/publication/ofr8797", "notes": "Tập 21 · K32 · Hồ Nyos · V1.3 · 20:28 dự kiến · 55 cue · 193 cảnh."},
   "archive-18": {"title": "Vụ tiền chuộc D. B. Cooper", "stage": "Chờ nghiên cứu", "source": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking", "notes": "Số tiền tìm thấy ở bờ sông thu hẹp được giả thuyết nào, và câu hỏi nào vẫn còn?"},
   "mystery-05": {"title": "How Did a Louisiana Lake Drain in Hours?", "stage": "Chờ nghiên cứu", "source": "https://library.louisiana.edu/news-events/news/20221118/fun-fact-friday-special-collections", "notes": "Lake Peigneur · 1980 · Giàn khoan gặp sự cố ở hồ Peigneur, ngay phía trên khu mỏ muối. Nước hồ nhanh chóng đổ xuống mỏ.\n\nKhung kịch bản: Ảnh hồ → hai tuyến nhân chứng trên mặt nước và dưới mỏ → dựng mặt cắt nối hai tuyến → dòng nước sau sự cố → bản đồ hồ sau biến cố.\n\nĐiểm chốt: Cơ chế hồ thông xuống mỏ giải thích sự kiện. Quy trách nhiệm và hình dạng lỗ mở cần chứng cứ riêng. Tập trung vào cuộc thoát hiểm và đường đi của nước."},
   "mystery-18": {"title": "Why Did a Tank of Molasses Burst Into Boston’s Streets?", "stage": "Chờ nghiên cứu", "source": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end", "notes": "Boston Molasses Flood · 1919 · Bồn chứa mật rỉ vỡ ở North End, đẩy một dòng mật qua các phố.\n\nKhung kịch bản: Ảnh bồn trước sự cố → bản đồ ngập → ảnh thành bồn và đường sắt → điều tra và tranh chấp trách nhiệm → ảnh đường phố sau thảm họa.\n\nĐiểm chốt: Một sự kiện lạ với hồ sơ thành phố và kết luận trách nhiệm có thể kiểm tra. Giữ diễn giải cấu trúc trong một hình đơn giản."},
@@ -1696,7 +1696,7 @@ function el(tag, text, cls) {
   if (cls) node.className = cls;
   return node;
 }
-const episodeNumbers = new Map(Object.entries({"archive-1":"01","archive-2":"02","archive-3":"03","solar-04":"04","mariana-05":"05","ocean-06":"06","whale-07":"07","blue-hole-08":"08","archive-11":"09","archive-31":"10","titanic-11":"11","nautilus-12":"12","g20-13":"13","mh370":"14","mandela-15":"15","sodder-16":"16","ran-17":"17","santa-18":"18","mystery-02":"19","torishima-20":"20","lone-woman-21":"21","archive-9":"22","archive-27":"23","archive-18":"24","mystery-05":"25","ba9-26":"26","mystery-18":"27","archive-16":"28","kola-29":"29"}));
+const episodeNumbers = new Map(Object.entries({"archive-1":"01","archive-2":"02","archive-3":"03","solar-04":"04","mariana-05":"05","ocean-06":"06","whale-07":"07","blue-hole-08":"08","archive-11":"09","archive-31":"10","titanic-11":"11","nautilus-12":"12","g20-13":"13","mh370":"14","mandela-15":"15","sodder-16":"16","ran-17":"17","santa-18":"18","mystery-02":"19","torishima-20":"20","archive-9":"22","archive-27":"21","northwoods":"23","archive-18":"24","mystery-05":"25","ba9-26":"26","mystery-18":"27","archive-16":"28","kola-29":"29"}));
 const topicCodes = new Map(Object.entries({"archive-6":"K01","archive-9":"K02","archive-13":"K03","archive-14":"K04","archive-15":"K05","archive-16":"K06","archive-17":"K07","archive-18":"K08","mystery-01":"K09","mystery-02":"K10","mystery-03":"K11","mystery-04":"K12","mystery-05":"K13","mystery-06":"K14","mystery-07":"K15","mystery-08":"K16","mystery-09":"K17","mystery-10":"K18","mystery-11":"K19","mystery-12":"K20","mystery-13":"K21","mystery-14":"K22","mystery-15":"K23","mystery-16":"K24","mystery-17":"K25","mystery-18":"K26","mystery-19":"K27","mystery-20":"K28","archive-4":"K29","archive-8":"K30","archive-12":"K31","archive-27":"K32","archive-28":"K33","archive-29":"K34","archive-36":"K35","archive-45":"K36","archive-46":"K37","archive-47":"K38","archive-48":"K39","antarctica-pyramid":"K40","torishima-20":"K41","lone-woman-21":"K42","ba9-26":"K43","kola-29":"K44"}));
 function numberOf(item) {
   return episodeNumbers.get(item.id) || '';
@@ -2198,7 +2198,7 @@ function buildFeaturedCard(item, type, status) {
     card.append(top, el('h3'), meta, actions);
   }
 
-  const previewPath = {'torishima-20':'20-torishima/Review.html?v=1.3','lone-woman-21':'21-lone-woman/Review.html?v=0.4','archive-9':'22-star-dust/Review.html?v=1.4','archive-27':'23-nyos/Review.html?v=0.4','archive-18':'24-cooper/Review.html?v=0.4','mystery-05':'25-peigneur/Review.html?v=0.4','ba9-26':'26-ba9/Review.html?v=0.4','mystery-18':'27-molasses/Review.html?v=0.4','archive-16':'28-lady-be-good/Review.html?v=0.4','kola-29':'29-kola/Review.html?v=0.4','mystery-02':'19-alcatraz/Review.html?v=4','nautilus-12':'12-nautilus/Review.html?v=2.6','ran-17':'17-ran/Review.html?v=1.2','santa-18':'18-santa/Review.html?v=1.2'}[item.id];
+  const previewPath = {'torishima-20':'20-torishima/Review.html?v=1.3','lone-woman-21':'21-lone-woman/Review.html?v=0.4','archive-9':'22-star-dust/Review.html?v=1.4','archive-27':'21-nyos/v1.3/Doc-V1.3.html','archive-18':'24-cooper/Review.html?v=0.4','mystery-05':'25-peigneur/Review.html?v=0.4','ba9-26':'26-ba9/Review.html?v=0.4','mystery-18':'27-molasses/Review.html?v=0.4','archive-16':'28-lady-be-good/Review.html?v=0.4','kola-29':'29-kola/Review.html?v=0.4','mystery-02':'19-alcatraz/Review.html?v=4','nautilus-12':'12-nautilus/Review.html?v=2.6','ran-17':'17-ran/Review.html?v=1.2','santa-18':'18-santa/Review.html?v=1.2'}[item.id];
   if (previewPath) {
     const preview = el('a', 'Xem nhịp dựng ↗', 'sub');
     preview.href = previewPath;
@@ -2263,7 +2263,7 @@ byId('import').onchange = async event => {
 const deliverySearch=byId('delivery-search'), deliveryTopic=byId('delivery-topic'), deliveryStages=byId('delivery-stages')
 // A handoff can be ready before catalogue numbering is settled.
 const deliveryPackages = {
-"northwoods": {"label":"Operation Northwoods · V3.3","details":"13:36 · 11 chương · 59 cue · 145 cảnh · AI video 55/100 giây · Chưa cấp số tập","external":true,"zip":"https://github.com/chutieuhamchoi/Nghiencuu/raw/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3/Northwoods-Production-V3.3.zip","files":"https://github.com/chutieuhamchoi/Nghiencuu/tree/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3","script":"northwoods/v3.3/Review.html"},
+"northwoods": {"number":"23","label":"Tập 23 · Operation Northwoods · V3.3","details":"13:36 · 11 chương · 59 cue · 145 cảnh · AI video 55/100 giây","external":true,"zip":"https://github.com/chutieuhamchoi/Nghiencuu/raw/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3/Northwoods-Production-V3.3.zip","files":"https://github.com/chutieuhamchoi/Nghiencuu/tree/3338483f27001a42533ed2ddc4a04377dbb21df2/the-masked-archivist/ban-giao/northwoods/v3.3","script":"northwoods/v3.3/Review.html"},
   'archive-27': {
     number: '21',
     label: 'Tập 21 · Hồ Nyos · V1.3',
